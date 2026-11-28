@@ -349,7 +349,7 @@ The modifier is the number you apply to the die roll when your character tries t
     <tr>
       <td colspan=12>etc. . .</td>
     </tr>
-	</tbody>
+  </tbody>
 </table>
 
 ### ABILITIES AND SPELLCASTERS
