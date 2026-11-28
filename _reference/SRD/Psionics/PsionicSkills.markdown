@@ -1,3 +1,12 @@
+---
+author: asmith
+operator: asmith
+category: Psionics
+company: Wizards of the Coast
+date: 2004-04-15 13:33:00 -0800
+title: Psionic Skills
+---
+
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
 ### PSIONIC SKILLS
