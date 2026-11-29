@@ -794,6 +794,7 @@ The bard's class skills (and the key ability for each skill) are Appraise (Int),
     <td colspan=8>1 Provided the bard has a high enough Charisma score to have a bonus spell of this level.</td>
   </tr>
 </table>
+
 ### Class Features
 
 All of the following are class features of the bard.

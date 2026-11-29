@@ -1466,25 +1466,11 @@ satisfaction in using these large weapons in combat against their foes.
 **Psi-Like Abilities:** 1/day: *stomp *(DC 10)*. *Manifester level equal
 to 1/2 HD (minimum 1st). The save DC is Charisma-based.
 
-**Fire Acclimated (Ex): **Half-giants have a +2 racial bonus on saving
-throws against all fire spells and effects.
+**Fire Acclimated (Ex):** Half-giants have a +2 racial bonus on saving throws against all fire spells and effects.
 
-**Powerful Build (Ex):** The physical stature of half-giants lets them
-function in many ways as if they were one size category larger. Whenever
-a half-giant is subject to a size modifier or special size modifier for
-an opposed check (such as during grapple checks, bull rush attempts, and
-trip attempts), the half-giant is treated as one size larger if doing so
-is advantageous to him. A half-giant is also considered to be one size
-larger when determining whether a creature's special attacks based on
-size (such as improved grab or swallow whole) can affect him. A
-half-giant can use weapons designed for a creature one size larger
-without penalty. However, his space and reach remain those of a creature
-of his actual size. The benefits of this racial trait stack with the
-effects of powers, abilities, and spells that change the subject's size
-category.
+**Powerful Build (Ex):** The physical stature of half-giants lets them function in many ways as if they were one size category larger. Whenever a half-giant is subject to a size modifier or special size modifier for an opposed check (such as during grapple checks, bull rush attempts, and trip attempts), the half-giant is treated as one size larger if doing so is advantageous to him. A half-giant is also considered to be one size larger when determining whether a creature's special attacks based on size (such as improved grab or swallow whole) can affect him. A half-giant can use weapons designed for a creature one size larger without penalty. However, his space and reach remain those of a creature of his actual size. The benefits of this racial trait stack with the effects of powers, abilities, and spells that change the subject's size category.
 
-The half-giant warrior presented here had the following ability scores
-before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The half-giant warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
 ### HALF-GIANTS AS CHARACTERS
 
@@ -1498,24 +1484,21 @@ Half-giant characters possess the following racial traits.
 
 ---Low-light vision.
 
----Naturally Psionic: Half-giants gain 2 bonus power points at 1st
-level, regardless of whether they choose a psionic class.
+---Naturally Psionic: Half-giants gain 2 bonus power points at 1st level, regardless of whether they choose a psionic class.
 
----Fire Acclimated: Half-giants have a +2 racial bonus on saving throws
-against all fire spells and effects.
+---Fire Acclimated: Half-giants have a +2 racial bonus on saving throws against all fire spells and effects.
 
 ---Powerful build (see above).
 
 ---Special Attacks (see above): Psi-like abilities.
 
----Automatic Language: Common. Bonus Language: Draconic, Giant, Gnoll,
-Ignan.
+---Automatic Language: Common. Bonus Language: Draconic, Giant, Gnoll, Ignan.
 
 ---Favored Class: Psychic warrior.
 
 ---Level adjustment: +1.
 
-INTELLECT DEVOURER
+## INTELLECT DEVOURER
 
   -------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------
                              Small Aberration (Evil, Psionic)

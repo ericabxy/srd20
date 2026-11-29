@@ -1,13 +1,8 @@
 ---
-categories:
-- Arcana Unearthed
 title: Giant
 ---
 
-This text is adapted from Chapter Two of _Monte Cook's Arcana Unearthed_, pp 17 to 18.
-
-Giant Racial Traits
--------------------
+Giant characters possess the following traits.
 
 * The giants’ massive physique grants them prodigious strength, but makes them less nimble than other creatures, so they enjoy a +2 racial bonus to Strength but suffer a –2 racial penalty to Dexterity.
 * __Giants.__ Unlike most other races, giants are not humanoid in type, but Giant.
@@ -15,19 +10,7 @@ Giant Racial Traits
 * Giant base speed is 30 feet.
 * Giants are wise in the ways of dealing with others, earning them a +2 racial bonus to Diplomacy and Sense Motive skill checks.
 * Giants enjoy a +2 racial bonus to all Craft skill checks.
-* __Automatic Languages:__ Common and Giant.
-* __Bonus Languages:__ Any.
-* __Racial Levels:__ Unlike humans and some other races, giants can take a few levels in “giant” as a class to become more giantish.
 
-#### Giant Racial Levels
-
-| Giant Level | Base Attack Bonus | Fortitude Save | Reflex Save | Will Save | Special
-| ----------- | ----------------- | -------------- | ----------- | --------- | -------
-| 1           | +0                | +2             | +0          | +0        | +1 Strength, +1 Wisdom
-| 2           | +1                | +3             | +0          | +1        | +1 Wisdom, +1 Constitution
-| 3           | +2                | +3             | +1          | +1        | +1 Strength, +1 Constitution, increase to Large size
-
-Copyright Notice
-----------------
-
-_Monte Cook’s Arcana Unearthed_ &copy;2003 Monte J. Cook.
+1. +1 Str, +1 Wis
+2. +1 Wis, +1 Con
+3. +1 Str, +1 Con, large size.
