@@ -1,8 +1,8 @@
 ---
-author: AKSmith
-date:   2003-07-03 09:35:00 -0800
-company: Wizards of the Coast
-title: Monsters (Di-Do)
+author:     AKSmith
+company:    Wizards of the Coast
+date:       2003-07-03 09:35:00 -0800
+title:      Monsters (Di-Do)
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

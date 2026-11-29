@@ -1,7 +1,8 @@
 ---
-author: AKSmith
-date:   2003-07-03 09:35:00 -0800
-title: Monsters (Dr-Dw)
+author:     AKSmith
+company:    Wizards of the Coast
+date:       2003-07-03 09:35:00 -0800
+title:      Monsters (Dr-Dw)
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
@@ -4422,8 +4423,6 @@ A dragonne’s wings are useful only for short flights, carrying the creature fo
 
 ## DRIDER
 
-|                                 |                                                                                                                            |
-|---------------------------------|----------------------------------------------------------------------------------------------------------------------------|
 |                                 | Large Aberration                                                                                                           |
 |                                 |                                                                                                                            |
 | **Hit Dice:**            | 6d8+18 (45 hp)                                                                                                      |

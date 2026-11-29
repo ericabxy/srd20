@@ -1278,126 +1278,79 @@ elf traits, except where noted.
 
 —An aquatic elf has a swim speed of 40 feet.
 
-—Gills: Aquatic elves can survive out of the water for 1 hour per point
-of Constitution (after that, refer to the suffocation rules).
+—Gills: Aquatic elves can survive out of the water for 1 hour per point of Constitution (after that, refer to the suffocation rules).
 
-—Superior Low-Light Vision: Aquatic elves can see four times as far as a
-human in starlight, moonlight, torchlight, and similar conditions of low
-illumination. This trait replaces the high elf ’s low-light vision.
+—Superior Low-Light Vision: Aquatic elves can see four times as far as a human in starlight, moonlight, torchlight, and similar conditions of low illumination. This trait replaces the high elf ’s low-light vision.
 
-—Favored Class: Fighter. This trait replaces the high elf ’s favored
-class.
+—Favored Class: Fighter. This trait replaces the high elf ’s favored class.
 
 #### Drow
 
-Also known as dark elves, drow are a depraved and evil subterranean
-offshoot.
+Also known as dark elves, drow are a depraved and evil subterranean offshoot.
 
-White is the most common hair color among drow, but almost any pale
-shade is possible. Drow tend to be smaller and thinner than other sorts
-of elves, and their eyes are often a vivid red.
+White is the most common hair color among drow, but almost any pale shade is possible. Drow tend to be smaller and thinner than other sorts of elves, and their eyes are often a vivid red.
 
 Drow usually coat their arrows with a potent venom.
 
-**Poison (Ex):** An opponent hit by a drow’s poisoned weapon must
-succeed on a DC 13 Fortitude save or fall unconscious. After 1 minute,
-the subject must succeed on another DC 13 Fortitude save or remain
-unconscious for 2d4 hours. A typical drow carries 1d4–1 doses of drow
-knockout poison. Drow typically coat arrows and crossbow bolts with this
-poison, but it can also be applied to a melee weapon. Note that drow
-have no special ability to apply poison without risking being poisoned
-themselves. Since this poison is not a magical effect, drow and other
-elves are susceptible to it.
+**Poison (Ex):** An opponent hit by a drow’s poisoned weapon must succeed on a DC 13 Fortitude save or fall unconscious. After 1 minute, the subject must succeed on another DC 13 Fortitude save or remain unconscious for 2d4 hours. A typical drow carries 1d4–1 doses of drow knockout poison. Drow typically coat arrows and crossbow bolts with this poison, but it can also be applied to a melee weapon. Note that drow have no special ability to apply poison without risking being poisoned themselves. Since this poison is not a magical effect, drow and other elves are susceptible to it.
 
-**Drow Traits (Ex):** These traits are in addition to the high elf
-traits, except where noted.
+**Drow Traits (Ex):** These traits are in addition to the high elf traits, except where noted.
 
 — +2 Intelligence, +2 Charisma.
 
-—Darkvision out to 120 feet. This trait replaces the high elf ’s
-low-light vision.
+—Darkvision out to 120 feet. This trait replaces the high elf ’s low-light vision.
 
 —Spell resistance equal to 11 + class levels.
 
 — +2 racial bonus on Will saves against spells and spell-like abilities.
 
-—Spell-Like Abilities: Drow can use the following spell-like abilities
-once per day: *dancing lights, darkness, faerie fire. *Caster level
-equals the drow’s class levels.
+—Spell-Like Abilities: Drow can use the following spell-like abilities once per day: *dancing lights, darkness, faerie fire.* Caster level equals the drow’s class levels.
 
-—Weapon Proficiency: A drow is automatically proficient with the hand
-crossbow, the rapier, and the short sword. This trait replaces the high
-elf ’s weapon proficiency.
+—Weapon Proficiency: A drow is automatically proficient with the hand crossbow, the rapier, and the short sword. This trait replaces the high elf ’s weapon proficiency.
 
-—Automatic Languages: Common, Elven, Undercommon. Bonus Languages:
-Abyssal, Aquan, Draconic, Drow Sign Language, Gnome, Goblin. This trait
-replaces the high elf ’s automatic and bonus languages.
+—Automatic Languages: Common, Elven, Undercommon. Bonus Languages: Abyssal, Aquan, Draconic, Drow Sign Language, Gnome, Goblin. This trait replaces the high elf ’s automatic and bonus languages.
 
-—Light Blindness: Abrupt exposure to bright light (such as sunlight or a
-*daylight *spell) blinds drow for 1 round. On subsequent rounds, they
-are dazzled as long as they remain in the affected area.
+—Light Blindness: Abrupt exposure to bright light (such as sunlight or a *daylight* spell) blinds drow for 1 round. On subsequent rounds, they are dazzled as long as they remain in the affected area.
 
-—Favored Class: Wizard (male) or cleric (female). This trait replaces
-the high elf ’s favored class.
+—Favored Class: Wizard (male) or cleric (female). This trait replaces the high elf ’s favored class.
 
 —Level adjustment +2.
 
-The drow warrior presented here had the following ability scores before
-racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The drow warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
-Challenge Rating: Drow with levels in NPC classes have a CR equal to
-their character level. Drow with levels in PC classes have a CR equal to
-their character level +1.
+Challenge Rating: Drow with levels in NPC classes have a CR equal to their character level. Drow with levels in PC classes have a CR equal to their character level +1.
 
 #### Gray Elf
 
-Taller and grander in physical appearance than others of their race,
-gray elves have a reputation for being aloof and arrogant (even by elven
-standards). They have either silver hair and amber eyes or pale golden
-hair and violet eyes. They prefer clothing of white, silver, yellow, or
-gold, with cloaks of deep blue or purple.
+Taller and grander in physical appearance than others of their race, gray elves have a reputation for being aloof and arrogant (even by elven standards). They have either silver hair and amber eyes or pale golden hair and violet eyes. They prefer clothing of white, silver, yellow, or gold, with cloaks of deep blue or purple.
 
-**Gray Elf Traits (Ex):** These traits are in addition to the high elf
-traits.
+**Gray Elf Traits (Ex):** These traits are in addition to the high elf traits.
 
 — +2 Intelligence, –2 Strength.
 
 #### Wild Elf
 
-Wild elves are barbaric and tribal. Wild elves’ hair color ranges from
-black to light brown, lightening to silvery white with age. They dress
-in simple clothing of animal skins and basic plant weaves.
+Wild elves are barbaric and tribal. Wild elves’ hair color ranges from black to light brown, lightening to silvery white with age. They dress in simple clothing of animal skins and basic plant weaves.
 
-**Wild Elf Traits (Ex):** These traits are in addition to the
-high elf traits, except where noted.
+**Wild Elf Traits (Ex):** These traits are in addition to the high elf traits, except where noted.
 
-— +2 Dexterity, –2 Intelligence. These adjustments replace the high elf
-’s ability score adjustments.
+— +2 Dexterity, –2 Intelligence. These adjustments replace the high elf’s ability score adjustments.
 
-—Favored Class: Sorcerer. This trait replaces the high elf ’s favored
-class.
+—Favored Class: Sorcerer. This trait replaces the high elf ’s favored class.
 
 #### Wood Elf
 
-Their hair color ranges from yellow to a coppery red, and they are
-more muscular than other elves. Their clothing is in dark shades of
-green and earth tones to better blend in with their natural
-surroundings.
+Their hair color ranges from yellow to a coppery red, and they are more muscular than other elves. Their clothing is in dark shades of green and earth tones to better blend in with their natural surroundings.
 
-**Wood Elf Traits (Ex):** These traits are in addition to the high elf
-traits, except where noted.
+**Wood Elf Traits (Ex):** These traits are in addition to the high elf traits, except where noted.
 
 — +2 Strength, –2 Intelligence.
 
-—Favored Class: Ranger. This trait replaces the high elf ’s favored
-class.
+—Favored Class: Ranger. This trait replaces the high elf ’s favored class.
 
 ## ETHEREAL FILCHER
 
-|                                 |                                                          |
-|---------------------------------|----------------------------------------------------------|
-|                                 | Medium Aberration                                 |
-|                                 |                                                          |
+|                          | Medium Aberration                                 |
 | **Hit Dice:**            | 5d8 (22 hp)                                       |
 | **Initiative:**          | +8                                                |
 | **Speed:**               | 40 ft. (8 squares)                                |
@@ -1418,269 +1371,164 @@ class.
 | **Treasure:**            | No coins; standard goods; double items            |
 | **Alignment:**           | Usually neutral                                   |
 | **Advancement:**         | 6–7 HD (Medium); 8–15 HD (Large)                  |
-|                                 |                                                          |
 | **Level Adjustment:**    | —                                                 |
-|                                 |                                                          |
 
-Ethereal filchers are bizarre-looking creatures with a penchant for
-snatching trinkets from passersby. Their ability to move quickly between
-the Ethereal Plane and the Material Plane makes them spectacular
-pickpockets.
+Ethereal filchers are bizarre-looking creatures with a penchant for snatching trinkets from passersby. Their ability to move quickly between the Ethereal Plane and the Material Plane makes them spectacular pickpockets.
 
 Ethereal filchers do not speak.
 
-COMBAT
+### COMBAT
 
-An ethereal filcher prowls about, using its ethereal jaunt ability to
-move about unseen (and often through solid objects). Upon locating a
-likely mark, it shifts to the Material Plane, attempting to catch its
-victim unaware. The creature attempts to seize an item, then retreats
-quickly back to the Ethereal Plane. It is not above delivering a bite to
-distract its target. Once it secures a trinket, it scurries back to its
-lair to admire its prize. When badly wounded, a filcher escapes rather
-than continuing the fight.
+An ethereal filcher prowls about, using its ethereal jaunt ability to move about unseen (and often through solid objects). Upon locating a likely mark, it shifts to the Material Plane, attempting to catch its victim unaware. The creature attempts to seize an item, then retreats quickly back to the Ethereal Plane. It is not above delivering a bite to distract its target. Once it secures a trinket, it scurries back to its lair to admire its prize. When badly wounded, a filcher escapes rather than continuing the fight.
 
 Any number of simple ruses can blunt a filcher’s attack.
 
-**Detect Magic (Su):** Ethereal filchers can detect magic as
-the spell (caster level 5th) at will.
+**Detect Magic (Su):** Ethereal filchers can detect magic as the spell (caster level 5th) at will.
 
-**Ethereal Jaunt (Su):** An ethereal filcher can shift from
-the Ethereal Plane to the Material Plane as part of any move action, and
-shift back again as a free action. It can remain on the Ethereal Plane
-for 1 round before returning to the Material Plane. The ability is
-otherwise identical with the *ethereal jaunt *spell
-(caster level 15th).
+**Ethereal Jaunt (Su):** An ethereal filcher can shift from the Ethereal Plane to the Material Plane as part of any move action, and shift back again as a free action. It can remain on the Ethereal Plane for 1 round before returning to the Material Plane. The ability is otherwise identical with the *ethereal jaunt* spell (caster level 15th).
 
-**Skills:** Ethereal filchers have a +8 racial bonus on
-Sleight of Hand checks, and a +4 racial bonus on Listen and Spot
-checks.
+**Skills:** Ethereal filchers have a +8 racial bonus on Sleight of Hand checks, and a +4 racial bonus on Listen and Spot checks.
 
-ETHEREAL MARAUDER
+## ETHEREAL MARAUDER
 
-|                                     |                                                          |
-|-------------------------------------|----------------------------------------------------------|
-|                                     | Medium Magical Beast (Extraplanar)                |
-|                                     |                                                          |
-| **Hit Dice:**                | 2d10 (11 hp)                                      |
-| **Initiative:**              | +5                                                |
-| **Speed:**                   | 40 ft. (8 squares)                                |
-| **Armor Class:**             | 14 (+1 Dex, +3 natural), touch 11, flat-footed 13 |
-| **Base Attack/Grapple:**     | +2/+4                                             |
-| **Attack:**                  | Bite +4 melee (1d6+3)                             |
-| **Full Attack:**             | Bite +4 melee (1d6+3)                             |
-| **Space/Reach:**             | 5 ft./5 ft.                                       |
-| **Special Attacks:—** |                                                          |
-| **Special Qualities:**       | Darkvision 60 ft., ethereal jaunt                 |
-| **Saves:**                   | Fort +3, Ref +4, Will +1                          |
-| **Abilities:**               | Str 14, Dex 12, Con 11, Int 7, Wis 12, Cha 10     |
-| **Skills:**                  | Listen +5, Move Silently +5, Spot +4              |
-| **Feats:**                   | Improved Initiative                               |
-| **Environment:**             | Ethereal Plane                                    |
-| **Organization:**            | Solitary                                          |
-| **Challenge Rating:**        | 3                                                 |
-| **Treasure:**                | None                                              |
-| **Alignment:**               | Always neutral                                    |
-| **Advancement:**             | 3–4 HD (Medium); 5–6 HD (Large)                   |
-|                                     |                                                          |
-| **Level Adjustment:**        | —                                                 |
-|                                     |                                                          |
+|                              | Medium Magical Beast (Extraplanar)
+| **Hit Dice:**                | 2d10 (11 hp)
+| **Initiative:**              | +5
+| **Speed:**                   | 40 ft. (8 squares)
+| **Armor Class:**             | 14 (+1 Dex, +3 natural), touch 11, flat-footed 13
+| **Base Attack/Grapple:**     | +2/+4
+| **Attack:**                  | Bite +4 melee (1d6+3)
+| **Full Attack:**             | Bite +4 melee (1d6+3)
+| **Space/Reach:**             | 5 ft./5 ft.
+| **Special Attacks:**         | —
+| **Special Qualities:**       | Darkvision 60 ft., ethereal jaunt
+| **Saves:**                   | Fort +3, Ref +4, Will +1
+| **Abilities:**               | Str 14, Dex 12, Con 11, Int 7, Wis 12, Cha 10
+| **Skills:**                  | Listen +5, Move Silently +5, Spot +4
+| **Feats:**                   | Improved Initiative
+| **Environment:**             | Ethereal Plane
+| **Organization:**            | Solitary
+| **Challenge Rating:**        | 3
+| **Treasure:**                | None
+| **Alignment:**               | Always neutral
+| **Advancement:**             | 3–4 HD (Medium); 5–6 HD (Large)
+| **Level Adjustment:**        | —
 
-Ethereal marauders live and hunt on the Ethereal Plane. Ethereal
-marauders’ coloration ranges from bright blue to deep violet. An
-ethereal marauder stands about 4 feet tall, but its overall length is
-about 7 feet. It weighs about 200 pounds.
+Ethereal marauders live and hunt on the Ethereal Plane. Ethereal marauders’ coloration ranges from bright blue to deep violet. An ethereal marauder stands about 4 feet tall, but its overall length is about 7 feet. It weighs about 200 pounds.
 
-Ethereal marauders speak no known languages. Survivors of their
-attacks on the Material Plane claim that they emit an eerie, high whine
-that varies in pitch depending on the creature’s speed and health.
+Ethereal marauders speak no known languages. Survivors of their attacks on the Material Plane claim that they emit an eerie, high whine that varies in pitch depending on the creature’s speed and health.
 
-COMBAT
+### COMBAT
 
-Once a marauder locates prey, it shifts to the Material Plane to
-attack, attempting to catch its victim flat-footed. The creature bites
-its victim, then retreats quickly back to the Ethereal Plane. When badly
-hurt or wounded, a marauder escapes to its home plane rather than
-continuing the fight.
+Once a marauder locates prey, it shifts to the Material Plane to attack, attempting to catch its victim flat-footed. The creature bites its victim, then retreats quickly back to the Ethereal Plane. When badly hurt or wounded, a marauder escapes to its home plane rather than continuing the fight.
 
-**Ethereal Jaunt (Su):** An ethereal marauder can shift from
-the Ethereal Plane to the Material Plane as a free action, and shift
-back again as a move action. The ability is otherwise identical with the
-*ethereal jaunt *spell (caster level 15th).
+**Ethereal Jaunt (Su):** An ethereal marauder can shift from the Ethereal Plane to the Material Plane as a free action, and shift back again as a move action. The ability is otherwise identical with the *ethereal jaunt* spell (caster level 15th).
 
-**Skills:** Ethereal marauders have a +2 racial bonus on
-Listen, Move Silently, and Spot checks.
+**Skills:** Ethereal marauders have a +2 racial bonus on Listen, Move Silently, and Spot checks.
 
-ETTERCAP
+## ETTERCAP
 
-|                                 |                                                                          |
-|---------------------------------|--------------------------------------------------------------------------|
-|                                 | Medium Aberration                                                 |
-|                                 |                                                                          |
-| **Hit Dice:**            | 5d8+5 (27 hp)                                                     |
-| **Initiative:**          | +3                                                                |
-| **Speed:**               | 30 ft. (6 squares), climb 30 ft.                                  |
-| **Armor Class:**         | 14 (+3 Dex, +1 natural), touch 13, flat-footed 11                 |
-| **Base Attack/Grapple:** | +3/+5                                                             |
-| **Attack:**              | Bite +5 melee (1d8+2 plus poison)                                 |
-| **Attack:**              | Bite +5 melee (1d8+2 plus poison) and 2 claws +3 melee (1d3+1)    |
-| **Space/Reach:**         | 5 ft./5 ft.                                                       |
-| **Special Attacks:**     | Poison, web                                                       |
-| **Special Qualities:**   | Low-light vision                                                  |
-| **Saves:**               | Fort +4, Ref +4, Will +6                                          |
-| **Abilities:**           | Str 14, Dex 17, Con 13, Int 6, Wis 15, Cha 8                      |
-| **Skills:**              | Climb +10, Craft (trapmaking) +4, Hide +9, Listen +4, Spot +8     |
-| **Feats:**               | Great Fortitude, Multiattack                                      |
-| **Environment:**         | Warm forests                                                      |
-| **Organization:**        | Solitary, pair, or troupe (1–2 plus 2–4 Medium monstrous spiders) |
-| **Challenge Rating:**    | 3                                                                 |
-| **Treasure:**            | Standard                                                          |
-| **Alignment:**           | Usually neutral evil                                              |
-| **Advancement:**         | 6–7 HD (Medium); 8–15 HD (Large)                                  |
-|                                 |                                                                          |
-| **Level Adjustment:**    | +4                                                                |
-|                                 |                                                                          |
+|                          | Medium Aberration
+| **Hit Dice:**            | 5d8+5 (27 hp)
+| **Initiative:**          | +3
+| **Speed:**               | 30 ft. (6 squares), climb 30 ft.
+| **Armor Class:**         | 14 (+3 Dex, +1 natural), touch 13, flat-footed 11
+| **Base Attack/Grapple:** | +3/+5
+| **Attack:**              | Bite +5 melee (1d8+2 plus poison)
+| **Attack:**              | Bite +5 melee (1d8+2 plus poison) and 2 claws +3 melee (1d3+1)
+| **Space/Reach:**         | 5 ft./5 ft.
+| **Special Attacks:**     | Poison, web
+| **Special Qualities:**   | Low-light vision
+| **Saves:**               | Fort +4, Ref +4, Will +6
+| **Abilities:**           | Str 14, Dex 17, Con 13, Int 6, Wis 15, Cha 8
+| **Skills:**              | Climb +10, Craft (trapmaking) +4, Hide +9, Listen +4, Spot +8
+| **Feats:**               | Great Fortitude, Multiattack
+| **Environment:**         | Warm forests
+| **Organization:**        | Solitary, pair, or troupe (1–2 plus 2–4 Medium monstrous spiders)
+| **Challenge Rating:**    | 3
+| **Treasure:**            | Standard
+| **Alignment:**           | Usually neutral evil
+| **Advancement:**         | 6–7 HD (Medium); 8–15 HD (Large)
+| **Level Adjustment:**    | +4
 
 An ettercap is about 6 feet tall and weighs about 200 pounds.
 
 Ettercaps speak Common.
 
-COMBAT
+### COMBAT
 
-Ettercaps are not brave creatures, but their cunning traps often
-ensure that the enemy never draws a weapon. When an ettercap does engage
-its enemies, it attacks with its keen-edged claws and venomous bite. It
-usually will not come within melee reach of any foe that is still able
-to move.
+Ettercaps are not brave creatures, but their cunning traps often ensure that the enemy never draws a weapon. When an ettercap does engage its enemies, it attacks with its keen-edged claws and venomous bite. It usually will not come within melee reach of any foe that is still able to move.
 
-**Poison (Ex):** Injury, Fortitude DC 15, initial damage 1d6
-Dex, secondary damage 2d6 Dex. The save DC is Constitution based and
-includes a +2 racial bonus.
+**Poison (Ex):** Injury, Fortitude DC 15, initial damage 1d6 Dex, secondary damage 2d6 Dex. The save DC is Constitution based and includes a +2 racial bonus.
 
-**Web (Ex):** An ettercap can throw a web eight times per day.
-This is similar to an attack with a net but has a maximum range of 50
-feet, with a range increment of 10 feet, and is effective against
-targets of up to Medium size. The web anchors the target in place,
-allowing no movement.
+**Web (Ex):** An ettercap can throw a web eight times per day. This is similar to an attack with a net but has a maximum range of 50 feet, with a range increment of 10 feet, and is effective against targets of up to Medium size. The web anchors the target in place, allowing no movement.
 
-An entangled creature can escape with a DC 13 Escape Artist check or
-burst the web with a DC 17 Strength check. The check DCs are
-Constitution-based, and the Strength check DC includes a +4 racial
-bonus. The web has 6 hit points, hardness 0, and takes double damage
-from fire.
+An entangled creature can escape with a DC 13 Escape Artist check or burst the web with a DC 17 Strength check. The check DCs are Constitution-based, and the Strength check DC includes a +4 racial bonus. The web has 6 hit points, hardness 0, and takes double damage from fire.
 
-Ettercaps can also create sheets of sticky webbing from 5 to 60 feet
-square. They usually position these to snare flying creatures but can
-also try to trap prey on the ground. Approaching creatures must succeed
-on a DC 20 Spot check to notice a web, or they stumble into it and
-become trapped as though by a successful web attack. Attempts to escape
-or burst the webbing receive a +5 bonus if the trapped creature has
-something to walk on or grab while pulling free. Each 5-foot-square
-section has 6 hit points, hardness 0, and takes double damage from
-fire.
+Ettercaps can also create sheets of sticky webbing from 5 to 60 feet square. They usually position these to snare flying creatures but can also try to trap prey on the ground. Approaching creatures must succeed on a DC 20 Spot check to notice a web, or they stumble into it and become trapped as though by a successful web attack. Attempts to escape or burst the webbing receive a +5 bonus if the trapped creature has something to walk on or grab while pulling free. Each 5-foot-square section has 6 hit points, hardness 0, and takes double damage from fire.
 
-An ettercap can move across its own sheet web at its climb speed and
-can determine the exact location of any creature touching the web.
+An ettercap can move across its own sheet web at its climb speed and can determine the exact location of any creature touching the web.
 
-**Skills:** Ettercaps have a +4 racial bonus on Craft
-(trapmaking), Hide, and Spot checks. They have a +8 racial bonus on
-Climb checks and can always choose to take 10 on Climb checks, even if
-rushed or threatened.
+**Skills:** Ettercaps have a +4 racial bonus on Craft (trapmaking), Hide, and Spot checks. They have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened.
 
-ETTIN
+## ETTIN
 
-|                                 |                                                                                                                                                                     |
-|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | Large Giant                                                                                                                                                  |
-|                                 |                                                                                                                                                                     |
-| **Hit Dice:**            | 10d8+20 (65 hp)                                                                                                                                              |
-| **Initiative:**          | +3                                                                                                                                                           |
-| **Speed:**               | 30 ft. in hide armor (6 squares); base speed 40 ft.                                                                                                          |
-| **Armor Class:**         | 18 (–1 size, –1 Dex, +7 natural, +3 hide), touch 8, flat-footed 18                                                                                           |
-| **Base Attack/Grapple:** | +7/+17                                                                                                                                                       |
-| **Attack:**              | Morningstar +12 melee (2d6+6) or javelin +5 ranged (1d8+6)                                                                                                   |
-| **Full Attack:**         | 2 morningstars +12/+7 melee (2d6+6) or 2 javelins +5 ranged (1d8+6)                                                                                          |
-| **Space/Reach:**         | 10 ft./10 ft.                                                                                                                                                |
-| **Special Attacks:**     | —                                                                                                                                                            |
-| **Special Qualities:**   | Low-light vision, superior two-weapon fighting                                                                                                               |
-| **Saves:**               | Fort +9, Ref +2, Will +5                                                                                                                                     |
-| **Abilities:**           | Str 23, Dex 8, Con 15, Int 6, Wis 10, Cha 11                                                                                                                 |
-| **Skills:**              | Listen +10, Search +1, Spot +10                                                                                                                              |
-| **Feats:**               | Alertness, Improved Initiative, Iron Will, Power Attack                                                                                                      |
-| **Environment:**         | Cold hills                                                                                                                                                   |
-| **Organization:**        | Solitary, gang (2–4), troupe (1–2 plus 1–2 brown bears), band (3–5 plus 1–2 brown bears), or colony (3–5 plus 1–2 brown bears and 7–12 orcs or 9–16 goblins) |
-| **Challenge Rating:**    | 6                                                                                                                                                            |
-| **Treasure:**            | Standard                                                                                                                                                     |
-| **Alignment:**           | Usually chaotic evil                                                                                                                                         |
-| **Advancement:**         | By character class                                                                                                                                           |
-|                                 |                                                                                                                                                                     |
-| **Level Adjustment:**    | +5                                                                                                                                                           |
-|                                 |                                                                                                                                                                     |
+|                          | Large Giant
+| **Hit Dice:**            | 10d8+20 (65 hp)
+| **Initiative:**          | +3
+| **Speed:**               | 30 ft. in hide armor (6 squares); base speed 40 ft.
+| **Armor Class:**         | 18 (–1 size, –1 Dex, +7 natural, +3 hide), touch 8, flat-footed 18
+| **Base Attack/Grapple:** | +7/+17
+| **Attack:**              | Morningstar +12 melee (2d6+6) or javelin +5 ranged (1d8+6)
+| **Full Attack:**         | 2 morningstars +12/+7 melee (2d6+6) or 2 javelins +5 ranged (1d8+6)
+| **Space/Reach:**         | 10 ft./10 ft.
+| **Special Attacks:**     | —
+| **Special Qualities:**   | Low-light vision, superior two-weapon fighting
+| **Saves:**               | Fort +9, Ref +2, Will +5
+| **Abilities:**           | Str 23, Dex 8, Con 15, Int 6, Wis 10, Cha 11
+| **Skills:**              | Listen +10, Search +1, Spot +10
+| **Feats:**               | Alertness, Improved Initiative, Iron Will, Power Attack
+| **Environment:**         | Cold hills
+| **Organization:**        | Solitary, gang (2–4), troupe (1–2 plus 1–2 brown bears), band (3–5 plus 1–2 brown bears), or colony (3–5 plus 1–2 brown bears and 7–12 orcs or 9–16 goblins)
+| **Challenge Rating:**    | 6
+| **Treasure:**            | Standard
+| **Alignment:**           | Usually chaotic evil
+| **Advancement:**         | By character class
+| **Level Adjustment:**    | +5
 
-Ettins, or two-headed giants, are vicious and unpredictable hunters
-that stalk the night.
+Ettins, or two-headed giants, are vicious and unpredictable hunters that stalk the night.
 
-An ettin never bathes if it can help it, which usually leaves it so
-grimy and dirty its skin resembles thick, gray hide. Adult ettins are
-about 13 feet tall and weigh 5,200 pounds. They live about 75 years.
+An ettin never bathes if it can help it, which usually leaves it so grimy and dirty its skin resembles thick, gray hide. Adult ettins are about 13 feet tall and weigh 5,200 pounds. They live about 75 years.
 
-Ettins have no language of their own but speak a pidgin of Orc,
-Goblin, and Giant. Creatures that can speak any of these languages must
-succeed on a DC 15 Intelligence check to communicate with an ettin.
-Check once for each bit of information: If the other creature speaks two
-of these languages, the DC is 10, and for someone who speaks all three,
-the DC is 5. 
+Ettins have no language of their own but speak a pidgin of Orc, Goblin, and Giant. Creatures that can speak any of these languages must succeed on a DC 15 Intelligence check to communicate with an ettin. Check once for each bit of information: If the other creature speaks two of these languages, the DC is 10, and for someone who speaks all three, the DC is 5. 
 
-COMBAT
+### COMBAT
 
 Though ettins aren’t very intelligent, they are cunning fighters.
 
-They prefer to ambush their victims rather than charge into a
-straight fight, but once the battle has started, an ettin usually fights
-furiously until all enemies are dead.
+They prefer to ambush their victims rather than charge into a straight fight, but once the battle has started, an ettin usually fights furiously until all enemies are dead.
 
-**Superior Two-Weapon Fighting (Ex):** An ettin fights with a
-morningstar or javelin in each hand. Because each of its two heads
-controls an arm, the ettin does not take a penalty on attack or damage
-rolls for attacking with two weapons.
+**Superior Two-Weapon Fighting (Ex):** An ettin fights with a morningstar or javelin in each hand. Because each of its two heads controls an arm, the ettin does not take a penalty on attack or damage rolls for attacking with two weapons.
 
-Skills: An ettin’s two heads give it a +2 racial bonus on Listen,
-Spot, and Search checks.
+Skills: An ettin’s two heads give it a +2 racial bonus on Listen, Spot, and Search checks.
 
-FIENDISH CREATURE
+## FIENDISH CREATURE
 
-Fiendish creatures dwell on the lower planes, the realms of evil,
-although they resemble beings found on the Material Plane. They are more
-fearsome in appearance than their earthly counterparts.
+Fiendish creatures dwell on the lower planes, the realms of evil, although they resemble beings found on the Material Plane. They are more fearsome in appearance than their earthly counterparts.
 
-CREATING A FIENDISH CREATURE
+### CREATING A FIENDISH CREATURE
 
-“Fiendish” is an inherited template that can be added to any
-corporeal aberration, animal, dragon, fey, giant, humanoid, magical
-beast, monstrous humanoid, ooze, plant, or vermin of nongood alignment
-(referred to
+“Fiendish” is an inherited template that can be added to any corporeal aberration, animal, dragon, fey, giant, humanoid, magical beast, monstrous humanoid, ooze, plant, or vermin of nongood alignment (referred to hereafter as the base creature).
 
-hereafter as the base creature).
+A fiendish creature uses all the base creature’s statistics and abilities except as noted here. Do not recalculate the creature’s Hit Dice, base attack bonus, saves, or skill points if its type changes.
 
-A fiendish creature uses all the base creature’s statistics and
-abilities except as noted here. Do not recalculate the creature’s Hit
-Dice, base attack bonus, saves, or skill points if its type changes.
+**Size and Type:** Animals or vermin with this template become magical beasts, but otherwise the creature type is unchanged. Size is unchanged. Fiendish creatures encountered on the Material Plane have the extraplanar subtype.
 
-**Size and Type:** Animals or vermin with this template become
-magical beasts, but otherwise the creature type is unchanged. Size is
-unchanged. Fiendish creatures encountered on the Material Plane have the
-extraplanar subtype.
+**Special Attacks:** A fiendish creature retains all the special attacks of the base creature and also gains the following special attack.
 
-**Special Attacks:** A fiendish creature retains all the
-special attacks of the base creature and also gains the following
-special attack.
+***Smite Good (Su):**** *Once per day the creature can make a normal melee attack to deal extra damage equal to its HD total (maximum of +20) against a good foe.
 
-***Smite Good (Su):**** *Once per day the creature can
-make a normal melee attack to deal extra damage equal to its HD total
-(maximum of +20) against a good foe.
-
-**Special Qualities:** A fiendish creature retains all the
-special qualities of the base creature and also gains the following.
+**Special Qualities:** A fiendish creature retains all the special qualities of the base creature and also gains the following.
 
 —Darkvision out to 60 feet.
 
@@ -1690,363 +1538,440 @@ special qualities of the base creature and also gains the following.
 
 —Spell resistance equal to the creature’s HD + 5 (maximum 25).
 
-If the base creature already has one or more of these special
-qualities, use the better value.
+If the base creature already has one or more of these special qualities, use the better value.
 
-If a fiendish creature gains damage reduction, its natural weapons
-are treated as magic weapons for the purpose of overcoming damage
-reduction.
+If a fiendish creature gains damage reduction, its natural weapons are treated as magic weapons for the purpose of overcoming damage reduction.
 
-**Abilities:** Same as the base creature, but Intelligence is
-at least 3.
+**Abilities:** Same as the base creature, but Intelligence is at least 3.
 
 **Environment:** Any evil-aligned plane.
 
-**Challenge Rating:** HD 3 or less, as base creature; HD 4 to
-7, as
-
-base creature +1; HD 8 or more, as base creature +2.
+**Challenge Rating:** HD 3 or less, as base creature; HD 4 to 7, as base creature +1; HD 8 or more, as base creature +2.
 
 **Alignment:** Always evil (any).
 
 **Level Adjustment:** Same as the base creature +2.
 
-|                     |                                        |                             |
-|---------------------|----------------------------------------|-----------------------------|
-| **Hit Dice** | **Resistance to Cold and Fire** | **Damage Reduction** |
-|                     |                                        |                             |
+|   Hit Dice   |   Resistance to Cold and Fire   |   Damage Reduction   |
+|--------------|---------------------------------|----------------------|
 | 1–3          | 5                               | —                    |
 | 4–7          | 5                               | 5/magic              |
 | 8–11         | 10                              | 5/magic              |
-|                     |                                        |                             |
 | 12 or more   | 10                              | 10/magic             |
-|                     |                                        |                             |
 
-FORMIAN
+## FORMIAN
 
-|                                 |                                                                                                                                                                                                 |                                                                                                                                                                                                                                                |                                                                                                                                                                                                   |
-|---------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | **Formian Worker**                                                                                                                                                                       | **Formian Warrior**                                                                                                                                                                                                                     | **Formian Taskmaster**                                                                                                                                                                     |
-|                                 |                                                                                                                                                                                                 |                                                                                                                                                                                                                                                |                                                                                                                                                                                                   |
-|                                 | Small Outsider (Lawful, Extraplanar)                                                                                                                                                     | Medium Outsider (Lawful, Extraplanar)                                                                                                                                                                                                   | Medium Outsider (Lawful, Extraplanar)                                                                                                                                                      |
-| **Hit Dice:**            | 1d8+1 (5 hp)                                                                                                                                                                             | 4d8+8 (26 hp)                                                                                                                                                                                                                           | 6d8+12 (39 hp)                                                                                                                                                                             |
-| **Initiative:**          | +2                                                                                                                                                                                       | +3                                                                                                                                                                                                                                      | +7                                                                                                                                                                                         |
-| **Speed:**               | 40 ft. (8 squares)                                                                                                                                                                       | 40 ft. (8 squares)                                                                                                                                                                                                                      | 40 ft. (8 squares)                                                                                                                                                                         |
-| **Armor Class:**         | 17 (+1 size, +2 Dex, +4 natural), touch 13, flat-footed 15                                                                                                                               | 18 (+3 Dex, +5 natural), touch 13, flat-footed 15                                                                                                                                                                                       | 19 (+3 Dex, +6 natural), touch 13, flat-footed 16                                                                                                                                          |
-| **Base Attack/Grapple:** | +1/–2                                                                                                                                                                                    | +4/+7                                                                                                                                                                                                                                   | +6/+10                                                                                                                                                                                     |
-| **Attack:**              | Bite +3 melee (1d4+1)                                                                                                                                                                    | Sting +7 melee (2d4+3 plus poison)                                                                                                                                                                                                      | Sting +10 melee (2d4+4 plus poison)                                                                                                                                                        |
-| **Full Attack:**         | Bite +3 melee (1d4+1)                                                                                                                                                                    | Sting +7 melee (2d4+3 plus poison) and 2 claws +5 melee (1d6+1) and bite +5 melee (1d4+1)                                                                                                                                               | Sting +10 melee (2d4+4 plus poison) and 2 claws +8 melee (1d6+2)                                                                                                                           |
-| **Space/Reach:**         | 5 ft./5 ft.                                                                                                                                                                              | 5 ft./5 ft.                                                                                                                                                                                                                             | 5 ft./5 ft.                                                                                                                                                                                |
-| **Special Attacks:**     | —                                                                                                                                                                                        | Poison                                                                                                                                                                                                                                  | Dominate monster, dominated creature, poison                                                                                                                                               |
-| **Special Qualities:**   | *Cure serious wounds, *hive mind, immunity to poison, petrification, and cold, *make whole, *resistance to electricity 10, fire 10, and sonic 10                    | Hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 18                                                                                                        | Hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 21, telepathy 100 ft.                                        |
-| **Saves:**               | Fort +3, Ref +4, Will +2                                                                                                                                                                 | Fort +6, Ref +7, Will +5                                                                                                                                                                                                                | Fort +7, Ref +8, Will +8                                                                                                                                                                   |
-| **Abilities:**           | Str 13, Dex 14, Con 13, Int 6, Wis 10, Cha 9                                                                                                                                             | Str 17, Dex 16, Con 14, Int 10, Wis 12, Cha 11                                                                                                                                                                                          | Str 18, Dex 16, Con 14, Int 11, Wis 16, Cha 19                                                                                                                                             |
-| **Skills:**              | Climb +10, Craft (any one) +5, Hide +6, Listen +4, Search +2, Spot +4                                                                                                                    | Climb +10, Hide +10, Jump +14, Listen +8, Move Silently +10, (+3 following tracks), Tumble +12                                                                                                                                          | Climb +13, Diplomacy +6, Hide +12, Intimidate +13, Listen +12, Search +7, Spot +8, Survival +1 Move Silently +12, Search +9, Sense Motive +12, Spot +12, Survival +3 (+5 following tracks) |
-| **Feats:**               | Skill Focus (Craft \[selected skill\])                                                                                                                                                   | Dodge, Multiattack                                                                                                                                                                                                                      | Dodge, Improved Initiative, Multiattack                                                                                                                                                    |
-| **Environment:**         | A lawful-aligned plane                                                                                                                                                                   | A lawful-aligned plane                                                                                                                                                                                                                  | A lawful-aligned plane                                                                                                                                                                     |
-| **Organization:**        | Team (2–4) or crew (7–18)                                                                                                                                                                | Solitary, team (2–4), or troop (6–11)                                                                                                                                                                                                   | Solitary (1 plus 1 dominated creature) or conscription team (2–4 plus 1 dominated creature per team member)                                                                                |
-| **Challenge Rating:**    | 1/2                                                                                                                                                                                      | 3                                                                                                                                                                                                                                       | 7                                                                                                                                                                                          |
-| **Treasure:**            | None                                                                                                                                                                                     | None                                                                                                                                                                                                                                    | Standard                                                                                                                                                                                   |
-| **Alignment:**           | Always lawful neutral                                                                                                                                                                    | Always lawful neutral                                                                                                                                                                                                                   | Always lawful neutral                                                                                                                                                                      |
-| **Advancement:**         | 2–3 HD (Medium)                                                                                                                                                                          | 5–8 HD (Medium); 9–12 HD (Large)                                                                                                                                                                                                        | 7–9 HD (Medium); 10–12 HD (Large)                                                                                                                                                          |
-|                                 |                                                                                                                                                                                                 |                                                                                                                                                                                                                                                |                                                                                                                                                                                                   |
-| **Level Adjustment:**    | —                                                                                                                                                                                        | —                                                                                                                                                                                                                                       | —                                                                                                                                                                                          |
-|                                 |                                                                                                                                                                                                 |                                                                                                                                                                                                                                                |                                                                                                                                                                                                   |
-|                                 | **Formian Myrmarch**                                                                                                                                                                     | **Formian Queen**                                                                                                                                                                                                                       |                                                                                                                                                                                                   |
-|                                 |                                                                                                                                                                                                 |                                                                                                                                                                                                                                                |                                                                                                                                                                                                   |
-|                                 | Large Outsider (Lawful, Extraplanar)                                                                                                                                                     | Large Outsider (Lawful, Extraplanar)                                                                                                                                                                                                    |                                                                                                                                                                                                   |
-| **Hit Dice:**            | 12d8+48 (102 hp)                                                                                                                                                                         | 20d8+100 (190 hp)                                                                                                                                                                                                                       |                                                                                                                                                                                                   |
-| **Initiative:**          | +8                                                                                                                                                                                       | –5                                                                                                                                                                                                                                      |                                                                                                                                                                                                   |
-| **Speed:**               | 50 ft. (10 squares)                                                                                                                                                                      | 0 ft.                                                                                                                                                                                                                                   |                                                                                                                                                                                                   |
-| **Armor Class:**         | 28 (–1 size, +4 Dex, +15 natural), touch 13, flat-footed 24                                                                                                                              | 23 (–1 size, +14 natural), touch 9, flat-footed 23                                                                                                                                                                                      |                                                                                                                                                                                                   |
-| **Base Attack/Grapple:** | +12/+20                                                                                                                                                                                  | +20/+24                                                                                                                                                                                                                                 |                                                                                                                                                                                                   |
-| **Attack:**              | Sting +15 melee (2d4+4 plus poison) or javelin +15 ranged (1d6+4)                                                                                                                        | —                                                                                                                                                                                                                                       |                                                                                                                                                                                                   |
-| **Full Attack:**         | Sting +15 melee (2d4+4 plus poison) and bite +13 melee (2d6+2); or javelin +15/+10 ranged (1d6+4)                                                                                        | —                                                                                                                                                                                                                                       |                                                                                                                                                                                                   |
-| **Space/Reach:**         | 10 ft./5 ft.                                                                                                                                                                             | 10 ft./5 ft.                                                                                                                                                                                                                            |                                                                                                                                                                                                   |
-| **Special Attacks:**     | Poison, spell-like abilities                                                                                                                                                             | Spell-like abilities, spells                                                                                                                                                                                                            |                                                                                                                                                                                                   |
-| **Special Qualities:**   | Fast healing 2, hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 25                                         | Fast healing 2, hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 30, telepathy                                                                             |                                                                                                                                                                                                   |
-| **Saves:**               | Fort +12, Ref +12, Will +11                                                                                                                                                              | Fort +19, Ref —, Will +19                                                                                                                                                                                                               |                                                                                                                                                                                                   |
-| **Abilities:**           | Str 19, Dex 18, Con 18, Int 16, Wis 16, Cha 17                                                                                                                                           | Str —, Dex —, Con 20, Int 20, Wis 20, Cha 21                                                                                                                                                                                            |                                                                                                                                                                                                   |
-| **Skills:**              | Climb +19, Concentration +18, Diplomacy +20, Hide +15, Knowledge (any one) +18, Listen +18, Move Silently +19, Search +18, Sense Motive +18, Spot +18, Survival +3 (+5 following tracks) | Appraise +28, Bluff +28, Concentration +28, Diplomacy +32, Disguise +5 (+7 acting), Intimidate +30, Knowledge (any three) +28, Listen +30, Sense Motive +28, Spellcraft +28 (+30 scrolls), Spot +30, Use Magic Device +28 (+30 scrolls) |                                                                                                                                                                                                   |
-| **Feats:**               | Dodge, Improved Initiative, Mobility, Multiattack, Spring Attack                                                                                                                         | Alertness, Eschew Materials<sup>B</sup>, Great Fortitude, Improved Counterspell, Iron Will, item creation feat (any one), Maximize Spell, Spell Focus (enchantment)                                                       |                                                                                                                                                                                                   |
-| **Environment:**         | A lawful-aligned plane                                                                                                                                                                   | A lawful-aligned plane                                                                                                                                                                                                                  |                                                                                                                                                                                                   |
-| **Organization:**        | Solitary, team (2–4), or platoon (1 plus 7–18 workers and 6–11 warriors)                                                                                                                 | Hive (1 plus 100–400 workers, 11–40 warriors, 4–7 taskmasters with 1 dominated creature each, and 5–8 myrmarchs)                                                                                                                        |                                                                                                                                                                                                   |
-| **Challenge Rating:**    | 10                                                                                                                                                                                       | 17                                                                                                                                                                                                                                      |                                                                                                                                                                                                   |
-| **Treasure:**            | Standard                                                                                                                                                                                 | Double standard                                                                                                                                                                                                                         |                                                                                                                                                                                                   |
-| **Alignment:**           | Always lawful neutral                                                                                                                                                                    | Always lawful neutral                                                                                                                                                                                                                   |                                                                                                                                                                                                   |
-| **Advancement:**         | 13–18 HD (Large); 19–24 HD (Huge)                                                                                                                                                        | 21–30 HD (Huge); 31–40 HD (Gargantuan)                                                                                                                                                                                                  |                                                                                                                                                                                                   |
-|                                 |                                                                                                                                                                                                 |                                                                                                                                                                                                                                                |                                                                                                                                                                                                   |
-| **Level Adjustment:**    | —                                                                                                                                                                                        | —                                                                                                                                                                                                                                       |                                                                                                                                                                                                   |
-|                                 |                                                                                                                                                                                                 |                                                                                                                                                                                                                                                |                                                                                                                                                                                                   |
+<table>
+  <tbody>
+    <tr>
+      <td rowspan=2></td>
+      <th>Formian Worker</th>
+      <th>Formian Warrior</th>
+      <th>Formian Taskmaster</th>
+    </tr>
+    <tr>
+      <td>Small Outsider (Lawful, Extraplanar)</td>
+      <td>Medium Outsider (Lawful, Extraplanar)</td>
+      <td>Medium Outsider (Lawful, Extraplanar)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>1d8+1 (5 hp)</td>
+      <td>4d8+8 (26 hp)</td>
+      <td>6d8+12 (39 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td> +2</td>
+      <td> +3</td>
+      <td> +7</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>40 ft. (8 squares)</td>
+      <td>40 ft. (8 squares)</td>
+      <td>40 ft. (8 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>17 (+1 size, +2 Dex, +4 natural), touch 13, flat-footed 15</td>
+      <td>18 (+3 Dex, +5 natural), touch 13, flat-footed 15</td>
+      <td>19 (+3 Dex, +6 natural), touch 13, flat-footed 16</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+1/–2</td>
+      <td>+4/+7</td>
+      <td>+6/+10</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Bite +3 melee (1d4+1)</td>
+      <td>Sting +7 melee (2d4+3 plus poison)</td>
+      <td>Sting +10 melee (2d4+4 plus poison)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Bite +3 melee (1d4+1)</td>
+      <td>Sting +7 melee (2d4+3 plus poison) and 2 claws +5 melee (1d6+1) and bite +5 melee (1d4+1)</td>
+      <td>Sting +10 melee (2d4+4 plus poison) and 2 claws +8 melee (1d6+2)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+      <td>5 ft./5 ft.</td>
+      <td>5 ft./5 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>—</td>
+      <td>Poison</td>
+      <td>Dominate monster, dominated creature, poison</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td><em>Cure serious wounds,</em> hive mind, immunity to poison, petrification, and cold, <em>make whole,</em> resistance to electricity 10, fire 10, and sonic 10</td>
+      <td>Hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 18</td>
+      <td>Hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 21, telepathy 100 ft.</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +3, Ref +4, Will +2</td>
+      <td>Fort +6, Ref +7, Will +5</td>
+      <td>Fort +7, Ref +8, Will +8</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 13, Dex 14, Con 13, Int 6, Wis 10, Cha 9</td>
+      <td>Str 17, Dex 16, Con 14, Int 10, Wis 12, Cha 11</td>
+      <td>Str 18, Dex 16, Con 14, Int 11, Wis 16, Cha 19</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Climb +10, Craft (any one) +5, Hide +6, Listen +4, Search +2, Spot +4</td>
+      <td>Climb +10, Hide +10, Jump +14, Listen +8, Move Silently +10, (+3 following tracks), Tumble +12</td>
+      <td>Climb +13, Diplomacy +6, Hide +12, Intimidate +13, Listen +12, Search +7, Spot +8, Survival +1 Move Silently +12, Search +9, Sense Motive +12, Spot +12, Survival +3 (+5 following tracks)</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Skill Focus (Craft \[selected skill\])</td>
+      <td>Dodge, Multiattack</td>
+      <td>Dodge, Improved Initiative, Multiattack</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>A lawful-aligned plane</td>
+      <td>A lawful-aligned plane</td>
+      <td>A lawful-aligned plane</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Team (2–4) or crew (7–18)</td>
+      <td>Solitary, team (2–4), or troop (6–11)</td>
+      <td>Solitary (1 plus 1 dominated creature) or conscription team (2–4 plus 1 dominated creature per team member)</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>1/2</td>
+      <td>3</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+      <td>Standard</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Always lawful neutral</td>
+      <td>Always lawful neutral</td>
+      <td>Always lawful neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>2–3 HD (Medium)</td>
+      <td>5–8 HD (Medium); 9–12 HD (Large)</td>
+      <td>7–9 HD (Medium); 10–12 HD (Large)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
-A formian resembles a cross between an ant and a centaur. All
-formians are covered in a brownish-red carapace; size and appearance
-differs for each variety.
+<table>
+  <tbody>
+    <tr>
+      <td rowspan=2></td>
+      <th>Formian Myrmarch</th>
+      <th>Formian Queen</th>
+    </tr>
+    <tr>
+      <td>Large Outsider (Lawful, Extraplanar)</td>
+      <td>Large Outsider (Lawful, Extraplanar)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>12d8+48 (102 hp)</td>
+      <td>20d8+100 (190 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+8</td>
+      <td>–5</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>50 ft. (10 squares)</td>
+      <td>0 ft.</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>28 (–1 size, +4 Dex, +15 natural), touch 13, flat-footed 24</td>
+      <td>23 (–1 size, +14 natural), touch 9, flat-footed 23</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+12/+20</td>
+      <td>+20/+24</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Sting +15 melee (2d4+4 plus poison) or javelin +15 ranged (1d6+4)</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Sting +15 melee (2d4+4 plus poison) and bite +13 melee (2d6+2); or javelin +15/+10 ranged (1d6+4)</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>10 ft./5 ft.</td>
+      <td>10 ft./5 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Poison, spell-like abilities</td>
+      <td>Spell-like abilities, spells</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Fast healing 2, hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 25</td>
+      <td>Fast healing 2, hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 30, telepathy</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +12, Ref +12, Will +11</td>
+      <td>Fort +19, Ref —, Will +19</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 19, Dex 18, Con 18, Int 16, Wis 16, Cha 17</td>
+      <td>Str —, Dex —, Con 20, Int 20, Wis 20, Cha 21</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Climb +19, Concentration +18, Diplomacy +20, Hide +15, Knowledge (any one) +18, Listen +18, Move Silently +19, Search +18, Sense Motive +18, Spot +18, Survival +3 (+5 following tracks)</td>
+      <td>Appraise +28, Bluff +28, Concentration +28, Diplomacy +32, Disguise +5 (+7 acting), Intimidate +30, Knowledge (any three) +28, Listen +30, Sense Motive +28, Spellcraft +28 (+30 scrolls), Spot +30, Use Magic Device +28 (+30 scrolls)</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Dodge, Improved Initiative, Mobility, Multiattack, Spring Attack</td>
+      <td>Alertness, Eschew Materials<sup>B</sup>, Great Fortitude, Improved Counterspell, Iron Will, item creation feat (any one), Maximize Spell, Spell Focus (enchantment)</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>A lawful-aligned plane</td>
+      <td>A lawful-aligned plane</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary, team (2–4), or platoon (1 plus 7–18 workers and 6–11 warriors)</td>
+      <td>Hive (1 plus 100–400 workers, 11–40 warriors, 4–7 taskmasters with 1 dominated creature each, and 5–8 myrmarchs)</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>10</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>Standard</td>
+      <td>Double standard</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Always lawful neutral</td>
+      <td>Always lawful neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>13–18 HD (Large); 19–24 HD (Huge)</td>
+      <td>21–30 HD (Huge); 31–40 HD (Gargantuan)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
-COMBAT
+A formian resembles a cross between an ant and a centaur. All formians are covered in a brownish-red carapace; size and appearance differs for each variety.
 
-Formians are generally aggressive, seeking to subdue all they
-encounter. If they perceive even the slightest threat to their hive-city
-or to their queen, they attack immediately and fight to the death. Any
-formian also attacks immediately if ordered to do so by a superior.
+### COMBAT
 
-**Hive Mind (Ex):** All formians within 50 miles of their
-queen are in constant communication. If one is aware of a particular
-danger, they all are. If one in a group is not flatfooted, none of them
-are. No formian in a group is considered flanked unless all of them
-are.
+Formians are generally aggressive, seeking to subdue all they encounter. If they perceive even the slightest threat to their hive-city or to their queen, they attack immediately and fight to the death. Any formian also attacks immediately if ordered to do so by a superior.
 
-WORKER
+**Hive Mind (Ex):** All formians within 50 miles of their queen are in constant communication. If one is aware of a particular danger, they all are. If one in a group is not flatfooted, none of them are. No formian in a group is considered flanked unless all of them are.
 
-While workers cannot speak, they can convey simple concepts (such as
-danger) by body movements. Through the hive mind, however, they can
-communicate just fine—although their intelligence still limits the
-concepts that they can grasp.
+### WORKER
 
-A worker is about 3 feet long and about 2-1/2 feet high at the front.
-It weighs about 60 pounds. Its hands are suitable only for manual
-labor.
+While workers cannot speak, they can convey simple concepts (such as danger) by body movements. Through the hive mind, however, they can communicate just fine—although their intelligence still limits the concepts that they can grasp.
 
-Combat
+A worker is about 3 feet long and about 2-1/2 feet high at the front. It weighs about 60 pounds. Its hands are suitable only for manual labor.
 
-Formian workers fight only to defend their hive-cities, using their
-mandibled bite.
+#### Combat
 
-A formian worker’s natural weapons, as well as any weapons it wields,
-are treated as lawful-aligned for the purpose of overcoming damage
-reduction.
+Formian workers fight only to defend their hive-cities, using their mandibled bite.
 
-***Cure Serious Wounds *(Sp):** Eight workers together
-can heal a creature’s wounds as though using the *cure serious
-wounds *spell (caster level 7th). This is a full-round action for
-all eight workers.
+A formian worker’s natural weapons, as well as any weapons it wields, are treated as lawful-aligned for the purpose of overcoming damage reduction.
 
-***Make Whole *(Sp):** Three workers together can
-repair an object as though using the *make whole *spell
-(caster level 7th). This is a fullround action for all three
-workers.
+***Cure Serious Wounds* (Sp):** Eight workers together can heal a creature’s wounds as though using the *cure serious wounds* spell (caster level 7th). This is a full-round action for all eight workers.
 
-WARRIOR
+***Make Whole* (Sp):** Three workers together can repair an object as though using the *make whole* spell (caster level 7th). This is a fullround action for all three workers.
 
-Warriors communicate through the hive mind to convey battle plans and
-make reports to their commanders. They cannot speak otherwise.
+### WARRIOR
 
-A warrior is about is about 5 feet long and about 4-1/2 feet high at
-the front. It weighs about 180 pounds.
+Warriors communicate through the hive mind to convey battle plans and make reports to their commanders. They cannot speak otherwise.
 
-Combat
+A warrior is about is about 5 feet long and about 4-1/2 feet high at the front. It weighs about 180 pounds.
 
-Warriors are wicked combatants, using claws, bite, and a poisonous
-sting all at once. Through the hive mind, they attack with coordinated
-and extremely efficient tactics.
+#### Combat
 
-A formian warrior’s natural weapons, as well as any weapons it
-wields, are treated as lawful-aligned for the purpose of overcoming
-damage reduction.
+Warriors are wicked combatants, using claws, bite, and a poisonous sting all at once. Through the hive mind, they attack with coordinated and extremely efficient tactics.
 
-**Poison (Ex):** Injury, Fortitude DC 14, initial and
-secondary damage 1d6 Str. The save DC is Constitution-based.
+A formian warrior’s natural weapons, as well as any weapons it wields, are treated as lawful-aligned for the purpose of overcoming damage reduction.
 
-TASKMASTER
+**Poison (Ex):** Injury, Fortitude DC 14, initial and secondary damage 1d6 Str. The save DC is Constitution-based.
 
-These formians communicate only telepathically and derive sustenance
-from the mental energies of those they dominate.
+### TASKMASTER
+
+These formians communicate only telepathically and derive sustenance from the mental energies of those they dominate.
 
 A taskmaster is about the same size as a warrior.
 
-Combat
+#### Combat
 
-Taskmasters rely on their dominated slaves to fight for them if at
-all possible. If necessary, though, they can defend themselves with
-claws and a poison sting.
+Taskmasters rely on their dominated slaves to fight for them if at all possible. If necessary, though, they can defend themselves with claws and a poison sting.
 
-A formian taskmaster’s natural weapons, as well as any weapons it
-wields, are treated as lawful-aligned for the purpose of overcoming
-damage reduction.
+A formian taskmaster’s natural weapons, as well as any weapons it wields, are treated as lawful-aligned for the purpose of overcoming damage reduction.
 
-**Dominate Monster (Su):** A taskmaster can use a
-*dominate monster *ability as the spell from a 10th-level
-caster (Will DC 17 negates), although the subject may be of any kind and
-may be up to Large size. Creatures that successfully save cannot be
-affected by the same taskmaster’s dominate monster ability for 24 hours.
-A single taskmaster can dominate up to four subjects at a time. The save
-DC is Charisma-based.
+**Dominate Monster (Su):** A taskmaster can use a *dominate monster* ability as the spell from a 10th-level caster (Will DC 17 negates), although the subject may be of any kind and may be up to Large size. Creatures that successfully save cannot be affected by the same taskmaster’s dominate monster ability for 24 hours. A single taskmaster can dominate up to four subjects at a time. The save DC is Charisma-based.
 
-**Dominated Creature (Ex):** A taskmaster is never encountered
-alone. One dominated nonformian creature always accompanies it (choose
-or determine randomly any creature of CR 4). 
+**Dominated Creature (Ex):** A taskmaster is never encountered alone. One dominated nonformian creature always accompanies it (choose or determine randomly any creature of CR 4).
 
-**Poison (Ex):** Injury, Fortitude DC 15, initial and
-secondary damage 1d6 Str. The save DC is Constitution-based.
+**Poison (Ex):** Injury, Fortitude DC 15, initial and secondary damage 1d6 Str. The save DC is Constitution-based.
 
-MYRMARCH
+### MYRMARCH
 
-Myrmarchs are the elite of formian society. Much more than those
-beneath them, these creatures are individuals, with goals, desires, and
-creative thought. 
+Myrmarchs are the elite of formian society. Much more than those beneath them, these creatures are individuals, with goals, desires, and creative thought. 
 
-A myrmarch is about is about 7 feet long and about 5-1/2 feet high at
-the front. It weighs about 1,500 pounds. Its claws are capable of fine
-manipulation, like human hands. Each myrmarch wears a bronze helm to
-signify its position (the more elaborate the helm, the more prestigious
-the position).
+A myrmarch is about is about 7 feet long and about 5-1/2 feet high at the front. It weighs about 1,500 pounds. Its claws are capable of fine manipulation, like human hands. Each myrmarch wears a bronze helm to signify its position (the more elaborate the helm, the more prestigious the position).
 
 Myrmarchs speak Formian and Common.
 
-Combat
+#### Combat
 
 Myrmarchs’ claws are like hands and thus serve no combat purpose.
 
-Myrmarchs occasionally employ javelins for ranged attacks, coated
-with poison from their own stingers.
+Myrmarchs occasionally employ javelins for ranged attacks, coated with poison from their own stingers.
 
-They fight intelligently, aiding those under them (if any such are
-present) and commanding them through the hive mind. If chaotic creatures
-are present, however, a myrmarch is singleminded in its quest to destroy
-them.
+They fight intelligently, aiding those under them (if any such are present) and commanding them through the hive mind. If chaotic creatures are present, however, a myrmarch is singleminded in its quest to destroy them.
 
-A formian myrmarch’s natural weapons, as well as any weapons it
-wields, are treated as lawful-aligned for the purpose of overcoming
-damage reduction.
+A formian myrmarch’s natural weapons, as well as any weapons it wields, are treated as lawful-aligned for the purpose of overcoming damage reduction.
 
-**Poison (Ex):** Injury, Fortitude DC 20, initial and
-secondary damage 2d6 Dex. The save DC is Constitution-based.
+**Poison (Ex):** Injury, Fortitude DC 20, initial and secondary damage 2d6 Dex. The save DC is Constitution-based.
 
-**Spell-Like Abilities:** At will—*charm monster
-*(DC 17), *clairaudience/ clairvoyance, detect chaos,
-detect thoughts *(DC 15), *magic circle against
-chaos*, *greater teleport; *1/day—*dictum
-*(DC 20), *order’s wrath *(DC 17).
-Caster level 12th. The save DCs are Charisma-based.
+**Spell-Like Abilities:** At will—*charm monster* (DC 17), *clairaudience/ clairvoyance, detect chaos, detect thoughts* (DC 15), *magic circle against chaos*, *greater teleport;* 1/day—*dictum* (DC 20), *order’s wrath* (DC 17). Caster level 12th. The save DCs are Charisma-based.
 
-QUEEN
+### QUEEN
 
-The formian queen cannot move. With her telepathic abilities, though,
-she can send instructions to and get reports from any formian within her
-range. 
+The formian queen cannot move. With her telepathic abilities, though, she can send instructions to and get reports from any formian within her range.
 
-She is about 10 feet long, perhaps 4 feet high, and weighs about 3,500
-pounds.
+She is about 10 feet long, perhaps 4 feet high, and weighs about 3,500 pounds.
 
-The queen speaks Formian and Common, although she can communicate with
-any creature telepathically.
+The queen speaks Formian and Common, although she can communicate with any creature telepathically.
 
-Combat
+#### Combat
 
-The queen does not fight. She has no ability to move. If necessary, a
-team of workers and myrmarchs (or dominated slaves) haul her enormous
-bulk to where she needs to go. This sort of occurrence is very rare,
-however, and most of the time the queen remains within her well-defended
-chambers.
+The queen does not fight. She has no ability to move. If necessary, a team of workers and myrmarchs (or dominated slaves) haul her enormous bulk to where she needs to go. This sort of occurrence is very rare, however, and most of the time the queen remains within her well-defended chambers.
 
-Despite her utter lack of physical activity, the queen can cast spells
-and use spell-like abilities to great effect in her own defense as well
-as the defense of the hive-city.
+Despite her utter lack of physical activity, the queen can cast spells and use spell-like abilities to great effect in her own defense as well as the defense of the hive-city.
 
 **Spells:** The queen casts arcane spells as a 17th-level sorcerer.
 
-*Typical Sorcerer Spells Known *(6/8/7/7/7/7/6/6/4, base save DC 15 +
-spell level): 0—*acid splash, arcane mark, daze, detect magic, light,
-mage hand, read magic, resistance, touch of fatigue; *1st—*comprehend
-languages, identify, mage armor, magic missile, shield; *2nd— *hypnotic
-pattern, invisibility, protection from arrows, resist energy, scorching
-ray; *3rd—*dispel magic, heroism, nondetection, slow; *4th— *confusion,
-detect scrying, black tentacles, scrying; *5th—*cone of cold, dismissal,
-teleport, wall of force; *6th—*analyze dweomer, geas/quest, repulsion;
-*7th—*summon monster VII, vision, waves of exhaustion; *8th—*prismatic
-wall, temporal stasis.*
+*Typical Sorcerer Spells Known* (6/8/7/7/7/7/6/6/4, base save DC 15 + spell level): 0—*acid splash, arcane mark, daze, detect magic, light, mage hand, read magic, resistance, touch of fatigue;* 1st—*comprehend languages, identify, mage armor, magic missile, shield;* 2nd—*hypnotic pattern, invisibility, protection from arrows, resist energy, scorching ray;* 3rd—*dispel magic, heroism, nondetection, slow;* 4th—*confusion, detect scrying, black tentacles, scrying;* 5th—*cone of cold, dismissal, teleport, wall of force;* 6th—*analyze dweomer, geas/quest, repulsion;* 7th—*summon monster VII, vision, waves of exhaustion;* 8th—*prismatic wall, temporal stasis.*
 
-**Spell-Like Abilities:** At will—*calm emotions *(DC 17), *charm
-monster *(DC 19), *clairaudience/clairvoyance, detect chaos, detect
-thoughts, dictum *(DC 22), *divination, hold monster *(DC 20), *magic
-circle against chaos, order’s wrath *(DC 19), *shield of law *(DC 23),
-*true seeing. *Caster level 17th. The save DCs are Charisma-based.
+**Spell-Like Abilities:** At will—*calm emotions* (DC 17), *charm monster* (DC 19), *clairaudience/clairvoyance, detect chaos, detect thoughts, dictum* (DC 22), *divination, hold monster* (DC 20), *magic circle against chaos, order’s wrath* (DC 19), *shield of law* (DC 23), *true seeing.* Caster level 17th. The save DCs are Charisma-based.
 
-**Telepathy (Su):** The queen can communicate telepathically with any
-intelligent creature within 50 miles whose presence she is aware of.
+**Telepathy (Su):** The queen can communicate telepathically with any intelligent creature within 50 miles whose presence she is aware of.
 
-FROST WORM
+## FROST WORM
 
-|                                 |                                                                                                       |
-|---------------------------------|-------------------------------------------------------------------------------------------------------|
-|                                 | Huge Magical Beast (Cold)                                                                      |
-|                                 |                                                                                                       |
-| **Hit Dice:**            | 14d10+70 (147 hp)                                                                              |
-| **Initiative:**          | +4                                                                                             |
-| **Speed:**               | 30 ft. (6 squares), burrow 10 ft.                                                              |
-| **Armor Class:**         | 18 (–2 size, +10 natural), touch 8, flat-footed 18                                             |
-| **Base Attack/Grapple:** | +14/+30                                                                                        |
-| **Attack:**              | Bite +21 melee (2d8+12 plus 1d8 cold)                                                          |
-| **Full Attack:**         | Bite +21 melee (2d8+12 plus 1d8 cold)                                                          |
-| **Space/Reach:**         | 15 ft./10 ft.                                                                                  |
-| **Special Attacks:**     | Trill, cold, breath weapon                                                                     |
-| **Special Qualities:**   | Darkvision 60 ft., death throes, immunity to cold, low-light vision, vulnerability to fire     |
-| **Saves:**               | Fort +14, Ref +9, Will +6                                                                      |
-| **Abilities:**           | Str 26, Dex 10, Con 20, Int 2, Wis 11, Cha 11                                                  |
-| **Skills:**              | Hide +3\*, Listen +5, Spot +5                                                                  |
-| **Feats:**               | Alertness, Improved Initiative, Improved Natural Attack (bite), Iron Will, Weapon Focus (bite) |
-| **Environment:**         | Cold plains                                                                                    |
-| **Organization:**        | Solitary                                                                                       |
-| **Challenge Rating:**    | 12                                                                                             |
-| **Treasure:**            | None                                                                                           |
-| **Alignment:**           | Usually neutral                                                                                |
-| **Advancement:**         | 15–21 HD (Huge); 22–42 HD (Gargantuan)                                                         |
-|                                 |                                                                                                       |
-| **Level Adjustment:**    | —                                                                                              |
-|                                 |                                                                                                       |
+|                          | Huge Magical Beast (Cold)
+| **Hit Dice:**            | 14d10+70 (147 hp)
+| **Initiative:**          | +4
+| **Speed:**               | 30 ft. (6 squares), burrow 10 ft.
+| **Armor Class:**         | 18 (–2 size, +10 natural), touch 8, flat-footed 18
+| **Base Attack/Grapple:** | +14/+30
+| **Attack:**              | Bite +21 melee (2d8+12 plus 1d8 cold)
+| **Full Attack:**         | Bite +21 melee (2d8+12 plus 1d8 cold)
+| **Space/Reach:**         | 15 ft./10 ft.
+| **Special Attacks:**     | Trill, cold, breath weapon
+| **Special Qualities:**   | Darkvision 60 ft., death throes, immunity to cold, low-light vision, vulnerability to fire
+| **Saves:**               | Fort +14, Ref +9, Will +6
+| **Abilities:**           | Str 26, Dex 10, Con 20, Int 2, Wis 11, Cha 11
+| **Skills:**              | Hide +3\*, Listen +5, Spot +5
+| **Feats:**               | Alertness, Improved Initiative, Improved Natural Attack (bite), Iron Will, Weapon Focus (bite)
+| **Environment:**         | Cold plains
+| **Organization:**        | Solitary
+| **Challenge Rating:**    | 12
+| **Treasure:**            | None
+| **Alignment:**           | Usually neutral
+| **Advancement:**         | 15–21 HD (Huge); 22–42 HD (Gargantuan)
+| **Level Adjustment:**    | —
 
-A frost worn cannot burrow through stone, but can manage ice and
-frozen earth. When moving through such hard materials it leaves behind a
-usable tunnel about 5 feet in diameter.
+A frost worn cannot burrow through stone, but can manage ice and frozen earth. When moving through such hard materials it leaves behind a usable tunnel about 5 feet in diameter.
 
-A frost worm is about 40 feet long, 5 feet in diameter, and weighs
-about 8,000 pounds.
+A frost worm is about 40 feet long, 5 feet in diameter, and weighs about 8,000 pounds.
 
-COMBAT
+### COMBAT
 
 Frost worms lurk under the snow, waiting for prey to come near.
 
-They begin an attack with a trill and then set upon helpless prey
-with their bite.
+They begin an attack with a trill and then set upon helpless prey with their bite.
 
-**Trill (Su):** A frost worm can emit a noise that forces its
-prey to stand motionless. This sonic mind-affecting compulsion affects
-all creatures other than frost worms within a 100-foot radius. Creatures
-must succeed on a DC 17 Will save or be stunned for as long as the worm
-trills and for 1d4 rounds thereafter, even if they are attacked.
-However, if attacked or violently shaken (a full-round action), a victim
-is allowed another saving throw. Once a creature has resisted or broken
-the effect, it cannot be affected again by that same frost worm’s trill
-for 24 hours. The effect’s caster level is 14th. The save DC is
-Charisma-based.
+**Trill (Su):** A frost worm can emit a noise that forces its prey to stand motionless. This sonic mind-affecting compulsion affects all creatures other than frost worms within a 100-foot radius. Creatures must succeed on a DC 17 Will save or be stunned for as long as the worm trills and for 1d4 rounds thereafter, even if they are attacked. However, if attacked or violently shaken (a full-round action), a victim is allowed another saving throw. Once a creature has resisted or broken the effect, it cannot be affected again by that same frost worm’s trill for 24 hours. The effect’s caster level is 14th. The save DC is Charisma-based.
 
-**Cold (Ex):** A frost worm’s body generates intense cold,
-causing opponents to take an extra 1d8 points of cold damage every time
-the creature succeeds on a bite attack. Creatures attacking a frost worm
-unarmed or with natural weapons take this same cold damage each time one
-of their attacks hits.
+**Cold (Ex):** A frost worm’s body generates intense cold, causing opponents to take an extra 1d8 points of cold damage every time the creature succeeds on a bite attack. Creatures attacking a frost worm unarmed or with natural weapons take this same cold damage each time one of their attacks hits.
 
-**Breath Weapon (Su):** 30-foot cone, once per hour, damage
-15d6 cold, Reflex DC 22 half. Opponents held motionless by the frost
-worm’s trill get no saving throw. The save DC is Constitution-based.
+**Breath Weapon (Su):** 30-foot cone, once per hour, damage 15d6 cold, Reflex DC 22 half. Opponents held motionless by the frost worm’s trill get no saving throw. The save DC is Constitution-based.
 
 
-**Death Throes (Ex):** When killed, a frost worm turns to ice
-and shatters in an explosion that deals 12d6 points of cold damage and
-8d6 points of piercing damage to everything within 100 feet (Reflex half
-DC 22). The save DC is Constitution-based. 
+**Death Throes (Ex):** When killed, a frost worm turns to ice and shatters in an explosion that deals 12d6 points of cold damage and 8d6 points of piercing damage to everything within 100 feet (Reflex half DC 22). The save DC is Constitution-based.
 
-**Skills:** \*A frost worm, due to its coloration and its
-affinity for burying itself in the snow, has a +10 racial bonus on Hide
-checks in its native environment.
+**Skills:** \*A frost worm, due to its coloration and its affinity for burying itself in the snow, has a +10 racial bonus on Hide checks in its native environment.
 
-FUNGUS
+## FUNGUS
 
-|                                 |                                                       |                                                                                   |
-|---------------------------------|-------------------------------------------------------|-----------------------------------------------------------------------------------|
-|                                 | **Shrieker**                                   | **Violet Fungus**                                                          |
-|                                 |                                                       |                                                                                   |
-|                                 | Medium Plant                                   | Medium Plant                                                               |
+|                          | **Shrieker**                                   | **Violet Fungus**                                                          |
+|                          | Medium Plant                                   | Medium Plant                                                               |
 | **Hit Dice:**            | 2d8+2 (11 hp)                                  | 2d8+6 (15 hp)                                                              |
 | **Initiative:**          | –5                                             | –1                                                                         |
 | **Speed:**               | 0 ft.                                          | 10 ft. (2 squares)                                                         |
@@ -2067,50 +1992,32 @@ FUNGUS
 | **Treasure:**            | None                                           | None                                                                       |
 | **Alignment:**           | Always neutral                                 | Always neutral                                                             |
 | **Advancement:**         | 3 HD (Medium)                                  | 3–6 HD (Medium)                                                            |
-|                                 |                                                       |                                                                                   |
 | **Level Adjustment:**    | —                                              | —                                                                          |
-|                                 |                                                       |                                                                                   |
 
-COMBAT
+### COMBAT
 
-Shriekers and violet fungi often work together to attract and kill
-prey. When the shriekers’ hellish racket attracts a curious creature,
-the violet fungus tries to kill it. Both creatures enjoy the fruits of a
-successful hunt.
+Shriekers and violet fungi often work together to attract and kill prey. When the shriekers’ hellish racket attracts a curious creature, the violet fungus tries to kill it. Both creatures enjoy the fruits of a successful hunt.
 
-SHRIEKER
+### SHRIEKER
 
-A shrieker is a stationary fungus that emits a loud noise to attract
-prey or when disturbed. Shriekers live in dark, subterranean places,
-often in the company of violet fungi, whose poison they are immune
-to.
+A shrieker is a stationary fungus that emits a loud noise to attract prey or when disturbed. Shriekers live in dark, subterranean places, often in the company of violet fungi, whose poison they are immune to.
 
 Shriekers come in of shades of purple.
 
-Combat
+#### Combat
 
-A shrieker has no means of attack. Instead, it lures prey to its
-vicinity by emitting a loud noise.
+A shrieker has no means of attack. Instead, it lures prey to its vicinity by emitting a loud noise.
 
-**Shriek (Ex):** Movement or a light source within 10 feet of
-a shrieker causes the fungus to emit a piercing sound that lasts for 1d3
-rounds. The sound attracts nearby creatures that are disposed to
-investigate it. Some creatures that live near shriekers come to learn
-that the fungus’s noise means there is food nearby.
+**Shriek (Ex):** Movement or a light source within 10 feet of a shrieker causes the fungus to emit a piercing sound that lasts for 1d3 rounds. The sound attracts nearby creatures that are disposed to investigate it. Some creatures that live near shriekers come to learn that the fungus’s noise means there is food nearby.
 
-VIOLET FUNGUS
+### VIOLET FUNGUS
 
-Violet fungi resemble shriekers and are often found growing among
-them.
+Violet fungi resemble shriekers and are often found growing among them.
 
-A violet fungi’s coloration ranges from purple overall to dull gray
-or violet covered with purple spots.
+A violet fungi’s coloration ranges from purple overall to dull gray or violet covered with purple spots.
 
-Combat
+#### Combat
 
-A violet fungus flails about with its tentacles at living creatures
-that come within its reach.
+A violet fungus flails about with its tentacles at living creatures that come within its reach.
 
-**Poison (Ex):** Injury, Fortitude DC 14, initial and
-secondary damage 1d4 Str and 1d4 Con. The save DC is
-Constitution-based.
+**Poison (Ex):** Injury, Fortitude DC 14, initial and secondary damage 1d4 Str and 1d4 Con. The save DC is Constitution-based.

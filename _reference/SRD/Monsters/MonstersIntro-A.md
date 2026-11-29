@@ -433,7 +433,6 @@ otherwise noted in a creature's entry).
 
 ### ANGEL, ASTRAL DEVA
 
-  ---------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
                                           | Medium Outsider (Angel, Extraplanar, Good)
                                            
 | **Hit Dice:**             | 12d8+48 (102 hp)
@@ -473,16 +472,11 @@ An astral deva's natural weapons, as well as any weapons it wields, are treated 
 
 **Stun (Su):** If an astral deva strikes an opponent twice in one round with its mace, that creature must succeed on a DC 22 Fortitude save or be stunned for 1d6 rounds. The save DC is Strength-based.
 
-**Uncanny Dodge (Ex):** An astral deva retains its Dexterity bonus to AC
-when flat-footed, and it cannot be flanked except by a rogue of at least
-16th level. It can flank characters with the uncanny dodge ability as if
-it were a 12th-level rogue.
+**Uncanny Dodge (Ex):** An astral deva retains its Dexterity bonus to AC when flat-footed, and it cannot be flanked except by a rogue of at least 16th level. It can flank characters with the uncanny dodge ability as if it were a 12th-level rogue.
 
 ### ANGEL, PLANETAR
 
-  ---------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-                                          | Large Outsider (Angel, Extraplanar, Good)
-                                           
+|                           | Large Outsider (Angel, Extraplanar, Good)
 | **Hit Dice:**             | 14d8+70 (133 hp)
 | **Initiative:**           | +8
 | **Speed:**                | 30 ft. (6 squares), fly 90 ft. (good)
@@ -506,63 +500,29 @@ it were a 12th-level rogue.
                                            
 | **Level Adjustment:**     | ---
                                            
-  ---------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 A planetar is nearly 9 feet tall and weighs about 500 pounds.
 
 ### COMBAT
 
-Despite their vast array of magical powers, planetars are likely to wade
-into melee with their *+3 greatswords. *They particularly enjoy fighting
-fiends.
+Despite their vast array of magical powers, planetars are likely to wade into melee with their *+3 greatswords.* They particularly enjoy fighting fiends.
 
-A planetar's natural weapons, as well as any weapons it wields, are
-treated as good-aligned for the purpose of overcoming damage reduction.
+A planetar's natural weapons, as well as any weapons it wields, are treated as good-aligned for the purpose of overcoming damage reduction.
 
-**Regeneration:** A planetar takes damage from evil-aligned weapons and
-from spells and effects with the evil descriptor.
+**Regeneration:** A planetar takes damage from evil-aligned weapons and from spells and effects with the evil descriptor.
 
-**Spell-Like Abilities:** At will---*continual flame, dispel magic, holy
-smite *(DC 20), *invisibility *(self only), *lesser restoration *(DC
-18), *remove curse *(DC 19), *remove disease *(DC 19), *remove fear *(DC
-17), *speak with dead *(DC 19); 3/day---*blade barrier *(DC 22), *flame
-strike *(DC 21), *polymorph *(self only), *power word stun, raise dead*,
-*waves of fatigue*; 1/day---*earthquake *(DC 24), *greater restoration
-*(DC 23), *mass charm monster *(DC 24)*, waves of exhaustion*. Caster
-level 17th. The save DCs are Charisma-based.
+**Spell-Like Abilities:** At will---*continual flame, dispel magic, holy smite* (DC 20), *invisibility* (self only), *lesser restoration* (DC 18), *remove curse* (DC 19), *remove disease* (DC 19), *remove fear* (DC 17), *speak with dead* (DC 19); 3/day---*blade barrier* (DC 22), *flame strike* (DC 21), *polymorph* (self only), *power word stun, raise dead*, *waves of fatigue*; 1/day---*earthquake* (DC 24), *greater restoration* (DC 23), *mass charm monster* (DC 24) *, waves of exhaustion*. Caster level 17th. The save DCs are Charisma-based.
 
-The following abilities are always active on the planetar's person, as
-the spells (caster level 17th): *detect evil, detect snares and pits,
-discern lies *(DC 20), *see invisibility*, and *true seeing*. They can
-be dispelled, but the planetar can reactivate them as a free action.
+The following abilities are always active on the planetar's person, as the spells (caster level 17th): *detect evil, detect snares and pits, discern lies* (DC 20), *see invisibility*, and *true seeing*. They can be dispelled, but the planetar can reactivate them as a free action.
 
-**Spells:** Planetars can cast divine spells as 17th-level clerics. A
-planetar has access to two of the following domains: Air, Destruction,
-Good, Law, or War (plus any others from its deity). The save DCs are
-Wisdom-based.
+**Spells:** Planetars can cast divine spells as 17th-level clerics. A planetar has access to two of the following domains: Air, Destruction, Good, Law, or War (plus any others from its deity). The save DCs are Wisdom-based.
 
-*Typical Cleric Spells Prepared *(6/8/8/7/7/6/6/4/3/2; save DC 16 +
-spell level): 0---*create water, detect magic, guidance*, *resistance
-*(2), *virtue; *1st---*bless *(2), *cause fear, divine favor *(2),
-*entropic shield, inflict light wounds\**, *shield of faith;
-*2nd---*aid\*, align weapon, bear 's endurance*, *bull's strength *(2),
-*consecrate, eagle's splendor, hold person; *3rd---*contagion\*,
-daylight, invisibility purge*, *prayer *(2), *summon monster III, wind
-wall; *4th--- *death ward*, *dismissal*, *inflict critical wounds\**,
-*neutralize poison *(2), *summon monster IV; *5th--- *break enchantment,
-circle of doom*\*, *dispel evil, mark of justice, plane shift, righteous
-might; *6th---*banishment, greater dispel magic, harm\*, heal, heroes'
-feast, mass cure moderate wounds; *7th--- *dictum, disintegrate\*, holy
-word*, *regenerate; *8th---*holy aura\*, mass cure critical wounds,
-shield of law*; 9th---*implosion, summon monster IX (good)\*.*
+*Typical Cleric Spells Prepared* (6/8/8/7/7/6/6/4/3/2; save DC 16 + spell level): 0---*create water, detect magic, guidance*, *resistance* (2), *virtue;* 1st---*bless* (2), *cause fear, divine favor* (2), *entropic shield, inflict light wounds\**, *shield of faith;* 2nd---*aid\*, align weapon, bear 's endurance*, *bull's strength* (2), *consecrate, eagle's splendor, hold person;* 3rd---*contagion\*, daylight, invisibility purge*, *prayer* (2), *summon monster III, wind wall;* 4th--- *death ward*, *dismissal*, *inflict critical wounds\**, *neutralize poison* (2), *summon monster IV;* 5th--- *break enchantment, circle of doom*\*, *dispel evil, mark of justice, plane shift, righteous might;* 6th---*banishment, greater dispel magic, harm\*, heal, heroes' feast, mass cure moderate wounds;* 7th--- *dictum, disintegrate\*, holy word*, *regenerate;* 8th---*holy aura\*, mass cure critical wounds, shield of law*; 9th---*implosion, summon monster IX (good)\*.*
 
 \*Domain spell. Domains: Destruction and Good.
 
 ### ANGEL, SOLAR
 
-  ---------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-                                          | Large Outsider (Angel, Extraplanar, Good)
-                                           
+|                           | Large Outsider (Angel, Extraplanar, Good)
 | **Hit Dice:**             | 22d8+110 (209 hp)
 | **Initiative:**           | +9
 | **Speed:**                | 50 ft. (10 squares), fly 150 ft. (good)
@@ -583,11 +543,8 @@ shield of law*; 9th---*implosion, summon monster IX (good)\*.*
 | **Treasure:**             | No coins; double goods; standard items
 | **Alignment:**            | Always good (any)
 | **Advancement:**          | 23--33 HD (Large); 34--66 HD (Huge)
-                                           
 | **Level Adjustment:**     | ---
                                            
-  ---------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 A solar has a deep and commanding voice, and stands about 9 feet tall. It weighs about 500 pounds.
 
 #### Combat
@@ -1012,9 +969,7 @@ Objects might have additional modes of movement. A wooden object can float and h
 
 ## ANKHEG
 
-  ---------------------------------------- -----------------------------------------------------------------------
-                                          | Large Magical Beast
-                                           
+|                           | Large Magical Beast
 | **Hit Dice:**             | 3d10+12 (28 hp)
 | **Initiative:**           | +0
 | **Speed:**                | 30 ft. (6 squares), burrow 20 ft.
@@ -1035,10 +990,7 @@ Objects might have additional modes of movement. A wooden object can float and h
 | **Treasure:**             | None
 | **Alignment:**            | Always neutral
 | **Advancement:**          | 4 HD (Large); 5--9 HD (Huge)
-                                           
 | **Level Adjustment:**     | ---
-                                           
-  ---------------------------------------- -----------------------------------------------------------------------
 
 The ankheg is a burrowing monster with a taste for fresh meat. An ankheg has six legs, and some specimens are yellow rather than brown. It is about 10 feet long and weighs about 800 pounds.
 
@@ -1058,9 +1010,7 @@ An ankheg does not use this ability unless it is desperate or frustrated. It mos
 
 ## ARANEA
 
-  ---------------------------------------- ---------------------------------------------------------------------------------------------
-                                          | Medium Magical Beast (Shapechanger)
-                                           
+|                           | Medium Magical Beast (Shapechanger)
 | **Hit Dice:**             | 3d10+6 (22 hp)
 | **Initiative:**           | +6
 | **Speed:**                | 50 ft. (10 squares), climb 25 ft.
@@ -1081,10 +1031,7 @@ An ankheg does not use this ability unless it is desperate or frustrated. It mos
 | **Treasure:**             | Standard coins; double goods; standard items
 | **Alignment:**            | Usually neutral
 | **Advancement:**          | By character class
-                                           
 | **Level Adjustment:**     | +4
-                                           
-  ---------------------------------------- ---------------------------------------------------------------------------------------------
 
 An aranea is an intelligent, shapechanging spider with sorcerous powers. In its natural form, an aranea resembles a big spider, with a humpbacked body a little bigger than a human torso. It has fanged mandibles like a normal spider. Two small arms, each about 2 feet long, lie below the mandibles. Each arm has a hand with four many-jointed fingers and a double-jointed thumb.
 
@@ -1094,9 +1041,7 @@ Araneas speak Common and Sylvan.
 
 ### COMBAT
 
-An aranea avoids physical combat and uses its webs and spells when it
-can. In a battle, it tries to immobilize or distract the most aggressive
-opponents first. Araneas often subdue opponents for ransom.
+An aranea avoids physical combat and uses its webs and spells when it can. In a battle, it tries to immobilize or distract the most aggressive opponents first. Araneas often subdue opponents for ransom.
 
 **Poison (Ex):** Injury, Fortitude DC 13, initial damage 1d6 Str, secondary damage 2d6 Str. The save DC is Constitution-based.
 
@@ -1144,9 +1089,7 @@ Archons generally prefer to meet a foe head-on if it is prudent to do so, but if
 
 ### LANTERN ARCHON
 
-  ----------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-                                           | Small Outsider (Archon, Extraplanar, Good, Lawful)
-                                            
+|                            | Small Outsider (Archon, Extraplanar, Good, Lawful)
 | **Hit Dice :**             | 1d8 (4 hp)
 | **Initiative :**           | +4
 | **Speed :**                | Fly 60 ft. (perfect) (12 squares)
@@ -1167,10 +1110,7 @@ Archons generally prefer to meet a foe head-on if it is prudent to do so, but if
 | **Treasure :**             | None
 | **Alignment :**            | Always lawful good
 | **Advancement :**          | 2--4 HD (Small)
-                                            
 | **Level Adjustment:**      | ---
-                                            
-  ----------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Lantern archons appear as floating balls of light that glow about as brightly as a torch. Only their destruction can extinguish the glow, though they can try to hide it.
 
@@ -1366,21 +1306,11 @@ Hound archon heroes have over time developed a love for their weapons. They pref
 
 ### HOUND ARCHON HERO MOUNTS
 
-In the course of their adventures, many hound archon heroes befriend
-bronze dragons, which may come to serve as their mounts. The
-relationship between these mounts and their celestial riders goes beyond
-even the special bond between paladin and mount. The dragon and the
-archon are naturally allies and friends, as can be expected of two
-powerful servants of cosmic justice. The juvenile bronze dragon mount
-gains 2 additional HD, 4 points of Strength, an additional 4 points of
-natural armor, improved evasion, and +10 feet to speed in all its
-movement forms. The dragon cannot, however, command other creatures of
-its type as other kinds of paladin mounts can.
+In the course of their adventures, many hound archon heroes befriend bronze dragons, which may come to serve as their mounts. The relationship between these mounts and their celestial riders goes beyond even the special bond between paladin and mount. The dragon and the archon are naturally allies and friends, as can be expected of two powerful servants of cosmic justice. The juvenile bronze dragon mount gains 2 additional HD, 4 points of Strength, an additional 4 points of natural armor, improved evasion, and +10 feet to speed in all its movement forms. The dragon cannot, however, command other creatures of its type as other kinds of paladin mounts can.
 
 ### HOUND ARCHONS AS CHARACTERS
 
-Hound archon characters possess the following racial
-traits.
+Hound archon characters possess the following racial traits.
 
 --- +4 Strength, +2 Constitution, +2 Wisdom, +2 Charisma.
 
@@ -1388,34 +1318,23 @@ traits.
 
 ---A hound archon's base land speed is 40 feet.
 
----Racial Hit Dice: A hound archon begins with six levels of outsider,
-which provide 6d8 Hit Dice, a base attack bonus of +6, and base saving
-throw bonuses of Fort +5, Ref +5, and Will +5.
+---Racial Hit Dice: A hound archon begins with six levels of outsider, which provide 6d8 Hit Dice, a base attack bonus of +6, and base saving throw bonuses of Fort +5, Ref +5, and Will +5.
 
----Racial Skills: A hound archon's outsider levels give it skill points
-equal to 9 × (8 + Int modifier). Its class skills are Concentration,
-Hide, Jump, Listen, Move Silently, Sense Motive, Spot, and
-Survival.
+---Racial Skills: A hound archon's outsider levels give it skill points equal to 9 × (8 + Int modifier). Its class skills are Concentration, Hide, Jump, Listen, Move Silently, Sense Motive, Spot, and Survival.
 
----Racial Feats: A hound archon's outsider levels give it three
-feats.
+---Racial Feats: A hound archon's outsider levels give it three feats.
 
 --- +9 natural armor bonus.
 
 ---Natural Weapons: Bite (1d8) and slam (1d4).
 
----Archon Traits (see page 16): Darkvision 60 ft., low-light vision,
-aura of menace (Will DC 15 + character's Cha modifier), immunity to
-electricity and petrification, +4 racial bonus on saves against poison,
-magic circle against evil, teleport, tongues.
+---Archon Traits (see page 16): Darkvision 60 ft., low-light vision, aura of menace (Will DC 15 + character's Cha modifier), immunity to electricity and petrification, +4 racial bonus on saves against poison, magic circle against evil, teleport, tongues.
 
 ---Special Attacks: Spell-like abilities.
 
----Special Qualities: Change shape, damage reduction 10/evil, scent,
-spell resistance equal to 16 + class levels.
+---Special Qualities: Change shape, damage reduction 10/evil, scent, spell resistance equal to 16 + class levels.
 
----Automatic Languages: Celestial. Bonus Languages: Common, Draconic,
-Infernal.
+---Automatic Languages: Celestial. Bonus Languages: Common, Draconic, Infernal.
 
 ---Favored class: Ranger.
 
@@ -1423,9 +1342,7 @@ Infernal.
 
 ### TRUMPET ARCHON
 
-  ---------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-                                          | Medium Outsider (Archon, Extraplanar, Good, Lawful)
-                                           
+|                           | Medium Outsider (Archon, Extraplanar, Good, Lawful)
 | **Hit Dice:**             | 12d8+72 (126 hp)
 | **Initiative:**           | +7
 | **Speed:**                | 40 ft. (8 squares), fly 90 ft. (good)
@@ -1446,10 +1363,7 @@ Infernal.
 | **Treasure:**             | No coins; double goods; standard items
 | **Alignment:**            | Always lawful good
 | **Advancement:**          | 13--18 HD (Medium); 19--36 HD (Large)
-                                           
 | **Level Adjustment:**     | +8
-                                           
-  ---------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Each Trumpet Archon carries a gleaming silver trumpet about 6 feet long.
 
