@@ -3,6 +3,8 @@ category: extraordinary
 title: Powerful Build
 ---
 
+<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+
 # Powerful Build
 
 Your physical stature lets you function in many ways as if you were one size category larger.

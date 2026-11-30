@@ -261,99 +261,98 @@ Janni characters possess the following racial traits.
 
 ## GHAELE
 
-+----------------------------------+----------------------------------+
-|                                  || Medium Outsider (Chaotic,       |
-|                                  | Extraplanar, Good)  |
-+----------------------------------+----------------------------------+
-|                                  |                                  |
-+----------------------------------+----------------------------------+
-| Hit Dice**      || 10d8+20 (65 hp)    |
-+----------------------------------+----------------------------------+
-| Initiative**    || +5                 |
-+----------------------------------+----------------------------------+
-| Speed**         || 50 ft. (10 squares), fly 150    |
-|                                  | ft. (perfect)       |
-+----------------------------------+----------------------------------+
-| Armor Class**   || 25 (+1 Dex, +14 natural), touch |
-|                                  | 11, flat-footed                  |
-|                                  | 24,or               |
-|                                  |                                  |
-|                                  || 14 (+1 Dex, +3 deflection),     |
-|                                  | touch 14, flat-footed            |
-|                                  | 13                  |
-+----------------------------------+----------------------------------+
-| Base                          || +10/+17            |
-| Attack/Grapple**   |                                  |
-+----------------------------------+----------------------------------+
-| Attack**        | *[+4 holy greatsword             |
-|                                  | *[+21 melee         |
-|                                  | (2d6+14/19--20) or light ray +11 |
-|                                  | ranged touch (2d12) |
-+----------------------------------+----------------------------------+
-| Full Attack**   | *[+4 holy greatsword             |
-|                                  | *[+21/+16 melee     |
-|                                  | (2d6+14/19--20) or 2 light rays  |
-|                                  | +11 ranged touch                 |
-|                                  | (2d12)              |
-+----------------------------------+----------------------------------+
-| Space/Reach**   || 5 ft./5 ft.        |
-+----------------------------------+----------------------------------+
-| Special                       || Spell-like abilities, spells,   |
-| Attacks**          | gaze                |
-+----------------------------------+----------------------------------+
-| Special                       || Alternate form, damage          |
-| Qualities**        | reduction 10/evil and cold iron, |
-|                                  | darkvision 60 ft., immunity to   |
-|                                  | electricity and petrification,   |
-|                                  | lowlight vision, protective      |
-|                                  | aura, resistance to cold 10 and  |
-|                                  | fire 10 spell resistance 28,     |
-|                                  | tongues             |
-+----------------------------------+----------------------------------+
-| Saves**         || Fort +9, Ref +8, Will           |
-|                                  | +10                 |
-+----------------------------------+----------------------------------+
-| Abilities**     || Str 25, Dex 12, Con 15, Int 16, |
-|                                  | Wis 17, Cha 16      |
-+----------------------------------+----------------------------------+
-| Skills**        || Concentration +15, Diplomacy    |
-|                                  | +5, Escape Artist +14, Handle    |
-|                                  | Animal +16, Hide +14, Knowledge  |
-|                                  | (any two) +16, Listen +16, Move  |
-|                                  | Silently +14, Ride +16, Sense    |
-|                                  | Motive +16, Spot +16, Use Rope   |
-|                                  | +1 (+3 with                      |
-|                                  | bindings)           |
-+----------------------------------+----------------------------------+
-| Feats**         || Combat Expertise, Improved      |
-|                                  | Disarm, Improved Initiative,     |
-|                                  | Improved Trip       |
-+----------------------------------+----------------------------------+
-| Environment**   || A chaotic good-aligned          |
-|                                  | plane               |
-+----------------------------------+----------------------------------+
-| Organization**  || Solitary, pair, or squad        |
-|                                  | (3--5)              |
-+----------------------------------+----------------------------------+
-| Challenge                     || 13                 |
-| Rating**           |                                  |
-+----------------------------------+----------------------------------+
-| Treasure**      || No coins; double goods;         |
-|                                  | standard items      |
-+----------------------------------+----------------------------------+
-| Alignment**     || Always chaotic                  |
-|                                  | good                |
-+----------------------------------+----------------------------------+
-| Advancement**   || 11--15 HD (Medium); 16--30 HD   |
-|                                  | (Large)             |
-+----------------------------------+----------------------------------+
-|                                  |                                  |
-+----------------------------------+----------------------------------+
-| Level                         || ---                |
-| Adjustment**       |                                  |
-+----------------------------------+----------------------------------+
-|                                  |                                  |
-+----------------------------------+----------------------------------+
+<table>
+  <tbody>
+    <tr>
+      <td></td>
+      <td>Medium Outsider (Chaotic, Extraplanar, Good)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice</th>
+      <td>10d8+20 (65 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative</th>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <th>Speed</th>
+      <td>50 ft. (10 squares), fly 150 ft. (perfect)</td>
+    </tr>
+    <tr>
+      <th>Armor Class</th>
+      <td>25 (+1 Dex, +14 natural), touch 11, flat-footed 24, or 14 (+1 Dex, +3 deflection), touch 14, flat-footed 13</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple</th>
+      <td>+10/+17</td>
+    </tr>
+    <tr>
+      <th>Attack</th>
+      <td><em>+4 holy greatsword</em> +21 melee (2d6+14/19--20) or light ray +11 ranged touch (2d12)</td>
+    </tr>
+    <tr>
+      <th>Full Attack</th>
+      <td><em>+4 holy greatsword</em> +21/+16 melee (2d6+14/19--20) or 2 light rays +11 ranged touch (2d12)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach</th>
+      <td>5 ft./5 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks</th>
+      <td>Spell-like abilities, spells, gaze</td>
+    </tr>
+    <tr>
+      <th>Special Qualities</th>
+      <td>Alternate form, damage reduction 10/evil and cold iron, darkvision 60 ft., immunity to electricity and petrification, lowlight vision, protective aura, resistance to cold 10 and fire 10 spell resistance 28, tongues</td>
+    </tr>
+    <tr>
+      <th>Saves</th>
+      <td>Fort +9, Ref +8, Will +10</td>
+    </tr>
+    <tr>
+      <th>Abilities</th>
+      <td>Str 25, Dex 12, Con 15, Int 16, Wis 17, Cha 16</td>
+    </tr>
+    <tr>
+      <th>Skills</th>
+      <td>Concentration +15, Diplomacy +5, Escape Artist +14, Handle Animal +16, Hide +14, Knowledge (any two) +16, Listen +16, Move Silently +14, Ride +16, Sense Motive +16, Spot +16, Use Rope +1 (+3 with bindings)</td>
+    </tr>
+    <tr>
+      <th>Feats</th>
+      <td>Combat Expertise, Improved Disarm, Improved Initiative, Improved Trip</td>
+    </tr>
+    <tr>
+      <th>Environment</th>
+      <td>A chaotic good-aligned plane</td>
+    </tr>
+    <tr>
+      <th>Organization</th>
+      <td>Solitary, pair, or squad (3--5)</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating</th>
+      <td>13</td>
+    </tr>
+    <tr>
+      <th>Treasure</th>
+      <td>No coins; double goods; standard items</td>
+    </tr>
+    <tr>
+      <th>Alignment</th>
+      <td>Always chaotic good</td>
+    </tr>
+    <tr>
+      <th>Advancement</th>
+      <td>11--15 HD (Medium); 16--30 HD (Large)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment</th>
+      <td>---</td>
+    </tr>
+  </tbody>
+</table>
 
 A ghaele can take the form of an incorporeal globe of eldritch colors, 5 feet in diameter. A ghaele is about 6 feet tall and weighs about 170 pounds.
 
@@ -986,72 +985,28 @@ Gibbering mouthers can speak Common, but seldom say anything other than gibberis
 
 ### COMBAT
 
-A gibbering mouther attacks by shooting out strings of protoplasmic
-flesh, each ending in one or more eyes and a mouth that bites at the
-enemy. A mouther can send out a total of six such members in any
-round.
+A gibbering mouther attacks by shooting out strings of protoplasmic flesh, each ending in one or more eyes and a mouth that bites at the enemy. A mouther can send out a total of six such members in any round.
 
-Gibbering (Su) As soon as a mouther spots something
-edible, it begins a constant gibbering as a free action. All creatures
-(other than mouthers) within a 60-foot spread must succeed on a DC 13
-Will save or be affected as though by a *confusion* spell for 1d2 rounds.
-This is a sonic mind-affecting compulsion effect. A creature that
-successfully saves cannot be affected by the same gibbering mouther's
-gibbering for 24 hours. The save DC is Charisma-based.
+Gibbering (Su) As soon as a mouther spots something edible, it begins a constant gibbering as a free action. All creatures (other than mouthers) within a 60-foot spread must succeed on a DC 13 Will save or be affected as though by a *confusion* spell for 1d2 rounds. This is a sonic mind-affecting compulsion effect. A creature that successfully saves cannot be affected by the same gibbering mouther's gibbering for 24 hours. The save DC is Charisma-based.
 
-Spittle (Ex) As a free action every round, a
-gibbering mouther fires a stream of spittle at one opponent within 30
-feet. The mouther makes a ranged touch attack; if it hits, it deals 1d4
-points of acid damage, and the target must succeed on a DC 18 Fortitude
-save or be blinded for 1d4 rounds. Eyeless creatures are immune to the
-blinding effect, but are still subject to the acid damage. The save DC
-is Constitution-based.
+Spittle (Ex) As a free action every round, a gibbering mouther fires a stream of spittle at one opponent within 30 feet. The mouther makes a ranged touch attack; if it hits, it deals 1d4 points of acid damage, and the target must succeed on a DC 18 Fortitude save or be blinded for 1d4 rounds. Eyeless creatures are immune to the blinding effect, but are still subject to the acid damage. The save DC is Constitution-based.
 
-Improved Grab (Ex) To use this ability, a gibbering
-mouther must hit with a bite attack. It can then attempt to start a
-grapple as a free action without provoking an attack of opportunity.
+Improved Grab (Ex) To use this ability, a gibbering mouther must hit with a bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
 
 
-Blood Drain (Ex) On a successful grapple check after
-grabbing, that mouth attaches to the opponent. It automatically deals
-bite damage and drains blood, dealing 1 point of Constitution damage
-each round. A mouth can be ripped off (dealing 1 point of damage) with a
-DC 12 Strength check or severed by a successful sunder attempt (the
-mouth has 2 hit points). 
+Blood Drain (Ex) On a successful grapple check after grabbing, that mouth attaches to the opponent. It automatically deals bite damage and drains blood, dealing 1 point of Constitution damage each round. A mouth can be ripped off (dealing 1 point of damage) with a DC 12 Strength check or severed by a successful sunder attempt (the mouth has 2 hit points).
 
-A severed mouth continues to bite and drain blood for 1d4 rounds after
-such an attack. A creature whose Constitution is reduced to 0 is
-killed.
+A severed mouth continues to bite and drain blood for 1d4 rounds after such an attack. A creature whose Constitution is reduced to 0 is killed.
 
-Engulf (Ex): A gibbering mouther can try to engulf a
-Medium or smaller opponent grabbed by three or more mouths.
+Engulf (Ex): A gibbering mouther can try to engulf a Medium or smaller opponent grabbed by three or more mouths. The opponent must succeed on a DC 14 Reflex save or fall and be engulfed. In the next round, the mouther makes twelve bite attacks instead of six (each with a +4 attack bonus). An engulfed creature cannot attack the mouther from within. The previously attached mouths are now free to attack others. The save DC is Strength-based and includes a +2 racial bonus.
 
+Ground Manipulation (Su) At will, as a standard action, a gibbering mouther can cause stone and earth in all adjacent squares to become a morass akin to quicksand. Softening earth, sand, or the like takes 1 round, while stone takes 2 rounds. Anyone other than the mouther in that area must take a move-equivalent action to avoid becoming mired (treat as being pinned).
 
-The opponent must succeed on a DC 14 Reflex save or fall and be
-engulfed. In the next round, the mouther makes twelve bite attacks
-instead of six (each with a +4 attack bonus). An engulfed creature
-cannot attack the mouther from within. The previously attached mouths
-are now free to attack others. The save DC is Strength-based and
-includes a +2 racial bonus. 
+Amorphous (Ex) A gibbering mouther is not subject to critical hits. It cannot be flanked.
 
-Ground Manipulation (Su) At will, as a standard
-action, a gibbering mouther can cause stone and earth in all adjacent
-squares to become a morass akin to quicksand. Softening earth, sand, or
-the like takes 1 round, while stone takes 2 rounds. Anyone other than
-the mouther in that area must take a move-equivalent action to avoid
-becoming mired (treat as being pinned).
+Skills: Thanks to their multiple eyes, gibbering mouthers have a +4 racial bonus on Spot checks.
 
-Amorphous (Ex) A gibbering mouther is not subject to
-critical hits. It cannot be flanked.
-
-Skills: Thanks to their multiple eyes, gibbering
-mouthers have a +4 racial bonus on Spot checks.
-
-A gibbering mouther has a +8 racial bonus on any Swim check to perform
-some special action or avoid a hazard. It always can choose to take 10
-on a Swim check, even if distracted or endangered. It can use the run
-action while swimming, provided it swims in a straight
-line.
+A gibbering mouther has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It always can choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
 ## GIRALLON
 
@@ -1078,10 +1033,7 @@ line.
 | **Advancement**          | 8--10 HD (Large); 11--21 HD (Huge)
 | **Level Adjustment**     | ---
 
-Girallons are savage, magical cousins of the gorilla. When moving on
-the ground, a girallon walks on its legs and lower arms. An adult
-girallon is about 8 feet tall, broad-chested, and covered in thick, pure
-white fur. It weighs about 800 pounds.
+Girallons are savage, magical cousins of the gorilla. When moving on the ground, a girallon walks on its legs and lower arms. An adult girallon is about 8 feet tall, broad-chested, and covered in thick, pure white fur. It weighs about 800 pounds.
 
 ### COMBAT
 
