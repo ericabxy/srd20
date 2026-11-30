@@ -8,6 +8,16 @@ _The Solar Regions_ is a larger campaign setting which includes _The Outer Sky o
 
 Races and cultures in the _Solar Regions_ are countless and infinitely variable, but a small set of common species are available to select from for standard character backgrounds.
 
+| Background |       Size and Type        | Ability Adjustments
+| ---------- | -------------------------- | -------------------
+| Blue       | Small humanoid (goblinoid) | --2 Str, +2 Dex, --2 Cha
+| Dromite    | Small monstrous humanoid   | +2 Cha, --2 Str, --2 Wis
+| Duergar    | Medium humanoid (dwarf)    | +2 Con, --2 Cha
+| Elan       | Medium aberration          | +2 Int, --2 Con
+| Half-giant | Medium giant               | +2 Str, --2 Dex
+| Maenad     | Medium humanoid (maenad)   | ---
+| Xeph       | Medium humanoid (xeph)     | +2 Dex, --2 Str
+
 __[Blue](/Blue):__ A diminutive simian species with bat-like faces and bodies covered in a fine coat of fur. Despite the name, blue fur grows in a variety of hues due to interbreeding between the namesake species and the more varied goblinoids of the Inner and Outer Solar System.
 
 __[Dromite](/Dromite):__ Small insectiod creatures descended from a species adapted to the environments of barren satellites and asteroids.
