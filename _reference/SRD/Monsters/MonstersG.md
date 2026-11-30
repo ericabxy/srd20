@@ -1111,21 +1111,15 @@ Gnoll characters possess the following racial traits.
 
 ---Darkvision out to 60 feet.
 
----Racial Hit Dice: A gnoll begins with two levels of humanoid, which
-provide 2d8 Hit Dice, a base attack bonus of +1, and base saving throw
-bonuses of Fort +3, Ref +0, and Will +0.
+---Racial Hit Dice: A gnoll begins with two levels of humanoid, which provide 2d8 Hit Dice, a base attack bonus of +1, and base saving throw bonuses of Fort +3, Ref +0, and Will +0.
 
----Racial Skills: A gnoll's humanoid levels give it skill points equal
-to 5 x (2 + Int modifier). Its class skills are Listen and
-Spot.
+---Racial Skills: A gnoll's humanoid levels give it skill points equal to 5 &times; (2 + Int modifier). Its class skills are Listen and Spot.
 
----Racial Feats: A gnoll's humanoid levels give it one
-feat.
+---Racial Feats: A gnoll's humanoid levels give it one feat.
 
 --- +1 natural armor bonus.
 
----Automatic Languages: Gnoll. Bonus Languages: Common, Draconic,
-Elven, Goblin, Orc.
+---Automatic Languages: Gnoll. Bonus Languages: Common, Draconic, Elven, Goblin, Orc.
 
 ---Favored Class: Ranger.
 
@@ -1293,17 +1287,9 @@ They are the smallest of all the gnomes, averaging 2 to 2-1/2 feet in height, bu
 | **Advancement**          | By character class
 | **Level Adjustment**     | +0
 
-A goblin stands 3 to 3-1/2 feet tall and weigh 40 to 45 pounds. Its
-eyes are usually dull and glazed, varying in color from red to yellow. A
-goblin's skin color ranges from yellow through any shade of orange to a
-deep red; usually all members of a single tribe are about the same
-color. Goblins wear clothing of dark leather, tending toward drab,
-soiled-looking colors. Goblins speak Goblin; those with Intelligence
-scores of 12 or higher also speak Common.
+A goblin stands 3 to 3-1/2 feet tall and weigh 40 to 45 pounds. Its eyes are usually dull and glazed, varying in color from red to yellow. A goblin's skin color ranges from yellow through any shade of orange to a deep red; usually all members of a single tribe are about the same color. Goblins wear clothing of dark leather, tending toward drab, soiled-looking colors. Goblins speak Goblin; those with Intelligence scores of 12 or higher also speak Common.
 
-Most goblins encountered outside their homes are warriors; the
-information in the statistics block is for one of 1st
-level.
+Most goblins encountered outside their homes are warriors; the information in the statistics block is for one of 1st level.
 
 ### COMBAT
 

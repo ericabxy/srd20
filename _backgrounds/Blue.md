@@ -3,10 +3,15 @@ power_points: 1
 title: Blue
 ---
 
+<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+
+# Blue
+
+> Blues stand just about 3 feet tall and weigh about 40 pounds. Blues have noticeably blue-tinged skin, and their eyes are less dull than those of a common goblin. Otherwise, they resemble their kin. They generally dress in short leather robes, dyed black.
+
 Blues are small primates with bat-like faces and fine coats of fur. While they used to be primarily gray and silver, blue coats now come in a variety of colors. Blues are excellent climbers and their buildings and craft reflect this aptitude by featuring high hides, handholds, ladders, and ropes.
 
-Blue Traits
------------
+## Blue Traits
 
 --- --2 Strength, +2 Dexterity, --2 Charisma
 

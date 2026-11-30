@@ -3,11 +3,15 @@ power_points: 1
 title: Elan
 ---
 
-## Elan
+<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
 
-Elans typically stand just under 6 feet tall and weigh in the neighborhood of 180 pounds, with men sometimes taller and heavier than women, but not always.
+# Elan
+
+> Elans typically stand just under 6 feet tall and weigh in the neighborhood of 180 pounds, with men sometimes taller and heavier than women, but not always.
 
 ### Elan Traits
+
+Elan characters possess the following background traits.
 
 --- --2 Charisma.
 

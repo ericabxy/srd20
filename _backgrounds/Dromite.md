@@ -3,9 +3,15 @@ psionic: 1
 title: Dromite
 ---
 
-## Dromite
+<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+
+# Dromite
+
+> Dromites stand about 3 feet tall and usually weigh slightly more than 30 pounds. They have iridescent compound eyes. Dromites wear heavy boots and light clothing, and are sometimes content with just a sturdy harness.
 
 ### Dromite Traits
+
+Dromite characters possess the following background traits.
 
 __Ability Score Modifiers:__ +2 Dexterity, --2 Strength.
 
