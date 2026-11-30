@@ -2,6 +2,8 @@
 title: Desert Halfling
 ---
 
+<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+
 > Like gnomes, halflings are most likely to be active during the day. Most other races regard them somewhat like cats, in that they appear whether invited or not, work at what they want when they want, and disappear without prior notice. A desert gnome proverb observes that “Halflings in your town are a source of trouble, but at least they don't tolerate competition.”
 
 Desert halfling characters possess the following traits.
