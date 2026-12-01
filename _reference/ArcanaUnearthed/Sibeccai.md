@@ -1,9 +1,14 @@
 ---
-category: Arcana Unearthed
-title: Sibeccai
+chapter:  "Chapter Two: Races"
+layout:   arcana-unearthed
+pages:    "22"
+source:   Arcana Unearthed
+title:    Sibeccai
 ---
 
-Excepting the name "sibeccai", this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+Excepting the name “sibeccai”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Sibeccai
 
 The sibeccai appears to be a form of [cynocephalus](https://en.wikipedia.org/wiki/Cynocephaly).
 

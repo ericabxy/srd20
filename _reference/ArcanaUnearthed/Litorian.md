@@ -1,7 +1,14 @@
 ---
-category: Arcana Unearthed
-title: Litorian
+chapter:  "Chapter Two: Races"
+layout:   arcana-unearthed
+pages:    "18-19"
+source:   Arcana Unearthed
+title:    Litorian
 ---
+
+Excepting the name “litorian”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Litorian
 
 This text is adapted from Chapter Two of _Monte Cook's Arcana Unearthed_, pp 18 to 19.
 

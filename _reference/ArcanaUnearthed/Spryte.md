@@ -1,13 +1,18 @@
 ---
-category: Arcana Unearthed
-title: Faen (Spryte)
+chapter:  "Chapter Two: Races"
+layout:   arcana-unearthed
+pages:    "15"
+source:   Arcana Unearthed
+title:    Faen (Spryte)
 ---
 
 Excepting the name "spryte", this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
+# Faen (Spryte)
+
 The following text is from Chapter Two of _Monte Cook's Arcana Unearthed_ (p. 15).
 
-## Spryte Racial Traits
+## Faen (Spryte) Racial Traits
 
 * Sprytes receive a +2 racial bonus to Dexterity and a –2 racial penalty to Strength (these modifications stack with either loresong or quickling modifiers).
 * Fey: Sprytes are no longer humanoid in type, but Fey.
@@ -25,15 +30,13 @@ Sprytes can take up to three levels in “spryte” at any time. Each level repr
 
 **Skill Points at Each Level:** 2 + Intelligence bonus
 
-**“Class” Skills:** Balance (Dex), Bluff (Cha), Concentration (Con),
-Craft (Int), Escape Artist (Dex), Knowledge (magic) (Int), and Sneak
-(Dex). For more information on these skills, see Chapter Four.
+**“Class” Skills:** Balance (Dex), Bluff (Cha), Concentration (Con), Craft (Int), Escape Artist (Dex), Knowledge (magic) (Int), and Sneak (Dex). For more information on these skills, see Chapter Four.
 
-| Level | Base | Fort | Ref  | Will | Special
-| :---: | :--: | :--: | :--: | :--: | -------
-| 1     |  +0  |  +0  |  +2  |  +0  | +1 Dexterity; innate spell-like abilities: 1/day: *charm* (heightened), *ghost sound, lesser glowglobe;* at will: *detect magic*
-| 2     |  +1  |  +0  |  +3  |  +1  | +1 Dexterity; innate spell-like abilities: 1/day: *invisibility* (self only)
-| 3     |  +2  |  +1  |  +3  |  +1  | Innate spell-like abilities: 1/day: *dispel magic, greater teleport, suggestion, unknown* (self only); flight maneuverability becomes perfect
+| Spryte Level | Base Attack Bonus | Fortitude Save | Reflex Save | Will Save | Special
+| :----------: | :---------------: | :------------: | :---------: | :-------: | -------
+|       1      |         +0        |       +0       |      +2     |     +0    | +1 Dexterity; innate spell-like abilities: 1/day: *charm* (heightened), *ghost sound, lesser glowglobe;* at will: *detect magic*
+|       2      |         +1        |       +0       |      +3     |     +1    | +1 Dexterity; innate spell-like abilities: 1/day: *invisibility* (self only)
+|       3      |         +2        |       +1       |      +3     |     +1    | Innate spell-like abilities: 1/day: *dispel magic, greater teleport, suggestion, unknown* (self only); flight maneuverability becomes perfect
 
 Copyright Notice
 ----------------

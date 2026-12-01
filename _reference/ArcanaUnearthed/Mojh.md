@@ -1,7 +1,14 @@
 ---
-category: Arcana Unearthed
-title: Mojh
+chapter:  "Chapter Two: Races"
+layout:   arcana-unearthed
+pages:    "20"
+source:   Arcana Unearthed
+title:    Mojh
 ---
+
+Excepting the name “mojh”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Mojh
 
 This text is adapted from Chapter Two of _Monte Cook's Arcana Unearthed_, (p. 20).
 

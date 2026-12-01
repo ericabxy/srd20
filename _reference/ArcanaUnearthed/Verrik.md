@@ -1,7 +1,14 @@
 ---
-category: Arcana Unearthed
-title: Verrik
+chapter:  "Chapter Two: Races"
+layout:   arcana-unearthed
+pages:    "23-24"
+source:   Arcana Unearthed
+title:    Verrik
 ---
+
+Excepting the name “verrik”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Verrik
 
 This text is adapted from Chapter Two of _Monte Cook's Arcana Unearthed_ (pp. 23 to 24).
 

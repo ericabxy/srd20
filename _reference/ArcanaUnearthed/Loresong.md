@@ -1,7 +1,14 @@
 ---
-category: Arcana Unearthed
-title: Faen (Loresong)
+chapter:  "Chapter Two: Races"
+layout:   arcana-unearthed
+pages:    "14"
+source:   Arcana Unearthed
+title:    Faen (Loresong)
 ---
+
+Excepting the name "faen (loresong)", this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Faen (Loresong)
 
 Faen (Loresong) Racial Traits
 -----------------------------

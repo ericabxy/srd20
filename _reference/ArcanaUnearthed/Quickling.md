@@ -1,7 +1,14 @@
 ---
-category: Arcana Unearthed
-title: Faen (Quickling)
+chapter:  "Chapter Two: Races"
+layout:   arcana-unearthed
+pages:    "14-15"
+source:   Arcana Unearthed
+title:    Faen (Quickling)
 ---
+
+Excepting the name "faen (quickling)", this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Faen (Quickling)
 
 Faen (Quickling) Racial Traits
 ------------------------------

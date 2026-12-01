@@ -1,13 +1,18 @@
 ---
-categories:
-- Arcana Unearthed
-title: Giant
+chapter:  "Chapter Two: Races"
+layout:   arcana-unearthed
+pages:    "17-18"
+source:   Arcana Unearthed
+title:    Giant
 ---
+
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Giant
 
 This text is adapted from Chapter Two of _Monte Cook's Arcana Unearthed_, pp 17 to 18.
 
-Giant Racial Traits
--------------------
+## Giant Racial Traits
 
 * The giants’ massive physique grants them prodigious strength, but makes them less nimble than other creatures, so they enjoy a +2 racial bonus to Strength but suffer a –2 racial penalty to Dexterity.
 * __Giants.__ Unlike most other races, giants are not humanoid in type, but Giant.
