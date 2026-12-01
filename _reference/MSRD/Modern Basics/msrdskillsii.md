@@ -115,13 +115,13 @@ A character with the Animal Affinity feat and at least 1 rank in this skill gets
 
 The hide check is also modified by the character's size:
 
-| Size        | Modifier    | Size       | Modifier     |
-| ----        | --------    | ----       | --------     |
-| Fine        | +16         | Large      | --4          |
-| Diminutive  | +12         | Huge       | --8          |
-| Tiny        | +8          | Gargantuan | --12         |
-| Small       | +4          | Colossal   | --16         |
-| Medium-size | +0          |            |              |
+| Size        | Modifier | Size       | Modifier |
+|-------------|----------|------------|----------|
+| Fine        | +16      | Large      | --4      |
+| Diminutive  | +12      | Huge       | --8      |
+| Tiny        | +8       | Gargantuan | --12     |
+| Small       | +4       | Colossal   | --16     |
+| Medium-size | +0       |            |          |
 
 If people are observing the character, even casually, he or she can't hide. The character can run around a corner so that he or she is out of sight and then hide, but the others then know at least where the character went.
 
@@ -242,7 +242,7 @@ If the character succeeds on the check, he or she can reach the height. The char
 
 The difficulty of reaching a given height varies according to the size of the character or creature. Generally, the maximum height a creature can reach without jumping is given in the table below. (As a Medium-size creature, a typical human can reach 8 feet without jumping.) If the creature is long instead of tall, treat it as one size category smaller.
 
-|    Creature Size |    Maximum Height |
+|   Creature Size  |   Maximum Height  |
 |------------------|-------------------|
 | Colossal         | 128 ft.           |
 | Gargantuan       | 64 ft.            |
@@ -334,57 +334,61 @@ The GM may make the Listen check in secret so that the character doesn't know wh
 
 A successful Listen check when there isn't anything to hear results in the character hearing nothing.
 
-|----------------------------------|----------------------------------|
-|     DC                           | **Sound**                        |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
-| --20                             | Gunfire                          |
-|----------------------------------|----------------------------------|
-| --10                             | A melee battle                   |
-|----------------------------------|----------------------------------|
-| 0                                | People talking                   |
-|----------------------------------|----------------------------------|
-| 5                                | A person in medium armor walking |
-|                                  | at a slow pace, trying not to    |
-|                                  | make noise                       |
-|----------------------------------|----------------------------------|
-| 10                               | An unarmored person walking at a |
-|                                  | slow pace, trying not to make    |
-|                                  | any noise                        |
-|----------------------------------|----------------------------------|
-| 15                               | A 1st-level Fast hero sneaking   |
-|                                  | up on someone ^1^                |
-|----------------------------------|----------------------------------|
-| 20                               | A tiger stalking prey ^1^        |
-|----------------------------------|----------------------------------|
-| 30                               | A bird flying through the air    |
-|----------------------------------|----------------------------------|
-| +5                               | Through a door                   |
-|----------------------------------|----------------------------------|
-| +15                              | Through a solid wall             |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
-| 1 This is actually an opposed    |                                  |
-| check; the DC given is a typical |                                  |
-| Move Silently check result for   |                                  |
-| such a character or creature.    |                                  |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
-|    Condition                     |    Check Penalty                 |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
-| Per 10 feet of distance          | --1                              |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
-| Listener distracted              | --5                              |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
+<table>
+    <tr>
+      <th>DC</th>
+      <th>Sound</th>
+    </tr>
+    <tr>
+      <td>&minus;20</td>
+      <td>Gunfire</td>
+    </tr>
+    <tr>
+      <td>&minus;10</td>
+      <td>A melee battle</td>
+    </tr>
+    <tr>
+      <td>0</td>
+      <td>People talking</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>A person in medium armor walking at a slow pace, trying not to make noise</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>An unarmored person walking at a slow pace, trying not to make any noise</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>A 1st-level Fast hero sneaking up on someone<sup>1</sup></td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>A tiger stalking prey<sup>1</sup></td>
+    </tr>
+    <tr>
+      <td>30</td>
+      <td>A bird flying through the air</td>
+    </tr>
+    <tr>
+      <td>+5</td>
+      <td>Through a door</td>
+    </tr>
+    <tr>
+      <td>+15</td>
+      <td>Through a solid wall</td>
+    </tr>
+    <tr>
+      <td colspan=2><sup>1</sup>This is actually an opposed check; the DC given is a typical Move Silently check result for such a character or creature.</td>
+    </tr>
+</table>
+
+
+|        Condition        |   Check Penalty   |
+|-------------------------|-------------------|
+| Per 10 feet of distance | --1               |
+| Listener distracted     | --5               |
 
 **Try Again?:** A character can make a Listen check every time he or she has the opportunity to hear something in a reactive manner. As a move action, the character may attempt to hear something that he or she failed (or believes he or she failed) to hear previously.
 
@@ -416,23 +420,12 @@ For movement over a great distance, make a Navigate check. The DC depends on the
 
 A character may make a second Navigate check (DC 20) to regain his or her path. If the character succeeds, he or she continues on to his or her destination; the total time for the trip is twice the normal time. If the character fails, he or she loses half a day before the character can try again. The character keeps trying until he or she succeeds, losing half a day for each failure.
 
+|   Length of Trip           |   DC   |
 |----------------------------|--------|
-| **Length of Trip**         |     DC |
-|----------------------------|--------|
-|                            |        |
-|----------------------------|--------|
-| Short (a few hours)        | 20     |
-|----------------------------|--------|
-| Moderate (a day or two)    | 22     |
-|----------------------------|--------|
-| Long (up to a week)        | 25     |
-|----------------------------|--------|
-|                            |        |
-|----------------------------|--------|
-| Extreme (more than a week) | 28     |
-|----------------------------|--------|
-|                            |        |
-|----------------------------|--------|
+| Short (a few hours)        |   20   |
+| Moderate (a day or two)    |   22   |
+| Long (up to a week)        |   25   |
+| Extreme (more than a week) |   28   |
 
 When faced with multiple choices, such as at a branch in a tunnel, a character can make a Navigate check (DC 20) to intuit the choice that takes the character toward a known destination. If unsuccessful, the character chooses the wrong path, but at the next juncture, with a successful check, the character realizes his or her mistake.
 
@@ -472,27 +465,13 @@ The eight Perform categories, and the qualities each one encompasses, are as fol
 
 **Wind Instruments:** The character is a musician gifted with a talent for playing wind musical instruments, such as flute, bugle, trumpet, tuba, bagpipes, and trombone.
 
-|------------|--------------------------------------------------------|
-|     Result | **Performance**                                        |
-|------------|--------------------------------------------------------|
-|            |                                                        |
-|------------|--------------------------------------------------------|
-| 10         | Amateur performance. Audience may appreciate your      |
-|            | performance, but isn't impressed.                      |
-|------------|--------------------------------------------------------|
-| 15         | Routine performance. Audience enjoys your performance, |
-|            | but it isn't exceptional.                              |
-|------------|--------------------------------------------------------|
-| 20         | Great performance. Audience highly impressed.          |
-|------------|--------------------------------------------------------|
-| 25         | Memorable performance. Audience enthusiastic.          |
-|------------|--------------------------------------------------------|
-|            |                                                        |
-|------------|--------------------------------------------------------|
-| 30         | Masterful performance. Audience awed.                  |
-|------------|--------------------------------------------------------|
-|            |                                                        |
-|------------|--------------------------------------------------------|
+|   Result   |   Performance
+|------------|-----------------
+| 10         | Amateur performance. Audience may appreciate your performance, but isn't impressed.
+| 15         | Routine performance. Audience enjoys your performance, but it isn't exceptional.
+| 20         | Great performance. Audience highly impressed.
+| 25         | Memorable performance. Audience enthusiastic.
+| 30         | Masterful performance. Audience awed.
 
 **Try Again?:** Not for the same performance and audience.
 
@@ -524,25 +503,13 @@ There is no penalty for operating a general-purpose fixed-wing aircraft. Other t
 
 How many ranks a character has in the Profession skill (including ranks the character may have just acquired after gaining a level) also adds to the Wealth bonus increase the character receives upon gaining a new level. In addition to the Wealth bonus increase a character gains from your Profession check result (if the check succeeds), the number of ranks the character has in this skill increases his or her Wealth bonus as follows.
 
-|-----------|--------------------------|
-| **Ranks** |    Wealth Bonus Increase |
-|-----------|--------------------------|
-|           |                          |
+|   Ranks   |   Wealth Bonus Increase  |
 |-----------|--------------------------|
 | 1--5      | +1                       |
-|-----------|--------------------------|
 | 6--10     | +2                       |
-|-----------|--------------------------|
 | 11--15    | +3                       |
-|-----------|--------------------------|
 | 16--20    | +4                       |
-|-----------|--------------------------|
-|           |                          |
-|-----------|--------------------------|
 | 21--23    | +5                       |
-|-----------|--------------------------|
-|           |                          |
-|-----------|--------------------------|
 
 **Special:** If the Gamemaster deems it appropriate, a character can add his or her Profession modifier when making a Reputation check to deal with a work- or career-related situation.
 
@@ -616,33 +583,12 @@ This list is by no means exhaustive---there are many more language groups, and m
 
 **Check:** Most Repair checks are made to fix complex electronic or mechanical devices. The DC is set by the GM. In general, simple repairs have a DC of 10 to 15 and require no more than a few minutes to accomplish. More complex repair work has a DC of 20 or higher and can require an hour or more to complete. Making repairs also involves a monetary cost when spare parts or new components are needed, represented by a Wealth check. If the GM decides this isn't necessary for the type of repair the character is attempting, then no Wealth check is needed.
 
-|--------------------|----------------|--------------|---------|
-|    Rep             |    Purchase DC |    Repair DC |    Time |
-| air Task (Example) |                |              |         |
-|--------------------|----------------|--------------|---------|
-|                    |                |              |         |
-|--------------------|----------------|--------------|---------|
-| Simple (tool,      | 4              | 10           | 1 min.  |
-| simple weapon)     |                |              |         |
-|--------------------|----------------|--------------|---------|
-| Moderate           | 7              | 15           | 10 min. |
-| (mechanical or     |                |              |         |
-| electronic         |                |              |         |
-| component)         |                |              |         |
-|--------------------|----------------|--------------|---------|
-| Complex            | 10             | 20           | 1 hr.   |
-| (mechanical or     |                |              |         |
-| electronic device) |                |              |         |
-|--------------------|----------------|--------------|---------|
-|                    |                |              |         |
-|--------------------|----------------|--------------|---------|
-| Advanced           | 13             | 25           | 10 hr.  |
-| (cutting-edge      |                |              |         |
-| mechanical or      |                |              |         |
-| electronic device) |                |              |         |
-|--------------------|----------------|--------------|---------|
-|                    |                |              |         |
-|--------------------|----------------|--------------|---------|
+|    Repair Task (Example)                                |   Purchase DC  |   Repair DC  |   Time  |
+|---------------------------------------------------------|----------------|--------------|---------|
+| Simple (tool, simple weapon)                            | 4              | 10           | 1 min.  |
+| Moderate (mechanical or electronic component)           | 7              | 15           | 10 min. |
+| Complex (mechanical or electronic device)               | 10             | 20           | 1 hr.   |
+| Advanced (cutting-edge mechanical or electronic device) | 13             | 25           | 10 hr.  |
 
 **Jury-Rig:** A character can choose to attempt jury-rigged, or temporary, repairs. Doing this reduces the purchase DC by 3 and the Repair check DC by 5, and allows the character to make the checks in as little as a full-round action. However, a jury-rigged repair can only fix a single problem with a check, and the temporary repair only lasts until the end of the current scene or encounter. The jury-rigged object must be fully repaired thereafter.
 
@@ -706,8 +652,7 @@ For animals trained in combat riding, the character does not need to make this c
 
 A character can take 10 when making a Ride check, but can't take 20.
 
-A character with the Animal Affinity feat gets a +2 bonus on all Ride
-checks.
+A character with the Animal Affinity feat gets a +2 bonus on all Ride checks.
 
 **Time:** Ride is a move action, except when otherwise noted for the special tasks listed above.
 
@@ -717,23 +662,11 @@ checks.
 
 A Search check can turn up individual footprints, but does not allow a character to follow tracks or tell the character which direction the creature or creatures went or came from.
 
-|--------|------------------------------------------------------------|
-|     DC | **Task**                                                   |
-|--------|------------------------------------------------------------|
-|        |                                                            |
-|--------|------------------------------------------------------------|
-| 10     | Ransack an area to find a certain object.                  |
-|--------|------------------------------------------------------------|
-| 20     | Notice a typical secret compartment, a simple trap, or an  |
-|        | obscure clue.                                              |
-|--------|------------------------------------------------------------|
-|        |                                                            |
-|--------|------------------------------------------------------------|
-| 25+    | Find a complex or well-hidden secret compartment or trap;  |
-|        | notice an extremely obscure clue.                          |
-|--------|------------------------------------------------------------|
-|        |                                                            |
-|--------|------------------------------------------------------------|
+|   DC   |   Task
+|--------|----------
+| 10     | Ransack an area to find a certain object.
+| 20     | Notice a typical secret compartment, a simple trap, or an obscure clue.
+| 25+    | Find a complex or well-hidden secret compartment or trap; notice an extremely obscure clue.
 
 **Special:** A character can take 10 or take 20 when making a Search check.
 
@@ -813,31 +746,11 @@ A character with the Alertness feat gets a +2 bonus on all Spot checks.
 
 **Check:** A character can keep his or herself and others safe and fed in the wild.
 
-|--------|------------------------------------------------------------|
-|     DC | **Task**                                                   |
-|--------|------------------------------------------------------------|
-|        |                                                            |
-|--------|------------------------------------------------------------|
-| 10     | Get along in the wild. Move up to half the character's     |
-|        | overland speed while hunting and foraging (no food or      |
-|        | water supplies needed). The character can provide food and |
-|        | water for one other person for every 2 points by which the |
-|        | character's check result exceeds 10.                       |
-|--------|------------------------------------------------------------|
-| 15     | Gain a +2 circumstance bonus on Fortitude saves against    |
-|        | severe weather while moving up to half the character's     |
-|        | overland speed, or gain a +4 circumstance bonus if         |
-|        | stationary. The character may grant the same bonus to one  |
-|        | other character for every 1 point by which the character's |
-|        | check result exceeds 15.                                   |
-|--------|------------------------------------------------------------|
-|        |                                                            |
-|--------|------------------------------------------------------------|
-| 18     | Avoid getting lost and avoid natural hazards, such as      |
-|        | quicksand.                                                 |
-|--------|------------------------------------------------------------|
-|        |                                                            |
-|--------|------------------------------------------------------------|
+|   DC   |   Task
+|--------|----------
+| 10     | Get along in the wild. Move up to half the character's overland speed while hunting and foraging (no food or water supplies needed). The character can provide food and water for one other person for every 2 points by which the character's check result exceeds 10.
+| 15     | Gain a +2 circumstance bonus on Fortitude saves against severe weather while moving up to half the character's overland speed, or gain a +4 circumstance bonus if stationary. The character may grant the same bonus to one other character for every 1 point by which the character's check result exceeds 15.
+| 18     | Avoid getting lost and avoid natural hazards, such as quicksand.
 
 With the Track feat, a character can use Survival checks to track a character or animal across various terrain types.
 
@@ -855,21 +768,11 @@ If the character is underwater (from failing a swim check or because the charact
 
 The DC for the Swim check depends on the water:
 
-|--------------|-------|
-|    Water     |    DC |
-|--------------|-------|
-|              |       |
-|--------------|-------|
-| Calm water   | 10    |
-|--------------|-------|
-| Rough water  | 15    |
-|--------------|-------|
-|              |       |
-|--------------|-------|
-| Stormy water | 20    |
-|--------------|-------|
-|              |       |
-|--------------|-------|
+|    Water     |  DC  |
+|--------------|------|
+| Calm water   |  10  |
+| Rough water  |  15  |
+| Stormy water |  20  |
 
 Each hour that the character swims, make a Swim check against DC 20. If the character fails, he or she becomes fatigued. If the character fails a check while fatigued, the character becomes exhausted. If the character fails a check while exhausted, the character becomes unconscious. Unconscious characters go underwater and immediately begin to drown.
 

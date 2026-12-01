@@ -47,20 +47,20 @@ Arcana:
   Arcana Creatures: ArcanaCreatures
   Arcana Psionics: ArcanaPsionics
 Future:
-  Advanced Classes: AdvancedClasses
-  Cybernetics: Cybernetics
-  Environments: Environments
-  Equipment: Equipment
-  Mecha: Mecha
-  Mutations: Mutations
-  Occupations Skills Feats: OccupationsSkillsFeats
-  Progress Levels: ProgressLevels
-  Robots: Robots
-  Scientific Engineering: ScientificEngineering
-  Starships: Starships
-  Traveler Science: TravelerScience
-  Vehicles: Vehicles
-  Xenobiology: Xenobiology
+  Advanced Classes: FutureAdvancedClasses
+  Cybernetics: FutureCybernetics
+  Environments: FutureEnvironments
+  Equipment: FutureEquipment
+  Mecha: FutureMecha
+  Mutations: FutureMutations
+  Occupations Skills Feats: FutureOccupationsSkillsFeats
+  Progress Levels: FutureProgressLevels
+  Robots: FutureRobots
+  Scientific Engineering: FurtureScientificEngineering
+  Starships: FutureStarships
+  Traveler Science: FutureTravelerScience
+  Vehicles: FutureVehicles
+  Xenobiology: FutureXenobiology
 Menaces:
   Menace Creatures (A-I): MenaceCreaturesA-I
   Menace Creatures (J-Z): MenaceCreaturesJ-Z

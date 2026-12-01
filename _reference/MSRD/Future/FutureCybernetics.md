@@ -8,7 +8,7 @@ title: Cybernetics
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-CYBERNETICS
+# CYBERNETICS
 
 ## EVOLUTION OF CYBERNETICS
 
@@ -40,19 +40,19 @@ Two kinds of cybernetic attachments exist: replacements and enhancements.
 
 **Enhancements:** Enhancements bestow new abilities or improve the recipient in some fashion. Enhancements include skeletal reinforcement, subcutaneous communications hardware, and weapon mounts. Some enhancements have visible external components, while others are hidden beneath the skin. Enhancements put more of a drain on the body’s resources, and recipients frequently suffer debilitating physical or mental side effects.
 
-CONSTRUCTION AND REPAIR
+### CONSTRUCTION AND REPAIR
 
 Cybernetic attachments are complex instruments with both electrical and mechanical components. Consequently, a character must have the Craft Cybernetics feat to build a cybernetic attachment.
 
 Repairing a damaged or nonfunctional cybernetic attachment requires 10 hours of work and a successful Repair check (DC 25). A character needs both an electrical tool kit and a mechanical tool kit to facilitate repairs. Without one or the another, a character takes a –4 penalty on the check; without both kits, the penalty increases to –8.
 
-INSTALLATION AND REMOVAL
+### INSTALLATION AND REMOVAL
 
 Installing or removing a cybernetic attachment, regardless of whether it’s a replacement or enhancement, requires a successful Treat Injury check. A character with the Cybernetic Surgery feat suffers no penalty on the check.
 
 Removing a cybernetic attachment without proper surgery causes lasting physical trauma to the patient’s body, dealing 1d4 points of permanent Constitution drain.
 
-NUMBER OF ATTACHMENTS
+## NUMBER OF ATTACHMENTS
 
 Only living creatures can have cybernetic attachments. In addition, a living creature can have a maximum number of cybernetic attachments equal to 1 + the creature’s Constitution modifier (minimum 0).
 
@@ -64,61 +64,48 @@ Negative levels caused by having too many cybernetic attachments remain until th
 
 Cybernetic attachments provide countless benefits to their recipients. For example, cybernetic eyes can bestow darkvision, improve the accuracy of the recipient’s ranged attacks, or emit pencil-thin laser beams. A cybernetic brain implant can improve the recipient’s response time in a crisis, protect against mind-influencing attacks, or increase the flow of adrenaline throughout the body. The possibilities of cybernetic technology are endless. Although the benefits make cybernetics very alluring, the drawbacks are equally discouraging:
 
-**ELECTRICITY VULNERABILITY**
+#### ELECTRICITY VULNERABILITY
 
 A creature with one or more cybernetic attachments takes 50% more damage from any attack that deals electricity damage. This vulnerability to electricity can be offset by an anti-shock implant (see Cybernetic Enhancements, below).
 
-**NEGATIVE LEVELS**
+#### NEGATIVE LEVELS
 
 Whenever a creature exceeds its maximum number of cybernetic attachments, it gains negative levels until the excess attachments are removed (see Number of Attachments, above).
 
-**SUSCEPTIBILITY TO ATTACK**
+#### SUSCEPTIBILITY TO ATTACK
 
 External cybernetic attachments are subject to attacks as if they were objects worn by their recipients.
 
-**MASSIVE DAMAGE EFFECTS**
+#### MASSIVE DAMAGE EFFECTS
 
 Massive damage wreaks havoc with cybernetic attachments. Whenever a creature with cybernetic attachments fails a Fortitude save against massive damage, the GM should roll percentile dice and consult Table: Massive Damage Effects to determine what happens.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3>Table: Massive Damage Effects</h3></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>d% Roll</strong></p></td>
-<td><p><strong>Effect of Failed Fortitude Save</strong></p></td>
-</tr>
-<tr class="even">
-<td><p>01–30</p></td>
-<td><p>Normal Effect</p></td>
-</tr>
-<tr class="odd">
-<td><p>31–60</p></td>
-<td><p>Attachment Disabled</p></td>
-</tr>
-<tr class="even">
-<td><p>61–80</p></td>
-<td><p>Normal Effect and Attachment Disabled</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>81–100</p></td>
-<td><p>Attachment Damaged and Side Effect</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-massive-damage-effects">Table: Massive Damage Effects</caption>
+  <thead>
+    <tr>
+      <th>d% Roll</th>
+      <th>Effect of Failed Fortitude Save</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><p>01–30</p></td>
+      <td><p>Normal Effect</p></td>
+    </tr>
+    <tr>
+      <td><p>31–60</p></td>
+      <td><p>Attachment Disabled</p></td>
+    </tr>
+    <tr>
+      <td><p>61–80</p></td>
+      <td><p>Normal Effect and Attachment Disabled</p></td>
+    </tr>
+    <tr>
+      <td><p>81–100</p></td>
+      <td><p>Attachment Damaged and Side Effect</p></td>
+    </tr>
+  </tbody>
 </table>
 
 **Normal Effect:** The character immediately drops to –1 hit points and is dying.
@@ -130,87 +117,63 @@ Massive damage wreaks havoc with cybernetic attachments. Whenever a creature wit
 **Side Effect:** The character suffers a debilitating side effect as the result of a damaged attachment. Various side effects are presented on Table: Side Effects.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3>Table: Side Effects</h3></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>d% Roll</strong></p></td>
-<td><p><strong>Side Effect</strong></p></td>
-</tr>
-<tr class="even">
-<td><p>01–08</p></td>
-<td><p><em>Blurred Vision: </em>Character suffers a 20% miss chance on
-all attacks.</p></td>
-</tr>
-<tr class="odd">
-<td><p>09–17</p></td>
-<td><p><em>Constant Trembling: </em>Character takes a –2 penalty on
-Dexterity-based skill checks.</p></td>
-</tr>
-<tr class="even">
-<td><p>18–25</p></td>
-<td><p><em>Cybernetic Rejection: </em>Character suffers 1d4 points of
-Constitution damage per day.</p></td>
-</tr>
-<tr class="odd">
-<td><p>26–34</p></td>
-<td><p><em>Dizziness: </em>Character takes a –1 penalty on attack rolls,
-saving throws, ability checks, and skill checks.</p></td>
-</tr>
-<tr class="even">
-<td><p>35–42</p></td>
-<td><p><em>Impaired Hearing: </em>Static distortion imposes a –2 penalty
-on all Listen checks.</p></td>
-</tr>
-<tr class="odd">
-<td><p>43–50</p></td>
-<td><p><em>Impaired Vision: </em>Distorted images impose a –2 penalty on
-Spot checks.</p></td>
-</tr>
-<tr class="even">
-<td><p>51–59</p></td>
-<td><p><em>Insomnia: </em>Character can only sleep for minutes at a time
-and gains insufficient rest to heal naturally.</p></td>
-</tr>
-<tr class="odd">
-<td><p>60–67</p></td>
-<td><p><em>Muscle Cramps: </em>Character moves at half speed.</p></td>
-</tr>
-<tr class="even">
-<td><p>68–76</p></td>
-<td><p><em>Muscle Fatigue: </em>Character takes a –2 penalty on
-Strength-based skill checks.</p></td>
-</tr>
-<tr class="odd">
-<td><p>77–84</p></td>
-<td><p><em>Power Surge: </em>Character is shaken for 1 round if wounded;
-a successful Fortitude save (DC 12) negates.</p></td>
-</tr>
-<tr class="even">
-<td><p>85–93</p></td>
-<td><p><em>Psychosis: </em>Character suffers 1d4 points of Charisma
-damage per day, lapsing into a coma if the score drops to 0.</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>94–100</p></td>
-<td><p><em>Sensory Overload: </em>Character is stunned for 1 round if
-wounded; a successful Fortitude save (DC 15) negates.</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-side-effects">Table: Side Effects</caption>
+  <thead>
+    <tr>
+      <th>d% Roll</th>
+      <th>Side Effect</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><p>01–08</p></td>
+      <td><p><em>Blurred Vision: </em>Character suffers a 20% miss chance on all attacks.</p></td>
+    </tr>
+    <tr>
+      <td><p>09–17</p></td>
+      <td><p><em>Constant Trembling: </em>Character takes a –2 penalty on Dexterity-based skill checks.</p></td>
+    </tr>
+    <tr>
+      <td><p>18–25</p></td>
+      <td><p><em>Cybernetic Rejection: </em>Character suffers 1d4 points of Constitution damage per day.</p></td>
+    </tr>
+    <tr>
+      <td><p>26–34</p></td>
+      <td><p><em>Dizziness: </em>Character takes a –1 penalty on attack rolls, saving throws, ability checks, and skill checks.</p></td>
+    </tr>
+    <tr>
+      <td><p>35–42</p></td>
+      <td><p><em>Impaired Hearing: </em>Static distortion imposes a –2 penalty on all Listen checks.</p></td>
+    </tr>
+    <tr>
+      <td><p>43–50</p></td>
+      <td><p><em>Impaired Vision: </em>Distorted images impose a –2 penalty on Spot checks.</p></td>
+    </tr>
+    <tr>
+      <td><p>51–59</p></td>
+      <td><p><em>Insomnia: </em>Character can only sleep for minutes at a time and gains insufficient rest to heal naturally.</p></td>
+    </tr>
+    <tr>
+      <td><p>60–67</p></td>
+      <td><p><em>Muscle Cramps: </em>Character moves at half speed.</p></td>
+    </tr>
+    <tr>
+      <td><p>68–76</p></td>
+      <td><p><em>Muscle Fatigue: </em>Character takes a –2 penalty on Strength-based skill checks.</p></td>
+    </tr>
+    <tr>
+      <td><p>77–84</p></td>
+      <td><p><em>Power Surge: </em>Character is shaken for 1 round if wounded; a successful Fortitude save (DC 12) negates.</p></td>
+    </tr>
+    <tr>
+      <td><p>85–93</p></td>
+      <td><p><em>Psychosis: </em>Character suffers 1d4 points of Charisma damage per day, lapsing into a coma if the score drops to 0.</p></td>
+    </tr>
+    <tr>
+      <td><p>94–100</p></td>
+      <td><p><em>Sensory Overload: </em>Character is stunned for 1 round if wounded; a successful Fortitude save (DC 15) negates.</p></td>
+    </tr>
+  </tbody>
 </table>
 
 ## REPLACEMENTS
@@ -229,7 +192,7 @@ Each replacement description includes the following information:
 
 **Restriction:** The level of license required to purchase the replacement legally, and an appropriate black market purchase DC modifier.
 
-Artificial Organ (PL 5)
+## Artificial Organ (PL 5)
 
 An artificial organ fully replaces a defective or destroyed biological organ, such as a heart, lung, eye, or ear.
 
@@ -243,7 +206,7 @@ An artificial organ fully replaces a defective or destroyed biological organ, su
 
 **Restriction:** None.
 
-Prosthetic Arm (PL 5)
+## Prosthetic Arm (PL 5)
 
 A prosthetic arm fully replaces a lost or destroyed biological arm. The prosthetic arm may begin at the shoulder, elbow, or wrist.
 
@@ -257,7 +220,7 @@ A prosthetic arm fully replaces a lost or destroyed biological arm. The prosthet
 
 **Restriction:** None.
 
-Prosthetic Leg (PL 5)
+## Prosthetic Leg (PL 5)
 
 A prosthetic leg fully replaces a lost or destroyed biological leg. The prosthetic leg may begin at the thigh, knee, or ankle.
 
@@ -271,7 +234,7 @@ A prosthetic leg fully replaces a lost or destroyed biological leg. The prosthet
 
 **Restriction:** None.
 
-Artificial Organ Upgrade (PL 6)
+## Artificial Organ Upgrade (PL 6)
 
 This upgraded version of the PL 5 artificial organ not only replaces a defective or destroyed biological organ but is also more resilient than its technological predecessor.
 
@@ -285,7 +248,7 @@ This upgraded version of the PL 5 artificial organ not only replaces a defective
 
 **Restriction:** None.
 
-Prosthetic Arm Upgrade (PL 6)
+## Prosthetic Arm Upgrade (PL 6)
 
 This upgraded version of the PL 5 prosthetic arm not only replaces a lost or destroyed arm but is also more resilient than its technological predecessor.
 
@@ -299,7 +262,7 @@ This upgraded version of the PL 5 prosthetic arm not only replaces a lost or des
 
 **Restriction:** None.
 
-Prosthetic Leg Upgrade (PL 6)
+## Prosthetic Leg Upgrade (PL 6)
 
 This upgraded version of the PL 5 prosthetic leg not only replaces a lost or destroyed leg but is also more resilient than its technological predecessor.
 
@@ -313,7 +276,7 @@ This upgraded version of the PL 5 prosthetic leg not only replaces a lost or des
 
 **Restriction:** None.
 
-Advanced Artificial Organ (PL 7)
+## Advanced Artificial Organ (PL 7)
 
 This advanced version of the PL 5 artificial organ and PL 6 upgrade not only replaces a defective or destroyed biological organ but is also more resilient and less impairing than its technological predecessors.
 
@@ -327,7 +290,7 @@ This advanced version of the PL 5 artificial organ and PL 6 upgrade not only rep
 
 **Restriction:** None.
 
-Advanced Prosthetic Arm (PL 7)
+## Advanced Prosthetic Arm (PL 7)
 
 This upgraded version of the PL 5 prosthetic arm and PL 6 upgrade not only replaces a lost or destroyed arm but is also more resilient and less impairing than its technological predecessors.
 
@@ -341,7 +304,7 @@ This upgraded version of the PL 5 prosthetic arm and PL 6 upgrade not only repla
 
 **Restriction:** None.
 
-Advanced Prosthetic Leg (PL 7)
+## Advanced Prosthetic Leg (PL 7)
 
 This upgraded version of the PL 5 prosthetic leg and PL 6 upgrade not only replaces a lost or destroyed leg but is also more resilient and less impairing than its technological predecessors.
 
@@ -371,7 +334,7 @@ Each enhancement description includes the following information:
 
 **Restriction:** The level of license required to purchase the enhancement legally, and an appropriate black market purchase DC modifier.
 
-Anti-Shock Implant (PL 6)
+## Anti-Shock Implant (PL 6)
 
 This tiny implant, embedded near the recipient’s brain stem, protects itself and other cybernetic hardware against electricity damage.
 
@@ -385,7 +348,7 @@ This tiny implant, embedded near the recipient’s brain stem, protects itself a
 
 **Restriction:** None.
 
-External Weapon Mount (PL 6)
+## External Weapon Mount (PL 6)
 
 The recipient’s prosthetic arm ends in a weapon instead of a hand.
 
@@ -399,7 +362,7 @@ The recipient’s prosthetic arm ends in a weapon instead of a hand.
 
 **Restriction:** Military (+3).
 
-Identity Chip (PL 6)
+## Identity Chip (PL 6)
 
 Identity chips provide identification without requiring visual recognition— high-tech ID cards that function even when the wearer is unrecognizable.
 
@@ -413,7 +376,7 @@ Identity chips provide identification without requiring visual recognition— hi
 
 **Restriction:** None.
 
-Injector Unit (PL 6)
+## Injector Unit (PL 6)
 
 This unit, attached the recipient’s forearm or thigh, incorporates three medical hypo-syringes. Upon command, the unit can inject any or all of the medicinal substances into the recipient’s bloodstream.
 
@@ -427,7 +390,7 @@ This unit, attached the recipient’s forearm or thigh, incorporates three medic
 
 **Restriction:** Licensed (+1).
 
-Nightvision Optics (PL 6)
+## Nightvision Optics (PL 6)
 
 The recipient’s eyes are replaced with ocular implants that enable the character to see better in the dark. All of the recipient’s eyes must be replaced to gain any benefit.
 
@@ -441,7 +404,7 @@ The recipient’s eyes are replaced with ocular implants that enable the charact
 
 **Restriction:** None.
 
-Skill Implant (PL 6)
+## Skill Implant (PL 6)
 
 This small brain implant enables its recipient to perform a specific skill more adroitly.
 
@@ -457,7 +420,7 @@ A recipient may have multiple skill implants, but each is considered a separate 
 
 **Restriction:** None.
 
-Stabilizer (PL 6)
+## Stabilizer (PL 6)
 
 A stabilizer releases chemical coagulants into a dying recipient’s bloodstream to prevent excess blood loss, effectively stabilizing him. A stabilizer is usually installed near the recipient’s heart.
 
@@ -471,7 +434,7 @@ A stabilizer releases chemical coagulants into a dying recipient’s bloodstream
 
 **Restriction:** None.
 
-Subcutaneous Body Armor (PL 6)
+## Subcutaneous Body Armor (PL 6)
 
 Subcutaneous body armor consists of small plates of flexible armor implanted under the recipient’s skin.
 
@@ -485,7 +448,7 @@ Subcutaneous body armor consists of small plates of flexible armor implanted und
 
 **Restriction:** Military (+3).
 
-Subcutaneous Cell Phone (PL 6)
+## Subcutaneous Cell Phone (PL 6)
 
 The recipient has a small transceiver installed underneath the skin of her throat. The transceiver is connected to a tiny speaker located in the recipient’s ear.
 
@@ -499,7 +462,7 @@ The recipient has a small transceiver installed underneath the skin of her throa
 
 **Restriction:** None.
 
-Telescopic Optics (PL 6)
+## Telescopic Optics (PL 6)
 
 The recipient’s eyes are replaced with ocular implants that simulate the effects of binoculars, enabling the recipient to perceive distant objects more easily. All of the recipient’s eyes must be replaced to gain any benefit.
 
@@ -513,7 +476,7 @@ The recipient’s eyes are replaced with ocular implants that simulate the effec
 
 **Restriction:** None.
 
-Voice Stress Analyzer (PL 6)
+## Voice Stress Analyzer (PL 6)
 
 Sensors attached to the recipient’s optic nerves and inner ear analyze minute physical indicators from living beings (including increased pulse galvanic skin response) and enable the recipient to better determine the emotional states of others.
 
@@ -527,7 +490,7 @@ Sensors attached to the recipient’s optic nerves and inner ear analyze minute 
 
 **Restriction:** None.
 
-Anti-Flare Implants (PL 7)
+## Anti-Flare Implants (PL 7)
 
 The recipient’s corneas are replaced with artificial ones equipped with flare suppressors that react instantly to bright flashes of light.
 
@@ -541,7 +504,7 @@ The recipient’s corneas are replaced with artificial ones equipped with flare 
 
 **Restriction:** None.
 
-Anti-Stun Implant (PL 7)
+## Anti-Stun Implant (PL 7)
 
 This implant, embedded near the spine, shields the recipient’s nervous system against stunning attacks.
 
@@ -555,7 +518,7 @@ This implant, embedded near the spine, shields the recipient’s nervous system 
 
 **Restriction:** Military (+3).
 
-Body Repair Weave (PL 7)
+## Body Repair Weave (PL 7)
 
 A delicate weave of subdermal biowires stimulates and repairs the body’s damaged tissue.
 
@@ -569,7 +532,7 @@ A delicate weave of subdermal biowires stimulates and repairs the body’s damag
 
 **Restriction:** Licensed (+1).
 
-Data Archive (PL 7)
+## Data Archive (PL 7)
 
 A data archive is a microcomputer implanted in the recipient’s skull. It contains skill-related information stored on a series of biological data chips, or biochips.
 
@@ -583,7 +546,7 @@ A data archive is a microcomputer implanted in the recipient’s skull. It conta
 
 **Restriction:** None.
 
-Feat Implant (PL 7)
+## Feat Implant (PL 7)
 
 Thanks to a chip implanted in the recipient’s brain or a series of implants wired to the recipient’s nervous system, the recipient gains special knowledge or some extraordinary ability.
 
@@ -597,7 +560,7 @@ Thanks to a chip implanted in the recipient’s brain or a series of implants wi
 
 **Restriction:** Military (+3).
 
-Fortified Skeleton (PL 7)
+## Fortified Skeleton (PL 7)
 
 The recipient’s skeleton is fortified with high-impact polymers, increasing his ability to shrug off physical damage.
 
@@ -611,7 +574,7 @@ The recipient’s skeleton is fortified with high-impact polymers, increasing hi
 
 **Restriction:** Military (+3).
 
-Initiative Implant (PL 7)
+## Initiative Implant (PL 7)
 
 The initiative implant consists of a series of wires threaded around the recipient’s spinal cord and attached to the recipient’s nervous system. The implant stimulates faster response times.
 
@@ -625,7 +588,7 @@ The initiative implant consists of a series of wires threaded around the recipie
 
 **Restriction:** Military (+3).
 
-Internal Weapon Mount (PL 7)
+## Internal Weapon Mount (PL 7)
 
 The recipient has a subcutaneous weapon embedded in her body, usually in a prosthetic forearm or hand. The weapon extends from the prosthesis and is visible when in use.
 
@@ -641,7 +604,7 @@ Spotting a subcutaneous weapon requires a successful Spot check opposed by the r
 
 **Restriction:** Military (+3).
 
-Laser Optics (PL 7)
+## Laser Optics (PL 7)
 
 The recipient’s eyes are replaced with ocular implants capable of firing thin laser beams.
 
@@ -657,7 +620,7 @@ A creature equipped with multiple laser eyes must fire them simultaneously at th
 
 **Restriction:** Military (+3).
 
-Luminous Skin (PL 7)
+## Luminous Skin (PL 7)
 
 Special skin grafts create luminous displays on the recipient’s flesh. Most recipients use it purely for decoration, but the same technology can provide a built-in chronometer.
 
@@ -671,7 +634,7 @@ Special skin grafts create luminous displays on the recipient’s flesh. Most re
 
 **Restriction:** None.
 
-Microcomputer (PL 7)
+## Microcomputer (PL 7)
 
 The recipient has a miniature computer attached to his nervous system, usually at the base of the skull.
 
@@ -685,7 +648,7 @@ The recipient has a miniature computer attached to his nervous system, usually a
 
 **Restriction:** Restricted (+2).
 
-Mindscreen Implant (PL 7)
+## Mindscreen Implant (PL 7)
 
 A small implant in the recipient’s brain protects him against mental attacks.
 
@@ -699,7 +662,7 @@ A small implant in the recipient’s brain protects him against mental attacks.
 
 **Restriction:** Military (+3).
 
-Prosthetic Enhancer (PL 7)
+## Prosthetic Enhancer (PL 7)
 
 This implant attaches to a prosthetic arm or leg, making it stronger.
 
@@ -717,7 +680,7 @@ A prosthetic enhancer does not count toward the total number of cybernetic attac
 
 **Restriction:** None.
 
-Rage Implant (PL 7)
+## Rage Implant (PL 7)
 
 This brain implant dramatically increases the amount of adrenaline and testosterone the recipient’s body produces, temporarily boosting his strength and durability.
 
@@ -739,7 +702,7 @@ The increased Constitution triggered by the rage implant in now way obviates the
 
 **Restriction:** Restricted (+2).
 
-Skill Plexus (PL 7)
+## Skill Plexus (PL 7)
 
 This unit, implanted in the recipient’s brain, allows multiple skill implants to function as a single cybernetic attachment (see Skill Implant, above).
 
@@ -753,7 +716,7 @@ This unit, implanted in the recipient’s brain, allows multiple skill implants 
 
 **Restriction:** None.
 
-Targeting Optics (PL 7)
+## Targeting Optics (PL 7)
 
 The recipient’s eyes are replaced with ocular implants that use a projected targeting reticle to improve the recipient’s aim. All of the recipient’s eyes must be replaced to gain any benefit.
 
@@ -767,7 +730,7 @@ The recipient’s eyes are replaced with ocular implants that use a projected ta
 
 **Restriction:** Military (+3).
 
-Feat Plexus (PL 8)
+## Feat Plexus (PL 8)
 
 This unit, implanted in the recipient’s brain, allows multiple feat implants to function as a single cybernetic attachment (see Feat Implant, above).
 
@@ -781,7 +744,7 @@ This unit, implanted in the recipient’s brain, allows multiple feat implants t
 
 **Restriction:** Military (+3).
 
-Invisiware (PL 8)
+## Invisiware (PL 8)
 
 This technology enables its recipient to turn invisible for a short time. Invisiware uses crystalline refractors grafted to the skin and powered by rechargeable solar battery units protruding from various points on the recipient’s body (usually the spine).
 
@@ -799,7 +762,7 @@ Activating or deactivating invisiware is a free action. However, the technology 
 
 **Restriction:** Military (+3).
 
-Psi Implant (PL 8)
+## Psi Implant (PL 8)
 
 This brain implant stimulates neuron activity in underdeveloped regions of the recipient’s brain, unlocking latent psionic abilities.
 
