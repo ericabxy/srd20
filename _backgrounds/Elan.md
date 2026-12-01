@@ -13,6 +13,14 @@ title: Elan
 
 Elan characters possess the following background traits.
 
+* --2 Charisma.
+* Aberration type.
+* Medium size.
+* Base land speed is 30 feet.
+* No darkvision.
+* Naturally Psionic 2.
+* Resistance (Su), Resilience (Su), Repletion (Su).
+
 --- --2 Charisma.
 
 --- Aberration (psionic): As aberrations elan are not subject to spells or effects that affect humanoids only, such as _charm person_ or _dominate person_.

@@ -17,7 +17,7 @@ Skills are presented in alphabetical order, in the following format. Entries tha
 
 ## Skill Description Format
 
-## Skill Name (Key Ability) Trained Only; Armor Penalty
+**Skill Name (Key Ability) Trained Only; Armor Penalty**
 
 The skill name line and the line beneath it include the following information:
 
@@ -159,69 +159,23 @@ A character without climbing gear takes a --4 penalty on Climb checks. At the GM
 
 A character with the Athletic feat gets a +2 bonus on all Climb checks.
 
-|----------------------------------|----------------------------------|
-| ## DC                            | ###                              |
-|                                  |  Example Wall or Surface or Task |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
+|   DC                             |  Example Wall or Surface or Task |
 |----------------------------------|----------------------------------|
 | 0                                | A slope too steep to walk up.    |
-|----------------------------------|----------------------------------|
-| 5                                | A knotted rope with a wall to    |
-|                                  | brace against.                   |
-|----------------------------------|----------------------------------|
-| 10                               | A rope with a wall to brace      |
-|                                  | against. A knotted rope. A       |
-|                                  | surface with sizable ledges to   |
-|                                  | hold on to and stand on, such as |
-|                                  | a rugged cliff face.             |
-|----------------------------------|----------------------------------|
-| 15                               | Any surface with adequate        |
-|                                  | handholds and footholds (natural |
-|                                  | or artificial), such as a rough  |
-|                                  | natural rock surface, a tree, or |
-|                                  | a chain-link fence. An unknotted |
-|                                  | rope. Pulling yourself up when   |
-|                                  | dangling by your hands.          |
-|----------------------------------|----------------------------------|
-| 20                               | An uneven surface with just a    |
-|                                  | few narrow handholds and         |
-|                                  | footholds, such as a coarse      |
-|                                  | masonry wall or a sheer cliff    |
-|                                  | face with a few crevices and     |
-|                                  | small toeholds.                  |
-|----------------------------------|----------------------------------|
-| 25                               | A rough surface with no real     |
-|                                  | handholds or footholds, such as  |
-|                                  | a brick wall.                    |
-|----------------------------------|----------------------------------|
-| 25                               | Overhang or ceiling with         |
-|                                  | handholds but no footholds.      |
-|----------------------------------|----------------------------------|
-| ---                              | A perfectly smooth, flat,        |
-|                                  | vertical surface can't be        |
-|                                  | climbed.                         |
-|----------------------------------|----------------------------------|
-| --10\*                           | Climbing inside an air duct or   |
-|                                  | other location where one can     |
-|                                  | brace against two opposite walls |
-|                                  | (reduces normal DC by 10).       |
-|----------------------------------|----------------------------------|
-| --5\*                            | Climbing a corner where a        |
-|                                  | character can brace against      |
-|                                  | perpendicular walls (reduces     |
-|                                  | normal DC by 5).                 |
-|----------------------------------|----------------------------------|
-| +5\*                             | Surface is slippery (increases   |
-|                                  | normal DC by 5).                 |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
-| \*These modifiers are            |                                  |
-| cumulative; use any that apply.  |                                  |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
+| 5                                | A knotted rope with a wall to brace against.
+| 10                               | A rope with a wall to brace against. A knotted rope. A surface with sizable ledges to hold on to and stand on, such as a rugged cliff face.
+| 15                               | Any surface with adequate handholds and footholds (natural or artificial), such as a rough natural rock surface, a tree, or a chain-link fence. An unknotted rope. Pulling yourself up when dangling by your hands.
+| 20                               | An uneven surface with just a few narrow handholds and footholds, such as a coarse masonry wall or a sheer cliff face with a few crevices and small toeholds.
+| 25                               | A rough surface with no real handholds or footholds, such as a brick wall.
+| 25                               | Overhang or ceiling with handholds but no footholds.
+| ---                              | A perfectly smooth, flat, vertical surface can't be climbed.
+| --10\*                           | Climbing inside an air duct or other location where one can brace against two opposite walls (reduces normal DC by 10).
+| --5\*                            | Climbing a corner where a character can brace against perpendicular walls (reduces normal DC by 5).
+| +5\*                             | Surface is slippery (increases normal DC by 5).
+
+<table>
+      <td colspan=2>\*These modifiers are cumulative; use any that apply.</td>
+</table>
 
 **Time:** Climbing at one-half your speed is a full-round action. Moving half that far (one-fourth the character's speed) is a move action.
 
@@ -307,33 +261,16 @@ The DC to write a program is 20; the time required is 1 hour.
 
 **Operate Remote Device:** Many devices are computer-operated via remote links. If the character has access to the computer that controls such systems, the character can either shut them off or change their operating parameters. The DC depends on the nature of the operation. If the character fails the check by 5 or more, the system immediately alerts its administrator that there has been an unauthorized use of the equipment. An alerted administrator may attempt to identify the character or cut off his or her access to the system.
 
-|-------------------------------------|--------|---------------------|
-| ### Type of Operation               | ### DC | ### Time            |
-|-------------------------------------|--------|---------------------|
-|                                     |        |                     |
-|-------------------------------------|--------|---------------------|
-| Shut down passive remote (including | 20     | 1 round per remote  |
-| cameras and door locks)             |        |                     |
-|-------------------------------------|--------|---------------------|
-| Shut down active remote (including  | 25     | 1 round per remote  |
-| motion detectors and alarms)        |        |                     |
-|-------------------------------------|--------|---------------------|
-| Reset parameters                    | 30     | 1 minute per remote |
-|-------------------------------------|--------|---------------------|
-| Change passcodes                    | 25     | 1 minute            |
-|-------------------------------------|--------|---------------------|
-| Hide evidence of alteration         | +10    | 1 minute            |
-|-------------------------------------|--------|---------------------|
-| Minimum security                    | --5    | ---                 |
-|-------------------------------------|--------|---------------------|
-| Exceptional security                | +10    | ---                 |
-|-------------------------------------|--------|---------------------|
-|                                     |        |                     |
-|-------------------------------------|--------|---------------------|
-| Maximum security                    | +15    | ---                 |
-|-------------------------------------|--------|---------------------|
-|                                     |        |                     |
-|-------------------------------------|--------|---------------------|
+|  Type of Operation                                              |  DC    |  Time               |
+|-----------------------------------------------------------------|--------|---------------------|
+| Shut down passive remote (including cameras and door locks)     | 20     | 1 round per remote  |
+| Shut down active remote (including motion detectors and alarms) | 25     | 1 round per remote  |
+| Reset parameters                                                | 30     | 1 minute per remote |
+| Change passcodes                                                | 25     | 1 minute            |
+| Hide evidence of alteration                                     | +10    | 1 minute            |
+| Minimum security                                                | --5    | ---                 |
+| Exceptional security                                            | +10    | ---                 |
+| Maximum security                                                | +15    | ---                 |
 
 **Special:** A character can take 10 when using the Computer Use skill. A character can take 20 in some cases, but not in those that involve a penalty for failure. (A character cannot take 20 to defeat computer security or defend security.)
 
@@ -365,57 +302,52 @@ The concentration skill has further uses for characters using magic or psionics.
 
 **Time:** Making a Concentration check doesn't require an action; it is either a reaction (when attempted in response to a distraction) or part of another action (when at­tempted actively).
 
-|----------------------------------|----------------------------------|
-| ### Distraction                  | ### DC                           |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
-| Damaged during the action        | 10 + damage dealt                |
-| **^1^**                          |                                  |
-|----------------------------------|----------------------------------|
-| Taking continuous damage during  | 10 + half of continuous damage   |
-| the action**^\ 2^**              | last dealt                       |
-|----------------------------------|----------------------------------|
-| Vigorous motion (bouncy vehicle  | 10                               |
-| ride, small boat in rough water, |                                  |
-| belowdecks in a storm-tossed     |                                  |
-| ship, riding a horse)            |                                  |
-|----------------------------------|----------------------------------|
-| Violent motion (very rough       | 15                               |
-| vehicle ride, small boat in      |                                  |
-| rapids, on deck of storm-tossed  |                                  |
-| ship, galloping horse)           |                                  |
-|----------------------------------|----------------------------------|
-| Extraordinarily violent motion   | 20                               |
-| (earthquake)                     |                                  |
-|----------------------------------|----------------------------------|
-| Entangled in net or snare        | 15                               |
-|----------------------------------|----------------------------------|
-| Grappling or pinned              | 20                               |
-|----------------------------------|----------------------------------|
-| Weather is a high wind carrying  | 5                                |
-| blinding rain or sleet           |                                  |
-|----------------------------------|----------------------------------|
-| Weather is wind-driven hail,     | 10                               |
-| dust, or debris                  |                                  |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
-| 1 Such as an activity that       |                                  |
-| requires more than a single      |                                  |
-| full-round action. Also from an  |                                  |
-| attack of opportunity or readied |                                  |
-| attack made in response to the   |                                  |
-| action being taken (for          |                                  |
-| activities requiring no more     |                                  |
-| than a full-round action).       |                                  |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
-| 2 Such as from catching on fire. |                                  |
-|----------------------------------|----------------------------------|
-|                                  |                                  |
-|----------------------------------|----------------------------------|
+<table>
+    <tr>
+      <th>Distraction</th>
+      <th>DC</th>
+    </tr>
+    <tr>
+      <td>Damaged during the action<strong><sup>1</sup></strong></td>
+      <td>10 + damage dealt</td>
+    </tr>
+    <tr>
+      <td>Taking continuous damage during the action<strong><sup>2</sup></strong></td>
+      <td>10 + half of continuous damage last dealt</td>
+    </tr>
+    <tr>
+      <td>Vigorous motion (bouncy vehicle ride, small boat in rough water, belowdecks in a storm-tossed ship, riding a horse)</td><td>10</td>
+    </tr>
+    <tr>
+      <td>Violent motion (very rough vehicle ride, small boat in rapids, on deck of storm-tossed ship, galloping horse)</td><td>15</td>
+    </tr>
+    <tr>
+      <td>Extraordinarily violent motion (earthquake)</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>Entangled in net or snare</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>Grappling or pinned</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>Weather is a high wind carrying blinding rain or sleet</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>Weather is wind-driven hail, dust, or debris</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td colspan=2><sup>1</sup> Such as an activity that requires more than a single full-round action. Also from an attack of opportunity or readied attack made in response to the action being taken (for activities requiring no more than a full-round action).</td>
+    </tr>
+    <tr>
+      <td colspan=2><sup>2</sup> Such as from catching on fire.</td>
+    </tr>
+</table>
 
 ## Craft (Int)
 
@@ -433,92 +365,116 @@ This skill allows a character to mix chemicals to create acids, bases, explosive
 
 **Acids and Bases:** Acids are corrosives substances. Bases neutralize acids but do not deal damage. A base of a certain type counteracts an acid of the same type or a less potent type.
 
-|---------------|---------------|---------------|----------|----------|
-| ###           | ###           | ### Craft DCs |          |          |
-|---------------|---------------|---------------|----------|----------|
-|               |               |               |          |          |
-|---------------|---------------|---------------|----------|----------|
-| ###           | ##            | ### Acid      | ### Base | ### Time |
-|  Type of Acid | # Purchase DC |               |          |          |
-|---------------|---------------|---------------|----------|----------|
-| Mild          | 8             | 15            | 10       | 1 min.   |
-| (1d6/1d10)    |               |               |          |          |
-| **^1^**       |               |               |          |          |
-|---------------|---------------|---------------|----------|----------|
-| Potent        | 12            | 20            | 15       | 30 min.  |
-| (2d6/2d10)    |               |               |          |          |
-|---------------|---------------|---------------|----------|----------|
-| Concentrated  | 16            | 30            | 20       | 1 hr.    |
-| (3d6/3d10)    |               |               |          |          |
-|---------------|---------------|---------------|----------|----------|
-|               |               |               |          |          |
-|---------------|---------------|---------------|----------|----------|
-| 1 The dice    |               |               |          |          |
-| rolls in      |               |               |          |          |
-| parentheses   |               |               |          |          |
-| are typical   |               |               |          |          |
-| contact       |               |               |          |          |
-| dam           |               |               |          |          |
-| age/immersion |               |               |          |          |
-| damage caused |               |               |          |          |
-| per round of  |               |               |          |          |
-| immersion.    |               |               |          |          |
-|---------------|---------------|---------------|----------|----------|
-|               |               |               |          |          |
-|---------------|---------------|---------------|----------|----------|
+<table>
+  <thead>
+    <tr>
+      <td></td>
+      <td></td>
+      <th colspan=2>Craft DCs</th>
+      <td></td>
+    </tr>
+    <tr>
+      <th>Type of Acid</th>
+      <th>Purchase DC</th>
+      <th>Acid</th>
+      <th>Base</th>
+      <th>Time</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mild (1d6/1d10) <strong><sup>1</sup></strong></td>
+      <td>8</td>
+      <td>15</td>
+      <td>10</td>
+      <td>1 min.</td>
+    </tr>
+    <tr>
+      <td>Potent (2d6/2d10)</td>
+      <td>12</td>
+      <td>20</td>
+      <td>15</td>
+      <td>30 min.</td>
+    </tr>
+    <tr>
+      <td>Concentrated (3d6/3d10)</td>
+      <td>16</td>
+      <td>30</td>
+      <td>20</td>
+      <td>1 hr.</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=5><sup>1</sup> The dice rolls in parentheses are typical contact damage/immersion damage caused per round of immersion.</td>
+    </tr>
+  </tfoot>
+</table>
 
 **Explosives:** Building an explosive from scratch is dangerous. If the Craft (chemical) check fails, the raw materials are wasted. If the check fails by 5 or more, the explosive compound detonates as it is being made, dealing half of its intended damage to the builder and anyone else in the burst radius.
 
 If the check succeeds, the final product is a solid material, about the size of a brick. An explosive compound does not include a fuse or detonator. Connecting a fuse or detonator requires a Demolitions check.
 
-|-------------|-------------|-------------|-------------|----------|
-| **Type of   | ###         | **Craft     | **Reflex DC | **Time** |
-| Sc          | Purchase DC | DC**        | (save for   |          |
-| ratch-Built |             |             | half        |          |
-| Explosive   |             |             | damage)**   |          |
-| **          |             |             |             |          |
-|-------------|-------------|-------------|-------------|----------|
-|             |             |             |             |          |
-|-------------|-------------|-------------|-------------|----------|
-| Improvised  | 6           | 10          | 10          | 1 round  |
-| (1d6/5      |             |             |             |          |
-| feet) ^1^   |             |             |             |          |
-|-------------|-------------|-------------|-------------|----------|
-| Simple      | 12          | 15          | 12          | 10 min.  |
-| (2d6/5      |             |             |             |          |
-| feet)       |             |             |             |          |
-|-------------|-------------|-------------|-------------|----------|
-| Moderate    | 16          | 20          | 12          | 1 hr.    |
-| (4d6/10     |             |             |             |          |
-| feet)       |             |             |             |          |
-|-------------|-------------|-------------|-------------|----------|
-| Complex     | 20          | 25          | 15          | 3 hr.    |
-| (6d6/15     |             |             |             |          |
-| feet)       |             |             |             |          |
-|-------------|-------------|-------------|-------------|----------|
-| Powerful    | 25          | 30          | 15          | 12 hr.   |
-| (8d6/20     |             |             |             |          |
-| feet)       |             |             |             |          |
-|-------------|-------------|-------------|-------------|----------|
-| Devastating | 30          | 35          | 18          | 24 hr.   |
-| (10d6/25    |             |             |             |          |
-| feet)       |             |             |             |          |
-|-------------|-------------|-------------|-------------|----------|
-|             |             |             |             |          |
-|-------------|-------------|-------------|-------------|----------|
-| 1 The       |             |             |             |          |
-| figures in  |             |             |             |          |
-| parentheses |             |             |             |          |
-| are typical |             |             |             |          |
-| d           |             |             |             |          |
-| amage/burst |             |             |             |          |
-| radius for  |             |             |             |          |
-| each type   |             |             |             |          |
-| of          |             |             |             |          |
-| explosive.  |             |             |             |          |
-|-------------|-------------|-------------|-------------|----------|
-|             |             |             |             |          |
-|-------------|-------------|-------------|-------------|----------|
+<table>
+  <thead>
+    <tr>
+      <th>Type of Scratch-Built Explosive</th>
+      <th>Purchase DC</th>
+      <th>Craft DC</th>
+      <th>Reflex DC (save for half damage)</th>
+      <th>Time</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Improvised (1d6/5 feet) <sup>1</sup></td>
+      <td>6</td>
+      <td>10</td>
+      <td>10</td>
+      <td>1 round</td>
+    </tr>
+    <tr>
+      <td>Simple</td>
+      <td>12</td>
+      <td>15</td>
+      <td>12</td>
+      <td>10 min. (2d6/5 feet)</td>
+    </tr>
+    <tr>
+      <td>Moderate</td>
+      <td>16</td>
+      <td>20</td>
+      <td>12</td>
+      <td>1 hr. (4d6/10 feet)</td>
+    </tr>
+    <tr>
+      <td>Complex</td>
+      <td>20</td>
+      <td>25</td>
+      <td>15</td>
+      <td>3 hr. (6d6/15 feet)</td>
+    </tr>
+    <tr>
+      <td>Powerful</td>
+      <td>25</td>
+      <td>30</td>
+      <td>15</td>
+      <td>12 hr. (8d6/20 feet)</td>
+    </tr>
+    <tr>
+      <td>Devastating</td>
+      <td>30</td>
+      <td>35</td>
+      <td>18</td>
+      <td>24 hr. (10d6/25 feet)</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=5><sup>1</sup> The figures in parentheses are typical damage/burst radius for each type of explosive.</td>
+    </tr>
+  </tfoot>
+</table>
 
 Scratch built explosives deal concussion damage.
 
@@ -540,209 +496,296 @@ Scratch built explosives deal concussion damage.
 
 If the Craft check succeeds, the final product is a synthesized solid or liquid poison stored in a bottle (containing 4 doses) or a gas stored in a pressurized cylinder. When released, the gas is sufficient to fill a 10-foot-radius area and takes 1 round to fill the area.
 
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| ###   |       |       |       |       |       |       |       |       |
-|  Tabl |       |       |       |       |       |       |       |       |
-| e: Po |       |       |       |       |       |       |       |       |
-| isons |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-|       |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| ### P | **T   | *     | **In  | *     | **Pur | **Res | **    | **T   |
-| oison | ype** | *Save | itial | *Seco | chase | trict | Craft | ime** |
-|       |       | DC**  | Dam   | ndary | DC**  | ion** | DC**  |       |
-|       |       |       | age** | Dam   |       |       |       |       |
-|       |       |       |       | age** |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-|       |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Ar    | Ing   | 15    | 1d4   | 2d4   | 9     | Res   | 24    | 4 hr. |
-| senic | ested |       | Str   | Con   |       | (+2)  |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Atr   | I     | 13    | 1d6   | 1d6   | 3     | Res   | 14    | 1 hr. |
-| opine | njury |       | Dex   | Str   |       | (+2)  |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Bella | I     | 18    | 1d6   | 2d6   | 14    | Lic   | n/a   | n/a   |
-| donna | njury |       | Str   | Str   |       | (+1)  |       |       |
-| (p    |       |       |       |       |       |       |       |       |
-| lant) |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Blue  | I     | 12    | 1d2   | 1d2   | 3     | Res   | 9     | 1 hr. |
-| vi    | njury |       | Con   | Con   |       | (+2)  |       |       |
-| triol |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| B     | I     | 15    | 1d4   | 1d4   | 14    | Lic   | n/a   | n/a   |
-| lue-r | njury |       | Con   | Con   |       | (+1)  |       |       |
-| inged |       |       |       |       |       |       |       |       |
-| oc    |       |       |       |       |       |       |       |       |
-| topus |       |       |       |       |       |       |       |       |
-| venom |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Ch    | Ing   | 18    | 1d6   | Uncon | 12    | Res   | 28    | 8 hr. |
-| loral | ested |       | Dex   | sciou |       | (+2)  |       |       |
-| hy    |       |       |       | sness |       |       |       |       |
-| drate |       |       |       | 1d3   |       |       |       |       |
-|       |       |       |       | hours |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Ch    | In    | 17    | Uncon | ---   | 9     | Res   | 24    | 4 hr. |
-| lorof | haled |       | sciou |       |       | (+2)  |       |       |
-| orm** |       |       | sness |       |       |       |       |       |
-| ^1^** |       |       | 1d3   |       |       |       |       |       |
-|       |       |       | hours |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| C     | I     | 18    | 2d4   | 2d4   | 15    | Res   | n/a   | n/a   |
-| urare | njury |       | Dex   | Wis   |       | (+2)  |       |       |
-| (p    |       |       |       |       |       |       |       |       |
-| lant) |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Cy    | I     | 16    | 1d6   | 2d6   | 15    | Mil   | 31    | 15    |
-| anide | njury |       | Con   | Con   |       | (+3)  |       | hr.   |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Cya   | In    | 19    | 1d4   | 2d4   | 12    | Mil   | 28    | 8 hr. |
-| nogen | haled |       | Dex   | Con   |       | (+3)  |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| DDT   | In    | 17    | 1d2   | 1d4   | 9     | Lic   | 20    | 4 hr. |
-|       | haled |       | Str   | Str   |       | (+1)  |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Kno   | In    | 18    | 1d3   | Uncon | 12    | Res   | 26    | 8 hr. |
-| ckout | haled |       | Dex   | sciou |       | (+2)  |       |       |
-| gas   |       |       |       | sness |       |       |       |       |
-|       |       |       |       | 1d3   |       |       |       |       |
-|       |       |       |       | hours |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Lead  | In    | 12    | 1d2   | 1d4   | 6     | Res   | 17    | 2 hr. |
-| ars   | haled |       | Str   | Con   |       | (+2)  |       |       |
-| enate |       |       |       |       |       |       |       |       |
-| (gas) |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Lead  | Ing   | 12    | 1d2   | 1d4   | 6     | Res   | 18    | 2 hr. |
-| ars   | ested |       | Con   | Con   |       | (+2)  |       |       |
-| enate |       |       |       |       |       |       |       |       |
-| (s    |       |       |       |       |       |       |       |       |
-| olid) |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Mu    | In    | 17    | 1d4   | 2d4   | 12    | Mil   | 26    | 8 hr. |
-| stard | haled |       | Con   | Con   |       | (+3)  |       |       |
-| gas   |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Paris | In    | 14    | 1d2   | 1d4   | 9     | Res   | 20    | 4 hr. |
-| green | haled |       | Con   | Con   |       | (+2)  |       |       |
-| (gas) |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Paris | Ing   | 14    | 1d4   | 1d4   | 9     | Res   | 24    | 4 hr. |
-| green | ested |       | Con   | Con   |       | (+2)  |       |       |
-| (s    |       |       |       |       |       |       |       |       |
-| olid) |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| P     | I     | 13    | 1d6   | Para  | 13    | Lic   | n/a   | n/a   |
-| uffer | njury |       | Str   | lysis |       | (+1)  |       |       |
-| p     |       |       |       | 2d6   |       |       |       |       |
-| oison |       |       |       | mi    |       |       |       |       |
-| (     |       |       |       | nutes |       |       |       |       |
-| fish) |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| R     | I     | 12    | 1d6   | 1d6   | 12    | Lic   | n/a   | n/a   |
-| attle | njury |       | Con   | Con   |       | (+1)  |       |       |
-| snake |       |       |       |       |       |       |       |       |
-| venom |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Sarin | In    | 18    | 1d4   | 2d4   | 15    | Il    | 30    | 15    |
-| nerve | haled |       | Con   | Con   |       | legal |       | hr.   |
-| gas   |       |       |       |       |       | (+4)  |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Sco   | I     | 11    | 1d2   | 1d2   | 12    | Lic   | n/a   | n/a   |
-| rpion | njury |       | Str   | Str   |       | (+1)  |       |       |
-| /tara |       |       |       |       |       |       |       |       |
-| ntula |       |       |       |       |       |       |       |       |
-| venom |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Stryc | I     | 19    | 1d3   | 2d4   | 9     | Res   | 23    | 4 hr. |
-| hnine | njury |       | Dex   | Con   |       | (+2)  |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| Tear  | In    | 15    | Naus  | ---   | 9     | Res   | 21    | 4 hr. |
-| gas   | haled |       | eated |       |       | (+2)  |       |       |
-|       |       |       | 1d6   |       |       |       |       |       |
-|       |       |       | r     |       |       |       |       |       |
-|       |       |       | ounds |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| VX    | In    | 22    | 1d6   | 2d6   | 21    | Il    | 42    | 48    |
-| nerve | haled |       | Con   | Con   |       | legal |       | hr.   |
-| gas   |       |       |       |       |       | (+4)  |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-|       |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| 1     |       |       |       |       |       |       |       |       |
-| Chlor |       |       |       |       |       |       |       |       |
-| oform |       |       |       |       |       |       |       |       |
-| gives |       |       |       |       |       |       |       |       |
-| off   |       |       |       |       |       |       |       |       |
-| vapor |       |       |       |       |       |       |       |       |
-| that  |       |       |       |       |       |       |       |       |
-| c     |       |       |       |       |       |       |       |       |
-| auses |       |       |       |       |       |       |       |       |
-| u     |       |       |       |       |       |       |       |       |
-| ncons |       |       |       |       |       |       |       |       |
-| cious |       |       |       |       |       |       |       |       |
-| ness. |       |       |       |       |       |       |       |       |
-| App   |       |       |       |       |       |       |       |       |
-| lying |       |       |       |       |       |       |       |       |
-| chlor |       |       |       |       |       |       |       |       |
-| oform |       |       |       |       |       |       |       |       |
-| to an |       |       |       |       |       |       |       |       |
-| unwi  |       |       |       |       |       |       |       |       |
-| lling |       |       |       |       |       |       |       |       |
-| su    |       |       |       |       |       |       |       |       |
-| bject |       |       |       |       |       |       |       |       |
-| req   |       |       |       |       |       |       |       |       |
-| uires |       |       |       |       |       |       |       |       |
-| a     |       |       |       |       |       |       |       |       |
-| succe |       |       |       |       |       |       |       |       |
-| ssful |       |       |       |       |       |       |       |       |
-| gr    |       |       |       |       |       |       |       |       |
-| apple |       |       |       |       |       |       |       |       |
-| check |       |       |       |       |       |       |       |       |
-| and   |       |       |       |       |       |       |       |       |
-| pin.  |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-|       |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| n/a:  |       |       |       |       |       |       |       |       |
-| Ce    |       |       |       |       |       |       |       |       |
-| rtain |       |       |       |       |       |       |       |       |
-| po    |       |       |       |       |       |       |       |       |
-| isons |       |       |       |       |       |       |       |       |
-| can't |       |       |       |       |       |       |       |       |
-| be    |       |       |       |       |       |       |       |       |
-| made  |       |       |       |       |       |       |       |       |
-| with  |       |       |       |       |       |       |       |       |
-| the   |       |       |       |       |       |       |       |       |
-| Craft |       |       |       |       |       |       |       |       |
-| s     |       |       |       |       |       |       |       |       |
-| kill. |       |       |       |       |       |       |       |       |
-| Ins   |       |       |       |       |       |       |       |       |
-| tead, |       |       |       |       |       |       |       |       |
-| such  |       |       |       |       |       |       |       |       |
-| a     |       |       |       |       |       |       |       |       |
-| p     |       |       |       |       |       |       |       |       |
-| oison |       |       |       |       |       |       |       |       |
-| must  |       |       |       |       |       |       |       |       |
-| be    |       |       |       |       |       |       |       |       |
-| obt   |       |       |       |       |       |       |       |       |
-| ained |       |       |       |       |       |       |       |       |
-| by    |       |       |       |       |       |       |       |       |
-| extra |       |       |       |       |       |       |       |       |
-| cting |       |       |       |       |       |       |       |       |
-| it    |       |       |       |       |       |       |       |       |
-| from  |       |       |       |       |       |       |       |       |
-| the   |       |       |       |       |       |       |       |       |
-| cre   |       |       |       |       |       |       |       |       |
-| ature |       |       |       |       |       |       |       |       |
-| in    |       |       |       |       |       |       |       |       |
-| ques  |       |       |       |       |       |       |       |       |
-| tion. |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-|       |       |       |       |       |       |       |       |       |
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|
+<table>
+  <caption id="table-poisons">Table: Poisons</caption>
+  <thead>
+    <tr>
+      <th>Poison</th>
+      <th>Type</th>
+      <th>Save DC</th>
+      <th>Initial Damage</th>
+      <th>Secondary Damage</th>
+      <th>Purchase DC</th>
+      <th>Restriction</th>
+      <th>Craft DC</th>
+      <th>Time</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Arsenic</td>
+      <td>Ingested</td>
+      <td>15</td>
+      <td>1d4 Str</td>
+      <td>2d4 Con</td>
+      <td>9</td>
+      <td>Res (+2)</td>
+      <td>24</td>
+      <td>4 hr.</td>
+    </tr>
+    <tr>
+      <td>Atropine</td>
+      <td>Injury</td>
+      <td>13</td>
+      <td>1d6 Dex</td>
+      <td>1d6 Str</td>
+      <td>3</td>
+      <td>Res (+2)</td>
+      <td>14</td>
+      <td>1 hr.</td>
+    </tr>
+    <tr>
+      <td>Belladonna (plant)</td>
+      <td>Injury</td>
+      <td>18</td>
+      <td>1d6 Str</td>
+      <td>2d6 Str</td>
+      <td>14</td>
+      <td>Lic (+1)</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>Blue vitriol</td>
+      <td>Injury</td>
+      <td>12</td>
+      <td>1d2 Con</td>
+      <td>1d2 Con</td>
+      <td>3</td>
+      <td>Res (+2)</td>
+      <td>9</td>
+      <td>1 hr.</td>
+    </tr>
+    <tr>
+      <td>Blue-ringed octopus venom</td>
+      <td>Injury</td>
+      <td>15</td>
+      <td>1d4 Con</td>
+      <td>1d4 Con</td>
+      <td>14</td>
+      <td>Lic (+1)</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>Chloral hydrate</td>
+      <td>Ingested</td>
+      <td>18</td>
+      <td>1d6 Dex</td>
+      <td>Unconsciousness 1d3 hours</td>
+      <td>12</td>
+      <td>Res (+2)</td>
+      <td>28</td>
+      <td>8 hr.</td>
+    </tr>
+    <tr>
+      <td>Chloroform <strong><sup>1</sup></strong></td>
+      <td>Inhaled</td>
+      <td>17</td>
+      <td>Unconsciousness 1d3 hours</td>
+      <td>—</td>
+      <td>9</td>
+      <td>Res (+2)</td>
+      <td>24</td>
+      <td>4 hr.</td>
+    </tr>
+    <tr>
+      <td>Curare (plant)</td>
+      <td>Injury</td>
+      <td>18</td>
+      <td>2d4 Dex</td>
+      <td>2d4 Wis</td>
+      <td>15</td>
+      <td>Res (+2)</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>Cyanide</td>
+      <td>Injury</td>
+      <td>16</td>
+      <td>1d6 Con</td>
+      <td>2d6 Con</td>
+      <td>15</td>
+      <td>Mil (+3)</td>
+      <td>31</td>
+      <td>15 hr.</td>
+    </tr>
+    <tr>
+      <td>Cyanogen</td>
+      <td>Inhaled</td>
+      <td>19</td>
+      <td>1d4 Dex</td>
+      <td>2d4 Con</td>
+      <td>12</td>
+      <td>Mil (+3)</td>
+      <td>28</td>
+      <td>8 hr.</td>
+    </tr>
+    <tr>
+      <td>DDT</td>
+      <td>Inhaled</td>
+      <td>17</td>
+      <td>1d2 Str</td>
+      <td>1d4 Str</td>
+      <td>9</td>
+      <td>Lic (+1)</td>
+      <td>20</td>
+      <td>4 hr.</td>
+    </tr>
+    <tr>
+      <td>Knockout gas</td>
+      <td>Inhaled</td>
+      <td>18</td>
+      <td>1d3 Dex</td>
+      <td>Unconsciousness 1d3 hours</td>
+      <td>12</td>
+      <td>Res (+2)</td>
+      <td>26</td>
+      <td>8 hr.</td>
+    </tr>
+    <tr>
+      <td>Lead arsenate (gas)</td>
+      <td>Inhaled</td>
+      <td>12</td>
+      <td>1d2 Str</td>
+      <td>1d4 Con</td>
+      <td>6</td>
+      <td>Res (+2)</td>
+      <td>17</td>
+      <td>2 hr.</td>
+    </tr>
+    <tr>
+      <td>Lead arsenate (solid)</td>
+      <td>Ingested</td>
+      <td>12</td>
+      <td>1d2 Con</td>
+      <td>1d4 Con</td>
+      <td>6</td>
+      <td>Res (+2)</td>
+      <td>18</td>
+      <td>2 hr.</td>
+    </tr>
+    <tr>
+      <td>Mustard gas</td>
+      <td>Inhaled</td>
+      <td>17</td>
+      <td>1d4 Con</td>
+      <td>2d4 Con</td>
+      <td>12</td>
+      <td>Mil (+3)</td>
+      <td>26</td>
+      <td>8 hr.</td>
+    </tr>
+    <tr>
+      <td>Paris green (gas)</td>
+      <td>Inhaled</td>
+      <td>14</td>
+      <td>1d2 Con</td>
+      <td>1d4 Con</td>
+      <td>9</td>
+      <td>Res (+2)</td>
+      <td>20</td>
+      <td>4 hr.</td>
+    </tr>
+    <tr>
+      <td>Paris green (solid)</td>
+      <td>Ingested</td>
+      <td>14</td>
+      <td>1d4 Con</td>
+      <td>1d4 Con</td>
+      <td>9</td>
+      <td>Res (+2)</td>
+      <td>24</td>
+      <td>4 hr.</td>
+    </tr>
+    <tr>
+      <td>Puffer poison (fish)</td>
+      <td>Injury</td>
+      <td>13</td>
+      <td>1d6 Str</td>
+      <td>Paralysis 2d6 minutes</td>
+      <td>13</td>
+      <td>Lic (+1)</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>Rattlesnake venom</td>
+      <td>Injury</td>
+      <td>12</td>
+      <td>1d6 Con</td>
+      <td>1d6 Con</td>
+      <td>12</td>
+      <td>Lic (+1)</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>Sarin nerve gas</td>
+      <td>Inhaled</td>
+      <td>18</td>
+      <td>1d4 Con</td>
+      <td>2d4 Con</td>
+      <td>15</td>
+      <td>Illegal (+4)</td>
+      <td>30</td>
+      <td>15 hr.</td>
+    </tr>
+    <tr>
+      <td>Scorpion/tarantula venom</td>
+      <td>Injury</td>
+      <td>11</td>
+      <td>1d2 Str</td>
+      <td>1d2 Str</td>
+      <td>12</td>
+      <td>Lic (+1)</td>
+      <td>n/a</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>Strychnine</td>
+      <td>Injury</td>
+      <td>19</td>
+      <td>1d3 Dex</td>
+      <td>2d4 Con</td>
+      <td>9</td>
+      <td>Res (+2)</td>
+      <td>23</td>
+      <td>4 hr.</td>
+    </tr>
+    <tr>
+      <td>Tear gas</td>
+      <td>Inhaled</td>
+      <td>15</td>
+      <td>Nauseated 1d6 rounds</td>
+      <td>—</td>
+      <td>9</td>
+      <td>Res (+2)</td>
+      <td>21</td>
+      <td>4 hr.</td>
+    </tr>
+    <tr>
+      <td>VX nerve gas</td>
+      <td>Inhaled</td>
+      <td>22</td>
+      <td>1d6 Con</td>
+      <td>2d6 Con</td>
+      <td>21</td>
+      <td>Illegal (+4)</td>
+      <td>42</td>
+      <td>48 hr.</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=9><strong><sup>1</sup></strong>Chloroform gives off vapor that causes unconsciousness. Applying chloroform to an unwilling subject requires a successful grapple check and pin.</td>
+    </tr>
+    <tr>
+      <td colspan=9>n/a: Certain poisons can’t be made with the Craft skill. Instead, such a poison must be obtained by extracting it from the creature in question.</td>
+    </tr>
+  </tfoot>
+</table>
 
 **Special:** A character without a chemical kit takes a --4 penalty on Craft (chemical) checks.
 
@@ -754,30 +797,42 @@ This skill allows a character to build electronic equipment from scratch, such a
 
 When building an electronic device from scratch, the character describes the kind of device he or she wants to construct; then the Gamemaster decides whether the device is simple, moderate, complex, or advanced com­pared to current technology.
 
-|--------------------|-----------------|--------------|----------|
-| ### Type of        | ### Purchase DC | ### Craft DC | ### Time |
-| Scratch-Built Elec |                 |              |          |
-| tronics (Examples) |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-|                    |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Simple (timer or   | 8               | 15           | 1 hr.    |
-| detonator)         |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Moderate (radio    | 12              | 20           | 12 hr.   |
-| direction finder,  |                 |              |          |
-| electronic lock)   |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Complex (cell      | 16              | 25           | 24 hr.   |
-| phone)             |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-|                    |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Advanced           | 22              | 30           | 60 hr.   |
-| (computer)         |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-|                    |                 |              |          |
-|--------------------|-----------------|--------------|----------|
+<table>
+  <thead>
+    <tr>
+      <th>Type of Scratch-Built Electronics (Examples)</th>
+      <th>Purchase DC</th>
+      <th>Craft DC</th>
+      <th>Time</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Simple (timer or detonator)</td>
+      <td>8</td>
+      <td>15</td>
+      <td>1 hr.</td>
+    </tr>
+    <tr>
+      <td>Moderate (radio direction finder, electronic lock)</td>
+      <td>12</td>
+      <td>20</td>
+      <td>12 hr.</td>
+    </tr>
+    <tr>
+      <td>Complex (cell phone)</td>
+      <td>16</td>
+      <td>25</td>
+      <td>24 hr.</td>
+    </tr>
+    <tr>
+      <td>Advanced (computer)</td>
+      <td>22</td>
+      <td>30</td>
+      <td>60 hr.</td>
+    </tr>
+  </tbody>
+</table>
 
 **Special:** A character without an electrical tool kit takes a --4 penalty on Craft (electronic) checks.
 
@@ -787,33 +842,42 @@ A character with the Builder feat gets a +2 bonus on all Craft (electronic) chec
 
 This skill allows a character to build mechanical devices from scratch, including engines and engine parts, weapons, armor, and other gadgets. When building a mechanical device from scratch, the character describes the kind of device he or she wants to construct; then the Gamemaster decides if the device is simple, moderate, complex, or advanced compared to current technology.
 
-|--------------------|-----------------|--------------|----------|
-| ### Type of Scratc | ### Purchase DC | ### Craft DC | ### Time |
-| h-Built Mechanical |                 |              |          |
-|  Device (Examples) |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-|                    |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Simple (tripwire   | 5               | 15           | 1 hr     |
-| trap)              |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Moderate (engine   | 12              | 20           | 12 hr.   |
-| component, light   |                 |              |          |
-| armor)             |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Complex            | 16              | 25           | 24 hr.   |
-| (automobile        |                 |              |          |
-| engine, 9mm        |                 |              |          |
-| autoloader         |                 |              |          |
-| handgun)           |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-|                    |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Advanced (jet      | 20              | 30           | 60 hr.   |
-| engine)            |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-|                    |                 |              |          |
-|--------------------|-----------------|--------------|----------|
+<table>
+  <thead>
+    <tr>
+      <th>Type of Scratch-Built Mechanical Device (Examples)</th>
+      <th>Purchase DC</th>
+      <th>Craft DC</th>
+      <th>Time</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Simple (tripwire trap)</td>
+      <td>5</td>
+      <td>15</td>
+      <td>1 hr</td>
+    </tr>
+    <tr>
+      <td>Moderate (engine component, light armor)</td>
+      <td>12</td>
+      <td>20</td>
+      <td>12 hr.</td>
+    </tr>
+    <tr>
+      <td>Complex (automobile engine, 9mm autoloader handgun)</td>
+      <td>16</td>
+      <td>25</td>
+      <td>24 hr.</td>
+    </tr>
+    <tr>
+      <td>Advanced (jet engine)</td>
+      <td>20</td>
+      <td>30</td>
+      <td>60 hr.</td>
+    </tr>
+  </tbody>
+</table>
 
 **Special:** A character without a mechanical tool kit takes a --4 penalty on Craft (mechanical) checks.
 
@@ -840,30 +904,42 @@ A character with the Medical Expert feat gets a +2 bonus on all Craft (pharmaceu
 
 This skill allows a character to build wooden, concrete, or metal structures from scratch, including bookcases, desks, walls, houses, and so forth, and includes such handyman skills as plumbing, house painting, drywall, laying cement, and building cabinets.
 
-|--------------------|-----------------|--------------|----------|
-| **Type of          | ### Purchase DC | **Craft DC** | **Time** |
-| Scratch-Built      |                 |              |          |
-| Structure          |                 |              |          |
-| (Examples)**       |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-|                    |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Simple (bookcase,  | 5               | 15           | 12 hr.   |
-| false wall)        |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Moderate           | 10              | 20           | 24 hr.   |
-| (catapult, shed,   |                 |              |          |
-| house deck)        |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Complex (bunker,   | 15              | 25           | 60 hr.   |
-| domed ceiling)     |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-|                    |                 |              |          |
-|--------------------|-----------------|--------------|----------|
-| Advanced (house)   | 20              | 30           | 600 hr.  |
-|--------------------|-----------------|--------------|----------|
-|                    |                 |              |          |
-|--------------------|-----------------|--------------|----------|
+<table>
+  <thead>
+    <tr>
+      <th>Type of Scratch-Built Structure (Examples)</th>
+      <th>Purchase DC</th>
+      <th>Craft DC</th>
+      <th>Time</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Simple (bookcase, false wall)</td>
+      <td>5</td>
+      <td>15</td>
+      <td>12 hr.</td>
+    </tr>
+    <tr>
+      <td>Moderate (catapult, shed, house deck)</td>
+      <td>10</td>
+      <td>20</td>
+      <td>24 hr.</td>
+    </tr>
+    <tr>
+      <td>Complex (bunker, domed ceiling)</td>
+      <td>15</td>
+      <td>25</td>
+      <td>60 hr.</td>
+    </tr>
+    <tr>
+      <td>Advanced (house)</td>
+      <td>20</td>
+      <td>30</td>
+      <td>600 hr.</td>
+    </tr>
+  </tbody>
+</table>
 
 When building a structure from scratch, the character describes the kind of structure he or she wants to construct; then the Gamemaster decides if the structure is simple, moderate, complex, or advanced in scope and difficulty.
 
@@ -879,13 +955,13 @@ When attempting to create a work of visual art, the character simply makes a Cra
 
 Unless the effort is particularly elaborate or the character must acquire an expensive piece of equipment, the basic components have a purchase DC of 5.
 
-|   Skill Check Result   |   Effort Achieved   |
-|------------------------|---------------------|
-| 9 or lower             | Untalented amateur  |
-| 10--19                 | Talented amateur    |
-| 20--24                 | Professional        |
-| 25--30                 | Expert              |
-| 31 or higher           | Master              |
+| Skill Check Result   | Effort Achieved     |
+|----------------------|---------------------|
+| 9 or lower           | Untalented amateur  |
+| 10--19               | Talented amateur    |
+| 20--24               | Professional        |
+| 25--30               | Expert              |
+| 31 or higher         | Master              |
 
 Creating a work of visual art requires at least a full-round action, but usually takes an hour, a day, or more, depending on the scope of the project.
 

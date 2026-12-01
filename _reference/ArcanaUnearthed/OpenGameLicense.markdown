@@ -1,8 +1,13 @@
+---
+permalink: monte-cooks-arcana-unleashed-open-game-license
+---
+
 OPEN GAME LICENSE Version 1.0a
 
 The following text is the property of Wizards of the Coast,
 Inc., and is Copyright 2000 Wizards of the Coast, Inc.
 (“Wizards"). All Rights Reserved.
+
 1. DEFINITIONS: (a)“Contributors" means the copyright
 and/or trademark owners who have contributed Open Game
 Content; (b)“Derivative Material" means copyrighted mate-
@@ -112,11 +117,14 @@ License.
 to be unenforceable, such provision shall be reformed only to
 the extent necessary to make it enforceable.
 15. COPYRIGHT NOTICE
+
 Open Game License v 1.0a Copyright 2000-2003,
 Wizards of the Coast, Inc.
+
 d20 System Reference Document Copyright 2000-2003,
 Wizards of the Coast, Inc.; authors Jonathan Tweet, Monte
 Cook, Skip Williams, and Bruce R. Cordell, based on origi-
 nal material by E. Gary Gygax and Dave Arneson.
+
 Monte Cook’s Arcana Unearthed Copyright 2003
 Monte J. Cook. All rights reserved.

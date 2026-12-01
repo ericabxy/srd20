@@ -226,17 +226,47 @@ If the character fails the check by less than 5, he or she doesn't clear the dis
 
 All Jump DCs covered here assume that the character can move at least 20 feet in a straight line before attempting the jump. If this is not the case, the DC for the jump is doubled.
 
-  -------------------------------------------------------------------- ------------- ---------------------------- -------------
-  **^High\ Jump\ Distance^**                                           **^DC^^1^**   **^High\ Jump\ Distance^**   **^DC^^1^**
-                                                                                                                  
-  1 foot                                                               4             5 feet                       20
-  2 feet                                                               8             6 feet                       24
-  3 feet                                                               12            7 feet                       28
-  4 feet                                                               16            8 feet                       32
-                                                                                                                  
-  1 Requires a 20-foot move. Without a running start, double the DC.                                              
-                                                                                                                  
-  -------------------------------------------------------------------- ------------- ---------------------------- -------------
+<table>
+  <thead>
+    <tr>
+      <th>High Jump Distance</th>
+      <th>DC<sup>1</sup></th>
+      <th>High Jump Distance</th>
+      <th>DC<sup>1</sup></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1 foot</td>
+      <td>4</td>
+      <td>5 feet</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>2 feet</td>
+      <td>8</td>
+      <td>6 feet</td>
+      <td>24</td>
+    </tr>
+    <tr>
+      <td>3 feet</td>
+      <td>12</td>
+      <td>7 feet</td>
+      <td>28</td>
+    </tr>
+    <tr>
+      <td>4 feet</td>
+      <td>16</td>
+      <td>8 feet</td>
+      <td>32</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=3><sup>1</sup> Requires a 20-foot move. Without a running start, double the DC.</td>
+    </tr>
+  </tfoot>
+</table>
 
 If the character succeeds on the check, he or she can reach the height. The character grasps the object he or she was trying to reach. If the character wishes to pull him or herself up, the character can do so with a move action and a Climb check (DC 15). If the character fails the Jump check, he or she does not reach the height, and lands on his or her feet in the same square from which the character jumped.
 
