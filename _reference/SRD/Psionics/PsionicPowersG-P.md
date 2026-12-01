@@ -1,9 +1,10 @@
 ---
-author: asmith
-date:   2004-04-07 11:07:00 -0800
-company: Wizards of the Coast
-category: Psionics
-title: Psionic Powers (G-P)
+author:     asmith
+category:   Psionics
+company:    Wizards of the Coast
+date:       2004-04-07 11:07:00 -0800
+source:     SRD
+title:      Psionic Powers (G-P)
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

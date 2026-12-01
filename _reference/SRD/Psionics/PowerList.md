@@ -1,9 +1,10 @@
 ---
-author: asmith
-category: Psionics
-company: Wizards of the Coast
-date: 2004-04-15 13:33:00 -0800
-title: Power List
+author:     asmith
+category:   Psionics
+company:    Wizards of the Coast
+date:       2004-04-15 13:33:00 -0800
+source:     SRD
+title:      Power List
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

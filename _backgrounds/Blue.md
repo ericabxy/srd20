@@ -1,6 +1,12 @@
 ---
-power_points: 1
-title: Blue
+title:                Blue
+size_and_type:        Small humanoid
+abilities:            [−2 Strength, +2 Dexterity, −2 Charisma]
+original_abilities:   [−2 Strength, +2 Intelligence, −2 Charisma]
+naturally_psionic:    1
+favored_class:        Psion (wizard)
+level_adjustment:     1
+campaign:             solar_regions
 ---
 
 <small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
@@ -28,3 +34,8 @@ Blues are small primates with bat-like faces and fine coats of fur. While they u
 --- +4 genetic bonus on Jump checks.
 
 __Climb Speed:__ As a creature with a climb speed, blues have a +8 racial bonus on all Climb checks. Blues must make a Climb check to climb any wall or slope with a DC of more than 0, but it always can choose to take 10, even if rushed or threatened while climbing. If it chooses an accelerated climb, it moves at double its climb speed and makes a single Climb check at a -5 penalty. It cannot run while climbing. It retains its Dexterity bonus to Armor Class (if any) while climbing, and opponents get no special bonus on their attacks against a climbing blue. Also, blues add their Dexterity modifier to Climb checks instead of their Strength modifier.
+
+## References
+
+- [Blues as Characters](PsionicMonsters#blues-as-characters)
+- [Jungle Goblins](https://www.d20srd.org/srd/variant/races/environmentalRacialVariants.htm#jungleGoblins)

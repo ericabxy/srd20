@@ -1,6 +1,13 @@
 ---
-power_points: 1
-title: Xeph
+title:                Xeph
+size_and_type:        Medium humanoid
+abilities:            [−2 Strength, +2 Dexterity]
+original_abilities:   [−2 Strength, +2 Dexterity]
+naturally_psionic:    1
+psi-like_qualities:   Burst (Su)
+favored_class:        Soulknife (monk)
+level_adjustment:     0
+campaign:             solar_regions
 ---
 
 ## Xeph
@@ -24,3 +31,8 @@ __Naturally Magic:__ Xeph spellcasters gain bonus spells as if the governing abi
 ### Special Qualities
 
 __Burst (Su):__ Three times per day, a xeph can increase his or her speed by 10 feet, plus 10 feet per four character levels beyond 1st, to a maximum increase of 30 feet at 9th character level and higher. These bursts of speed are considered a competence bonus to the xeph’s base speed. A burst of speed lasts 3 rounds.
+
+## References
+
+- [Xephs](PsionicRaces#xephs)
+- [Xephs as Characters](PsionicMonsters#xephs-as-characters)

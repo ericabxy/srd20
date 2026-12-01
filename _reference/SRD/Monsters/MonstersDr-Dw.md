@@ -1816,8 +1816,7 @@ evoking terror. Sometimes the dragon elects to control a humanoid creature throu
     <td>Young</td>
     <td>40 ft., fly 150 ft. (poor)</td>
     <td>+0</td>
-    <td>21 (–1 size, +12 natural), touch 9, flat-footed
-21</td>
+    <td>21 (–1 size, +12 natural), touch 9, flat-footed 21</td>
     <td>1st</td>
     <td>—</td>
   </tr>
@@ -1825,8 +1824,7 @@ evoking terror. Sometimes the dragon elects to control a humanoid creature throu
     <td>Juvenile</td>
     <td>40 ft., fly 150 ft. (poor)</td>
     <td>+0</td>
-    <td>24 (–1 size, +15 natural), touch 9, flat-footed
-24</td>
+    <td>24 (–1 size, +15 natural), touch 9, flat-footed 24</td>
     <td><em>Locate object</em></td>
     <td>3rd</td>
     <td>—</td>
@@ -1844,8 +1842,7 @@ evoking terror. Sometimes the dragon elects to control a humanoid creature throu
     <td>Adult</td>
     <td>40 ft., fly 150 ft. (poor)</td>
     <td>+0</td>
-    <td>29 (–2 size, +21 natural), touch 8, flat-footed
-29</td>
+    <td>29 (–2 size, +21 natural), touch 8, flat-footed 29</td>
     <td>7th</td>
     <td>21</td>
   </tr>
@@ -1904,8 +1901,7 @@ evoking terror. Sometimes the dragon elects to control a humanoid creature throu
     <td>32</td>
   </tr>
   <tr>
-    <td colspan=7>* Can also cast cleric spells and those from the Chaos, Evil,
-and Fire domains as arcane spells.</td>
+    <td colspan=7>* Can also cast cleric spells and those from the Chaos, Evil, and Fire domains as arcane spells.</td>
   </tr>
 </tbody>
 </table>
@@ -4306,8 +4302,7 @@ Gold dragons usually parley before fighting. When conversing with intelligent cr
     <td>32</td>
   </tr>
   <tr>
-    <td colspan=7>* Can also cast cleric spells and those from the Air, Good,
-Law, and Sun domains as arcane spells.</td>
+    <td colspan=7>* Can also cast cleric spells and those from the Air, Good, Law, and Sun domains as arcane spells.</td>
   </tr>
 </table>
 

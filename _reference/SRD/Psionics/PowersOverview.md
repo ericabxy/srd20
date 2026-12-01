@@ -1,9 +1,10 @@
 ---
-author: asmith
-date:   2004-04-15 13:48:00 -0800
-company: Wizards of the Coast
-operator: asmith
-title: Psionic Powers Overview
+author:     asmith
+date:       2004-04-15 13:48:00 -0800
+company:    Wizards of the Coast
+operator:   asmith
+source:     SRD
+title:      Psionic Powers Overview
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

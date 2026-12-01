@@ -1,8 +1,10 @@
 ---
-author: asmith
-date:   2004-04-19 08:04:00 -0800
-company: Wizards of the Coast
-title: Psionic Classes
+author:     asmith
+category:   Psionics
+company:    Wizards of the Coast
+date:       2004-04-19 08:04:00 -0800
+source:     SRD
+title:      Psionic Classes
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

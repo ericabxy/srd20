@@ -1,6 +1,13 @@
 ---
-psionic: 2
-title: Half-giant
+title:                Half-giant
+size_and_type:        Medium giant
+abilities:            [+2 Strength, −2 Dexterity]
+original_abilities:   [+2 Constitution, +2 Strength, −2 Dexterity]
+naturally_psionic:    2
+psi-like_abilities:   1/day---*stomp*
+favored_class:        Psychic warrior (bard)
+level_adjustment:     1
+campaign:             solar_regions
 ---
 
 <small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
@@ -30,3 +37,9 @@ The physical stature of half-giants lets them function in many ways as if they w
 Whenever a half-giant is subject to a size modifier or special size modifier for an opposed check (such as during grapple checks, bull rush attempts, and trip attempts), the half-giant is treated as one size larger if doing so is advantageous to him. A half-giant is also considered to be one size larger when determining whether a creature's special attacks based on size (such as improved grab or swallow whole) can affect him.
 
 A half-giant can use weapons designed for a creature one size larger without penalty. However, his space and reach remain those of a creature of his actual size. The benefits of this racial trait stack with the effects of powers, abilities, and spells that change the subject's size category.
+
+## References
+
+- [Half-giants](PsionicRaces#half-giants)
+- [Half-giants as Characters](PsionicMonsters#half-giants-as-characters)
+- [Giant Racial Traits](Giant#giant-racial-traits)

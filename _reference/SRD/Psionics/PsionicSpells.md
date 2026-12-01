@@ -1,9 +1,10 @@
 ---
-author: asmith
-date:   2004-04-07 11:09:00 -0800
-company: Wizards of the Coast
-category: Psionics
-title: Psionic Spells
+author:     asmith
+date:       2004-04-07 11:09:00 -0800
+company:    Wizards of the Coast
+category:   Psionics
+source:     SRD
+title:      Psionic Spells
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

@@ -1,6 +1,13 @@
 ---
-psionic: 1
-title: Dromite
+title:                Dromite
+size_and_type:        Small monstrous humanoid
+abilities:            [+2 Charisma, −2 Strength, −2 Wisdom]
+original_abilities:   [+2 Charisma, −2 Strength, −2 Wisdom]
+naturally_psionic:    1
+psi-like_abilities:   1/day---*energy ray*
+favored_class:        Wilder (sorceror)
+level_adjustment:     1
+campaign:             solar_regions
 ---
 
 <small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
@@ -34,3 +41,8 @@ Its antennae give a dromite the scent ability. A dromite can detect opponents by
 Common names: Vrissa, Thennik, Qilara, Shynth.
 
 Place names emphasize geometry or function: The Hex Array, Tunnel Arc, Beltspire 6.
+
+## References
+
+- [Dromites](PsionicRaces#dromites)
+- [Dromites as Characters](PsionicMonsters#dromites-as-characters)
