@@ -1,5 +1,5 @@
 ---
-title: Seret Kael, Crawlerwright
+title: Seret Kael
 ---
 
 # Seret Kael, Crawlerwright

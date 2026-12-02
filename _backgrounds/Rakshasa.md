@@ -1,21 +1,28 @@
 ---
-title: Rakshasa
+title:              Rakshasa
+size_and_type:      Medium humanoid
+abilities:          [+2 Dex, –2 Wis]
+dexterity:          2
+wisdom:             –2
+favored_class:      Sorcerer
 ---
 
-## Rakshasa
+<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
 
-### Rakshasa Traits
+# Rakshasa
 
-* Rakshasa gain a +2 racial bonus to Dexterity and a --2 racial penalty to Wisdom.
+## Rakshasa Traits
 
-* Rakshasa base speed is 30 feet.
+Rakshasa characters possess the following background traits.
 
-* __Medium:__ As Medium creatures, rakshasa have no special bonuses or penalties due to their size.
+* Rakshasas are strong, fast, and tough, enjoying a +2 racial bonus to Dexterity but a –2 racial penalty to Wisdom.
+* Rakshasa base land speed is 30 feet.
+* Medium-size: As Medium creatures, rakshasa have no special bonuses or penalties due to their size.
+* Low-Light Vision. Rakshasa can see twice as far as normal in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.
+* +2 racial bonus on Intimidate, Search, Spot, Listen, and Survival checks.
+* Powerful Jaws: In place of gaining a feat as normal at 3rd level or any subsequent level, a rakshasa may instead gain [Bite](/Bite) as a bonus feat.
 
-* __Low-Light Vision.__ Rakshasa can see twice as far as normal in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.
+## References
 
-* +2 racial bonus on Intimidate, Search, Spot, Listen, and Survival.
-
-* In place of gaining a feat as normal at 3rd level or any subsequent level, a rakshasa may instead gain [Bite](/Bite) as a bonus feat.
-
-This background is based on the [SRD rakshasa](MonstersO-R#rakshasa) and the [litorian](Litorian) from _Arcana Unleashed_.
+- [Rakshasas as Characters](MonstersO-R#rakshasas-as-characters)
+- [litorian](Litorian)

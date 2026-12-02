@@ -89,10 +89,8 @@ The psion's class skills (and the key ability for each skill) are Concentration\
 **Skill Points at Each Additional Level:** 2 + Int modifier.
 
 <table>
+  <caption id="table-the-psion">Table: The Psion</caption>
   <thead>
-    <tr>
-      <th colspan=9>Table: The Psion</th>
-    </tr>
     <tr>
       <th>Level</th>
       <th>Base Attack Bonus</th>
@@ -393,56 +391,79 @@ A psicrystal can speak one language of its owner's choice (so long as it is a la
 
 *Skills:* A psicrystal has the same skill ranks as its owner, except that it has a minimum of 4 ranks each in Spot, Listen, Move Silently, and Search. (Even if its owner has no ranks in these skills, a psicrystal has 4 ranks in each.) A psicrystal uses its own ability modifiers on skill checks.
 
-+----------------|----------------|--------------|----------------+
-| **Psicrystal   |                |              |                |
-| Special        |                |              |                |
-| Abilities**    |                |              |                |
-+----------------|----------------|--------------|----------------+
-|                |                |              |                |
-+----------------|----------------|--------------|----------------+
-| **Owner        | **Natural      | **Int Adj.** | # Special      |
-| Level**        | Armor Adj.**   |              |                |
-+----------------|----------------|--------------|----------------+
-|                |                |              |                |
-+----------------|----------------|--------------|----------------+
-| 1st--2nd       | +0             | +0           | Alertness,     |
-|                |                |              | improved       |
-|                |                |              | evasion,       |
-|                |                |              | personality,   |
-|                |                |              | se             |
-|                |                |              | lf-propulsion, |
-|                |                |              | share powers,  |
-|                |                |              | sighted,       |
-|                |                |              | telepathic     |
-|                |                |              | link           |
-+----------------|----------------|--------------|----------------+
-|                |                |              |                |
-+----------------|----------------|--------------|----------------+
-| 3rd--4th       | +1             | +1           | Deliver touch  |
-|                |                |              | powers         |
-+----------------|----------------|--------------|----------------+
-| 5th--6th       | +2             | +2           | Telepathic     |
-|                |                |              | speech         |
-+----------------|----------------|--------------|----------------+
-| 7th--8th       | +3             | +3           | ---            |
-+----------------|----------------|--------------|----------------+
-| 9th--10th      | +4             | +4           | Flight         |
-+----------------|----------------|--------------|----------------+
-| 11th--12th     | +5             | +5           | Power          |
-|                |                |              | resistance     |
-+----------------|----------------|--------------|----------------+
-| 13th--14th     | +6             | +6           | Sight link     |
-+----------------|----------------|--------------|----------------+
-| 15th--16th     | +7             | +7           | Channel power  |
-+----------------|----------------|--------------|----------------+
-| 17th--18th     | +8             | +8           |                |
-+----------------|----------------|--------------|----------------+
-|                |                |              |                |
-+----------------|----------------|--------------|----------------+
-| 19th--20th     | +9             | +9           |                |
-+----------------|----------------|--------------|----------------+
-|                |                |              |                |
-+----------------|----------------|--------------|----------------+
+<table>
+  <caption>Psicrystal Special Abilities</caption>
+  <thead>
+    <tr>
+      <th>Owner Level</th>
+      <th>Natural Armor Adj.</th>
+      <th>Int Adj.</th>
+      <th>Special</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st&ndash;2nd</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Alertness, improved evasion, personality, self-propulsion, share powers, sighted, telepathic link</td>
+    </tr>
+    <tr>
+      <td>3rd&ndash;4th</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Deliver touch powers</td>
+    </tr>
+    <tr>
+      <td>5th&ndash;6th</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Telepathic speech</td>
+    </tr>
+    <tr>
+      <td>7th&ndash;8th</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>&mdash;</td>
+    </tr>
+    <tr>
+      <td>9th&ndash;10th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Flight</td>
+    </tr>
+    <tr>
+      <td>11th&ndash;12th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>Power resistance</td>
+    </tr>
+    <tr>
+      <td>13th&ndash;14th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>Sight link</td>
+    </tr>
+    <tr>
+      <td>15th&ndash;16th</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>Channel power</td>
+    </tr>
+    <tr>
+      <td>17th&ndash;18th</td>
+      <td>+8</td>
+      <td>+8</td>
+      <td>&mdash;</td>
+    </tr>
+    <tr>
+      <td>19th&ndash;20th</td>
+      <td>+9</td>
+      <td>+9</td>
+      <td>&mdash;</td>
+    </tr>
+  </tbody>
+</table>
 
 **Psicrystal Ability Descriptions:** All psicrystals have special abilities (or impart abilities to their owners) depending on the level of the owner, as shown on the table above. The abilities on the table are cumulative.
 
@@ -484,28 +505,77 @@ When channeling a power through his psicrystal, the owner manifests the power by
 
 **Psicrystal Personality (Ex):** Each psicrystal has a distinct personality, chosen by its owner at the time of its creation from among those given on the following table. At 1st level, its owner typically gets a feel for a psicrystal's personality only through occasional impulses, but as the owner increases in level the psicrystal's personality becomes more pronounced. At higher levels, it is not uncommon for a psicrystal to constantly ply its owner with observations and advice, often severely slanted toward the psicrystal's particular worldview. The owner always sees a bit of himself in his psicrystal, even if magnified and therefore distorted.
 
-  ------------------------------ -----------------------------------------------------------------------------------------------------------
-  **Psicrystal Personalities**   
-                                 
-  **Personality**                **Benefit to Owner**
-  Artiste                        +3 bonus on Craft checks
-  Bully                          +3 bonus on Intimidate checks
-  Coward                         +3 bonus on Hide checks
-  Friendly                       +3 bonus on Diplomacy checks
-  Hero                           +2 bonus on Fortitude saves
-  Liar                           +3 bonus on Bluff checks
-  Meticulous                     +3 bonus on Search checks
-  Nimble                         +2 bonus on Initiative checks
-  Observant                      +3 bonus on Spot checks
-  Poised                         +3 bonus on Balance checks
-  Resolved                       +2 bonus on Will saves
-  Sage                           +3 bonus on checks involving any one Knowledge skill owner already knows; once chosen, this does not vary
-  Single-minded                  +3 bonus on Concentration checks
-  Sneaky                         +3 bonus on Move Silently checks
-                                 
-  Sympathetic                    +3 bonus on Sense Motive checks
-                                 
-  ------------------------------ -----------------------------------------------------------------------------------------------------------
+<table>
+  <caption>Psicrystal Personalities</caption>
+  <thead>
+    <tr>
+      <th>Personality</th>
+      <th>Benefit to Owner</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Artiste</td>
+      <td>+3 bonus on Craft checks</td>
+    </tr>
+    <tr>
+      <td>Bully</td>
+      <td>+3 bonus on Intimidate checks</td>
+    </tr>
+    <tr>
+      <td>Coward</td>
+      <td>+3 bonus on Hide checks</td>
+    </tr>
+    <tr>
+      <td>Friendly</td>
+      <td>+3 bonus on Diplomacy checks</td>
+    </tr>
+    <tr>
+      <td>Hero</td>
+      <td>+2 bonus on Fortitude saves</td>
+    </tr>
+    <tr>
+      <td>Liar</td>
+      <td>+3 bonus on Bluff checks</td>
+    </tr>
+    <tr>
+      <td>Meticulous</td>
+      <td>+3 bonus on Search checks</td>
+    </tr>
+    <tr>
+      <td>Nimble</td>
+      <td>+2 bonus on Initiative checks</td>
+    </tr>
+    <tr>
+      <td>Observant</td>
+      <td>+3 bonus on Spot checks</td>
+    </tr>
+    <tr>
+      <td>Poised</td>
+      <td>+3 bonus on Balance checks</td>
+    </tr>
+    <tr>
+      <td>Resolved</td>
+      <td>+2 bonus on Will saves</td>
+    </tr>
+    <tr>
+      <td>Sage</td>
+      <td>+3 bonus on checks involving any one Knowledge skill owner already knows; once chosen, this does not vary</td>
+    </tr>
+    <tr>
+      <td>Single-minded</td>
+      <td>+3 bonus on Concentration checks</td>
+    </tr>
+    <tr>
+      <td>Sneaky</td>
+      <td>+3 bonus on Move Silently checks</td>
+    </tr>
+    <tr>
+      <td>Sympathetic</td>
+      <td>+3 bonus on Sense Motive checks</td>
+    </tr>
+  </tbody>
+</table>
 
 ### PSYCHIC WARRIOR
 
@@ -524,10 +594,8 @@ The psychic warrior's class skills (and the key ability for each skill) are Auto
 **Skill Points at Each Additional Level:** 2 + Int modifier.
 
 <table>
+  <caption id="table-the-psychic-warrior">Table: The Psychic Warrior</caption>
   <thead>
-    <tr>
-      <th colspan=9>Table: The Psychic Warrior</th>
-    </tr>
     <tr>
       <th>Level</th>
       <th>Base Attack Bonus</th>
@@ -812,10 +880,8 @@ The soulknife's class skills (and the key ability for each skill) are Autohypnos
 **Skill Points at Each Additional Level:** 4 + Int modifier.
 
 <table>
+  <caption id="table-the-soulknife">Table: The Soulknife</caption>
   <thead>
-    <tr>
-      <th colspan=6>Table: The Soulknife</th>
-    </tr>
     <tr>
       <th>Level</th>
       <th>Base Attack Bonus</th>
@@ -1089,10 +1155,8 @@ The wilder's class skills (and the key ability for each skill) are Autohypnosis\
 **Skill Points at Each Additional Level:** 4 + Int modifier.
 
 <table>
+  <caption id="table-the-wilder">Table: The Wilder</caption>
   <thead>
-    <tr>
-      <th colspan=9>Table: The Wilder</th>
-    </tr>
     <tr>
       <th>Level</th>
       <th>Base Attack Bonus</th>
@@ -1372,8 +1436,7 @@ The extra cost is not a natural part of that power's cost. It does not augment t
 
 At 9th level, the penalty assessed against telepathy powers manifested on a wilder is increased to 2 power points. At 13th level, the penalty increases to 3 power points, and at 17th level it increases to 4 power points.
 
-As a standard action, a wilder can choose to lower this effect for 1
-round.
+As a standard action, a wilder can choose to lower this effect for 1 round.
 
 ## PSIONIC PRESTIGE CLASSES
 

@@ -6,7 +6,7 @@ source:   Arcana Unearthed
 title:    Sibeccai
 ---
 
-Excepting the name “sibeccai”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+<small>Excepting the name “sibeccai”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
 
 # Sibeccai
 

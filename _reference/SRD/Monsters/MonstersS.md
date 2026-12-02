@@ -1387,38 +1387,30 @@ Sprites fight their opponents with spell-like abilities and pintsized weaponry. 
 
 ### GRIG
 
-|                                 |                                                                                                                                                    |
-|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | Tiny Fey                                                                                                                                    |
-|                                 |                                                                                                                                                    |
+|                          | Tiny Fey                                                                                                                                    |
 | **Hit Dice:**            | 1/2 d6+1 (2 hp)                                                                                                                             |
 | **Initiative:**          | +4                                                                                                                                          |
 | **Speed:**               | 20 ft. (4 squares), fly 40 ft. (poor)                                                                                                       |
 | **Armor Class:**         | 18 (+2 size, +4 Dex, +2 natural), touch 16, flat-footed 16                                                                                  |
 | **Base Attack/Grapple:** | +0/–11                                                                                                                                      |
-| **Attack:**              | Short sword +6 melee (1d3–3/19–20) or longbow +6 ranged (1d4–3/x3)                                                                          |
-| **Full Attack:**         | Short sword +6 melee (1d3–3/19–20) or longbow +6 ranged (1d4–3/x3)                                                                          |
+| **Attack:**              | Short sword +6 melee (1d3–3/19–20) or longbow +6 ranged (1d4–3/&times;3)                                                                          |
+| **Full Attack:**         | Short sword +6 melee (1d3–3/19–20) or longbow +6 ranged (1d4–3/&times;3)                                                                          |
 | **Space/Reach:**         | 2-1/2 ft./0 ft.                                                                                                                             |
 | **Special Attacks:**     | Spell-like abilities, fiddle                                                                                                                |
 | **Special Qualities:**   | Damage reduction 5/cold iron, low-light vision, spell resistance 17                                                                         |
 | **Saves:**               | Fort +1, Ref +6, Will +3                                                                                                                    |
 | **Abilities:**           | Str 5, Dex 18, Con 13, Int 10, Wis 13, Cha 14                                                                                               |
 | **Skills:**              | Craft (any one) +4, Escape Artist +8, Hide +16, Jump +3, Listen +3, Move Silently +8\*, Perform (string instruments) +6, Search +2, Spot +3 |
-| **Feats:**               | Dodge<sup>B</sup>, Weapon Finesse                                                                                             |
+| **Feats:**               | Dodge<sup>B</sup>, Weapon Finesse
 | **Environment:**         | Temperate forests                                                                                                                           |
 | **Organization:**        | Gang (2–4), band (6–11), or tribe (20–80)                                                                                                   |
 | **Challenge Rating:**    | 1                                                                                                                                           |
 | **Treasure:**            | No coins; 50% goods; 50% items                                                                                                              |
 | **Alignment:**           | Always neutral good                                                                                                                         |
 | **Advancement:**         | 1–3 HD (Tiny)                                                                                                                               |
-|                                 |                                                                                                                                                    |
 | **Level Adjustment:**    | +3                                                                                                                                          |
-|                                 |                                                                                                                                                    |
 
-Grigs can leap great distances. They have light blue skin,
-forest-green hair, and brown hairy legs, and usually wear tunics or
-brightly colored vests with buttons made from tiny gems. A grig stands
-1-1/2 feet tall and weighs about 1 pound. 
+Grigs can leap great distances. They have light blue skin, forest-green hair, and brown hairy legs, and usually wear tunics or brightly colored vests with buttons made from tiny gems. A grig stands 1-1/2 feet tall and weighs about 1 pound. 
 
 Grigs speak Sylvan. Some also speak Common.
 
@@ -1434,10 +1426,7 @@ Grigs are fierce by sprite standards, attacking opponents fearlessly with bow an
 
 ### NIXIE
 
-|                                 |                                                                                                                                                                |
-|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | Small Fey (Aquatic)                                                                                                                                     |
-|                                 |                                                                                                                                                                |
+|                          | Small Fey (Aquatic)                                                                                                                                     |
 | **Hit Dice:**            | 1d6 (3 hp)                                                                                                                                              |
 | **Initiative:**          | +3                                                                                                                                                      |
 | **Speed:**               | 20 ft. (4 squares), swim 30 ft.                                                                                                                         |
@@ -1458,15 +1447,9 @@ Grigs are fierce by sprite standards, attacking opponents fearlessly with bow an
 | **Treasure:**            | No coins; 50% goods (metal or stone only); 50% items (no scrolls)                                                                                       |
 | **Alignment:**           | Always neutral                                                                                                                                          |
 | **Advancement:**         | 2–3 HD (Small)                                                                                                                                          |
-|                                 |                                                                                                                                                                |
 | **Level Adjustment:**    | +3                                                                                                                                                      |
-|                                 |                                                                                                                                                                |
 
-Most nixies are slim and comely, with lightly scaled, pale green skin
-and dark green hair. Females often twine shells and pearl strings in
-their hair and dress in wraps woven from colorful seaweed. Males wear
-loincloths of the same materials. Nixies prefer not to leave their
-lakes.
+Most nixies are slim and comely, with lightly scaled, pale green skin and dark green hair. Females often twine shells and pearl strings in their hair and dress in wraps woven from colorful seaweed. Males wear loincloths of the same materials. Nixies prefer not to leave their lakes.
 
 A nixie stands about 4 feet tall and weighs about 45 pounds.
 
@@ -1474,30 +1457,21 @@ Nixies speak Aquan and Sylvan. Some also speak Common.
 
 #### Combat
 
-Nixies rely on their *charm person *ability to deter
-enemies, entering combat only to protect themselves and their
-territory.
+Nixies rely on their *charm person* ability to deter enemies, entering combat only to protect themselves and their territory.
 
-***Charm Person* (Sp): **A nixie can use *charm person* three times per day as the spell (caster level 4th). Those affected must succeed on a DC 15 Will save or be *charmed* for 24 hours. Most *charmed* creatures are used to perform heavy labor, guard duty, and other onerous tasks for the nixie community. Shortly before the effect wears off, the nixie escorts the *charmed* creature away and orders it to keep walking. The save DC is Charisma-based.
+***Charm Person* (Sp):** A nixie can use *charm person* three times per day as the spell (caster level 4th). Those affected must succeed on a DC 15 Will save or be *charmed* for 24 hours. Most *charmed* creatures are used to perform heavy labor, guard duty, and other onerous tasks for the nixie community. Shortly before the effect wears off, the nixie escorts the *charmed* creature away and orders it to keep walking. The save DC is Charisma-based.
 
 **Amphibious (Ex):** Although nixies are aquatic, they can survive indefinitely on land.
 
-***Water Breathing* (Sp): **Once per day a nixie can use *water breathing* as the spell (caster level 12th). Nixies usually bestow this effect on those they have *charmed.*
+***Water Breathing* (Sp):** Once per day a nixie can use *water breathing* as the spell (caster level 12th). Nixies usually bestow this effect on those they have *charmed.*
 
 **Wild Empathy (Ex):** This ability works like the druid’s wild empathy class feature, except that a nixie has a +6 racial bonus on the check.
 
-**Skills:** A nixie has a +8 racial bonus on any Swim check to
-perform some special action or avoid a hazard. It can always choose to
-take 10 on a Swim check, even if distracted or endangered. It can use
-the run action while swimming, provided it swims in a straight line.
-\*Nixies have a +5 racial bonus on Hide checks when in the water.
+**Skills:** A nixie has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. \*Nixies have a +5 racial bonus on Hide checks when in the water.
 
 ### PIXIE
 
-|                                 |                                                                                                                                         |
-|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | Small Fey                                                                                                                        |
-|                                 |                                                                                                                                         |
+|                          | Small Fey                                                                                                                        |
 | **Hit Dice:**            | 1d6 (3 hp)                                                                                                                       |
 | **Initiative:**          | +4                                                                                                                               |
 | **Speed:**               | 20 ft. (4 squares), fly 60 ft. (good)                                                                                            |
@@ -1518,9 +1492,7 @@ the run action while swimming, provided it swims in a straight line.
 | **Treasure:**            | No coins; 50% goods; 50% items                                                                                                   |
 | **Alignment:**           | Always neutral good                                                                                                              |
 | **Advancement:**         | 2–3 HD (Small)                                                                                                                   |
-|                                 |                                                                                                                                         |
 | **Level Adjustment:**    | +4 (+6 with *irresistible dance*)                                                                                  |
-|                                 |                                                                                                                                         |
 
 Pixies wear bright clothing, often including a cap and shoes with curled and pointed toes.
 
@@ -1530,13 +1502,9 @@ Pixies speak Sylvan and Common, and may know other languages as well.
 
 #### Combat
 
-The normally carefree pixies ferociously attack evil creatures and
-unwanted intruders. They take full advantage of their invisibility and
-other abilities to harass and drive away opponents.
+The normally carefree pixies ferociously attack evil creatures and unwanted intruders. They take full advantage of their invisibility and other abilities to harass and drive away opponents.
 
-**Greater Invisibility (Su):** A pixie remains invisible even
-when it attacks. This ability is constant, but the pixie can suppress or
-resume it as a free action.
+**Greater Invisibility (Su):** A pixie remains invisible even when it attacks. This ability is constant, but the pixie can suppress or resume it as a free action.
 
 **Spell-Like Abilities:** 1/day—*lesser confusion* (DC 14), *dancing lights, detect chaos, detect good, detect evil, detect law, detect thoughts* (DC 15), *dispel magic, entangle* (DC 14), *permanent image* (DC 19); visual and auditory elements only), *polymorph* (self only). Caster level 8th. The save DCs are Charisma-based.
 
@@ -1580,10 +1548,7 @@ Pixie characters possess the following racial traits.
 
 ## STIRGE
 
-|                                 |                                                       |
-|---------------------------------|-------------------------------------------------------|
-|                                 | Tiny Magical Beast                             |
-|                                 |                                                       |
+|                          | Tiny Magical Beast                             |
 | **Hit Dice:**            | 1d10 (5 hp)                                    |
 | **Initiative:**          | +4                                             |
 | **Speed:**               | 10 ft (2 squares), fly 40 ft. (average)        |
@@ -1604,9 +1569,7 @@ Pixie characters possess the following racial traits.
 | **Treasure:**            | None                                           |
 | **Alignment:**           | Always neutral                                 |
 | **Advancement:**         | —                                              |
-|                                 |                                                       |
 | **Level Adjustment:**    | —                                              |
-|                                 |                                                       |
 
 A stirge’s coloration ranges from rust-red to reddish-brown, with a dirty yellow underside. The proboscis is pink at the tip, fading to gray at its base.
 
@@ -1614,82 +1577,37 @@ A stirge’s body is about 1 foot long, with a wingspan of about 2 feet. It weig
 
 ### COMBAT
 
-A stirge attacks by landing on a victim, finding a vulnerable spot,
-and plunging its proboscis into the flesh. This is a touch attack and
-can target only Small or larger creatures.
+A stirge attacks by landing on a victim, finding a vulnerable spot, and plunging its proboscis into the flesh. This is a touch attack and can target only Small or larger creatures.
 
-**Attach (Ex):** If a stirge hits with a touch attack, it uses
-its eight pincers to latch onto the opponent’s body. An attached stirge
-is effectively grappling its prey. The stirge loses its Dexterity bonus
-to AC and has an AC of 12, but holds on with great tenacity. Stirges
-have a +12 racial bonus on grapple checks (already figured into the Base
-Attack/Grapple entry above).
+**Attach (Ex):** If a stirge hits with a touch attack, it uses its eight pincers to latch onto the opponent’s body. An attached stirge is effectively grappling its prey. The stirge loses its Dexterity bonus to AC and has an AC of 12, but holds on with great tenacity. Stirges have a +12 racial bonus on grapple checks (already figured into the Base Attack/Grapple entry above).
 
-An attached stirge can be struck with a weapon or grappled itself. To
-remove an attached stirge through grappling, the opponent must achieve a
-pin against the stirge.
+An attached stirge can be struck with a weapon or grappled itself. To remove an attached stirge through grappling, the opponent must achieve a pin against the stirge.
 
-**Blood Drain (Ex):** A stirge drains blood, dealing 1d4
-points of Constitution damage in any round when it begins its turn
-attached to a victim. Once it has dealt 4 points of Constitution damage,
-it detaches and flies off to digest the meal. If its victim dies before
-the stirge’s appetite has been sated, the stirge detaches and seeks a
-new target.
+**Blood Drain (Ex):** A stirge drains blood, dealing 1d4 points of Constitution damage in any round when it begins its turn attached to a victim. Once it has dealt 4 points of Constitution damage, it detaches and flies off to digest the meal. If its victim dies before the stirge’s appetite has been sated, the stirge detaches and seeks a new target.
 
 ## SWARM
 
-Swarms are dense masses of Fine, Diminutive, or Tiny creatures that
-would not be particularly dangerous in small groups, but can be terrible
-foes when gathered in sufficient numbers. For game purposes a swarm is
-defined as a single creature with a space of 10 feet—gigantic hordes are
-actually composed of dozens of swarms in close proximity. A swarm has a
-single pool of Hit Dice and hit points, a single initiative modifier, a
-single speed, and a single Armor Class. It makes saving throws as a
-single creature.
+Swarms are dense masses of Fine, Diminutive, or Tiny creatures that would not be particularly dangerous in small groups, but can be terrible foes when gathered in sufficient numbers. For game purposes a swarm is defined as a single creature with a space of 10 feet—gigantic hordes are actually composed of dozens of swarms in close proximity. A swarm has a single pool of Hit Dice and hit points, a single initiative modifier, a single speed, and a single Armor Class. It makes saving throws as a single creature.
 
-Many different creatures can mass as swarms; bat swarms, centipede
-swarms, hellwasp swarms, locust swarms, rat swarms, and spider swarms
-are described here. The swarm’s type varies with the nature of the
-component creature (most are animals or vermin), but all swarms have the
-swarm subtype.
+Many different creatures can mass as swarms; bat swarms, centipede swarms, hellwasp swarms, locust swarms, rat swarms, and spider swarms are described here. The swarm’s type varies with the nature of the component creature (most are animals or vermin), but all swarms have the swarm subtype.
 
-A swarm of Tiny creatures consists of 300 nonflying creatures or 1,000
-flying creatures. A swarm of Diminutive creatures consists of 1,500
-nonflying creatures or 5,000 flying creatures. A swarm of Fine creatures
-consists of 10,000 creatures, whether they are flying or not. Swarms of
-nonflying creatures include many more creatures than could normally fit
-in a 10-foot square based on their normal space, because creatures in a
-swarm are packed tightly together and generally crawl over each other
-and their prey when moving or attacking. Larger swarms are represented
-by multiples of single swarms. A large swarm is completely shapeable,
-though it usually remains contiguous.
+A swarm of Tiny creatures consists of 300 nonflying creatures or 1,000 flying creatures. A swarm of Diminutive creatures consists of 1,500 nonflying creatures or 5,000 flying creatures. A swarm of Fine creatures consists of 10,000 creatures, whether they are flying or not. Swarms of nonflying creatures include many more creatures than could normally fit in a 10-foot square based on their normal space, because creatures in a swarm are packed tightly together and generally crawl over each other and their prey when moving or attacking. Larger swarms are represented by multiples of single swarms. A large swarm is completely shapeable, though it usually remains contiguous.
 
 ### COMBAT
 
-In order to attack, a single swarm moves into opponents’ spaces, which
-provokes an attack of opportunity. It can occupy the same space as a
-creature of any size, since it crawls all over its prey, but remains a
-creature with a 10-foot space. Swarms never make attacks of opportunity,
-but they can provoke attacks of opportunity.
+In order to attack, a single swarm moves into opponents’ spaces, which provokes an attack of opportunity. It can occupy the same space as a creature of any size, since it crawls all over its prey, but remains a creature with a 10-foot space. Swarms never make attacks of opportunity, but they can provoke attacks of opportunity.
 
-Unlike other creatures with a 10-foot space, a swarm is shapeable. It
-can occupy any four contiguous squares, and it can squeeze through any
-space large enough to contain one of its component creatures.
+Unlike other creatures with a 10-foot space, a swarm is shapeable. It can occupy any four contiguous squares, and it can squeeze through any space large enough to contain one of its component creatures.
 
 #### Vulnerabilities of Swarms
 
-Swarms are extremely difficult to fight with physical attacks. However,
-they have a few special vulnerabilities, as follows:
+Swarms are extremely difficult to fight with physical attacks. However, they have a few special vulnerabilities, as follows:
 
-A lit torch swung as an improvised weapon deals 1d3 points of fire
-damage per hit.
+A lit torch swung as an improvised weapon deals 1d3 points of fire damage per hit.
 
-A weapon with a special ability such as flaming or frost deals its full
-energy damage with each hit, even if the weapon’s normal damage can’t
-affect the swarm.
+A weapon with a special ability such as flaming or frost deals its full energy damage with each hit, even if the weapon’s normal damage can’t affect the swarm.
 
-A lit lantern can be used as a thrown weapon, dealing 1d4 points of fire
-damage to all creatures in squares adjacent to where it breaks.
+A lit lantern can be used as a thrown weapon, dealing 1d4 points of fire damage to all creatures in squares adjacent to where it breaks.
 
 ### BAT SWARM
 

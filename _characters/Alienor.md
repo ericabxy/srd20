@@ -4,6 +4,8 @@ race: elan
 title: Alienor
 ---
 
+<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+
 ## Alienor --- Elan Psionic Mystic and Natural Philosopher
 
 Alienor is an elan, a psionically transformed humanoid and a scholar of psionics, ancient ruins, and magneto-gravitic fields.

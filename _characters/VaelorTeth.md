@@ -1,5 +1,5 @@
 ---
-title: Vaelor Teth, Platform Custodian
+title: Vaelor Teth
 ---
 
 # Vaelor Teth, Platform Custodian
