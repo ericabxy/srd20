@@ -1,7 +1,13 @@
 ---
 title: About
 permalink: /about
+layout: page
+order: 1
 ---
+
+## Organization
+
+The documents at Srd20 Project are published in a "flat" hierarchy. Every document in the original SRD has a unique filename and the this project is continuing that convention.
 
 ## Copyright and Licensing
 

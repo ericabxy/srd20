@@ -12,6 +12,10 @@ title: Troglodyte
 
 ---Darkvision: A troglodtye can see in the dark up to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and a troglodyte can function just fine with no light at all.
 
+---4 extra skill points at 1st level and 1 extra skill point at each additional level.
+
 ---Weapon Familiarity: Troglodytes are automatically proficient with javelins and clubs.
 
 ---Camouflage: The skin of a troglodyte changes color somewhat, allowing it to blend in with its surroundings like a chameleon and providing a +4 racial bonus on Hide checks. In rocky or underground settings, this bonus improves to +8.
+
+--- +2 natural bonus on Listen checks.

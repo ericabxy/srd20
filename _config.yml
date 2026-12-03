@@ -9,6 +9,19 @@ theme: minima
 plugins:
 - jekyll-optional-front-matter
 - jekyll-titles-from-headings
+header_pages:
+- pages/abilities.markdown
+- pages/backgrounds.markdown
+- pages/training.markdown
+- pages/skills.markdown
+- pages/features.markdown
+- pages/characters.markdown
+- pages/equipment.markdown
+- pages/scenarios.markdown
+- pages/locations.markdown
+- pages/magic.markdown
+- pages/powers.markdown
+- about.md
 # Collections
 collections:
   artifacts:
@@ -28,7 +41,10 @@ collections:
   docs:
     output: true
     permalink: /:title
-  feats:
+  equipment:
+    output: true
+    permalink: /:title
+  features:
     output: true
     permalink: /:title
   locations:
@@ -43,13 +59,14 @@ collections:
   skills:
     output: true
     permalink: /:title
-  solar_regions:
-    output: true
-    permalink: /:title
   special_abilities:
     output: true
     permalink: /:title
+  training:
+    output: true
+    permalink: /:title
 # End of collections
+
 # Defaults
 defaults:
 - scope:
