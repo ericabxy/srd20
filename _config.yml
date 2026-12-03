@@ -50,6 +50,9 @@ collections:
   locations:
     output: true
     permalink: /:title
+  powers:
+    output: true
+    permalink: /:title
   reference:
     output: true
     permalink: /:title
@@ -73,6 +76,10 @@ defaults:
     path: ''
   values:
    layout: default
+- scope:
+    path: '_powers'
+  values:
+    layout: power
 - scope:
     path: ''
     type: skills
