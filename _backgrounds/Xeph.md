@@ -5,7 +5,7 @@ abilities:            [−2 Strength, +2 Dexterity]
 original_abilities:   [−2 Strength, +2 Dexterity]
 naturally_psionic:    1
 psi-like_qualities:   Burst (Su)
-favored_class:        Soulknife (monk)
+favored_class:        monk
 level_adjustment:     0
 campaign:             solar_regions
 ---

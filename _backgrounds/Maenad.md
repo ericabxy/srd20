@@ -1,12 +1,10 @@
 ---
 title:                Maenad
 size_and_type:        Medium humanoid
-abilities:            []
-original_abilities:   []
 naturally_psionic:    2
-psi-like_abilities:   1/day---*energy ray*
 psi-like_qualities:   Outburst (Ex)
-favored_class:        Wilder (sorceror)
+favored_class:        sorceror
+special:              "1/day---*sonic ray* (sorcerer)"
 level_adjustment:     0
 campaign:             solar_regions
 ---

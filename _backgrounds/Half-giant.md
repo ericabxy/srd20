@@ -4,8 +4,8 @@ size_and_type:        Medium giant
 abilities:            [+2 Strength, −2 Dexterity]
 original_abilities:   [+2 Constitution, +2 Strength, −2 Dexterity]
 naturally_psionic:    2
-psi-like_abilities:   1/day---*stomp*
-favored_class:        Psychic warrior (bard)
+special:              "1/day---*stomp* (bard)"
+favored_class:        bard
 level_adjustment:     1
 campaign:             solar_regions
 ---

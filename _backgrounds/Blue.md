@@ -4,7 +4,7 @@ size_and_type:        Small humanoid
 abilities:            [−2 Strength, +2 Dexterity, −2 Charisma]
 original_abilities:   [−2 Strength, +2 Intelligence, −2 Charisma]
 naturally_psionic:    1
-favored_class:        Psion (wizard)
+favored_class:        wizard
 level_adjustment:     1
 campaign:             solar_regions
 ---

@@ -4,8 +4,7 @@ size_and_type:        Small monstrous humanoid
 abilities:            [+2 Charisma, −2 Strength, −2 Wisdom]
 original_abilities:   [+2 Charisma, −2 Strength, −2 Wisdom]
 naturally_psionic:    1
-psi-like_abilities:   1/day---*energy ray*
-favored_class:        Wilder (sorceror)
+special:              "1/day---*energy ray* (sorcerer)"
 level_adjustment:     1
 campaign:             solar_regions
 ---

@@ -6,6 +6,6 @@ categories: update
 author: Eric Abides
 ---
 
-I've dropped the working title of _Solar Regions_ and officially named the science-fantasy Solar System setting _The World Mill_. The comes from Viktor Rydberg's _Investigations into Germanic Mythology_ and is meant to evoke the idea of an inexorable machine churning out the many worlds of the Solar System.
+I've dropped the working title of _Solar Regions_ and officially named our science-fantasy setting _The World Mill_. The name comes from Viktor Rydberg's _Investigations into Germanic Mythology_ and is meant to evoke the idea of an inexorable cosmic machine churning out the many worlds of the Solar System.
 
-You can explore the rough foundations of the World Mill at [this landing page](WorldMill) for the setting. The Outer Sky of Iovis and the Ashen Reach can be found by navigating to Iovis from the landing page.
+You can explore the rough foundations of the World Mill at [this landing page](/WorldMill) for the setting. The Outer Sky of Iovis and the Ashen Reach can be found by navigating to Iovis from the landing page.

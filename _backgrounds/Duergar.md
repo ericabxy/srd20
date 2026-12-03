@@ -4,8 +4,7 @@ size_and_type:        Medium humanoid
 abilities:            [+2 Constitution, −2 Dexterity]
 original_abilities:   [+2 Constitution, −4 Charisma]
 naturally_psionic:    3
-psi-like_abilities:   1/day---*expansion, invisibility*
-favored_class:        Psychic warrior (fighter)
+favored_class:        fighter
 level_adjustment:     1
 campaign:             solar_regions
 ---

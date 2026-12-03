@@ -4,8 +4,8 @@ size_and_type:        Medium aberration
 abilities:            [−2 Charisma]
 original_abilities:   [−2 Charisma]
 naturally_psionic:    2
-psi-like_qualities:   Repletion (Su), resilience (Su), resistance (Su)
-favored_class:        Psion (wizard)
+psi-like_qualities:   "Repletion (Su), resilience (Su), resistance (Su)"
+favored_class:        wizard
 level_adjustment:     0
 campaign:             solar_regions
 ---
