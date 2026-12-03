@@ -28,8 +28,9 @@ collections:
   docs:
     output: true
     permalink: /:title
-  iovian_system:
+  feats:
     output: true
+    permalink: /:title
   locations:
     output: true
     permalink: /:title
@@ -37,6 +38,9 @@ collections:
     output: true
     permalink: /:title
   scenarios:
+    output: true
+    permalink: /:title
+  skills:
     output: true
     permalink: /:title
   solar_regions:
@@ -52,6 +56,11 @@ defaults:
     path: ''
   values:
    layout: default
+- scope:
+    path: ''
+    type: skills
+  values:
+    layout: skill
 - scope:
     path: ''
     type: arcana

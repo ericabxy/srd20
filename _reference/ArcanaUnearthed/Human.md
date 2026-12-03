@@ -1,10 +1,14 @@
 ---
-chapter:  "Chapter Two: Abilities"
+chapter:  "Chapter Two: Races"
 layout:   arcana-unearthed
 pages:    12
 source:   Arcana Unearthed
-title:    Abilities
+title:    Human
 ---
+
+# Human
+
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
 ## Human Racial Traits
 

@@ -4,7 +4,11 @@ title: Jungle Halfling
 
 <small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
 
+# Jungle Halfling
+
 > Jungle Halflings live a much more settled life than their normal counterparts do. They build villages along rivers and burn clearings in the jungle to plant their crops. In addition, they gather the most abundant food source in their environment, fish, and hunt with poison-tipped weapons.
+
+## Jungle Halfling Traits
 
 Jungle halfling characters possess the following traits.
 

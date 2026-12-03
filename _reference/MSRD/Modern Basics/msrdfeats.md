@@ -109,8 +109,7 @@ aircraft.
 
 ### Alertness
 
-**Benefit:** The character gets a +2 bonus on all Listen checks and Spot
-checks.
+**Benefit:** The character gets a +2 bonus on all Listen checks and Spot checks.
 
 ### Animal Affinity
 
@@ -165,11 +164,9 @@ checks.
 
 ### Attentive
 
-**Benefit:** The character gets a +2 bonus on all Investigate checks and
-Sense Motive checks.
+**Benefit:** The character gets a +2 bonus on all Investigate checks and Sense Motive checks.
 
-**Special:** Remember that the Investigate skill can't be used
-untrained.
+**Special:** Remember that the Investigate skill can't be used untrained.
 
 ### Blind-Fight
 
@@ -335,8 +332,7 @@ loses the benefit of aiming.
 
 ### Deceptive
 
-**Benefit:** The character gets a +2 bonus on all Bluff checks and
-Disguise checks.
+**Benefit:** The character gets a +2 bonus on all Bluff checks and Disguise checks.
 
 ### Defensive Martial Arts
 
@@ -694,8 +690,7 @@ used untrained.
 
 ### Meticulous
 
-**Benefit:** The character gets a +2 bonus on all Forgery checks and
-Search checks.
+**Benefit:** The character gets a +2 bonus on all Forgery checks and Search checks.
 
 ### Mobility
 

@@ -6,13 +6,11 @@ source:   Arcana Unearthed
 title:    Sibeccai
 ---
 
-<small>Excepting the name “sibeccai”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
-
 # Sibeccai
 
-The sibeccai appears to be a form of [cynocephalus](https://en.wikipedia.org/wiki/Cynocephaly).
+Excepting the name “sibeccai”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-The following text is from Chapter Two of _Monte Cook's Arcana Unearthed_, p 22.
+The sibeccai appears to be a form of [cynocephalus](https://en.wikipedia.org/wiki/Cynocephaly).
 
 ## Sibeccai Racial Traits
 
@@ -37,23 +35,49 @@ Sibeccai can take up to three levels in “sibeccai” at any time. Not all sibe
 
 **“Class” Skills:** Climb (Str), Craft (Int), Gather Information (Cha), Handle Animal (Cha), Innuendo (Wis), Intuit Direction (Wis), Listen (Wis), Sneak (Dex), Spot (Wis), and Swim (Str). For more information on these skills, see Chapter Four.
 
-**Weapon and Armor Proficiency:** Sibeccai with levels only in sibeccai (no actual class levels) are proficie
+**Weapon and Armor Proficiency:** Sibeccai with levels only in sibeccai (no actual class levels) are proficient in the use of all simple weapons and Light armors and shields.
 
-#### The Sibeccai
-
-| Level | Base | Fort | Ref  | Will | Special
-| :---: | :--: | :--: | :--: | :--: | -------
-| 1     |  +1  |  +2  |  +2  |  +0  | +1 Constitution, [Bite](Bite) feat for free
-| 2     |  +2  |  +3  |  +3  |  +0  | +1 Dexterity, [Scent](Scent) (see page 233)
-| 3     |  +3  |  +3  |  +3  |  +1  | +1 Strength, +1 Dexterity
-{:aria-labelledby="the-sibeccai"}
+<table>
+  <caption id="table-the-sibeccai">The Sibeccai</caption>
+  <thead>
+    <tr>
+      <th>Sibeccai Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fortitude Save</th>
+      <th>Reflex Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+1 Constitution, <a href="Bite">Bite</a> feat for free</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+1 Dexterity, <a href="Scent">Scent</a> (see page 233)</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1 Strength, +1 Dexterity</td>
+    </tr>
+  </tbody>
+</table>
 
 [1]: GatherInformation
 [2]: HandleAnimal
 [3]: Innuendo
 [4]: Sneak
-
-Copyright Notice
-----------------
-
-_Monte Cook’s Arcana Unearthed_ &copy;2003 Monte J. Cook.

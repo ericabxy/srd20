@@ -6,12 +6,11 @@ source:   Arcana Unearthed
 title:    Faen (Quickling)
 ---
 
-Excepting the name "faen (quickling)", this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
-
 # Faen (Quickling)
 
-Faen (Quickling) Racial Traits
-------------------------------
+Excepting the name "faen (quickling)", this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+## Faen (Quickling) Racial Traits
 
 * Quickling faen receive a +2 racial bonus to Dexterity and a –2 racial penalty to Strength.
 * Faen base speed is 20 feet.
@@ -23,8 +22,3 @@ Faen (Quickling) Racial Traits
 * __Metamorphosis:__ Once a faen has achieved at least 3rd character level (in any class[es]), she may choose to undergo a metamorphosis. This can occur only at a time when she would normally gain a new or bonus feat—the metamorphosis is in lieu of the feat. The faen secretes a sticky substance that she wraps around herself. The secretion hardens, forming a chrysalis. The faen then spends 1d4+3 days in the chrysalis, after which she emerges in a completely different form. Even smaller than before, the faen now has gossamer wings that can carry her aloft. She has become a spryte. A faen’s gear taken into the magical chrysalis emerges sized appropriately for the character’s new stature.
 * __Automatic Languages:__ Common and Faen.
 * __Bonus Languages:__ Any.
-
-Copyright Notice
-----------------
-
-_Monte Cook’s Arcana Unearthed_ &copy;2003 Monte J. Cook.

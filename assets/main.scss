@@ -27,11 +27,18 @@ h2 {
   text-align: right;
 }
 
-/*table {
-  display: block;
-  max-width: 100%;
-  overflow-x: auto;
-}*/
+table {
+  /*display: block;*/
+  /*max-width: 100%;*/
+  /*overflow-x: auto;*/
+}
+
+table caption {
+  background: black;
+  border-radius: 1em 1em 0 0;
+  color: white;
+  font-weight: bold;
+}
 
 tr:nth-child(odd) {
   background-color: white;

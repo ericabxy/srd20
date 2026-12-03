@@ -6,13 +6,11 @@ source:   Arcana Unearthed
 title:    Verrik
 ---
 
-Excepting the name “verrik”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
-
 # Verrik
 
-This text is adapted from Chapter Two of _Monte Cook's Arcana Unearthed_ (pp. 23 to 24).
+Excepting the name “verrik”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-### Verrik Racial Traits
+## Verrik Racial Traits
 
 * Verrik gain a +2 racial bonus to Wisdom and a –2 racial penalty to Charisma.
 * **Medium:** As Medium creatures, verrik have no special bonuses or penalties due to their size.
@@ -24,15 +22,56 @@ This text is adapted from Chapter Two of _Monte Cook's Arcana Unearthed_ (pp. 23
 * **Bonus Languages:** Any.
 * **Racial Levels:** Unlike humans and some other races, verrik can take a few levels in “verrik” as a class to develop their racial qualities more fully.
 
-### Verrik Racial Levels
+## Verrik Levels
 
-| Level | Bab | Fort | Ref | Will | Special
-| :---: | :-: | :--: | :-: | :--: | -------
-| 1     | +1  | +0   | +0  | +2   | Innate spell-like abilities: 1/day—*compelling command, detect magic, disorient,* 3/day—*object loresight*
-| 2     | +2  | +0   | +1  | +3   | Innate spell-like abilities: 1/day—*levitate, mind stab, read mind*
-| 3     | +3  | +1   | +1  | +3   | Innate spell-like ability: 2/day—*telepathy;* +2 Intelligence or +2 Wisdom (player’s choice)
+Verrik can take up to three levels in “verrik” at any time. Not all verrik, by any means, take racial levels (or all three of them). These levels represent the verrik focusing on mental disciplines and introspection. Verrik levels stack with a spellcasting class level for purposes of determining caster level for spells. If the verrik has two spellcasting classes, he adds the racial levels to the higher of the two. Innate spell-like abilities gained through verrik levels use the character’s total level as the caster level. The verrik can use the diminished versions of these spell-like abilities, but not the heightened versions.
 
-Copyright Notice
-----------------
+**Hit Die: 1d8**
 
-_Monte Cook’s Arcana Unearthed_ &copy;2003 Monte J. Cook.
+**Skill Points at 1st Character Level:** (2 + Intelligence bonus) × 4
+
+**Skill Points at Higher Levels:** 2 + Intelligence bonus
+
+**“Class” Skills:** Concentration (Con), Craft (Int), Knowledge (magic) (Int), Sense Motive (Wis), Spellcraft (Int), and Use Magic Device (Cha). For more information on these skills, see Chapter Four.
+
+**Weapon and Armor Proficiency:** Verrik with levels only in verrik (no actual class levels) are proficient in the use of all simple weapons and no armors or shields.
+
+<table>
+  <caption id="table-the-verrik">The Verrik</caption>
+  <thead>
+    <tr>
+      <th>Verrik Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fortitude Save</th>
+      <th>Reflex Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Innate spell-like abilities: 1/day—<em>compelling command, detect magic, disorient,</em> 3/day—<em>object loresight</em></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Innate spell-like abilities: 1/day—<em>levitate, mind stab, read mind</em></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Innate spell-like ability: 2/day—<em>telepathy;</em> +2 Intelligence or +2 Wisdom (player’s choice)</td>
+    </tr>
+  </tbody>
+</table>

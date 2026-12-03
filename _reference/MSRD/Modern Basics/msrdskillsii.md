@@ -414,7 +414,6 @@ A successful Listen check when there isn't anything to hear results in the chara
     </tr>
 </table>
 
-
 |        Condition        |   Check Penalty   |
 |-------------------------|-------------------|
 | Per 10 feet of distance | --1               |
