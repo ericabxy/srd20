@@ -9,19 +9,6 @@ theme: minima
 plugins:
 - jekyll-optional-front-matter
 - jekyll-titles-from-headings
-header_pages:
-- pages/abilities.markdown
-- pages/backgrounds.markdown
-- pages/training.markdown
-- pages/skills.markdown
-- pages/features.markdown
-- pages/characters.markdown
-- pages/equipment.markdown
-- pages/scenarios.markdown
-- pages/locations.markdown
-- pages/magic.markdown
-- pages/powers.markdown
-- about.md
 # Collections
 collections:
   artifacts:
@@ -75,7 +62,11 @@ defaults:
 - scope:
     path: ''
   values:
-   layout: default
+    layout: default
+- scope:
+    path: '_features'
+  values:
+    layout: feature
 - scope:
     path: '_powers'
   values:

@@ -1,7 +1,11 @@
 ---
 layout:     page
 title:      Training
+permalink:  /Docs/Training
+nav_order:  3
 ---
+
+## All Training
 
 <p>
   {% for doc in site.training %}

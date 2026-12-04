@@ -15,16 +15,13 @@ Here is the format for feat descriptions.
 
 **Prerequisite:** A minimum ability score, another feat or feats, a minimum base attack bonus, and/or the minimum ranks in a skill that a character must have to acquire this feat. This entry is absent if a feat has no prerequisite.
 
-A character can gain a feat at the same level at which he or she gains
-all the prerequisites.
+A character can gain a feat at the same level at which he or she gains all the prerequisites.
 
 A character can't use a feat if the character has lost a prerequisite.
 
 **Benefit:** What the feat enables a character to do.
 
-**Normal:** What a character who does not have this feat is limited to
-or restricted from doing. If there is no particular drawback to not
-possessing the feat, this entry is absent.
+**Normal:** What a character who does not have this feat is limited to or restricted from doing. If there is no particular drawback to not possessing the feat, this entry is absent.
 
 **Special:** Additional facts about the feat.
 
@@ -32,8 +29,7 @@ possessing the feat, this entry is absent.
 
 ### Acrobatic
 
-**Benefit:** The character gets a +2 bonus on all Jump checks and Tumble
-checks.
+**Benefit:** The character gets a +2 bonus on all Jump checks and Tumble checks.
 
 **Special:** Remember that the Tumble skill can't be used untrained.
 
@@ -508,31 +504,23 @@ increases by 5.
 
 ### Great Cleave
 
-**Prerequisites:** Strength 13, Power Attack, Cleave, base attack bonus
-+4.
+**Prerequisites:** Strength 13, Power Attack, Cleave, base attack bonus +4.
 
-**Benefit:** As Cleave, except that the character has no limit to the
-number of times he or she can use it per round.
+**Benefit:** As Cleave, except that the character has no limit to the number of times he or she can use it per round.
 
 ### Great Fortitude
 
-**Benefit:** The character gets a +2 bonus on all Fortitude sav­ing
-throws.
+**Benefit:** The character gets a +2 bonus on all Fortitude sav­ing throws.
 
 ### Guide
 
-**Benefit:** The character gets a +2 bonus on all Navigate checks and
-Survival checks.
+**Benefit:** The character gets a +2 bonus on all Navigate checks and Survival checks.
 
 ### Heroic Surge
 
-**Benefit:** The character may take an extra move action or attack
-action in a round, either before or after the character's regular
-actions. The character may use Heroic Surge a number of times per day
-depending on his or her character level (as shown below), but never more
-than once per round.
+**Benefit:** The character may take an extra move action or attack action in a round, either before or after the character's regular actions. The character may use Heroic Surge a number of times per day depending on his or her character level (as shown below), but never more than once per round.
 
-| Character Level   Times per Day
+| Character Level | Times per Day
 | --------------- | -------------
 | 1st--4th        | 1
 | 5th--8th        | 2
@@ -544,12 +532,9 @@ than once per round.
 
 **Prerequisites:** Brawl, base attack bonus +3.
 
-**Benefit:** When making an unarmed attack, the character receives a +2
-competence bonus on his or her attack roll, and the character deals
-nonlethal damage equal to 1d8 + the character's Strength modifier.
+**Benefit:** When making an unarmed attack, the character receives a +2 competence bonus on his or her attack roll, and the character deals nonlethal damage equal to 1d8 + the character's Strength modifier.
 
-**Normal:** Unarmed attacks normally deal nonlethal damage equal to
-1d3 + Strength modifier.
+**Normal:** Unarmed attacks normally deal nonlethal damage equal to 1d3 + Strength modifier.
 
 ### Improved Bull Rush
 
@@ -856,8 +841,7 @@ extra 1d4 points of damage.
 
 ### Studious
 
-**Benefit:** The character gets a +2 bonus on all Decipher Script checks
-and Research checks.
+**Benefit:** The character gets a +2 bonus on all Decipher Script checks and Research checks.
 
 ### Sunder
 
@@ -877,60 +861,37 @@ another character.
 
 ### Surface Vehicle Operation
 
-Select a class of surface vehicle (heavy wheeled, powerboat, sailboat,
-ship, or tracked). The character is proficient at operating that class
-of vehicle.
+Select a class of surface vehicle (heavy wheeled, powerboat, sailboat, ship, or tracked). The character is proficient at operating that class of vehicle.
 
-The heavy wheeled class includes all kinds of semi-trucks and
-tractor-trailers, as well as wheeled construction ve­hicles (such as
-earth movers) and wheeled armored vehicles (such as some armored
-personnel carriers). Powerboats are engine-powered water vessels
-designed for operation by a single person and usually no more than 100
-feet in length. Sailboats are wind-powered water vessels. Ships are
-large, multicrewed water vessels. Tracked vehicles include bulldozers
-and tanks and other military vehicles.
+The heavy wheeled class includes all kinds of semi-trucks and tractor-trailers, as well as wheeled construction ve­hicles (such as earth movers) and wheeled armored vehicles (such as some armored personnel carriers). Powerboats are engine-powered water vessels designed for operation by a single person and usually no more than 100 feet in length. Sailboats are wind-powered water vessels. Ships are large, multicrewed water vessels. Tracked vehicles include bulldozers and tanks and other military vehicles.
 
 **Prerequisite:** Drive 4 ranks.
 
-**Benefit:** The character takes no penalty on Drive checks or attack
-rolls made when operating a surface vehicle of the selected class.
+**Benefit:** The character takes no penalty on Drive checks or attack rolls made when operating a surface vehicle of the selected class.
 
-**Normal:** Characters without this feat take a --4 penalty on Drive
-checks made to operate a surface vehicle that falls under any of these
-classes, and to attacks made with vehicle weapons. There is no penalty
-when you operate a general-purpose surface vehicle.
+**Normal:** Characters without this feat take a --4 penalty on Drive checks made to operate a surface vehicle that falls under any of these classes, and to attacks made with vehicle weapons. There is no penalty when you operate a general-purpose surface vehicle.
 
-**Special:** A character can gain this feat as many as five times. Each
-time the character takes the feat, he or she selects a different class
-of surface vehicle.
+**Special:** A character can gain this feat as many as five times. Each time the character takes the feat, he or she selects a different class of surface vehicle.
 
 ### Surgery
 
 **Prerequisite:** Treat Injury 4 ranks.
 
-**Benefit:** The character can use the Treat Injury skill to perform
-surgery without penalty. See the Treat Injury skill description.
+**Benefit:** The character can use the Treat Injury skill to perform surgery without penalty. See the Treat Injury skill description.
 
-**Normal:** Characters without this feat take a --4 penalty on Treat
-Injury checks made to perform surgery.
+**Normal:** Characters without this feat take a --4 penalty on Treat Injury checks made to perform surgery.
 
 ### Toughness
 
 **Benefit:** The character gains +3 hit points.
 
-**Special:** A character may gain this feat multiple times. Its effects
-stack.
+**Special:** A character may gain this feat multiple times. Its effects stack.
 
 ### Track
 
-**Benefit:** To find tracks or follow them for one mile requires a
-Survival check. The character must make another Survival check every
-time the tracks become difficult to follow.
+**Benefit:** To find tracks or follow them for one mile requires a Survival check. The character must make another Survival check every time the tracks become difficult to follow.
 
-The character moves at half his or her normal speed (or at the
-character's normal speed with a --5 penalty on the check, or at up to
-twice the character's speed with a --20 penalty on the check). The DC
-depends on the surface and the prevailing conditions.
+The character moves at half his or her normal speed (or at the character's normal speed with a --5 penalty on the check, or at up to twice the character's speed with a --20 penalty on the check). The DC depends on the surface and the prevailing conditions.
 
 | Surface   | Track DC
 | --------- | --------
@@ -939,28 +900,17 @@ depends on the surface and the prevailing conditions.
 | Firm      | 15
 | Hard      | 20
 
-**Very Soft:** Any surface (fresh snow, thick dust, wet mud) that holds
-deep, clear impressions of footprints.
+**Very Soft:** Any surface (fresh snow, thick dust, wet mud) that holds deep, clear impressions of footprints.
 
-Soft: Any surface soft enough to yield to pressure, but firmer than wet
-mud or fresh snow, in which the quarry leaves frequent but shallow
-footprints.
+Soft: Any surface soft enough to yield to pressure, but firmer than wet mud or fresh snow, in which the quarry leaves frequent but shallow footprints.
 
-**Firm:** Most normal outdoor or exceptionally soft or dirty indoor
-surfaces. The quarry might leave some traces of its passage, but only
-occasional or partial footprints can be found.
+**Firm:** Most normal outdoor or exceptionally soft or dirty indoor surfaces. The quarry might leave some traces of its passage, but only occasional or partial footprints can be found.
 
-**Hard:** Any surface that doesn't hold footprints at all, such as bare
-rock, concrete, metal deckings, or indoor floors. The quarry leaves only
-traces, such as scuff marks.
+**Hard:** Any surface that doesn't hold footprints at all, such as bare rock, concrete, metal deckings, or indoor floors. The quarry leaves only traces, such as scuff marks.
 
-If the character fails a Survival check, he or she can retry after 1
-hour (out­doors) or 10 minutes (indoors) of searching.
+If the character fails a Survival check, he or she can retry after 1 hour (out­doors) or 10 minutes (indoors) of searching.
 
-**Normal:** A character without this feat can use the Survival skill to
-find tracks, but can only follow tracks if the DC is 10 or less. A
-character can use the Search skill to find individual footprints, but
-cannot follow tracks using Search.
+**Normal:** A character without this feat can use the Survival skill to find tracks, but can only follow tracks if the DC is 10 or less. A character can use the Search skill to find individual footprints, but cannot follow tracks using Search.
 
 | Condition                                               | DC Modifier
 | ------------------------------------------------------- | -----------
@@ -989,8 +939,7 @@ cannot follow tracks using Search.
 
 ### Trustworthy
 
-**Benefit:** The character gets a +2 bonus on all Diplomacy checks and
-Gather Information checks.
+**Benefit:** The character gets a +2 bonus on all Diplomacy checks and Gather Information checks.
 
 ### Two-Weapon Fighting
 
@@ -1018,19 +967,13 @@ The character can select a new opponent on any action.
 
 ### Vehicle Dodge
 
-**Prerequisites:** Dexterity 13, Drive 6 ranks or Pilot 6 ranks, Vehicle
-Expert.
+**Prerequisites:** Dexterity 13, Drive 6 ranks or Pilot 6 ranks, Vehicle Expert.
 
-**Benefit:** When driving a vehicle, during the character's action the
-character designates an opposing vehicle or a single opponent. The
-character's vehicle and everyone aboard it receive a +1 dodge bonus to
-Defense against attacks from that vehicle or opponent. The character can
-select a new vehicle or opponent on any action.
+**Benefit:** When driving a vehicle, during the character's action the character designates an opposing vehicle or a single opponent. The character's vehicle and everyone aboard it receive a +1 dodge bonus to Defense against attacks from that vehicle or opponent. The character can select a new vehicle or opponent on any action.
 
 ### Vehicle Expert
 
-**Benefit:** The character gets a +2 bonus on all Drive checks and Pilot
-checks.
+**Benefit:** The character gets a +2 bonus on all Drive checks and Pilot checks.
 
 ### Weapon Finesse
 

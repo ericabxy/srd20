@@ -1,5 +1,6 @@
 ---
 title: Design Notes
+published: false
 ---
 
 # The Weight of Authority

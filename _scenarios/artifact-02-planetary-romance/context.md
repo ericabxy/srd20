@@ -1,6 +1,7 @@
 ---
 layout: subpage
 title: Setting
+published: false
 ---
 
 The gas giant Iovis sits in the outer Solar System, its turbulent surface looming enormous and ever-present in the heavens. Its colorful storms and eddies are the subject of scientific study and divine interpretation. Its faint, shimmering rings and vast magnetosphere are inhabited by countless satellites, forgotten debris, commercial centers, waystations, and cult-sites.

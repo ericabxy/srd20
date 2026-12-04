@@ -1,5 +1,6 @@
 ---
 title: Scenario
+published: false
 ---
 
 # The Weight of Authority

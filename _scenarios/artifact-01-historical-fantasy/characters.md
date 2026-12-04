@@ -1,5 +1,6 @@
 ---
 title: Characters
+published: false
 ---
 
 # The Weight of Authority

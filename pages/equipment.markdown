@@ -1,6 +1,8 @@
 ---
-title: Equipment
-layout: page
+layout:     page
+title:      Equipment
+permalink:  /Docs/Equipment
+nav_order:  7
 ---
 
 <p>

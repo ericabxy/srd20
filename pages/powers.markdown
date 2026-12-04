@@ -1,6 +1,8 @@
 ---
-title: Powers
-layout: page
+layout:     page
+title:      Powers
+permalink:  /Docs/Powers
+nav_order:  10
 ---
 
 <p>
