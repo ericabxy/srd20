@@ -1,7 +1,8 @@
 ---
 layout:     page
 title:      Special
-published:  false
+permalink:  Special
+nav_order:  35
 ---
 
 The Srd20 Project is producing new races, classes, special abilities, locations, and more to experiment with and build upon the SRD ruleset.

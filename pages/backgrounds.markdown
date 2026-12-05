@@ -2,7 +2,7 @@
 layout:     page
 title:      Backgrounds
 permalink:  /Docs/Backgrounds
-nav_order:  2
+published:  false
 ---
 
 The Srd20 Project refers to the collection of physical characteristics, genetic markers, cultural norms, etc. of a character as their "background". This definition includes the traditional SRD races, and the terms "race" and "background" are treated as broadly interchangeable.

@@ -2,7 +2,7 @@
 layout:     page
 title:      Powers
 permalink:  /Docs/Powers
-nav_order:  10
+published:  false
 ---
 
 <p>

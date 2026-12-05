@@ -1,8 +1,8 @@
 ---
-title: About
-permalink: /about
 layout: page
-nav_order: 1
+title: About
+permalink: /About
+nav_order: 50
 ---
 
 ## Organization

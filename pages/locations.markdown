@@ -2,7 +2,7 @@
 layout:     page
 title:      Locations
 permalink:  /Docs/Locations
-nav_order:  9
+published:  false
 ---
 
 The Srd20 Project is producing new races, classes, special abilities, locations, and more to experiment with and build upon the SRD ruleset.

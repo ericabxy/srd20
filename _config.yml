@@ -5,10 +5,6 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://srd20.radicalgnu.xyz" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  ericabxy
 theme: minima
-# Plugins
-plugins:
-- jekyll-optional-front-matter
-- jekyll-titles-from-headings
 # Collections
 collections:
   artifacts:

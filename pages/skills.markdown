@@ -1,8 +1,8 @@
 ---
 layout:     page
 title:      Skills
-permalink:  /Docs/Skills
-nav_order:  4
+permalink:  Skills
+published:  false
 ---
 
 <p>

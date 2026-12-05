@@ -2,7 +2,7 @@
 layout:     page
 title:      Equipment
 permalink:  /Docs/Equipment
-nav_order:  7
+published:  false
 ---
 
 <p>

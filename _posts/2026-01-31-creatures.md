@@ -13,10 +13,6 @@ categories: list
 {% endfor %}
 </p>
 
-<p>Some creatures can be played <a href='#as-characters'>as characters</a>.</p>
-
-<p>Some creatures can be trained <a href='#training-a'>as mounts</a>.</p>
-
 {% for group in site.data.alphabetical-listing-of-monsters %}
 <h2 id='{{ group[0] }}'>{{ group[0] }}</h2>
 
@@ -26,19 +22,3 @@ categories: list
   {% endfor %}
 </ul>
 {% endfor %}
-
-<h2 id='as-characters'>Characters</h2>
-
-<ul>
-{% for item in site.data.creatures-as-characters %}
-  <li><a href='{{ item[1] }}'>{{ item[0] | capitalize }}</a></li>
-{% endfor %}
-</ul>
-
-<h2 id='training-a'>Training</h2>
-
-<ul>
-{% for item in site.data.training-a-creature %}
-  <li><a href='{{ item[1] }}'>{{ item[0] | capitalize }}</a></li>
-{% endfor %}
-</ul>

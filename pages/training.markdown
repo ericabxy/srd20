@@ -2,7 +2,7 @@
 layout:     page
 title:      Training
 permalink:  /Docs/Training
-nav_order:  3
+published:  false
 ---
 
 While a character's [_background_](/Backgrounds) represents their biological and cultural traits, their _training_ represents their areas of expertise and growth in certain disciplines. The Srd20 Project uses the word "training" interchangeably with "class" and both words refer to the same set of game mechanics.
