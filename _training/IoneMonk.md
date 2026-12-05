@@ -1,6 +1,8 @@
 ---
-title: Ionean Monks
+title:      Ionean Monk
 ---
+
+# Ionian Monk
 
 Monks on Ione are trained enforcers of what they claim are ancient laws passed down from the terraformers. They consider the laws non-negotiable constraints that cannot be rewritten, debated, or ignored. Most of them dictate where, when, and how people are allowed to settle near terraforming systems; these rules are passed down through monasteries where monks study and train, and they often act in a secondary role as law enforcers for the settlements they live in.
 

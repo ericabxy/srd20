@@ -1,5 +1,6 @@
 ---
 title: Racialized Language Tips
+published: false
 ---
 
 Species names in this setting indicate heritage and possible physiological differences, not personality or skill. Avoid using them as shorthand for ‘clever,’ ‘strong,’ or ‘skilled.’ Focus instead on background, training, and personal experience when describing characters.

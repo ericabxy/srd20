@@ -1,5 +1,6 @@
 ---
-title: Wilderness Rogue
+title:      Wilderness Rogue
+published:  false
 ---
 
 Wilderness Rogue

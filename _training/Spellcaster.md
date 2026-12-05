@@ -1,5 +1,6 @@
 ---
-title: Spellcaster
+title:      Spellcaster
+published:  false
 ---
 
 Spellcaster

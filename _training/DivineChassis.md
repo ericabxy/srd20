@@ -1,5 +1,6 @@
 ---
-title: Divine Chassis
+title:      Divine Chassis
+published:  false
 ---
 
 Divine Chassis

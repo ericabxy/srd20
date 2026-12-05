@@ -1,5 +1,6 @@
 ---
-title: Fighter
+title:      Fighter
+published:  false
 ---
 
 Fighter Chassis

@@ -1,5 +1,6 @@
 ---
-title: Serpentipede
+title:      Serpentipede
+published:  false
 ---
 
 __Hit Die:__ d10.

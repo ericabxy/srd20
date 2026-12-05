@@ -1,8 +1,8 @@
 ---
-title: Wizard Foundation
+title: Fundamental Wizard
 ---
 
-# Wizard Foundation
+# Fundamental Wizard
 
 The [wizard](ClassesII#wizard) class is an archetype that represents a sort of _applied knowledge_. The characteristics of this archetype has a few aspects distinguishing it from the [cleric](ClassesI#cleric) class even thought they are similar in many ways.
 

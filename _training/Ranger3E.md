@@ -1,5 +1,6 @@
 ---
-title: Ranger ver. 3.0
+title:      Ranger ver. 3.0
+published:  false
 ---
 
 # Ranger (ver. 3.0)

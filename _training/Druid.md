@@ -1,9 +1,17 @@
 ---
-title: Druid
+title:      Druid
 ---
+
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+<img src="/assets/work-in-process.svg" width="36"> This document is a work-in-progress. <img src="/assets/work-in-process.svg" width="36">
 
 Druid
 -----
+
+## Game Rule Information
+
+Druids have the following game statistics.
 
 __Alignment:__ Any neutral.
 
@@ -11,15 +19,27 @@ __Hit Die:__ Eight-sided.
 
 __Good Saving Throws:__ Fortitude and Will.
 
-__Base Attack Bonus:__ 3/4 class level.
+__Base Attack Bonus:__ &frac34; &times; class level.
 
-__Class Skills:__ Concentration (Con), Craft (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Knowledge (nature) (Int), Listen (Wis), Profession (Wis), Ride (Dex), Spellcraft (Int), Spot (Wis), Survival (Wis), and Swim (Str).
+### Class Skills
+
+The druid’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Knowledge (nature) (Int), Listen (Wis), Profession (Wis), Ride (Dex), Spellcraft (Int), Spot (Wis), Survival (Wis), and Swim (Str).
 
 __Skill Points at 1st Level:__ (4 + Int modifier) × 4.
 
 __Skill Points at Each Additional Level:__ 4 + Int modifier.
 
 ### Class Features
+
+All of the following are class features of the druid.
+
+__Weapon and Armor Proficiency:__ Druids are proficient with the following weapons: club, dagger, dart, quarterstaff, scimitar, sickle, shortspear, sling, and spear. They are also proficient with all natural attacks (claw, bite, and so forth) of any form they assume with wild shape.
+
+Druids are proficient with light and medium armor but are prohibited from wearing metal armor; thus, they may wear only padded, leather, or hide armor. (A druid may also wear wooden armor that has been altered by the ironwood spell so that it functions as though it were steel. See the ironwood spell description) Druids are proficient with shields (except tower shields) but must use only wooden ones.
+
+A druid who wears prohibited armor or carries a prohibited shield is unable to cast druid spells or use any of her supernatural or spell-like class abilities while doing so and for 24 hours thereafter.
+
+__Wild Empathy__
 
 1. Animal companion, druid Spells I (1st)
 2. 
@@ -42,29 +62,8 @@ __Skill Points at Each Additional Level:__ 4 + Int modifier.
 19. 
 20. 
 
-__Weapon and Armor Proficiency:__ Druids are proficient with the following weapons: club, dagger, dart, quarterstaff, scimitar, sickle, shortspear, sling, and spear. They are also proficient with all natural attacks (claw, bite, and so forth) of any form they assume with wild shape.
-
-Druids are proficient with light and medium armor but are prohibited from wearing metal armor; thus, they may wear only padded, leather, or hide armor. (A druid may also wear wooden armor that has been altered by the ironwood spell so that it functions as though it were steel. See the ironwood spell description) Druids are proficient with shields (except tower shields) but must use only wooden ones.
-
-A druid who wears prohibited armor or carries a prohibited shield is unable to cast druid spells or use any of her supernatural or spell-like class abilities while doing so and for 24 hours thereafter.
-
-Special Abilities
------------------
-
-_AC Bonus:_ As monk.
-
-_Fast Movement:_ As monk.
-
-_Improved Animal Companion:_ Prerequisite: Animal companion.
-
-_Swift Tracker:_ As ranger.
-
-_Tireless Rage:_ As barbarian. Prerequisite: Rage.
-
-_Track:_ As bonus feat.
-
-Primal Energy
--------------
+Primal Oaths
+------------
 
 Choose one.
 
@@ -89,37 +88,17 @@ Choose one.
 - AC Bonus (as monk).
 - Favored enemy at 1st, 5th, 10th, 15th, and 20th level.
 
-Camel Druid References
-----------------------
+Special Abilities
+-----------------
 
-Pre-Islamic Arabian Ḥanīf
+_AC Bonus:_ As monk.
 
-* Arabian Religions Before Islam – Julius Wellhausen
-* The Idea of Idolatry and the Emergence of Islam – G. R. Hawting
+_Fast Movement:_ As monk.
 
-Bedouin Shaikhs, Kahins, and Desert Wise-Men
+_Improved Animal Companion:_ Prerequisite: Animal companion.
 
-* The Venture of Islam – Marshall Hodgson
-* Pre-Islamic Poetry – Alan Jones
+_Swift Tracker:_ As ranger.
 
-Moses, Elijah, John the Baptist before institutional religion
+_Tireless Rage:_ As barbarian. Prerequisite: Rage.
 
-* Hebrew Bible (especially Exodus, Kings)
-* God in the Desert – James K. Hoffmeier
-
-Tuareg & Berber Desert Mystics
-
-* The Tuareg – Henri Lhote
-* Nomads of the Sahara – E. Bernus
-
-Persian & Central Asian Ascetics (Zoroastrian Adjacent)
-
-* Zoroastrians: Their Religious Beliefs and Practices – Mary Boyce
-
-Mythic Figures That Fit Perfectly
-
-* The Epic of Gilgamesh (any modern translation)
-
-Sufi Desert Mystics
-
-* Sufism: An Introduction to the Mystical Tradition of Islam – Carl Ernst
+_Track:_ As bonus feat.

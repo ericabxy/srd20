@@ -1,6 +1,8 @@
 ---
-title: Ionean Druids
+title:      Ionean Druid
 ---
+
+# Ionian Druid
 
 Druids on Ione are civic ecologists who study, monitor, and pass down knowledge about the slow terraforming process. Not only do they know how to rest soil, maintain migration corridors, and regulate aquifers; they also understand how ecosystems and water cycles must be allowed to collapse and regrow, making many druids seem indifferent to suffering and anthropocentric survival.
 
