@@ -15,4 +15,3 @@ The Srd20 Project is producing new races, classes, special abilities, locations,
   {% unless forloop.last %}&bull;{% endunless %}
 {% endfor %}
 </p>
-

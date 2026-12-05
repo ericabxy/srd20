@@ -2,7 +2,7 @@
 title: About
 permalink: /about
 layout: page
-nav_order: 12
+nav_order: 1
 ---
 
 ## Organization

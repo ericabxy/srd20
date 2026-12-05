@@ -15,7 +15,7 @@ Material published in the System Reference Document is considered Open Game Cont
 <h3>{{ group[0] }}</h3>
 <p>
   {% for doc in group[1] %}
-  <a href='{{ doc[1] }}'>{{ doc[0] }}</a>
+  <a href='/{{ doc[1] }}'>{{ doc[0] }}</a>
   {% unless forloop.last %}&bull;{% endunless %}
   {% endfor %}
 </p>

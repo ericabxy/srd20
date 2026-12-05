@@ -23,14 +23,14 @@ h1 {
 
 /* second-level headers are specially stylized */
 h2 {
-  border-bottom: 2px solid DarkSlateBlue !important;
+  border-bottom: 2px solid darkSlateBlue !important;
   text-align: right;
 }
 
 table {
-  /*display: block;*/
-  /*max-width: 100%;*/
-  /*overflow-x: auto;*/
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 table caption {
@@ -51,4 +51,11 @@ a:active, a:hover, a:link, a:visited {
 
 blockquote, .footer-col-wrapper, .post-meta {
   color: #727272;
+}
+
+.site-nav {
+
+  .page-link {
+    display: inline-block;
+  }
 }
