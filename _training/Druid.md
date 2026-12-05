@@ -4,7 +4,7 @@ title:      Druid
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-<img src="/assets/work-in-process.svg" width="36"> This document is a work-in-progress. <img src="/assets/work-in-process.svg" width="36">
+{% include work-in-progress.html %}
 
 Druid
 -----
