@@ -6,7 +6,7 @@ title: Tignos Noricensis
 
 # Tignos Noricensis
 
-Tignos is an engineer and contract warrior from the Alpine dwarves north of Italia, who's people supply Rome with Noric steel and guard the mountain passes. He is here to enforce the law and provide escort and deterrence if needed.
+Tignos is an engineer and contract warrior from the Alpine dwarves north of Italia, who's people supply Rome with Noric steel and guard the mountain passes. He is here to enforce Roman law and provide escort and deterrence if needed.
 
 This character demonstrates fighters as practical authority. Tignos power comes from technique, expertise, and sometimes force.
 

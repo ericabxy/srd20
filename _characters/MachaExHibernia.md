@@ -1,7 +1,8 @@
 ---
-class: wizard
-race: elven
-title: Macha ex Hibernia
+layout:   character
+title:    Macha ex Hibernia
+class:    wizard
+race:     elven
 ---
 
 A traveling druid-scholar from northern Gallia studying Roman ritual magic and provincial cult practices. She is here to mediate between roman law and local custom, and can provide insight into who can afford what.

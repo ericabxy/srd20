@@ -9,7 +9,7 @@ title: Historical Fantasy
 ### Ancient Rome
 
 * [Julius](JuliusOfTheCapitoline), human cleric.
-* [Tignos](TignosNoricensus), dwarven fighter.
+* [Tignos](TignosNoricensis), dwarven fighter.
 * [Macha](MachaExHibernia), elven wizard.
 * [Laufey](LaufeyQuickstep), halfling rogue.
 
