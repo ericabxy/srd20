@@ -4,6 +4,7 @@ company: Wizards of the Coast
 date: 2003-10-30 16:05:00 -0800
 operator: asmith
 title: Advanced Classes
+source: Modern System Reference Document
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

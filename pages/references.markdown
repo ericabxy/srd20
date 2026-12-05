@@ -9,10 +9,8 @@ nav_order:  40
 
 Material published in the System Reference Document is considered Open Game Content under the Open Game License, and anyone may use, modify, and distribute it.
 
-## System Reference Document
-
 {% for group in site.data.grouped-srd %}
-<h3>{{ group[0] }}</h3>
+<h2>{{ group[0] }}</h2>
 <p>
   {% for doc in group[1] %}
   <a href='/{{ doc[1] }}'>{{ doc[0] }}</a>
@@ -21,10 +19,8 @@ Material published in the System Reference Document is considered Open Game Cont
 </p>
 {% endfor %}
 
-## Modern System Reference Document
-
 {% for group in site.data.grouped-msrd %}
-<h3>{{ group[0] }}</h3>
+<h2>{{ group[0] }}</h2>
 <p>
   {% for doc in group[1] %}
   <a href='{{ doc[1] }}'>{{ doc[0] }}</a>

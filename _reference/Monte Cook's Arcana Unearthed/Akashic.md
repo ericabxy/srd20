@@ -1,9 +1,9 @@
 ---
-chapter:  "Chapter Three: Classes"
 layout:   arcana-unearthed
-pages:    "17-18"
-source:   Arcana Unearthed
 title:    Akashic
+source:   Arcana Unearthed
+chapter:  "Chapter Three: Classes"
+pages:    "17-18"
 ---
 
 Excepting the name “akashic”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

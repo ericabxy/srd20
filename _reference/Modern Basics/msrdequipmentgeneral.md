@@ -3,6 +3,7 @@ author:     AKSmith
 company:    Wizards of the Coast
 date:       2004-03-10 09:40:00 -0800
 title:      Equipment (General)
+source: MSRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

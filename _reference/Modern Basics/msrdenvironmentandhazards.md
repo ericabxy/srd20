@@ -3,6 +3,7 @@ author:     AKSmith
 company:    Wizards of the Coast
 date:       2003-08-27 10:21:00 -0800
 title:      Environment and Hazards
+source:     MSRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

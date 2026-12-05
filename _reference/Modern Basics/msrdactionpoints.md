@@ -2,6 +2,7 @@
 author: AKSmith
 date: 2003-10-31 15:42:00
 title: Action Points
+source: MSRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

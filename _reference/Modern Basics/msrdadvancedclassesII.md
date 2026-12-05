@@ -2,6 +2,7 @@
 author: AKSmith
 date: 2003-10-30 16:05:00
 title: Advanced Classes II
+source: MSRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
