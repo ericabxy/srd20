@@ -3,14 +3,13 @@ title: Rounding Fractions
 category: before-you-start
 ---
 
-Rounding Fractions
-------------------
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-In general, if you wind up with a fraction, round down, even if the
-fraction is one-half or larger.
+# Rounding Fractions
 
-_Exception:_ Certain rolls, such as damage and hit points, have a
-minimum of 1.
+In general, if you wind up with a fraction, round down, even if the fraction is one-half or larger.
+
+_Exception:_ Certain rolls, such as damage and hit points, have a minimum of 1.
 
 ---
 

@@ -12,8 +12,7 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 ## Human Racial Traits
 
-* Medium: As Medium creatures, humans have no special
-bonuses or penalties due to their size.
+* __Medium:__ As Medium creatures, humans have no special bonuses or penalties due to their size.
 * Human base speed is 30 feet.
 * One extra feat at 1st level (cannot be a talent).
 * Bonus of 4 extra skill points at 1st level and 1 extra skill point at each additional level.

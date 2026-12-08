@@ -699,7 +699,7 @@ Despite being grouped together under the military vehicle heading, some of these
       <td>15</td>
       <td>56</td>
       <td>G</td>
-      <td>42<sup>1</sup></th>
+      <td>42<sup>1</sup></td>
       <td>Mil (+3)</td>
     </tr>
     <tr>
@@ -732,7 +732,7 @@ Despite being grouped together under the military vehicle heading, some of these
       <td>15</td>
       <td>58</td>
       <td>G</td>
-      <td>46<strong><sup>1</sup></th>
+      <td>46<sup>1</sup></td>
       <td>Mil (+3)</td>
     </tr>
     <tr>
@@ -747,7 +747,7 @@ Despite being grouped together under the military vehicle heading, some of these
       <td>20</td>
       <td>62</td>
       <td>G</td>
-      <td>50<strong><sup>1</sup></th>
+      <td>50<sup>1</sup></td>
       <td>Mil (+3)</td>
     </tr>
   </tbody>
@@ -1044,7 +1044,7 @@ Sandwiched layers of crystal carbon and neovulcanium held in a magnetic matrix, 
 
 **Equipment Bonus:** +12.
 
-**Drive/Pilot Check Penalty: **–5**.**
+**Drive/Pilot Check Penalty:** –5.
 
 **Purchase DC:** 20 + the vehicle’s hardness.
 
