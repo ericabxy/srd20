@@ -28,6 +28,12 @@ __Automatic Languages:__ Common, Aquan. Bonus Languages: Draconic, Elven, Gnoll,
 
 __Favored Class:__ Bard.
 
+## Images
+
+![Selkie](/assets/Selkie_by_Carolyn_Emerick_2013.jpg)
+
+<a href="https://commons.wikimedia.org/wiki/File:Selkie_by_Carolyn_Emerick_2013.jpg">Carolyn Emerick</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
 ### References
 
 This background is based on the SRD [merfolk](/MonstersM-N#merfolk) and [porpoise](/MonstersAnimals#porpoise).

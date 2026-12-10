@@ -20,7 +20,7 @@ Taurus characters possess the following racial traits.
 * Darkvision out to 60 feet.
 * +2 racial bonus on Search, Spot, and Listen checks.
 * Weapon Proficiency: Taurus are automatically proficient with the greataxe.
-* Bull Horns: A taurus may learn the gore special ability.
+* Bull Horns: A taurus may learn the [gore](Gore) special ability.
 
 ### Sources
 
