@@ -1,0 +1,7 @@
+<p>
+  <strong>All Skills: </strong>
+{% for doc in site.skills %}
+  <a href='{{ doc.url }}'>{{ doc.title }}</a>
+  {% unless forloop.last %}&bull;{% endunless %}
+{% endfor %}
+</p>
