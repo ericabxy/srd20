@@ -10,24 +10,24 @@ I've dropped the working title of _Solar Regions_ and officially named our scien
 
 You can explore the rough foundations of the World Mill at [this landing page](/WorldMill) for the setting. The Outer Sky of Iovis and the Ashen Reach can be found by navigating to Iovis from the landing page.
 
-<img title="Solus" src="/assets/SSDSun.png" width="72" />
-<a href="/Mercurius"><img title="Mercurius" src="/assets/SSDMercury.png" width="72" /></a>
-<a href="/Wenus"><img title="Wenus" src="/assets/SSDVenus.png" width="72" /></a>
-<img title="Gaius" src="/assets/SSDEarth.png" width="72" />
-<img title="Lunes" src="/assets/SSDMoon.png" width="72" />
-<a href="/Mares"><img title="Mares" src="/assets/SSDMars.png" width="72" /></a>
-<img title="Keres" src="/assets/SSDCeres.png" width="72" />
-<a href="/Iovis"><img title="Iovis" src="/assets/SSDJupiter.png" width="72" /></a>
-<a href="/Ione"><img title="Ione" src="/assets/SSDIo.png" width="72" /></a>
-<a href="/Europe"><img title="Europe" src="/assets/SSDEuropa.png" width="72" /></a>
-<a href="/Ganymedes"><img title="Ganymedes" src="/assets/SSDGanymede.png" width="72" /></a>
-<a href="/Kallisto"><img title="Kallisto" src="/assets/SSDCallisto.png" width="72" /></a>
-<a href="/Saturnus"><img title="Saturnus" src="/assets/SSDSaturn.png" width="72" /></a>
-<a href="/Iapetos"><img title="Iapetos" src="/assets/SSDIapetus.png" width="72" /></a>
-<a href="/Titan"><img title="Titanis" src="/assets/SSDTitan.png" width="72" /></a>
-<a href="/Ouranos"><img title="Ouranos" src="/assets/SSDUranus.png" width="72" /></a>
-<a href="/Neptunus"><img title="Neptunus" src="/assets/SSDNeptune.png" width="72" /></a>
-<img title="Plouton" src="/assets/SSDPluto.png" width="72" />
+<a href="/{{ site.data.solar-system.Sun }}"><img title="{{ site.data.solar-system.Sun }}" src="/assets/SSDSun.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Mercury }}"><img title="{{ site.data.solar-system.Mercury }}" src="/assets/SSDMercury.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Venus }}"><img title="{{ site.data.solar-system.Venus }}" src="/assets/SSDVenus.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Earth }}"><img title="{{ site.data.solar-system.Earth }}" src="/assets/SSDEarth.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Moon }}"><img title="{{ site.data.solar-system.Moon }}" src="/assets/SSDMoon.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Mars }}"><img title="{{ site.data.solar-system.Mars }}" src="/assets/SSDMars.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Ceres }}"><img title="{{ site.data.solar-system.Ceres }}" src="/assets/SSDCeres.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Jupiter }}"><img title="{{ site.data.solar-system.Jupiter }}" src="/assets/SSDJupiter.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Io }}"><img title="{{ site.data.solar-system.Io }}" src="/assets/SSDIo.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Europa }}"><img title="{{ site.data.solar-system.Europa }}" src="/assets/SSDEuropa.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Ganymede }}"><img title="{{ site.data.solar-system.Ganymede }}" src="/assets/SSDGanymede.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Callisto }}"><img title="{{ site.data.solar-system.Callisto }}" src="/assets/SSDCallisto.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Saturn }}"><img title="{{ site.data.solar-system.Saturn }}" src="/assets/SSDSaturn.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Iapetus }}"><img title="{{ site.data.solar-system.Iapetus }}" src="/assets/SSDIapetus.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Titan }}"><img title="{{ site.data.solar-system.Titan }}" src="/assets/SSDTitan.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Uranus }}"><img title="{{ site.data.solar-system.Uranus }}" src="/assets/SSDUranus.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Neptune }}"><img title="{{ site.data.solar-system.Neptune }}" src="/assets/SSDNeptune.png" width="72" /></a>
+<a href="/{{ site.data.solar-system.Pluto }}"><img title="{{ site.data.solar-system.Pluto }}" src="/assets/SSDPluto.png" width="72" /></a>
 
 ## Image Sources
 

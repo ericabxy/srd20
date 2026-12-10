@@ -4,9 +4,9 @@ race: blue
 title: Gessica
 ---
 
-<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-## Gessica --- Rigelian Blue Contract Pilot of _The Long Spiral_
+## Gessica --- Rigelian Blue Contract Pilot of [_The Long Spiral_](TheLongSpiral)
 
 Gessica is a Rigelian blue, a goblin-like simian humanoid from the Kuiper belt. She pilots a small freighter and operates several space-lanes and ports for transit of personnel and cargo.
 

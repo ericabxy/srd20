@@ -1,10 +1,12 @@
 ---
+layout:   special-ability
+title:    Scent
 category: extraordinary
-title: Scent
 ---
 
-Scent
------
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Scent
 
 You can detect opponents within 30 feet by sense of smell. For upwind opponents, the range increases to 60 feet; if they are downwind, it drops to 15 feet. You can detect strong scents, such as smoke or rotting garbage, at twice the ranges noted above. Overpowering scents, such as skunk musk or troglodyte stench, can be detected at triple normal range.
 
@@ -14,8 +16,4 @@ You can follow tracks by smell, making a Wisdom check to find or follow a track.
 
 ---
 
-This text is adapted from Chapter Nine of _Monte Cook's Arcana Unearthed_, p 233.
-
-_Monte Cook’s Arcana Unearthed_ &copy;2003 Monte J. Cook.
-
-This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+Bear warrior level 3rd.

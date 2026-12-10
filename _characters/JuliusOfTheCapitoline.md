@@ -23,3 +23,13 @@ __Bonus Feat (Human):__ Alertness.
 __Special Abilities:__ Turn undead, cleric spells.
 
 __Deity/Domains:__ Jupiter/Law and Protection.
+
+## Notes
+
+Julius is a junior member of a state institution with community obligations. He may be expected to officiate at public ceremonies, witness oaths, bless military expeditions, maintain temple records, and assist senior priests.
+
+Roman religion maintained proper relations between humanity and the gods. Correct rituals, appropriate offerings, fulfilled vows, observance of religious obligations. Julius' faith is expressed through duty and ritual over personal conviction.
+
+As a Roman priest Julius observes the authority of other gods, praying to Mercury for a safe journey, Mars before a battle, Apollo when treating sickness, and Vesta when invited into a home.
+
+When assigned to investigate problems at a temple to Jupiter Dolichenus in the a far eastern province, Julius approached the task with professional expertise. He read signs from the gods through augury, diagnosed the problem as it related to both state religion and local cult worship, and consulted both Tignos and Macha for their expertise and insight.

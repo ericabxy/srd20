@@ -1,13 +1,14 @@
 ---
+layout:   special-ability
+title:    Fast Movement
 category: extraordinary
-title: Fast Movement
 ---
 
-Fast Movement
--------------
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Fast Movement
 
 Your land speed is faster than the norm for your race by +10 feet. This benefit applies only when you are wearing no armor, light armor, or medium armor and not carrying a heavy load. Apply this bonus before modifying your speed because of any load carried or armor worn.
-
 
 Notes
 -----

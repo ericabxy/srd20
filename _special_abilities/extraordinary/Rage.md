@@ -1,10 +1,12 @@
 ---
+layout:   special-ability
+title:    Rage
 category: extraordinary
-title: Rage
 ---
 
-Rage
-----
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Rage
 
 You can fly into a rage a certain number of times per day.
 
@@ -21,3 +23,7 @@ You can take this feat multiple times, once every four character levels. Each ti
 ### Tireless Rage
 
 ### Mighty Rage
+
+---
+
+Bear warrior level 7th.
