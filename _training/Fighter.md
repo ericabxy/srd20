@@ -1,5 +1,6 @@
 ---
-title: Fundamental Fighter
+title:      Fundamental Fighter
+published:  false
 ---
 
 # Fundamental Fighter

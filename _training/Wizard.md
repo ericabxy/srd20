@@ -1,5 +1,6 @@
 ---
-title: Fundamental Wizard
+title:      Fundamental Wizard
+published:  false
 ---
 
 # Fundamental Wizard
