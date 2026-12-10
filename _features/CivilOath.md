@@ -1,5 +1,6 @@
 ---
 title: Divine Oath
+category:   special
 ---
 
 Divine Oath

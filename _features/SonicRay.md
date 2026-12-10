@@ -1,6 +1,7 @@
 ---
-category: spell-like
-title: Energy Ray
+title:      Energy Ray
+category:   special
+special:    spell-like
 ---
 
 Energy Ray (Sp)

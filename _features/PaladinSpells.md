@@ -1,5 +1,7 @@
 ---
-title: Paladin Spells
+title:      Paladin Spells
+category:   special
+special:    spell-like
 ---
 
 Paladin Spells

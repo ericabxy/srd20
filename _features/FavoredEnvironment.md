@@ -1,6 +1,7 @@
 ---
 title: Favored Environment
-type: Ex
+category:   special
+special:    extraordinary
 ---
 
 Favored Environment

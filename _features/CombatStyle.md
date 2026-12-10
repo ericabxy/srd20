@@ -1,6 +1,7 @@
 ---
-category: extraordinary
-title: Combat Style
+title:      Combat Style
+category:   special
+special:    extraordinary
 ---
 
 Combat Style (Ex)

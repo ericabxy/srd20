@@ -1,5 +1,6 @@
 ---
 title:      Surface Vehicle Operation
+category:   general
 ---
 
 Select a class of surface vehicle (heavy wheeled, powerboat, sailboat, ship, or tracked). The character is proficient at operating that class of vehicle.

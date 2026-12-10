@@ -1,10 +1,11 @@
 ---
+layout:     special-ability
+title:      Trap Sense
+category:   special
+special:    extraordinary
 classes:
 - barbarian
 - rogue
-layout: special-ability
-title: Trap Sense
-type: Ex
 ---
 
 __Prerequisite:__ Character level 3rd.

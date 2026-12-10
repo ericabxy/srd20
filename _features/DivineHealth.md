@@ -1,6 +1,7 @@
 ---
-category: extraordinary
-title: Divine Health
+title:      Divine Health
+category:   special
+special:    extraordinary
 ---
 
 Divine Health

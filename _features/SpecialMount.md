@@ -1,12 +1,14 @@
 ---
+title:      Special Mount
+category:   special
+special:    spell-like
 classes:
 - paladin
-title: Special Mount
-type: Sp
 ---
 
-Special Mount
--------------
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Special Mount
 
 __Prerequisites:__ Base attack bonus +5, ability to cast divine spells, and you must dedicate your life to a righteous crusade against evil.
 

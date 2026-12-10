@@ -1,6 +1,7 @@
 ---
 ability_type: extraordinary
-title: Archery
+title:        Archery
+category:     class
 ---
 
 Archery

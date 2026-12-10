@@ -1,5 +1,6 @@
 ---
 title: Primal Oath
+category:   special
 ---
 
 Primal Oath
