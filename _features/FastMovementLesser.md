@@ -1,6 +1,6 @@
 ---
 layout:   special-ability
-title:    Lessert Fast Movement
+title:    Lesser Fast Movement
 category: extraordinary
 ---
 
