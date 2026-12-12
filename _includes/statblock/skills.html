@@ -1,0 +1,2 @@
+{% assign level = include.level | minus: 1 %}
+<span>{% for skill in site.data.elite[include.class].Skills %}{% if forloop.first %}{{ skill[0] }} {% if skill[1][level] > -1 %}+{% endif %}{{ skill[1][level] }}{% else %}, {{ skill[0] }} {% if skill[1][level] > -1 %}+{% endif %}{{ skill[1][level] }}{% endif %}{% endfor %}</span>

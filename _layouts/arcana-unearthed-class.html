@@ -1,0 +1,107 @@
+---
+layout: default
+---
+
+<p class="post-meta">
+  <span>This text is adapted from</span>
+  <cite>Monte Cook’s Arcana Unearthed</cite>,
+  <quote>{{ page.chapter }}</quote>,
+  <span>p. {{ page.pages }}</span>
+</p>
+
+<h1>{{ page.title }}</h1>
+
+<p>Except for the name “{{ page.title | downcase }}”, this material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</p>
+
+<p><strong>Hit Die:</strong> {{ page.hitdie }}</p>
+
+<p><strong>Skill Points at 1st Level:</strong> ({{ page.skillpoints }} + Intelligence bonus) &times; 4</p>
+
+<p><strong>Skill Points at Higher Levels:</strong> {{ page.skillpoints }} + Intelligence bonus</p>
+
+<p>
+  <strong>Class Skills:</strong>
+  <span>The {{ page.title | downcase }}’s class skills (and the key ability for each skill) are</span>
+  {% for skill in page.skills %}
+    {% if forloop.last %}
+      <span>and {{ skill }} ({{ site.data.arcana-unearthed-skills-ability-scores[skill] | slice: 0, 3 }}).</span>
+    {% else %}
+      <span>{{ skill }} ({{ site.data.arcana-unearthed-skills-ability-scores[skill] | slice: 0, 3 }}),</span>
+    {% endif %}
+  {% endfor %}
+<p> 
+
+{{ content }}
+
+<table>
+  <caption id="table-the-{{ include.title | downcase }}">The {{ include.title | capitalize }}</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fortitude Save</th>
+      <th>Reflex Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+    </tr>
+  </thead>
+  <tbody>
+{% for special in page.special %}
+  {% assign level = forloop.index %}
+    <tr>
+      <td>{{ level }}</td>
+      <td>
+        {% if page.attack == "poor" %}
+          {% assign bonus = level | divided_by: 2 %}
+        {% elsif page.attack == "average" %}
+          {% assign bonus = level | times: 3 | divided_by: 4 %}
+        {% elsif page.attack == "good" %}
+          {% assign bonus = level | divided_by: 1 %}
+        {% endif %}
+        <span>+{{ bonus }}</span>
+        {% if bonus > 5 %}<span>/+{{ bonus | minus: 5 }}</span>{% endif %}
+        {% if bonus > 10 %}<span>/+{{ bonus | minus: 10 }}</span>{% endif %}
+        {% if bonus > 15 %}<span>/+{{ bonus | minus: 15 }}</span>{% endif %}
+      </td>
+      <td>
+        {% if page.fortitude == "poor" %}
+          <span>+{{ level | divided_by: 3 }}</span>
+        {% elsif page.fortitude == "average" %}
+          <span>+{{ level | divided_by: 2 }}</span>
+        {% elsif page.fortitude == "good" %}
+          <span>+{{ level | divided_by: 2 | plus: 2 }}</span>
+        {% endif %}
+      </td>
+      <td>
+        {% if page.reflex == "poor" %}
+          <span>+{{ level | divided_by: 3 }}</span>
+        {% elsif page.reflex == "average" %}
+          <span>+{{ level | divided_by: 2 }}</span>
+        {% elsif page.reflex == "good" %}
+          <span>+{{ level | divided_by: 2 | plus: 2 }}</span>
+        {% endif %}
+      </td>
+      <td>
+        {% if page.will == "poor" %}
+          <span>+{{ level | divided_by: 3 }}</span>
+        {% elsif page.will == "average" %}
+          <span>+{{ level | divided_by: 2 }}</span>
+        {% elsif page.will == "good" %}
+          <span>+{{ level | divided_by: 2 | plus: 2 }}</span>
+        {% endif %}
+      </td>
+      <td>
+        {{ special }}
+      </td>
+    </tr>
+{% endfor %}
+  </tbody>
+</table>
+
+<h2>Copyright Notice</h2>
+
+<p>Open Game License v 1.0a Copyright 2000-2003, Wizards of the Coast, Inc.</p>
+
+<p>d20 System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; authors Jonathan Tweet, Monte Cook, Skip Williams, and Bruce R. Cordell, based on original material by E. Gary Gygax and Dave Arneson.</p>
+
+<p><em>Monte Cook’s Arcana Unearthed</em> Copyright 2003 Monte J. Cook. All rights reserved.</p>

@@ -1,0 +1,6 @@
+{% assign level = include.level | minus: 1 %}
+<span>
+  Fort {% if site.data.elite[include.class].Fort[level] > -1 %}+{% endif %}{{ site.data.elite[include.class].Fort[level] }},
+  Ref {% if site.data.elite[include.class].Fort[level] > -1 %}+{% endif %}{{ site.data.elite[include.class].Ref[level] }},
+  Will {% if site.data.elite[include.class].Fort[level] > -1 %}+{% endif %}{{ site.data.elite[include.class].Will[level] }}
+</span>

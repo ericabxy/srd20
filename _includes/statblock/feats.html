@@ -1,0 +1,2 @@
+{% assign level = include.level | minus: 1 %}
+<span>{% for n in (0..include.level) %}{% unless  site.data.elite[include.class].Feats[forloop.index0] == nil %}{% if forloop.first %}<span>{{ site.data.elite[include.class].Feats[forloop.index0] }}</span>{% else %}<span>, {{ site.data.elite[include.class].Feats[forloop.index0] }}</span>{% endif %}{% endunless %}{% endfor %}</span>

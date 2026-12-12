@@ -1,0 +1,66 @@
+<table>
+  <caption id="table-the-{{ include.title | downcase }}">The {{ include.title | capitalize }}</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fortitude Save</th>
+      <th>Reflex Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+    </tr>
+  </thead>
+  <tbody>
+{% assign level = 1 %}
+{% for special in include.special %}
+    <tr>
+      <td>{{ level }}</td>
+      <td>
+        {% if include.attack == "poor" %}
+          {% assign bonus = level | divided_by: 2 %}
+        {% elsif include.attack == "average" %}
+          {% assign bonus = level | times: 3 | divided_by: 4 %}
+        {% elsif include.attack == "good" %}
+          {% assign bonus = level | divided_by: 1 %}
+        {% endif %}
+        <span>+{{ bonus }}</span>
+        {% if bonus > 5 %}<span>/+{{ bonus | minus: 5 }}</span>{% endif %}
+        {% if bonus > 10 %}<span>/+{{ bonus | minus: 10 }}</span>{% endif %}
+        {% if bonus > 15 %}<span>/+{{ bonus | minus: 15 }}</span>{% endif %}
+      </td>
+      <td>
+        {% if include.fort == "poor" %}
+          <span>+{{ level | divided_by: 3 }}</span>
+        {% elsif include.fort == "average" %}
+          <span>+{{ level | divided_by: 2 }}</span>
+        {% elsif include.fort == "good" %}
+          <span>+{{ level | divided_by: 2 | plus: 2 }}</span>
+        {% endif %}
+      </td>
+      <td>
+        {% if include.refl == "poor" %}
+          <span>+{{ level | divided_by: 3 }}</span>
+        {% elsif include.refl == "average" %}
+          <span>+{{ level | divided_by: 2 }}</span>
+        {% elsif include.refl == "good" %}
+          <span>+{{ level | divided_by: 2 | plus: 2 }}</span>
+        {% endif %}
+      </td>
+      <td>
+        {% if include.will == "poor" %}
+          <span>+{{ level | divided_by: 3 }}</span>
+        {% elsif include.will == "average" %}
+          <span>+{{ level | divided_by: 2 }}</span>
+        {% elsif include.will == "good" %}
+          <span>+{{ level | divided_by: 2 | plus: 2 }}</span>
+        {% endif %}
+      </td>
+      <td>
+        {{ special }}
+      </td>
+      {% assign level = level | plus: 1 %}
+    </tr>
+{% endfor %}
+  </tbody>
+</table>
+

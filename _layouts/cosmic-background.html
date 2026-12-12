@@ -1,0 +1,96 @@
+---
+layout: default
+---
+
+<p>{{ page.notice }}</p>
+
+<h1>{{ page.title }}</h1>
+
+<p><strong>Hit Points:</strong> 1d{{ page.hitdie }} + Constitution modifier.</p>
+
+<p><strong>Skill Points:</strong> {{ page.skills }} + Intelligence modifier.</p>
+
+{{ content }}
+
+<table>
+  <caption id="table-the-{{ page.title | downcase }}">The {{ page.title }}</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fortitude Save</th>
+      <th>Reflex Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+    </tr>
+  </thead>
+  <tbody>
+{% for special in page.special %}
+  {% assign level = forloop.index %}
+    <tr>
+      <td>{{ level }}</td>
+      <td>
+        {% if page.attack == "Poor" %}
+          {% assign bonus = level | divided_by: 2 %}
+        {% elsif page.attack == "Average" %}
+          {% assign bonus = level | times: 3 | divided_by: 4 %}
+        {% elsif page.attack == "Good" %}
+          {% assign bonus = level | divided_by: 1 %}
+        {% endif %}
+        <span>+{{ bonus }}</span>
+        {% if bonus > 5 %}<span>/+{{ bonus | minus: 5 }}</span>{% endif %}
+        {% if bonus > 10 %}<span>/+{{ bonus | minus: 10 }}</span>{% endif %}
+        {% if bonus > 15 %}<span>/+{{ bonus | minus: 15 }}</span>{% endif %}
+      </td>
+      <td>
+        {% if page.fortitude == "Poor" %}
+          <span>+{{ level | divided_by: 3 }}</span>
+        {% elsif page.fortitude == "Average" %}
+          <span>+{{ level | divided_by: 2 | plus: 1 }}</span>
+        {% elsif page.fortitude == "Good" %}
+          <span>+{{ level | divided_by: 2 | plus: 2 }}</span>
+        {% endif %}
+      </td>
+      <td>
+        {% if page.reflex == "Poor" %}
+          <span>+{{ level | divided_by: 3 }}</span>
+        {% elsif page.reflex == "Average" %}
+          <span>+{{ level | divided_by: 2 | plus: 1 }}</span>
+        {% elsif page.reflex == "Good" %}
+          <span>+{{ level | divided_by: 2 | plus: 2 }}</span>
+        {% endif %}
+      </td>
+      <td>
+        {% if page.will == "Poor" %}
+          <span>+{{ level | divided_by: 3 }}</span>
+        {% elsif page.will == "Average" %}
+          <span>+{{ level | divided_by: 2 | plus: 1 }}</span>
+        {% elsif page.will == "Good" %}
+          <span>+{{ level | divided_by: 2 | plus: 2 }}</span>
+        {% endif %}
+      </td>
+      <td>
+        {{ special }}
+      </td>
+    </tr>
+{% endfor %}
+  </tbody>
+</table>
+
+
+<table>
+  <tr>
+    <td>
+      <strong>Cosmic Backgrounds: </strong>
+      <a href="/CosmicKnight">Knight</a>
+      <span> &bull; </span>
+      <a href="/CosmicElite">Elite</a>
+      <span> &bull; </span>
+      <a href="/CosmicRogue">Rogue</a>
+      <span> &bull; </span>
+      <a href="/CosmicRanger">Ranger</a>
+      <span> &bull; </span>
+      <a href="/CosmicWarrior">Warrior</a>
+    </td>
+  </tr>
+</table>
