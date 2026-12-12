@@ -73,7 +73,9 @@ Skills are chosen at character creation from a limited set to define their capab
 
 <p>
 {% for doc in site.characters %}
-  <a href='{{ doc.url }}'>{{ doc.title }}</a>
-  {% unless forloop.last %}&bull;{% endunless %}
+  {% if doc.hidden != "yes" %}
+    <a href='{{ doc.url }}'>{{ doc.title }}</a>
+    {% unless forloop.last %}&bull;{% endunless %}
+  {% endif %}
 {% endfor %}
 </p>
