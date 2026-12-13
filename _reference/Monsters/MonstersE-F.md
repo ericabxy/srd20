@@ -8,77 +8,52 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 ## EAGLE, GIANT
 
-|                                 |                                                                                 |
-|---------------------------------|---------------------------------------------------------------------------------|
-|                                 | Large Magical Beast                                                      |
-|                                 |                                                                                 |
-| **Hit Dice:**            | 4d10+4 (26 hp)                                                           |
-| **Initiative:**          | +3                                                                       |
-| **Speed:**               | 10 ft. (2 squares), fly 80 ft. (average)                                 |
-| **Armor Class:**         | 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12               |
-| **Base Attack/Grapple:** | +4/+12                                                                   |
-| **Attack:**              | Claw +7 melee (1d6+4)                                                    |
-| **Full Attack:**         | 2 claws +7 melee (1d6+4) and bite +2 melee (1d8+2)                       |
-| **Space/Reach:**         | 10 ft./5 ft.                                                             |
-| **Special Attacks:**     | —                                                                        |
-| **Special Qualities:**   | Low-light vision, evasion                                                |
-| **Saves:**               | Fort +5, Ref +7, Will +3                                                 |
-| **Abilities:**           | Str 18, Dex 17, Con 12, Int 10, Wis 14, Cha 10                           |
-| **Skills:**              | Knowledge (nature) +2, Listen +6, Sense Motive +4, Spot +15, Survival +3 |
-| **Feats:**               | Alertness, Flyby Attack                                                  |
-| **Environment:**         | Temperate mountains                                                      |
-| **Organization:**        | Solitary, pair, or eyrie (5–12)                                          |
-| **Challenge Rating:**    | 3                                                                        |
-| **Treasure:**            | None                                                                     |
-| **Alignment:**           | Usually neutral good                                                     |
-| **Advancement:**         | 5–8 HD (Large); 9–12 HD (Huge)                                           |
-|                                 |                                                                                 |
-| **Level Adjustment:**    | +2 (cohort)                                                              |
-|                                 |                                                                                 |
+|                          | Large Magical Beast
+| **Hit Dice:**            | 4d10+4 (26 hp)
+| **Initiative:**          | +3
+| **Speed:**               | 10 ft. (2 squares), fly 80 ft. (average)
+| **Armor Class:**         | 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12
+| **Base Attack/Grapple:** | +4/+12
+| **Attack:**              | Claw +7 melee (1d6+4)
+| **Full Attack:**         | 2 claws +7 melee (1d6+4) and bite +2 melee (1d8+2)
+| **Space/Reach:**         | 10 ft./5 ft.
+| **Special Attacks:**     | —
+| **Special Qualities:**   | Low-light vision, evasion
+| **Saves:**               | Fort +5, Ref +7, Will +3
+| **Abilities:**           | Str 18, Dex 17, Con 12, Int 10, Wis 14, Cha 10
+| **Skills:**              | Knowledge (nature) +2, Listen +6, Sense Motive +4, Spot +15, Survival +3
+| **Feats:**               | Alertness, Flyby Attack
+| **Environment:**         | Temperate mountains
+| **Organization:**        | Solitary, pair, or eyrie (5–12)
+| **Challenge Rating:**    | 3
+| **Treasure:**            | None
+| **Alignment:**           | Usually neutral good
+| **Advancement:**         | 5–8 HD (Large); 9–12 HD (Huge)
+| **Level Adjustment:**    | +2 (cohort)
 
-A typical giant eagle stands about 10 feet tall, has a wingspan of up
-to 20 feet, and resembles its smaller cousins in nearly every way except
-size. It weighs about 500 pounds.
+A typical giant eagle stands about 10 feet tall, has a wingspan of up to 20 feet, and resembles its smaller cousins in nearly every way except size. It weighs about 500 pounds.
 
 Giant eagles speak Common and Auran.
 
 ### COMBAT
 
-A giant eagle typically attacks from a great height, diving earthward
-at tremendous speed. When it cannot dive, it uses its powerful talons
-and slashing beak to strike at its target’s head and eyes.
+A giant eagle typically attacks from a great height, diving earthward at tremendous speed. When it cannot dive, it uses its powerful talons and slashing beak to strike at its target’s head and eyes.
 
-A solitary giant eagle is typically hunting or patrolling in the
-vicinity of its nest and generally ignores creatures that do not appear
-threatening. A mated pair attacks in concert, making repeated diving
-attacks to drive away intruders, and fights to the death to defend their
-nest or hatchlings.
+A solitary giant eagle is typically hunting or patrolling in the vicinity of its nest and generally ignores creatures that do not appear threatening. A mated pair attacks in concert, making repeated diving attacks to drive away intruders, and fights to the death to defend their nest or hatchlings.
 
-**Evasion (Ex):** With a successful Reflex save against an
-attack that allows a Reflex save for half damage, a giant eagle takes no
-damage.
+**Evasion (Ex):** With a successful Reflex save against an attack that allows a Reflex save for half damage, a giant eagle takes no damage.
 
-**Skills:** Giant eagles have a +4 racial bonus on Spot
-checks. 
+**Skills:** Giant eagles have a +4 racial bonus on Spot checks.
 
 ### TRAINING A GIANT EAGLE
 
-Although intelligent, a giant eagle requires training before it can
-bear a rider in combat. To be trained, a giant eagle must have a
-friendly attitude toward the trainer (this can be achieved through a
-successful Diplomacy check). Training a friendly giant eagle requires
-six weeks of work and a DC 25 Handle Animal check. 
+Although intelligent, a giant eagle requires training before it can bear a rider in combat. To be trained, a giant eagle must have a friendly attitude toward the trainer (this can be achieved through a successful Diplomacy check). Training a friendly giant eagle requires six weeks of work and a DC 25 Handle Animal check. 
 
-Riding a giant eagle requires an exotic saddle. A giant eagle can fight
-while carrying a rider, but the rider cannot also attack unless he or
-she succeeds on a Ride check.
+Riding a giant eagle requires an exotic saddle. A giant eagle can fight while carrying a rider, but the rider cannot also attack unless he or she succeeds on a Ride check.
 
-Giant eagle eggs are worth 2,500 gp apiece on the open market, while
-chicks are worth 4,000 gp each. Professional trainers charge 1,000 gp to
-rear or train a giant eagle.
+Giant eagle eggs are worth 2,500 gp apiece on the open market, while chicks are worth 4,000 gp each. Professional trainers charge 1,000 gp to rear or train a giant eagle.
 
-Carrying Capacity: A light load for a giant eagle is up to 300 pounds; a
-medium load, 301–600 pounds; and a heavy load, 601–900 pounds.
+Carrying Capacity: A light load for a giant eagle is up to 300 pounds; a medium load, 301–600 pounds; and a heavy load, 601–900 pounds.
 
 ## ELEMENTAL
 
@@ -86,42 +61,156 @@ Elementals are incarnations of the elements that compose existence.
 
 ### COMBAT
 
-Elementals have varied combat abilities and tactics, but all have the
-same elemental qualities.
+Elementals have varied combat abilities and tactics, but all have the same elemental qualities.
 
 ### AIR ELEMENTAL
 
-|                                 |                                                                                                                                                                    |                                                                                                                                                                                                   |                                                                                                                                                                                                           |
-|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | **Air Elemental, Small**                                                                                                                                    | **Air Elemental, Medium**                                                                                                                                                                  | **Air Elemental, Large**                                                                                                                                                                           |
-|                                 |                                                                                                                                                                    |                                                                                                                                                                                                   |                                                                                                                                                                                                           |
-|                                 | Small Elemental (Air, Extraplanar)                                                                                                                          | Medium Elemental (Air, Extraplanar)                                                                                                                                                        | Large Elemental (Air, Extraplanar)                                                                                                                                                                 |
-| **Hit Dice:**            | 2d8 (9 hp)                                                                                                                                                  | 4d8+8 (26 hp)                                                                                                                                                                              | 8d8+24 (60 hp)                                                                                                                                                                                     |
-| **Initiative:**          | +7                                                                                                                                                          | +9                                                                                                                                                                                         | +11                                                                                                                                                                                                |
-| **Speed:**               | Fly 100 ft. (perfect) (20 squares)                                                                                                                          | Fly 100 ft. (perfect) (20 squares)                                                                                                                                                         | Fly 100 ft. (perfect) (20 squares)                                                                                                                                                                 |
-| **Armor Class:**         | 17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14                                                                                                  | 18 (+5 Dex, +3 natural), touch 15, flat-footed 13                                                                                                                                          | 20 (–1 size, +7 Dex, +4 natural), touch 16, flat-footed 13                                                                                                                                         |
-| **Base Attack/Grapple:** | +1/–3                                                                                                                                                       | +3/+4                                                                                                                                                                                      | +6/+12                                                                                                                                                                                             |
-| **Attack:**              | Slam +5 melee (1d4)                                                                                                                                         | Slam +8 melee (1d6+1)                                                                                                                                                                      | Slam +12 melee (2d6+2)                                                                                                                                                                             |
-| **Full Attack:**         | Slam +5 melee (1d4)                                                                                                                                         | Slam +8 melee (1d6+1)                                                                                                                                                                      | 2 slams +12 melee (2d6+2)                                                                                                                                                                          |
-| **Space/Reach:**         | 5 ft./5 ft.                                                                                                                                                 | 5 ft./5 ft.                                                                                                                                                                                | 10 ft./10 ft.                                                                                                                                                                                      |
-| **Special Attacks:**     | Air mastery, whirlwind                                                                                                                                      | Air mastery, whirlwind                                                                                                                                                                     | Air mastery, whirlwind                                                                                                                                                                             |
-| **Special Qualities:**   | Darkvision 60 ft., elemental traits                                                                                                                         | Darkvision 60 ft., elemental traits                                                                                                                                                        | Damage reduction 5/–, darkvision 60 ft., elemental traits                                                                                                                                          |
-| **Saves:**               | Fort +0, Ref +6, Will +0                                                                                                                                    | Fort +3, Ref +9, Will +1                                                                                                                                                                   | Fort +5, Ref +13, Will +2                                                                                                                                                                          |
-| **Abilities:**           | Str 10, Dex 17, Con 10, Int 4, Wis 11, Cha 11                                                                                                               | Str 12, Dex 21, Con 14, Int 4, Wis 11, Cha 11                                                                                                                                              | Str 14, Dex 25, Con 16, Int 6, Wis 11, Cha 11                                                                                                                                                      |
-| **Skills:**              | Listen +2, Spot +3                                                                                                                                          | Listen +3, Spot +4                                                                                                                                                                         | Listen +5, Spot +6                                                                                                                                                                                 |
-| **Feats:**               | Flyby Attack, Improved Initiative<sup>B</sup>, Weapon Finesse <sup>B</sup>                                                             | Dodge, Flyby Attack, Improved Initiative <sup>B</sup>, Weapon Finesse<sup>B</sup>                                                                                     | Combat Reflexes, Dodge, Flyby Attack, Improved Initiative<sup>B</sup>, Weapon Finesse<sup>B</sup>                                                                             |
-| **Environment:**         | Elemental Plane of Air                                                                                                                                      | Elemental Plane of Air                                                                                                                                                                     | Elemental Plane of Air                                                                                                                                                                             |
-| **Organization:**        | Solitary                                                                                                                                                    | Solitary                                                                                                                                                                                   | Solitary                                                                                                                                                                                           |
-| **Challenge Rating:**    | 1                                                                                                                                                           | 3                                                                                                                                                                                          | 5                                                                                                                                                                                                  |
-| **Treasure:**            | None                                                                                                                                                        | None                                                                                                                                                                                       | None                                                                                                                                                                                               |
-| **Alignment:**           | Usually neutral                                                                                                                                             | Usually neutral                                                                                                                                                                            | Usually neutral                                                                                                                                                                                    |
-| **Advancement:**         | 3 HD (Small)                                                                                                                                                | 5–7 HD (Medium)                                                                                                                                                                            | 9–15 HD (Large)                                                                                                                                                                                    |
-|                                 |                                                                                                                                                                    |                                                                                                                                                                                                   |                                                                                                                                                                                                           |
-| **Level Adjustment:**    | —                                                                                                                                                           | —                                                                                                                                                                                          | —                                                                                                                                                                                                  |
-|                                 |                                                                                                                                                                    |                                                                                                                                                                                                   |                                                                                                                                                                                                           |
-|                                 | **Air Elemental, Huge**                                                                                                                                     | **Air Elemental, Greater**                                                                                                                                                                 | **Air Elemental, Elder**                                                                                                                                                                           |
-|                                 |                                                                                                                                                                    |                                                                                                                                                                                                   |                                                                                                                                                                                                           |
-|                                 | Huge Elemental (Air, Extraplanar)                                                                                                                           | Huge Elemental (Air, Extraplanar)                                                                                                                                                          | Huge Elemental (Air, Extraplanar)                                                                                                                                                                  |
+<table>
+  <thead>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Air Elemental, Small</th>
+      <th>Air Elemental, Medium</th>
+      <th>Air Elemental, Large</th>
+    </tr>
+    <tr>
+      <td>Small Elemental (Air, Extraplanar)</td>
+      <td>Medium Elemental (Air, Extraplanar)</td>
+      <td>Large Elemental (Air, Extraplanar)</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>2d8 (9 hp)</td>
+      <td>4d8+8 (26 hp)</td>
+      <td>8d8+24 (60 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+7</td>
+      <td>+9</td>
+      <td>+11</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>Fly 100 ft. (perfect) (20 squares)</td>
+      <td>Fly 100 ft. (perfect) (20 squares)</td>
+      <td>Fly 100 ft. (perfect) (20 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14</td>
+      <td>18 (+5 Dex, +3 natural), touch 15, flat-footed 13</td>
+      <td>20 (–1 size, +7 Dex, +4 natural), touch 16, flat-footed 13</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+1/–3</td>
+      <td>+3/+4</td>
+      <td>+6/+12</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Slam +5 melee (1d4)</td>
+      <td>Slam +8 melee (1d6+1)</td>
+      <td>Slam +12 melee (2d6+2)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Slam +5 melee (1d4)</td>
+      <td>Slam +8 melee (1d6+1)</td>
+      <td>2 slams +12 melee (2d6+2)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+      <td>5 ft./5 ft.</td>
+      <td>10 ft./10 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Air mastery, whirlwind</td>
+      <td>Air mastery, whirlwind</td>
+      <td>Air mastery, whirlwind</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Darkvision 60 ft., elemental traits</td>
+      <td>Darkvision 60 ft., elemental traits</td>
+      <td>Damage reduction 5/–, darkvision 60 ft., elemental traits</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +0, Ref +6, Will +0</td>
+      <td>Fort +3, Ref +9, Will +1</td>
+      <td>Fort +5, Ref +13, Will +2</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 10, Dex 17, Con 10, Int 4, Wis 11, Cha 11</td>
+      <td>Str 12, Dex 21, Con 14, Int 4, Wis 11, Cha 11</td>
+      <td>Str 14, Dex 25, Con 16, Int 6, Wis 11, Cha 11</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Listen +2, Spot +3</td>
+      <td>Listen +3, Spot +4</td>
+      <td>Listen +5, Spot +6</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Flyby Attack, Improved Initiative<sup>B</sup>, Weapon Finesse <sup>B</sup></td>
+      <td>Dodge, Flyby Attack, Improved Initiative <sup>B</sup>, Weapon Finesse<sup>B</sup></td>
+      <td>Combat Reflexes, Dodge, Flyby Attack, Improved Initiative<sup>B</sup>, Weapon Finesse<sup>B</sup></td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Elemental Plane of Air</td>
+      <td>Elemental Plane of Air</td>
+      <td>Elemental Plane of Air</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary</td>
+      <td>Solitary</td>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>1</td>
+      <td>3</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>3 HD (Small)</td>
+      <td>5–7 HD (Medium)</td>
+      <td>9–15 HD (Large)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+|                          | **Air Elemental, Huge**                                                                                                                                     | **Air Elemental, Greater**                                                                                                                                                                 | **Air Elemental, Elder**                                                                                                                                                                           |
+|                          | Huge Elemental (Air, Extraplanar)                                                                                                                           | Huge Elemental (Air, Extraplanar)                                                                                                                                                          | Huge Elemental (Air, Extraplanar)                                                                                                                                                                  |
 | **Hit Dice:**            | 16d8+64 (136 hp)                                                                                                                                            | 21d8+84 (178 hp)                                                                                                                                                                           | 24d8+96 (204 hp)                                                                                                                                                                                   |
 | **Initiative:**          | +13                                                                                                                                                         | +14                                                                                                                                                                                        | +15                                                                                                                                                                                                |
 | **Speed:**               | Fly 100 ft. (perfect) (20 squares)                                                                                                                          | Fly 100 ft. (perfect) (20 squares)                                                                                                                                                         | Fly 100 ft. (perfect) (20 squares)                                                                                                                                                                 |
@@ -142,74 +231,35 @@ same elemental qualities.
 | **Treasure:**            | None                                                                                                                                                        | None                                                                                                                                                                                       | None                                                                                                                                                                                               |
 | **Alignment:**           | Usually neutral                                                                                                                                             | Usually neutral                                                                                                                                                                            | Usually neutral                                                                                                                                                                                    |
 | **Advancement:**         | 17–20 HD (Huge)                                                                                                                                             | 22–23 HD (Huge)                                                                                                                                                                            | 25–48 HD (Huge)                                                                                                                                                                                    |
-|                                 |                                                                                                                                                                    |                                                                                                                                                                                                   |                                                                                                                                                                                                           |
 | **Level Adjustment:**    | —                                                                                                                                                           | —                                                                                                                                                                                          | —                                                                                                                                                                                                  |
-|                                 |                                                                                                                                                                    |                                                                                                                                                                                                   |                                                                                                                                                                                                           |
 
 Air elementals speak Auran, though they rarely choose to do so. 
 
 #### Combat
 
-Their rapid speed makes air elementals useful on vast battlefields or
-in extended aerial combat.
+Their rapid speed makes air elementals useful on vast battlefields or in extended aerial combat.
 
-**Air Mastery (Ex):** Airborne creatures take a –1 penalty on
-attack and damage rolls against an air elemental.
+**Air Mastery (Ex):** Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
 
-**Whirlwind (Su):** The elemental can transform itself into a
-whirlwind once every 10 minutes and remain in that form for up to 1
-round for every 2 HD it has. In this form, the elemental can move
-through the air or along a surface at its fly speed.
+**Whirlwind (Su):** The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed.
 
-The whirlwind is 5 feet wide at the base, up to 30 feet wide at the
-top, and up to 50 feet tall, depending on the elemental’s size. The
-elemental controls the exact height, but it must be at least 10
-feet.
+The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental’s size. The elemental controls the exact height, but it must be at least 10 feet.
 
-The elemental’s movement while in whirlwind form does not provoke
-attacks of opportunity, even if the elemental enters the space another
-creature occupies. Another creature might be caught in the whirlwind if
-it touches or enters the whirlwind, or if the elemental moves into or
-through the creature’s space.
+The elemental’s movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature’s space.
 
-Creatures one or more size categories smaller than the elemental
-might take damage when caught in the whirlwind (see the table below for
-details) and may be lifted into the air. An affected creature must
-succeed on a Reflex save when it comes into contact with the whirlwind
-or take the indicated damage. It must also succeed on a second Reflex
-save or be picked up bodily and held suspended in the powerful winds,
-automatically taking the indicated damage each round. A creature that
-can fly is allowed a Reflex save each round to escape the whirlwind. The
-creature still takes damage but can leave if the save is successful. The
-DC for saves against the whirlwind’s effects varies with the elemental’s
-size (see the table). The save DC is Strength based.
+Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the table below for details) and may be lifted into the air. An affected creature must succeed on a Reflex save when it comes into contact with the whirlwind or take the indicated damage. It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking the indicated damage each round. A creature that can fly is allowed a Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful. The DC for saves against the whirlwind’s effects varies with the elemental’s size (see the table). The save DC is Strength based.
 
-Creatures trapped in the whirlwind cannot move except to go where the
-elemental carries them or to escape the whirlwind.
+Creatures trapped in the whirlwind cannot move except to go where the elemental carries them or to escape the whirlwind.
 
-Creatures caught in the whirlwind can otherwise act normally, but
-must succeed on a Concentration check (DC 15 + spell level) to cast a
-spell. Creatures caught in the whirlwind take a –4 penalty to Dexterity
-and a –2 penalty on attack rolls. The elemental can have only as many
-creatures trapped inside the whirlwind at one time as will fit inside
-the whirlwind’s volume.
+Creatures caught in the whirlwind can otherwise act normally, but must succeed on a Concentration check (DC 15 + spell level) to cast a spell. Creatures caught in the whirlwind take a –4 penalty to Dexterity and a –2 penalty on attack rolls. The elemental can have only as many creatures trapped inside the whirlwind at one time as will fit inside the whirlwind’s volume.
 
-The elemental can eject any carried creatures whenever it wishes,
-depositing them wherever the whirlwind happens to be. A summoned
-elemental always ejects trapped creatures before returning to its home
-plane.
+The elemental can eject any carried creatures whenever it wishes, depositing them wherever the whirlwind happens to be. A summoned elemental always ejects trapped creatures before returning to its home plane.
 
-If the whirlwind’s base touches the ground, it creates a swirling
-cloud of debris. This cloud is centered on the elemental and has a
-diameter equal to half the whirlwind’s height. The cloud obscures all
-vision, including darkvision, beyond 5 feet. Creatures 5 feet away have
-concealment, while those farther away have total concealment.
+If the whirlwind’s base touches the ground, it creates a swirling cloud of debris. This cloud is centered on the elemental and has a diameter equal to half the whirlwind’s height. The cloud obscures all vision, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment, while those farther away have total concealment.
 
-Those caught in the cloud must succeed on a Concentration check (DC
-15 + spell level) to cast a spell.
+Those caught in the cloud must succeed on a Concentration check (DC 15 + spell level) to cast a spell.
 
-An elemental in whirlwind form cannot make slam attacks and does not
-threaten the area around it.
+An elemental in whirlwind form cannot make slam attacks and does not threaten the area around it.
 
 <table>
 <tbody>
@@ -653,58 +703,30 @@ Attack</p></td>
 </tbody>
 </table>
 
-When summoned to the Material Plane, an earth elemental consists of
-whatever types of dirt, stones, precious metals, and gems it was
-conjured from.
+When summoned to the Material Plane, an earth elemental consists of whatever types of dirt, stones, precious metals, and gems it was conjured from.
 
 Earth elementals speak Terran but rarely choose to do so.
 
 #### Combat
 
-Though an earth elemental moves slowly, it is a relentless opponent.
-It can travel though solid ground or stone as easily as humans walk on
-the earth’s surface. It cannot swim, however, and must either walk
-around a body of water or go through the ground under it. An earth
-elemental can move along the bottom of a body of water but prefers not
-to.
+Though an earth elemental moves slowly, it is a relentless opponent. It can travel though solid ground or stone as easily as humans walk on the earth’s surface. It cannot swim, however, and must either walk around a body of water or go through the ground under it. An earth elemental can move along the bottom of a body of water but prefers not to.
 
-**Earth Mastery (Ex):** An earth elemental gains a +1 bonus on
-attack and damage rolls if both it and its foe are touching the ground.
-If an opponent is airborne or waterborne, the elemental takes a –4
-penalty on attack and damage rolls. (These modifiers are not included in
-the statistics block.)
+**Earth Mastery (Ex):** An earth elemental gains a +1 bonus on attack and damage rolls if both it and its foe are touching the ground. If an opponent is airborne or waterborne, the elemental takes a –4 penalty on attack and damage rolls. (These modifiers are not included in the statistics block.)
 
-**Push (Ex):** An earth elemental can start a bull rush
-maneuver without provoking an attack of opportunity. The combat
-modifiers given in Earth Mastery, above, also apply to the elemental’s
-opposed Strength checks.
+**Push (Ex):** An earth elemental can start a bull rush maneuver without provoking an attack of opportunity. The combat modifiers given in Earth Mastery, above, also apply to the elemental’s opposed Strength checks.
 
-**Earth Glide (Ex):** An earth elemental can glide through
-stone, dirt, or almost any other sort of earth except metal as easily as
-a fish swims through water. Its burrowing leaves behind no tunnel or
-hole, nor does it create any ripple or other signs of its presence. A
-*move earth *spell cast on an area containing a burrowing
-earth elemental flings the elemental back 30 feet, stunning the creature
-for 1 round unless it succeeds on a DC 15 Fortitude save.
+**Earth Glide (Ex):** An earth elemental can glide through stone, dirt, or almost any other sort of earth except metal as easily as a fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any ripple or other signs of its presence. A *move earth* spell cast on an area containing a burrowing earth elemental flings the elemental back 30 feet, stunning the creature for 1 round unless it succeeds on a DC 15 Fortitude save.
 
-|                                  |                   |                   |                      |                   |                   |
-|----------------------------------|-------------------|-------------------|----------------------|-------------------|-------------------|
-| **Earth Elemental Sizes** |                   |                   |                      |                   |                   |
-|                                  |                   |                   |                      |                   |                   |
+| **Earth Elemental Sizes**
 | **Elemental**             | **Height** | **Weight** | **Elemental** | **Height** | **Weight** |
 | Small                     | 4 ft.      | 80 lb.     | Huge          | 32 ft.     | 48,000 lb. |
 | Medium                    | 8 ft.      | 750 lb.    | Greater       | 36 ft.     | 54,000 lb. |
-|                                  |                   |                   |                      |                   |                   |
 | Large                     | 16 ft.     | 6,000 lb.  | Elder         | 40 ft.     | 60,000 lb. |
-|                                  |                   |                   |                      |                   |                   |
 
 ### FIRE ELEMENTAL
 
-|                                 |                                                                                                                                                                 |                                                                                                                                                                                                          |                                                                                                                                                                                                                           |
-|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | **Fire Elemental, Small**                                                                                                                                | **Fire Elemental, Medium**                                                                                                                                                                        | **Fire Elemental, Large**                                                                                                                                                                                          |
-|                                 |                                                                                                                                                                 |                                                                                                                                                                                                          |                                                                                                                                                                                                                           |
-|                                 | Small Elemental (Fire, Extraplanar)                                                                                                                      | Medium Elemental (Fire, Extraplanar)                                                                                                                                                              | Large Elemental (Fire, Extraplanar)                                                                                                                                                                                |
+|                          | **Fire Elemental, Small**                                                                                                                                | **Fire Elemental, Medium**                                                                                                                                                                        | **Fire Elemental, Large**                                                                                                                                                                                          |
+|                          | Small Elemental (Fire, Extraplanar)                                                                                                                      | Medium Elemental (Fire, Extraplanar)                                                                                                                                                              | Large Elemental (Fire, Extraplanar)                                                                                                                                                                                |
 | **Hit Dice:**            | 2d8 (9 hp)                                                                                                                                               | 4d8+8 (26 hp)                                                                                                                                                                                     | 8d8+24 (60 hp)                                                                                                                                                                                                     |
 | **Initiative:**          | +5                                                                                                                                                       | +7                                                                                                                                                                                                | +9                                                                                                                                                                                                                 |
 | **Speed:**               | 50 ft. (10 squares)                                                                                                                                      | 50 ft. (10 squares)                                                                                                                                                                               | 50 ft. (10 squares)                                                                                                                                                                                                |
@@ -725,12 +747,10 @@ for 1 round unless it succeeds on a DC 15 Fortitude save.
 | **Treasure:**            | None                                                                                                                                                     | None                                                                                                                                                                                              | None                                                                                                                                                                                                               |
 | **Alignment:**           | Usually neutral                                                                                                                                          | Usually neutral                                                                                                                                                                                   | Usually neutral                                                                                                                                                                                                    |
 | **Advancement:**         | 3 HD (Small)                                                                                                                                             | 5–7 HD (Medium)                                                                                                                                                                                   | 9–15 HD (Large)                                                                                                                                                                                                    |
-|                                 |                                                                                                                                                                 |                                                                                                                                                                                                          |                                                                                                                                                                                                                           |
 | **Level Adjustment:**    | —                                                                                                                                                        | —                                                                                                                                                                                                 | —                                                                                                                                                                                                                  |
-|                                 |                                                                                                                                                                 |                                                                                                                                                                                                          |                                                                                                                                                                                                                           |
-|                                 | **Fire Elemental, Huge**                                                                                                                                 | **Fire Elemental, Greater**                                                                                                                                                                       | **Fire Elemental, Elder**                                                                                                                                                                                          |
-|                                 |                                                                                                                                                                 |                                                                                                                                                                                                          |                                                                                                                                                                                                                           |
-|                                 | Huge Elemental (Fire, Extraplanar)                                                                                                                       | Huge Elemental (Fire, Extraplanar)                                                                                                                                                                | Huge Elemental (Fire, Extraplanar)                                                                                                                                                                                 |
+
+|                          | **Fire Elemental, Huge**                                                                                                                                 | **Fire Elemental, Greater**                                                                                                                                                                       | **Fire Elemental, Elder**                                                                                                                                                                                          |
+|                          | Huge Elemental (Fire, Extraplanar)                                                                                                                       | Huge Elemental (Fire, Extraplanar)                                                                                                                                                                | Huge Elemental (Fire, Extraplanar)                                                                                                                                                                                 |
 | **Hit Dice:**            | 16d8+64 (136 hp)                                                                                                                                         | 21d8+84 (178 hp)                                                                                                                                                                                  | 24d8+96 (204 hp)                                                                                                                                                                                                   |
 | **Initiative:**          | +11                                                                                                                                                      | +12                                                                                                                                                                                               | +13                                                                                                                                                                                                                |
 | **Speed:**               | 60 ft. (12 squares)                                                                                                                                      | 60 ft. (12 squares)                                                                                                                                                                               | 60 ft. (12 squares)                                                                                                                                                                                                |
@@ -751,33 +771,19 @@ for 1 round unless it succeeds on a DC 15 Fortitude save.
 | **Treasure:**            | None                                                                                                                                                     | None                                                                                                                                                                                              | None                                                                                                                                                                                                               |
 | **Alignment:**           | Usually neutral                                                                                                                                          | Usually neutral                                                                                                                                                                                   | Usually neutral                                                                                                                                                                                                    |
 | **Advancement:**         | 17–20 HD (Huge)                                                                                                                                          | 22–23 HD (Huge)                                                                                                                                                                                   | 25–48 HD (Huge)                                                                                                                                                                                                    |
-|                                 |                                                                                                                                                                 |                                                                                                                                                                                                          |                                                                                                                                                                                                                           |
 | **Level Adjustment:**    | —                                                                                                                                                        | —                                                                                                                                                                                                 | —                                                                                                                                                                                                                  |
-|                                 |                                                                                                                                                                 |                                                                                                                                                                                                          |                                                                                                                                                                                                                           |
 
-A fire elemental cannot enter water or any other nonflammable liquid.
-A body of water is an impassible barrier unless the fire elemental can
-step or jump over it.
+A fire elemental cannot enter water or any other nonflammable liquid. A body of water is an impassible barrier unless the fire elemental can step or jump over it.
 
 Fire elementals speak Ignan, though they rarely choose to do so.
 
 #### Combat
 
-A fire elemental is a fierce opponent that attacks its enemies
-directly and savagely. It takes joy in burning the creatures and objects
-of the Material Plane to ashes.
+A fire elemental is a fierce opponent that attacks its enemies directly and savagely. It takes joy in burning the creatures and objects of the Material Plane to ashes.
 
-**Burn (Ex):** A fire elemental’s slam attack deals
-bludgeoning damage plus fire damage from the elemental’s flaming body.
-Those hit by a fire elemental‘s slam attack also must succeed on a
-Reflex save or catch on fire. The flame burns for 1d4 rounds. The save
-DC varies with the elemental’s size (see the table below). A burning
-creature can take a move action to put out the flame. The save DC is
-Constitution- based.
+**Burn (Ex):** A fire elemental’s slam attack deals bludgeoning damage plus fire damage from the elemental’s flaming body. Those hit by a fire elemental‘s slam attack also must succeed on a Reflex save or catch on fire. The flame burns for 1d4 rounds. The save DC varies with the elemental’s size (see the table below). A burning creature can take a move action to put out the flame. The save DC is Constitution- based.
 
-Creatures hitting a fire elemental with natural weapons or unarmed
-attacks take fire damage as though hit by the elemental’s attack, and
-also catch on fire unless they succeed on a Reflex save.
+Creatures hitting a fire elemental with natural weapons or unarmed attacks take fire damage as though hit by the elemental’s attack, and also catch on fire unless they succeed on a Reflex save.
 
 <table>
 <tbody>
@@ -852,11 +858,8 @@ also catch on fire unless they succeed on a Reflex save.
 
 ### WATER ELEMENTAL
 
-|                                 |                                                                                     |                                                                                                                          |                                                                                                                                                    |
-|---------------------------------|-------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | **Water Elemental, Small**                                                   | **Water Elemental, Medium**                                                                                       | **Water Elemental, Large**                                                                                                                  |
-|                                 |                                                                                     |                                                                                                                          |                                                                                                                                                    |
-|                                 | Small Elemental (Water, Extraplanar)                                         | Medium Elemental (Water, Extraplanar)                                                                             | Large Elemental (Water, Extraplanar)                                                                                                        |
+|                          | **Water Elemental, Small**                                                   | **Water Elemental, Medium**                                                                                       | **Water Elemental, Large**                                                                                                                  |
+|                          | Small Elemental (Water, Extraplanar)                                         | Medium Elemental (Water, Extraplanar)                                                                             | Large Elemental (Water, Extraplanar)                                                                                                        |
 | **Hit Dice:**            | 2d8+2 (11 hp)                                                                | 4d8+12 (30 hp)                                                                                                    | 8d8+32 (68 hp)                                                                                                                              |
 | **Initiative:**          | +0                                                                           | +1                                                                                                                | +2                                                                                                                                          |
 | **Speed:**               | 20 ft. (4 squares), swim 90 ft.                                              | 20 ft. (4 squares), swim 90 ft.                                                                                   | 20 ft. (4 squares), swim 90 ft.                                                                                                             |
@@ -877,12 +880,10 @@ also catch on fire unless they succeed on a Reflex save.
 | **Treasure:**            | None                                                                         | None                                                                                                              | None                                                                                                                                        |
 | **Alignment:**           | Usually neutral                                                              | Usually neutral                                                                                                   | Usually neutral                                                                                                                             |
 | **Advancement:**         | 3 HD (Small)                                                                 | 5–7 HD (Medium)                                                                                                   | 9–15 HD (Large)                                                                                                                             |
-|                                 |                                                                                     |                                                                                                                          |                                                                                                                                                    |
 | **Level Adjustment:**    | —                                                                            | —                                                                                                                 | —                                                                                                                                           |
-|                                 |                                                                                     |                                                                                                                          |                                                                                                                                                    |
-|                                 | **Water Elemental, Huge**                                                    | **Water Elemental, Greater**                                                                                      | **Water Elemental, Elder**                                                                                                                  |
-|                                 |                                                                                     |                                                                                                                          |                                                                                                                                                    |
-|                                 | Huge Elemental (Water, Extraplanar)                                          | Huge Elemental (Water, Extraplanar)                                                                               | Huge Elemental (Water, Extraplanar)                                                                                                         |
+
+|                          | **Water Elemental, Huge**                                                    | **Water Elemental, Greater**                                                                                      | **Water Elemental, Elder**                                                                                                                  |
+|                          | Huge Elemental (Water, Extraplanar)                                          | Huge Elemental (Water, Extraplanar)                                                                               | Huge Elemental (Water, Extraplanar)                                                                                                         |
 | **Hit Dice:**            | 16d8+80 (152 hp)                                                             | 21d8+105 (199 hp)                                                                                                 | 24d8+120 (228 hp)                                                                                                                           |
 | **Initiative:**          | +4                                                                           | +5                                                                                                                | +6                                                                                                                                          |
 | **Speed:**               | 30 ft. (6 squares), swim 120 ft.                                             | 30 ft. (6 squares), swim 120 ft.                                                                                  | 30 ft. (6 squares), swim 120 ft.                                                                                                            |
@@ -903,109 +904,49 @@ also catch on fire unless they succeed on a Reflex save.
 | **Treasure:**            | None                                                                         | None                                                                                                              | None                                                                                                                                        |
 | **Alignment:**           | Usually neutral                                                              | Usually neutral                                                                                                   | Usually neutral                                                                                                                             |
 | **Advancement:**         | 17–20 HD (Huge)                                                              | 22–23 HD (Huge)                                                                                                   | 25–48 HD (Huge)                                                                                                                             |
-|                                 |                                                                                     |                                                                                                                          |                                                                                                                                                    |
 | **Level Adjustment:**    | —                                                                            | —                                                                                                                 | —                                                                                                                                           |
-|                                 |                                                                                     |                                                                                                                          |                                                                                                                                                    |
 
-A water elemental can’t venture more than 180 feet from the body of
-water from which it was conjured.
+A water elemental can’t venture more than 180 feet from the body of water from which it was conjured.
 
 Water elementals speak Aquan but rarely choose to do so.
 
 #### Combat
 
-A water elemental prefers to fight in a large body of water where it
-can disappear beneath the waves and suddenly swell up behind its
-opponents.
+A water elemental prefers to fight in a large body of water where it can disappear beneath the waves and suddenly swell up behind its opponents.
 
-**Water Mastery (Ex):** A water elemental gains a +1 bonus on
-attack and damage rolls if both it and its opponent are touching water.
-If the opponent or the elemental is touching the ground, the elemental
-takes a –4 penalty on attack and damage rolls. (These modifiers are not
-included in the statistics block.)
+**Water Mastery (Ex):** A water elemental gains a +1 bonus on attack and damage rolls if both it and its opponent are touching water. If the opponent or the elemental is touching the ground, the elemental takes a –4 penalty on attack and damage rolls. (These modifiers are not included in the statistics block.)
 
-A water elemental can be a serious threat to a ship that crosses its
-path. An elemental can easily overturn small craft (5 feet of length per
-Hit Die of the elemental) and stop larger vessels (10 feet long per HD).
-Even large ships (20 feet long per HD) can be slowed to half speed.
+A water elemental can be a serious threat to a ship that crosses its path. An elemental can easily overturn small craft (5 feet of length per Hit Die of the elemental) and stop larger vessels (10 feet long per HD). Even large ships (20 feet long per HD) can be slowed to half speed.
 
-**Drench (Ex):** The elemental’s touch puts out torches,
-campfires, exposed lanterns, and other open flames of nonmagical origin
-if these are of Large size or smaller. The creature can dispel magical
-fire it touches as *dispel magic *(caster level equals
-elemental’s HD).
+**Drench (Ex):** The elemental’s touch puts out torches, campfires, exposed lanterns, and other open flames of nonmagical origin if these are of Large size or smaller. The creature can dispel magical fire it touches as *dispel magic* (caster level equals elemental’s HD).
 
-**Vortex (Su):** The elemental can transform itself into a
-whirlpool once every 10 minutes, provided it is underwater, and remain
-in that form for up to 1 round for every 2 HD it has. In vortex form,
-the elemental can move through the water or along the bottom at its swim
-speed. The vortex is 5 feet wide at the base, up to 30 feet wide at the
-top, and 10 feet or more tall, depending on the elemental’s size. The
-elemental controls the exact height, but it must be at least 10
-feet.
+**Vortex (Su):** The elemental can transform itself into a whirlpool once every 10 minutes, provided it is underwater, and remain in that form for up to 1 round for every 2 HD it has. In vortex form, the elemental can move through the water or along the bottom at its swim speed. The vortex is 5 feet wide at the base, up to 30 feet wide at the top, and 10 feet or more tall, depending on the elemental’s size. The elemental controls the exact height, but it must be at least 10 feet.
 
-The elemental’s movement while in vortex form does not provoke
-attacks of opportunity, even if the elemental enters the space another
-creature occupies. Another creature might be caught in the vortex if it
-touches or enters the vortex, or if the elemental moves into or through
-the creature’s space.
+The elemental’s movement while in vortex form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the vortex if it touches or enters the vortex, or if the elemental moves into or through the creature’s space.
 
-Creatures one or more size categories smaller than the elemental
-might take damage when caught in the vortex (see the table below for
-details) and may be swept up by it. An affected creature must succeed on
-a Reflex save when it comes into contact with the vortex or take the
-indicated damage. It must also succeed on a second Reflex save or be
-picked up bodily and held suspended in the powerful currents,
-automatically taking damage each round. An affected creature is allowed
-a Reflex save each round to escape the vortex. The creature still takes
-damage, but can leave if the save is successful. The DC for saves
-against the vortex’s effects varies with the elemental’s size. The save
-DC is Strength-based.
+Creatures one or more size categories smaller than the elemental might take damage when caught in the vortex (see the table below for details) and may be swept up by it. An affected creature must succeed on a Reflex save when it comes into contact with the vortex or take the indicated damage. It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful currents, automatically taking damage each round. An affected creature is allowed a Reflex save each round to escape the vortex. The creature still takes damage, but can leave if the save is successful. The DC for saves against the vortex’s effects varies with the elemental’s size. The save DC is Strength-based.
 
-Creatures trapped in the vortex cannot move except to go where the
-elemental carries them or to escape the whirlwind. Creatures caught in
-the whirlwind can otherwise act normally, but must make a Concentration
-check (DC 10 + spell level) to cast a spell. Creatures caught in the
-whirlwind take a –4 penalty to Dexterity and a –2 penalty on attack
-rolls. The elemental can have only as many creatures trapped inside the
-vortex at one time as will fit inside the vortex’s volume.
+Creatures trapped in the vortex cannot move except to go where the elemental carries them or to escape the whirlwind. Creatures caught in the whirlwind can otherwise act normally, but must make a Concentration check (DC 10 + spell level) to cast a spell. Creatures caught in the whirlwind take a –4 penalty to Dexterity and a –2 penalty on attack rolls. The elemental can have only as many creatures trapped inside the vortex at one time as will fit inside the vortex’s volume.
 
-The elemental can eject any carried creatures whenever it wishes,
-depositing them wherever the vortex happens to be. A summoned elemental
-always ejects trapped creatures before returning to its home plane.
+The elemental can eject any carried creatures whenever it wishes, depositing them wherever the vortex happens to be. A summoned elemental always ejects trapped creatures before returning to its home plane.
 
-If the vortex’s base touches the bottom, it creates a swirling cloud
-of debris. This cloud is centered on the elemental and has a diameter
-equal to half the vortex’s height. The cloud obscures all vision,
-including darkvision, beyond 5 feet. Creatures 5 feet away have
-concealment, while those farther away have total concealment.
+If the vortex’s base touches the bottom, it creates a swirling cloud of debris. This cloud is centered on the elemental and has a diameter equal to half the vortex’s height. The cloud obscures all vision, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment, while those farther away have total concealment.
 
-Those caught in the cloud must make a Concentration check (DC 15 +
-spell level) to cast a spell.
+Those caught in the cloud must make a Concentration check (DC 15 + spell level) to cast a spell.
 
-An elemental in vortex form cannot make slam attacks and does not
-threaten the area around it. 
+An elemental in vortex form cannot make slam attacks and does not threaten the area around it.
 
-Skills: A water elemental has a +8 racial bonus on any Swim check to
-perform some special action or avoid a hazard. It can always choose to
-take 10 on a Swim check, even if distracted or endangered. It can use
-the run action while swimming, provided it swims in a straight line.
+Skills: A water elemental has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
-|                                  |                   |                   |                                                                                                                                     |                   |                   |
-|----------------------------------|-------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------------------|-------------------|-------------------|
 | **Water Elemental Sizes** |                   |                   |                                                                                                                                     |                   |                   |
-|                                  |                   |                   |                                                                                                                                     |                   |                   |
-|                                  |                   |                   | **––—––—— Vortex ——––––—** |                   |                   |
-|                                  |                   |                   |                                                                                                                                     |                   |                   |
+|                           |                   |                   | **––—––—— Vortex ——––––—** |                   |                   |
 | **Elemental**             | **Height** | **Weight** | **Save DC**                                                                                                                  | **Damage** | **Height** |
 | Small                     | 4 ft.      | 34 lb.     | 13                                                                                                                           | 1d4        | 10–20 ft.  |
 | Medium                    | 8 ft.      | 280 lb.    | 15                                                                                                                           | 1d6        | 10–30 ft.  |
 | Large                     | 16 ft.     | 2,250 lb.  | 19                                                                                                                           | 2d6        | 10–40 ft.  |
 | Huge                      | 32 ft.     | 18,000 lb. | 25                                                                                                                           | 2d8        | 10–50 ft.  |
 | Greater                   | 36 ft.     | 21,000 lb. | 28                                                                                                                           | 2d8        | 10–60 ft.  |
-|                                  |                   |                   |                                                                                                                                     |                   |                   |
 | Elder                     | 40 ft.     | 24,000 lb. | 31                                                                                                                           | 2d8        | 10–60 ft.  |
-|                                  |                   |                   |                                                                                                                                     |                   |                   |
 
 ## ELF
 
@@ -1162,117 +1103,79 @@ leader of 3rd–6th level), or band (20–50 plus 10% noncombatants plus 1
 </tbody>
 </table>
 
-Elves average 5 feet tall and typically weigh just over 100 pounds.
-They live on fruits and grains, though they occasionally hunt for fresh
-meat. Elves prefer colorful clothes, usually with a green-and-gray cloak
-that blends well with the colors of the forest.
+Elves average 5 feet tall and typically weigh just over 100 pounds. They live on fruits and grains, though they occasionally hunt for fresh meat. Elves prefer colorful clothes, usually with a green-and-gray cloak that blends well with the colors of the forest.
 
 Elves speak Elven, and most also know Common and Sylvan.
 
-Most elves encountered outside their homes are warriors; the
-information presented here is for one of 1st level.
+Most elves encountered outside their homes are warriors; the information presented here is for one of 1st level.
 
 ### COMBAT
 
-Elves are cautious warriors and take time to analyze their opponents
-and the location of the fight if at all possible, maximizing their
-advantage by using ambushes, snipers, and camouflage. They prefer to
-fire from cover and retreat before they are found, repeating this
-maneuver until all of their enemies are dead.
+Elves are cautious warriors and take time to analyze their opponents and the location of the fight if at all possible, maximizing their advantage by using ambushes, snipers, and camouflage. They prefer to fire from cover and retreat before they are found, repeating this maneuver until all of their enemies are dead.
 
-They prefer longbows, shortbows, rapiers, and longswords. In melee,
-elves are graceful and deadly, using complex maneuvers that are
-beautiful to observe. Their wizards often use *sleep
-*spells during combat because these won’t affect other elves.
+They prefer longbows, shortbows, rapiers, and longswords. In melee, elves are graceful and deadly, using complex maneuvers that are beautiful to observe. Their wizards often use *sleep* spells during combat because these won’t affect other elves.
 
-**Elf Traits (Ex):** Elves possess the following racial
-traits.
+**Elf Traits (Ex):** Elves possess the following racial traits.
 
 — +2 Dexterity, –2 Constitution.
 
 —Medium size.
 
-—An elf ’s base land speed is 30 feet.
+—An elf’s base land speed is 30 feet.
 
-—Immunity to *sleep *spells and effects, and a +2 racial saving throw
-bonus against enchantment spells or effects.
+—Immunity to *sleep* spells and effects, and a +2 racial saving throw bonus against enchantment spells or effects.
 
 (Not reflected in the saving throw modifiers given here.)
 
 —Low-light vision.
 
-—Weapon Proficiency: Elves are automatically proficient with the
-longsword, rapier, longbow, composite longbow, shortbow, and composite
-shortbow.
+—Weapon Proficiency: Elves are automatically proficient with the longsword, rapier, longbow, composite longbow, shortbow, and composite shortbow.
 
-— +2 racial bonus on Listen, Search, and Spot checks. An elf who merely
-passes within 5 feet of a secret or concealed door is entitled to a
-Search check to notice it as if she were actively looking for it.
+— +2 racial bonus on Listen, Search, and Spot checks. An elf who merely passes within 5 feet of a secret or concealed door is entitled to a Search check to notice it as if she were actively looking for it.
 
-—Automatic Languages: Common, Elven. Bonus Languages: Draconic, Gnoll,
-Gnome, Goblin, Orc, Sylvan.
+—Automatic Languages: Common, Elven. Bonus Languages: Draconic, Gnoll, Gnome, Goblin, Orc, Sylvan.
 
 —Favored Class: Wizard.
 
-The elf warrior presented here had the following ability scores before
-racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The elf warrior presented here had the following ability scores before racial adjustments: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
 ### SUBRACES
 
-The above information describes the high elf, the most common variety.
-There are five other major subraces of elf, in addition to half-elves,
-who share enough elven characteristics to be included here.
+The above information describes the high elf, the most common variety. There are five other major subraces of elf, in addition to half-elves, who share enough elven characteristics to be included here.
 
 #### Half-Elf
 
-Half-elves are not truly an elf subrace, but they are often mistaken for
-elves. Half-elves usually inherit a good blend of their parents’
-physical characteristics.
+Half-elves are not truly an elf subrace, but they are often mistaken for elves. Half-elves usually inherit a good blend of their parents’ physical characteristics.
 
-**Half-Elf Traits (Ex):** Half-elves possess the following racial
-traits.
+**Half-Elf Traits (Ex):** Half-elves possess the following racial traits.
 
 —Medium size.
 
 —A half-elf ’s base land speed is 30 feet.
 
-—Immunity to *sleep *spells and similar magical effects, and a +2 racial
-bonus on saving throws against enchantment spells or effects.
+—Immunity to *sleep *spells and similar magical effects, and a +2 racial bonus on saving throws against enchantment spells or effects.
 
 —Low-light vision.
 
-— +1 racial bonus on Listen, Search, and Spot checks. A half-elf does
-not have the elf ’s ability to notice secret doors simply by passing
-near them.
+— +1 racial bonus on Listen, Search, and Spot checks. A half-elf does not have the elf ’s ability to notice secret doors simply by passing near them.
 
-— +2 racial bonus on Diplomacy and Gather Information checks: Half-elves
-get along naturally with all people. This bonus may not apply in
-situations or settings where half-elves are viewed with distrust.
+— +2 racial bonus on Diplomacy and Gather Information checks: Half-elves get along naturally with all people. This bonus may not apply in situations or settings where half-elves are viewed with distrust.
 
-—Elven Blood: For all effects related to race, a half-elf is considered
-an elf. Half-elves, for example, are just as vulnerable to special
-effects that affect elves as their elf ancestors are, and they can use
-magic items that are only usable by elves.
+—Elven Blood: For all effects related to race, a half-elf is considered an elf. Half-elves, for example, are just as vulnerable to special effects that affect elves as their elf ancestors are, and they can use magic items that are only usable by elves.
 
-—Automatic Languages: Common, Elven. Bonus Languages: Any (other than
-secret languages, such as Druidic).
+—Automatic Languages: Common, Elven. Bonus Languages: Any (other than secret languages, such as Druidic).
 
-—Favored Class: Any. When determining whether a multiclass half-elf
-takes an experience point penalty for multiclassing, her highest-level
-class does not count.
+—Favored Class: Any. When determining whether a multiclass half-elf takes an experience point penalty for multiclassing, her highest-level class does not count.
 
 #### Aquatic Elf
 
-Also called sea elves, these creatures are waterbreathing cousins to
-land-dwelling elves.
+Also called sea elves, these creatures are waterbreathing cousins to land-dwelling elves.
 
 Aquatic elves fight underwater with tridents, spears, and nets.
 
-**Aquatic Elf Traits (Ex):** These traits are in addition to the high
-elf traits, except where noted.
+**Aquatic Elf Traits (Ex):** These traits are in addition to the high elf traits, except where noted.
 
-— +2 Dexterity, –2 Intelligence. These adjustments replace the high elf
-’s ability score adjustments.
+— +2 Dexterity, –2 Intelligence. These adjustments replace the high elf’s ability score adjustments.
 
 —An aquatic elf has the aquatic subtype.
 
@@ -1962,7 +1865,6 @@ They begin an attack with a trill and then set upon helpless prey with their bit
 **Cold (Ex):** A frost worm’s body generates intense cold, causing opponents to take an extra 1d8 points of cold damage every time the creature succeeds on a bite attack. Creatures attacking a frost worm unarmed or with natural weapons take this same cold damage each time one of their attacks hits.
 
 **Breath Weapon (Su):** 30-foot cone, once per hour, damage 15d6 cold, Reflex DC 22 half. Opponents held motionless by the frost worm’s trill get no saving throw. The save DC is Constitution-based.
-
 
 **Death Throes (Ex):** When killed, a frost worm turns to ice and shatters in an explosion that deals 12d6 points of cold damage and 8d6 points of piercing damage to everything within 100 feet (Reflex half DC 22). The save DC is Constitution-based.
 
