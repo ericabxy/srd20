@@ -10,15 +10,9 @@ A junior priest of Jupiter Optimus Maximus serving as a religious attaché to a 
 
 This character demonstrates clerics as institutional authority. Julius embodies the legitimacy of an empire and its laws.
 
-__♞Julius of the Capitoline:__ Roman male human Clr3; Medium-size humanoid; {% include statblock/base.html name="Julius" class="cleric" level=3 %}.
+__♞Julius of the Capitoline:__ Roman male human Clr3; Medium-size humanoid; {% include elite/base.html class="cleric" level=3 %}
 
-__Saving Throws:__ {% include statblock/savingthrows.html name="Julius" class="cleric" level=3 %}.
-
-__Ability Scores:__ {% include statblock/abilityscores.html name="Julius" class="cleric" level=3 %}.
-
-__Skills:__ {% include statblock/skills.html name="Julius" class="cleric" level=3 %}.
-
-__Feats:__ {% include statblock/feats.html name="Julius" class="cleric" level=3 %}.
+{% include elite/skillsfeats.html class="cleric" level=3 %}
 
 __Bonus Feat (Human):__ Alertness.
 
