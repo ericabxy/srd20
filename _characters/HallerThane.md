@@ -1,5 +1,6 @@
 ---
-title: Haller-Thane
+title:      Haller-Thane
+published:  false
 ---
 
 # Haller-Thane --- Duergar Fighter and Engineer
