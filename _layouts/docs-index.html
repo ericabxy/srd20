@@ -1,0 +1,14 @@
+---
+layout: default
+---
+
+<h1>{{ page.title }}</h1>
+
+{{ content }}
+
+<p>
+{% for doc in page.index %}
+  <a href='/{{ doc[1] }}'>{{ doc[0] }}</a>
+  {% unless forloop.last %}&bull;{% endunless %}
+{% endfor %}
+</p>

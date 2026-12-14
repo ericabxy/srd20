@@ -1,0 +1,24 @@
+{% assign level = include.level | minus: 1 %}
+<p>
+  <em>Skills and Feats:</em>
+  {% for skill in site.data.elite[include.class].Skills %}
+    {% if forloop.last %}
+      <span>{{ skill[0] }}</span>
+      <span>{% unless skill[1][level] < 0 %}+{% endunless %}{{ skill[1][level] }};</span>
+    {% else %}
+      <span>{{ skill[0] }}</span>
+      <span>{% unless skill[1][level] < 0 %}+{% endunless %}{{ skill[1][level] }},</span>
+    {% endif %}
+  {% endfor %}
+  {% for n in (0..include.level) %}
+    {% if forloop.last %}
+      {% unless site.data.elite[include.class].Feats[forloop.index0] == nil %}
+        <span>{{ site.data.elite[include.class].Feats[forloop.index0] }}.</span>
+      {% endunless %}
+    {% else %}
+      {% unless site.data.elite[include.class].Feats[forloop.index0] == nil %}
+        <span>{{ site.data.elite[include.class].Feats[forloop.index0] }},</span>
+      {% endunless %}
+    {% endif %}
+  {% endfor %}
+</p>

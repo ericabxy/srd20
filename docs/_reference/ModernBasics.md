@@ -1,4 +1,7 @@
-Modern Basics:
+---
+layout: docs-index
+title:  Modern Basics
+index:
   Legal Information: msrdlegal
   The Basics: msrdbasics
   Ability Scores: msrdabilityscores
@@ -35,33 +38,6 @@ Modern Basics:
   Psionics: msrdpsionics
   FX Items: msrdFXitems
   Department 7: msrddepartment7
-Arcana:
-  Arcana Shadowkind: ArcanaShadowkind
-  Arcana Occupations & Feats: ArcanaOccupationsandFeats
-  Arcana Advanced Classes: ArcanaAdvancedClasses
-  Arcana Equipment: AdvancedEquipment
-  Arcana Spells: ArcanaSpells
-  Arcana Incantations: ArcanaIncantations
-  Arcana FX Items: ArcanaFXItems
-  Arcana Organizations: ArcanaOrganizations
-  Arcana Creatures: ArcanaCreatures
-  Arcana Psionics: ArcanaPsionics
-Future:
-  Advanced Classes: FutureAdvancedClasses
-  Cybernetics: FutureCybernetics
-  Environments: FutureEnvironments
-  Equipment: FutureEquipment
-  Mecha: FutureMecha
-  Mutations: FutureMutations
-  Occupations Skills Feats: FutureOccupationsSkillsFeats
-  Progress Levels: FutureProgressLevels
-  Robots: FutureRobots
-  Scientific Engineering: FurtureScientificEngineering
-  Starships: FutureStarships
-  Traveler Science: FutureTravelerScience
-  Vehicles: FutureVehicles
-  Xenobiology: FutureXenobiology
-Menaces:
-  Menace Creatures (A-I): MenaceCreaturesA-I
-  Menace Creatures (J-Z): MenaceCreaturesJ-Z
-  Menace Services and Feats: MenaceServicesandFeats
+---
+
+Source: _Modern System Reference Document_.

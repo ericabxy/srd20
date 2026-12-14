@@ -1,0 +1,39 @@
+{% assign level = include.level | minus: 1 %}
+<span>
+  hp {{ site.data.elite[include.class].hp[level] }};
+</span>
+<span>
+  Init {{ site.data.elite[include.class].Init[level] }};
+</span>
+<span>
+  Spd {{ site.data.elite[include.class].Spd[level] }};
+</span>
+<span>
+  AC {{ site.data.elite[include.class].AC[level] }};
+</span>
+<span>
+  Atk {{ site.data.elite[include.class].melee[level] }}
+  or {{ site.data.elite[include.class].ranged[level] }};
+</span>
+<span>
+  SQ {{ site.data.elite[include.class].SQ[level] }};
+</span>
+<span>
+  SA {{ site.data.elite[include.class].SA[level] }};
+</span>
+<span>SV
+{% if site.data.elite[include.class].Fort[level] < 0 %}Fort {{ site.data.elite[include.class].Fort[level] }},
+{% else %}Fort +{{ site.data.elite[include.class].Fort[level] }},{% endif %}
+{% if site.data.elite[include.class].Ref[level] < 0 %}Ref {{ site.data.elite[include.class].Ref[level] }},
+{% else %}Ref +{{ site.data.elite[include.class].Ref[level] }},{% endif %}
+{% if site.data.elite[include.class].Will[level] < 0 %}Will {{ site.data.elite[include.class].Will[level] }};
+{% else %}Will +{{ site.data.elite[include.class].Will[level] }};{% endif %}
+</span>
+<span>
+  Str {{ site.data.elite[include.class].Str[level] }},
+  Dex {{ site.data.elite[include.class].Dex[level] }},
+  Con {{ site.data.elite[include.class].Con[level] }},
+  Int {{ site.data.elite[include.class].Int[level] }},
+  Wis {{ site.data.elite[include.class].Wis[level] }},
+  Cha {{ site.data.elite[include.class].Cha[level] }}.
+</span>

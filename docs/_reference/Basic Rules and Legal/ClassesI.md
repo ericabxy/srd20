@@ -1,8 +1,11 @@
 ---
-author: AKSmith
-date:   2003-10-22 12:57:00 -0800
-company: Wizards of the Coast
-title: Character Classes I
+layout:   reference
+source:   SRD
+author:   AKSmith
+date:     2003-10-22 12:57:00 -0800
+company:  Wizards of the Coast
+title:    Character Classes I
+group:    Basic Rules and Legal
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

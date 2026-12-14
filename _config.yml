@@ -6,22 +6,15 @@ url: "https://srd20.radicalgnu.xyz" # the base hostname & protocol for your site
 github_username:  ericabxy
 theme: minima
 # Collections
+collections_dir: docs
 collections:
-  artifacts:
-    output: true
   backgrounds:
     output: true
     permalink: /:title
-  categories:
-    output: true
-    permalink: /:collection/:categories
   characters:
     output: true
     permalink: /:title
   creatures:
-    output: true
-    permalink: /:title
-  docs:
     output: true
     permalink: /:title
   equipment:
