@@ -1,17 +1,18 @@
 ---
-author: AKSmith
-company: Wizards of the Coast
-date:   2003-10-24 13:47:00 -0800
-title: Prestige Classes
+author:   AKSmith
+company:  Wizards of the Coast
+date:     2003-10-24 13:47:00 -0800
+title:    Prestige Classes
+source:   SRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-### PRESTIGE CLASSES
+# PRESTIGE CLASSES
 
 Prestige classes offer a new form of multiclassing. Unlike the basic classes, characters must meet Requirements before they can take their first level of a prestige class. The rules for level advancement apply to this system, meaning the first step of advancement is always choosing a class. If a character does not meet the Requirements for a prestige class before that first step, that character cannot take the first level of that prestige class. Taking a prestige class does not incur the experience point penalties normally associated with multiclassing.
 
-#### Definitions of Terms
+## Definitions of Terms
 
 Here are definitions of some terms used in this section.
 
@@ -23,11 +24,11 @@ Here are definitions of some terms used in this section.
 
 **Class Level:** The level of a character in a particular class. For a character with levels in only one class, class level and character level are the same.
 
-### ARCANE ARCHER
+## ARCANE ARCHER
 
 **Hit Die:** d8.
 
-#### Requirements
+### Requirements
 
 To qualify to become an arcane archer, a character must fulfill all the following criteria.
 
@@ -39,7 +40,7 @@ To qualify to become an arcane archer, a character must fulfill all the followin
 
 **Spells:** Ability to cast 1st-level arcane spells.
 
-#### Class Skills
+### Class Skills
 
 The arcane archer's class skills (and the key ability for each skill) are Craft (Int), Hide (Dex). Listen (Wis), Move Silently (Dex), Ride (Dex), Spot (Wis), Survival (Wis), and Use Rope (Dex).
 
@@ -139,7 +140,7 @@ The arcane archer's class skills (and the key ability for each skill) are Craft 
   </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 All of the following are Class Features of the arcane archer prestige class.
 
@@ -159,11 +160,11 @@ Using this ability is a standard action (and shooting the arrow is part of the a
 
 ***Arrow of Death* (Sp):** At 10th level, an arcane archer can create an *arrow of death* that forces the target, if damaged by the arrow's attack, to make a DC 20 Fortitude save or be slain immediately. It takes one day to make an *arrow of death*, and the arrow only functions for the arcane archer who created it. The *arrow of death* lasts no longer than one year, and the archer can only have one such arrow in existence at a time.
 
-### ARCANE TRICKSTER
+## ARCANE TRICKSTER
 
 **Hit Die:** d4.
 
-#### Requirements
+### Requirements
 
 To qualify to become an arcane trickster, a character must fulfill all of the following criteria.
 
@@ -175,7 +176,7 @@ To qualify to become an arcane trickster, a character must fulfill all of the fo
 
 **Special:** Sneak attack +2d6.
 
-#### Class Skills
+### Class Skills
 
 The arcane trickster's class skills (and the key ability for each skill) are Appraise (Int), Balance (Dex), Bluff (Cha), Climb (Str), Concentration (Con), Craft (Int), Decipher Script (Int), Diplomacy (Cha), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Gather Information (Cha), Hide (Dex), Jump (Str), Knowledge (all skills taken individually) (Int), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Profession (Wis), Sense Motive (Wis), Search (Int), Sleight of Hand (Dex), Speak Language (Int), Spellcraft (Int), Spot (Wis), Swim (Str), Tumble (Dex), and Use Rope (Dex).
 
@@ -286,7 +287,7 @@ The arcane trickster's class skills (and the key ability for each skill) are App
   </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 All of the following are Class Features of the arcane trickster prestige class.
 
@@ -304,7 +305,7 @@ An arcane trickster can use ranged legerdemain once per day initially, twice per
 
 At 7th level, an arcane trickster can use this ability twice per day.
 
-### ARCHMAGE
+## ARCHMAGE
 
 **Hit Die:** d4.
 
@@ -318,7 +319,7 @@ To qualify to become an archmage, a character must fulfill all the following cri
 
 **Spells:** Ability to cast 7th-level arcane spells, knowledge of 5th-level or higher spells from at least five schools.
 
-#### Class Skills
+### Class Skills
 
 The archmage's class skills (and the key ability for each skill) are Concentration (Con), Craft (alchemy) (Int), Knowledge (all skills taken individually) (Int), Profession (Wis), Search (Int), and Spellcraft (Int).
 
@@ -384,7 +385,7 @@ The archmage's class skills (and the key ability for each skill) are Concentrati
   </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 All the following are **Class Features** of the archmage prestige class.
 
@@ -416,7 +417,7 @@ The archmage may use an available higher-level spell slot in order to use the sp
 
 If spell-like ability is selected more than one time as a high arcana choice, this ability can apply to the same spell chosen the first time (increasing the number of times per day it can be used) or to a different spell.
 
-### ASSASSIN
+## ASSASSIN
 
 **Hit Die:** d6.
 
@@ -430,7 +431,7 @@ To qualify to become an assassin, a character must fulfill all the following cri
 
 **Special:** The character must kill someone for no other reason than to join the assassins.
 
-#### Class Skills
+### Class Skills
 
 The assassin's class skills (and the key ability for each skill) are Balance (Dex), Bluff (Cha), Climb (Str), Craft (Int), Decipher Script (Int), Diplomacy (Cha), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Forgery (Int), Gather Information (Cha), Hide (Dex), Intimidate (Cha), Jump (Str), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Search (Int), Sense Motive (Wis), Sleight of Hand (Dex), Spot (Wis), Swim (Str), Tumble (Dex), Use Magic Device (Cha), and Use Rope (Dex).
 
@@ -577,7 +578,7 @@ The assassin's class skills (and the key ability for each skill) are Balance (De
 </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 All of the following are Class Features of the assassin prestige class.
 
@@ -706,7 +707,7 @@ If a character gains uncanny dodge (see above) from a second class the character
 
 He cannot, however, hide in his own shadow.
 
-#### Assassin Spell List
+### Assassin Spell List
 
 Assassins choose their spells from the following list:
 
@@ -718,7 +719,7 @@ Assassins choose their spells from the following list:
 
 4th Level: *clairaudience/clairvoyance, dimension door, freedom of movement, glibness, greater invisibility, locate creature, modify memory, poison.*
 
-### BLACKGUARD
+## BLACKGUARD
 
 **Hit Die:** d10.
 
@@ -736,7 +737,7 @@ To qualify to become a blackguard, a character must fulfill all the following cr
 
 **Special:** The character must have made peaceful contact with an evil outsider who was summoned by him or someone else.
 
-## Class Skills
+### Class Skills
 
 The blackguard's class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Hide (Dex), Intimidate (Cha), Knowledge (religion) (Int), Profession (Wis), and Ride (Dex).
 
@@ -785,7 +786,7 @@ The blackguard's class skills (and the key ability for each skill) are Concentra
 | 9th   |  2  |  2  |  1  |  1
 | 10th  |  2  |  2  |  2  |  1
 
-#### Class Features
+### Class Features
 
 All of the following are Class Features of the blackguard prestige class.
 
@@ -815,7 +816,7 @@ At 5th level, and again at 10th level, a blackguard may smite good one additiona
 
 **Sneak Attack:** This ability, gained at 4th level, is like the rogue ability of the same name. The extra damage increases by +1d6 every third level beyond 4th (7th and 10th). If a blackguard gets a sneak attack bonus from another source the bonuses on damage stack.
 
-#### Blackguard Spell List
+### Blackguard Spell List
 
 Blackguards choose their spells from the following list:
 
@@ -829,11 +830,11 @@ Blackguards choose their spells from the following list:
 
 \*Evil creatures only.
 
-#### Corrupt Weapon
+### Corrupt Weapon
 
 Blackguards have access to a special spell, *corrupt weapon,* which is the opposing counterpart of the paladin spell *bless weapon*. Instead of improving a weapon's effectiveness against evil foes *corrupt weapon* makes a weapon more effective against good foes.
 
-#### Fallen Paladins
+### Fallen Paladins
 
 Blackguards who have levels in the paladin class (that is to say, are now ex-paladins) gain extra abilities the more levels of paladin they have.
 
@@ -853,7 +854,7 @@ A fallen paladin who becomes a blackguard gains all of the following abilities t
 
 The character level of the character does not change. With the loss of paladin levels, the character no longer gains as many extra abilities for being a fallen paladin.
 
-#### The Blackguard's Fiendish Servant
+### The Blackguard's Fiendish Servant
 
 Upon or after reaching 5th level, a blackguard can call a fiendish bat, cat, dire rat, horse, pony, raven, or toad to serve him. The blackguard's servant further gains HD and special abilities based on the blackguard's character level (see the table below).
 
@@ -905,11 +906,11 @@ This bonus lasts as long as the threat is immediate and apparent.
 
 **Spell Resistance (Ex):** If the blackguard's character level is 19th or higher, the servant gains spell resistance equal to the blackguard's level + 5. To affect the servant with a spell, another spellcaster must get a result on a caster level check (1d20 + caster level) that equals or exceeds the servant's spell resistance.
 
-### DRAGON DISCIPLE
+## DRAGON DISCIPLE
 
 **Hit Die:** d12.
 
-#### Requirements
+### Requirements
 
 To qualify to become a dragon disciple, a character must fulfill all the following criteria.
 
@@ -923,7 +924,7 @@ To qualify to become a dragon disciple, a character must fulfill all the followi
 
 **Special:** The player chooses a dragon variety when taking the first level in this prestige class.
 
-#### Class Skills
+### Class Skills
 
 The dragon disciple's class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Escape Artist (Dex), Gather Information (Cha), Knowledge (all skills, taken individually) (Int) Listen (Wis), Profession (Wis), Search (Int), Speak Language (Int), Spellcraft (Int), and Spot (Wis).
 
@@ -957,7 +958,7 @@ The dragon disciple's class skills (and the key ability for each skill) are Conc
 | 9th   | Wings                                               | 1
 | 10th  | Blindsense 60 ft., dragon apotheosis                | 0
 
-#### Class Features
+### Class Features
 
 All of the following are Class Features of the dragon disciple prestige class.
 
@@ -1004,7 +1005,7 @@ A line-shaped breath weapon is 5 feet high, 5 feet wide, and 60 feet long. A con
 | Copper           | Line of acid
 | Gold             | Cone of fire
 | Silver           | Cone of cold
-                                                                                                   
+
 \*Other varieties of dragon disciple are possible, using other dragon varieties as ancestors.
 
 **Blindsense (Ex):** At 5th level, the dragon disciple gains blindsense with a range of 30 feet. Using nonvisual senses the dragon disciple notices things it cannot see. He usually does not need to make Spot or Listen checks to notice and pinpoint the location of creatures within range of his blindsense ability, provided that he has line of effect to that creature.
@@ -1015,7 +1016,7 @@ Any opponent the dragon disciple cannot see still has total concealment against 
 
 **Dragon Apotheosis:** At 10th level, a dragon disciple takes on the half-dragon template. His breath weapon reaches full strength (as noted above), and he gains +4 to Strength and +2 to Charisma. His natural armor bonus increases to +4, and he acquires low-light vision, 60-foot darkvision, immunity to *sleep* and paralysis effects, and immunity to the energy type used by his breath weapon (see above).
 
-### DUELIST
+## DUELIST
 
 **Hit Die:** d10.
 
@@ -1029,7 +1030,7 @@ To qualify to become a duelist, a character must fulfill all the following crite
 
 **Feats:** Dodge, Mobility, Weapon Finesse.
 
-#### Class Skills
+### Class Skills
 
 The duelist's class skills (and the key ability for each skill) are Balance (Dex), Bluff (Cha), Escape Artist (Dex), Jump (Str), Listen (Wis), Perform (Cha), Sense Motive (Wis), Spot (Wis), and Tumble (Dex).
 
@@ -1129,7 +1130,7 @@ The duelist's class skills (and the key ability for each skill) are Balance (Dex
   </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 **Weapon and Armor Proficiency:** The duelist is proficient with all simple and martial weapons, but no type of armor or shield.
 
@@ -1153,11 +1154,11 @@ When making a precise strike, a duelist cannot attack with a weapon in her other
 
 Deflect Arrows: At 9th level, a duelist gains the benefit of the Deflect Arrows feat when using a light or one-handed piercing weapon.
 
-### DWARVEN DEFENDER
+## DWARVEN DEFENDER
 
 **Hit Die:** d12.
 
-#### Requirements
+### Requirements
 
 To qualify to become a defender, a character must fulfill all the following criteria.
 
@@ -1169,7 +1170,7 @@ To qualify to become a defender, a character must fulfill all the following crit
 
 **Feats:** Dodge, Endurance, Toughness.
 
-#### Class Skills
+### Class Skills
 
 The defender's class skills (and the key ability for each skill) are Craft (Int), Listen (Wis), Sense Motive (Wis), and Spot (Wis).
 
@@ -1269,7 +1270,7 @@ The defender's class skills (and the key ability for each skill) are Craft (Int)
   </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 All of the following are Class Features of the dwarven defender prestige class.
 
@@ -1295,7 +1296,7 @@ If a character gains uncanny dodge (see above) from a second class the character
 
 **Mobile Defense (Ex):** At 8th level, a dwarven defender can adjust his position while maintaining a defensive stance. While in a defensive stance, he can take one 5-foot step each round without losing the benefit of the stance.
 
-### ELDRITCH KNIGHT
+## ELDRITCH KNIGHT
 
 **Hit Die:** d6.
 
@@ -1307,7 +1308,7 @@ To qualify to become an eldritch knight, a character must fulfill all the follow
 
 **Spells:** Able to cast 3rd-level arcane spells.
 
-#### Class Skills
+### Class Skills
 
 The eldritch knight's class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Decipher Script (Int), Jump (Str), Knowledge (arcana) (Int), Knowledge (nobility and royalty) (Int), Ride (Dex), Sense Motive (Wis), Spellcraft (Int), and Swim (Str).
 
@@ -1407,7 +1408,7 @@ The eldritch knight's class skills (and the key ability for each skill) are Conc
   </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 All of the following are features of the eldritch knight prestige class.
 
@@ -1419,7 +1420,7 @@ All of the following are features of the eldritch knight prestige class.
 
 If a character had more than one arcane spellcasting class before she became an eldritch knight, she must decide to which class she adds each level of eldritch knight for the purpose of determining spells per day.
 
-### HIEROPHANT
+## HIEROPHANT
 
 **Hit Die:** d8.
 
@@ -1433,7 +1434,7 @@ To qualify to become a hierophant, a character must fulfill all the following cr
 
 **Spells:** Able to cast 7th-level divine spells.
 
-#### Class Skills
+### Class Skills
 
 The hierophant's class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (arcana) (Int), Knowledge (religion) (Int), Profession (Wis), and Spellcraft (Int).
 
@@ -1493,7 +1494,7 @@ The hierophant's class skills (and the key ability for each skill) are Concentra
   </tr>
 </table>
 
-**Class Features**
+### Class Features
 
 All the following are Class Features of the hierophant prestige class.
 
@@ -1541,11 +1542,11 @@ As with the *imbue with spell ability* spell, the hierophant remains responsible
 
 The spell normally uses a spell slot of the spell's level (or higher, if the hierophant chooses to permanently attach a metamagic feat to the spell chosen). The hierophant can use an available higher-level spell slot to use the spell-like ability more than once per day. Allocating a slot three levels higher allows him to cast the spell four times per day, and a slot six levels higher lets him cast it six times per day. If selected more than one time as a special ability, this ability can apply to the same spell (increasing the number of times per day it can be used) or to a different spell.
 
-### HORIZON WALKER
+## HORIZON WALKER
 
 **Hit Die:** d8.
 
-#### Requirements
+### Requirements
 
 To qualify to become a horizon walker, a character must fulfill all the following criteria.
 
@@ -1553,7 +1554,7 @@ To qualify to become a horizon walker, a character must fulfill all the followin
 
 **Feats:** Endurance.
 
-#### Class Skills
+### Class Skills
 
 The horizon walker's class skills (and the key ability for each skill) are Balance (Dex), Climb (Str), Diplomacy (Cha), Handle Animal (Cha), Hide (Dex), Knowledge (geography) (Int), Listen (Wis), Move Silently (Dex), Profession (Wis), Ride (Dex), Speak Language (none), Spot (Wis), and Survival (Wis).
 
@@ -1653,7 +1654,7 @@ The horizon walker's class skills (and the key ability for each skill) are Balan
   </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 All of the following are features of the horizon walker prestige class.
 
@@ -1665,7 +1666,7 @@ Horizon walkers take their terrain mastery with them wherever they go. They reta
 
 **Planar Terrain Mastery:** Planar terrain mastery functions just like terrain mastery, except that the horizon walker can choose one of the planar categories at each level. The horizon walker can take a non-planar terrain type instead, if she wishes.
 
-#### Terrain Mastery Benefits
+### Terrain Mastery Benefits
 
 **Aquatic:** You gain a +4 competence bonus on Swim checks, or a +10-foot bonus to your swim speed if you have one. You gain a +1 insight bonus on attack and damage rolls against aquatic creatures.
 
@@ -1697,7 +1698,7 @@ Horizon walkers take their terrain mastery with them wherever they go. They reta
 
 **Other (Planar):** If other planes are in use additional Planar Terrains can be created.
 
-### LOREMASTER
+## LOREMASTER
 
 **Hit Die:** d4.
 
@@ -1711,7 +1712,7 @@ To qualify to become a loremaster, a character must fulfill all the following cr
 
 **Spells:** Able to cast seven different divination spells, one of which must be 3rd level or higher.
 
-#### Class Skills
+### Class Skills
 
 The loremaster's class skills (and the key ability for each skill) are Appraise (Int), Concentration (Con), Craft (alchemy) (Int), Decipher Script (Int), Gather Information (Cha), Handle Animals (Cha), Heal (Wis), Knowledge (all skills taken individually) (Int), Perform (Cha), Profession (Wis), Speak Language, Spellcraft (Int), and Use Magic Device (Cha).
 
@@ -1822,7 +1823,7 @@ The loremaster's class skills (and the key ability for each skill) are Appraise 
   </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 All of the following are Class Features of the loremaster prestige class.
 
@@ -1830,9 +1831,7 @@ All of the following are Class Features of the loremaster prestige class.
 
 **Spells per Day/Spells Known:** When a new loremaster level is gained, the character gains new spells per day (and spells known, if applicable) as if she had also gained a level in a spellcasting class she belonged to before she added the prestige class. She does not, however, gain any other benefit a character of that class would have gained. This essentially means that she adds the level of loremaster to the level of some other spellcasting class the character has, then determines spells per day, spells known, and caster level accordingly.
 
-**Secret:** At 1st level and every two levels higher than 1st (3rd, 5th, 7th, and 9th), the loremaster chooses one
-
-secret from the table below. Her level plus Intelligence modifier determines the total number of secrets she can choose. She can't choose the same secret twice.
+**Secret:** At 1st level and every two levels higher than 1st (3rd, 5th, 7th, and 9th), the loremaster chooses one secret from the table below. Her level plus Intelligence modifier determines the total number of secrets she can choose. She can't choose the same secret twice.
 
 **Lore:** At 2nd level, a loremaster gains the ability to know legends or information regarding various topics, just as a bard can with bardic knowledge. The loremaster adds her level and her Intelligence modifier to the lore check, which functions otherwise exactly like a bardic knowledge check.
 
@@ -1906,7 +1905,7 @@ secret from the table below. Her level plus Intelligence modifier determines the
   </tr>
 </table>
 
-### MYSTIC THEURGE
+## MYSTIC THEURGE
 
 **Hit Die:** d4.
 
@@ -1918,7 +1917,7 @@ To qualify to become a mystic theurge, a character must fulfill all the followin
 
 **Spells:** Able to cast 2nd-level divine spells and 2nd-level arcane spells.
 
-#### Class Skills
+### Class Skills
 
 The mystic theurge's class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Decipher Script (Int), Knowledge (arcana) (Int), Knowledge (religion) (Int), Profession (Wis), Sense Motive (Wis), and Spellcraft (Int).
 
@@ -2018,7 +2017,7 @@ The mystic theurge's class skills (and the key ability for each skill) are Conce
   </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 All of the following are features of the mystic theurge prestige class.
 
@@ -2026,7 +2025,7 @@ All of the following are features of the mystic theurge prestige class.
 
 **Spells per Day:** When a new mystic theurge level is gained, the character gains new spells per day as if he had also gained a level in any one arcane spellcasting class he belonged to before he added the prestige class and any one divine spellcasting class he belonged to previously. He does not, however, gain any other benefit a character of that class would have gained. This essentially means that he adds the level of mystic theurge to the level of whatever other arcane spellcasting class and divine spellcasting class the character has, then determines spells per day and caster level accordingly. If a character had more than one arcane spellcasting class or more than one divine spellcasting class before he became a mystic theurge, he must decide to which class he adds each level of mystic theurge for the purpose of determining spells per day.
 
-### SHADOWDANCER
+## SHADOWDANCER
 
 **Hit Die:** d8.
 
@@ -2038,7 +2037,7 @@ To qualify to become a shadowdancer, a character must fulfill all the following 
 
 **Feats:** Combat Reflexes, Dodge, Mobility.
 
-#### Class Skills
+### Class Skills
 
 The shadowdancer's class skills (and the key ability for each skill) are Balance (Dex), Bluff (Cha), Decipher Script (Int), Diplomacy (Cha), Disguise (Cha), Escape Artist (Dex), Hide (Dex), Jump (Str), Listen (Wis), Move Silently (Dex), Perform (Cha), Profession (Wis), Search (Int), Sleight of Hand (Dex), Spot (Wis), Tumble (Dex), and Use Rope (Dex).
 
@@ -2138,7 +2137,7 @@ The shadowdancer's class skills (and the key ability for each skill) are Balance
   </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 All of the following are features of the shadowdancer prestige class.
 
@@ -2172,7 +2171,7 @@ If a character gains uncanny dodge (see above) from a second class the character
 
 **Improved Evasion (Ex):** This ability, gained at 10th level, works like evasion (see above). A shadowdancer takes no damage at all on successful saving throws against attacks that allow a Reflex saving throw for half damage. What's more, she takes only half damage even if she fails her saving throw.
 
-### THAUMATURGIST
+## THAUMATURGIST
 
 **Hit Die:** d4.
 
@@ -2184,7 +2183,7 @@ To qualify to become a thaumaturgist, a character must fulfill all the following
 
 **Spells:** Able to cast *lesser planar ally*.
 
-#### Class Skills
+### Class Skills
 
 The thaumaturgist's class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Knowledge (religion) (Int), Knowledge (the planes) (Int), Profession (Wis), Sense Motive (Wis), Speak Language (none), and Spellcraft (Int).
 
@@ -2250,7 +2249,7 @@ The thaumaturgist's class skills (and the key ability for each skill) are Concen
   </tr>
 </table>
 
-#### Class Features
+### Class Features
 
 All of the following are features of the thaumaturgist prestige class.
 
