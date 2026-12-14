@@ -13,3 +13,7 @@ __Base Attack Bonus:__ Poor (HD &times;&frac12;).
 ## Sorcerer
 
 ## Wizard
+
+## Prestige Classes
+
+### Loremaster
