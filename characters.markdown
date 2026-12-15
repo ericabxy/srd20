@@ -18,20 +18,11 @@ The Srd20 Project refers to the collection of physical characteristics, genetic 
 
 ### Standard Backgrounds
 
-The _Dungeon Master's Guide_ suggests when designing new backgrounds you ought to use the seven standard [Races](Races) as a basis and guideline.
+[Humans](/Races#humans) &bull; [Dwarves](/Races#dwarves) &bull; [Elves](/Races#elves) &bull; [Gnomes](/Races#gnomes) &bull; [Half-elves](/Races#half-elves) &bull; [Half-orcs](/Races#half-orcs) &bull; [Halflings](/Races#halflings)
 
-### Variant Backgrounds
+### Psionic Backgrounds
 
-_Unearthed Arcana_ introduces an experimental set of variants based on the standard backgrounds.
-
-<p>
-  {% for doc in site.data.variant-backgrounds %}
-    <a href='{{ doc[1] }}'>
-      {{ doc[0] }}
-    </a>
-    {% unless forloop.last %}&bull;{% endunless %}
-  {% endfor %}
-</p>
+[Dromites](/PsionicRaces#dromites) &bull; [Duergar](/PsionicRaces#duergar) &bull; [Elans](/PsionicRaces#elans) &bull; [Half-giants](/PsionicRaces#half-giants) &bull; [Maenads](/PsionicRaces#maenads) &bull; [Xephs](/PsionicRaces#xephs)
 
 ### Monte Cook's Arcana Unearthed Backgrounds
 
@@ -59,15 +50,13 @@ A character's _training_ represents their areas of expertise and growth in certa
 
 ## Skills
 
-Skills are chosen at character creation from a limited set to define their capabilities in a scene. Its a way of subtly customizing the character's overall training. Skills can be used repeatedly and indefinitely, and your ability to use them successfully scales with character level.
+Skills are chosen at character creation from a limited set to define their capabilities in a scene. Skills can be used repeatedly and indefinitely, and their effectiveness scales with character level.
 
 {% include all-skills.html %}
 
 ## Features
 
 {% include all-features.html %}
-
-## Special Abilities
 
 ## Example Characters
 

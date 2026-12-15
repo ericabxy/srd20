@@ -1,8 +1,8 @@
 ---
 layout:     page
 title:      References
-permalink:  References
-nav_order:  40
+permalink:  /References
+nav_order:  35
 system:
   Basic Rules and Legal: BasicRulesAndLegal
   Spells: Spells

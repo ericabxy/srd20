@@ -20,7 +20,7 @@ Following on from the cleric, I considered three other canonical classes and how
 
 ### Other Roles
 
-I also used _The Weight of Authority_ to explore subtler ideas about the relationship between the mechanics of SRD classes and realism of actual roles in an established society. The [elven wizard](MachaExHibernia) is called a druid without actually being a member of the SRD [druid](ClassesI#druid) class, demonstrating an incongruity between the names of classes and what characters can be called in reality. The [halfling rogue](LaufeyQuickstep) shows how a member of the rogue class should have an occupation more mundane than thief/assassin. The [human cleric](JuliusOfTheCapitoline) shows how a member of the cleric class in Ancient Rome is likely a state authority as well as a religious practitioner. And the [dwarven fighter](TigrosNoricensis) shows how a mercenary or fighting-man might be hired as "muscle" on an important mission far from the imperial core.
+I also used _The Weight of Authority_ to explore subtler ideas about the relationship between the mechanics of SRD classes and realism of actual roles in an established society. The [elven wizard](MachaExHibernia) is called a druid without actually being a member of the SRD [druid](ClassesI#druid) class, demonstrating an incongruity between the names of classes and what characters can be called in reality. The [halfling rogue](LaufeyQuickstep) shows how a member of the rogue class should have an occupation more mundane than thief/assassin. The [human cleric](JuliusOfTheCapitoline) shows how a member of the cleric class in Ancient Rome is likely a state authority as well as a religious practitioner. And the [dwarven fighter](TignosNoricensis) shows how a mercenary or fighting-man might be hired as "muscle" on an important mission far from the imperial core.
 
 ## Context
 
@@ -62,7 +62,7 @@ The scenario ends when one of the following occurs:
 The following pre-built characters are central to the scenario's conflict and tension. Together they represent competing aspects of authority working together to enforce a shared obligation, expressed through some light background and mechanical features. They are not optimized builds; rather they are tools for the scenario and demonstrations of their class archetypes in a social rather than combat capacity.
 
 1. [Julius](JuliusOfTheCapitoline)
-2. [Tignos](TignosNoricensus)
+2. [Tignos](TignosNoricensis)
 3. [Macha](MachaExHibernia)
 4. [Laufey](LaufeyQuickstep)
 

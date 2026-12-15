@@ -4,6 +4,8 @@ class:  rogue
 race:   halfling
 ---
 
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
 # Laufey Quickstep
 
 A halfling river-trader from the borders of Germania working as a courier, guide, and civil intermediary. She is here to make contacts and gather information.
