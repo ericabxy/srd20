@@ -2,7 +2,7 @@
 title:        Decipher Script
 keyability:   Intelligence
 trainedonly:  yes
-notice: This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+notice:       This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 ---
 
 **Check:** A character can decipher writing in an ancient language or in code, or interpret the meaning of an incomplete text. The base DC is 20 for the simplest messages, 25 for standard codes, and 30 or higher for intricate or complex codes or exotic messages. Helpful texts or computer programs can provide a bonus (usually a +2 circumstance bonus) on the check, provided they are applicable to the script in question.
@@ -18,4 +18,3 @@ The GM secretly makes both the skill check and the Wisdom check so the character
 A character with the [Studious](Studious) feat gets a +2 bonus on all Decipher Script checks.
 
 **Time:** Decipher Script takes 1 minute or more, depending on the complexity of the code.
-

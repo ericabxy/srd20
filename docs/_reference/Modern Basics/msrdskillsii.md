@@ -1,10 +1,10 @@
 ---
-author: AKSmith
-company: Wizards of the Coast
-date: 2003-08-29 11:55:00 -0800
-operator: AKSmith
-title: Skills II
-source: MSRD
+author:   AKSmith
+company:  Wizards of the Coast
+date:     2003-08-29 11:55:00 -0800
+title:    Skills II
+group:    Modern Basics
+source:   MSRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
