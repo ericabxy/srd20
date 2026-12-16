@@ -97,8 +97,7 @@ The heavy aircraft class includes jumbo passenger airplanes, large cargo planes,
 
 ### Armor Proficiency (heavy)
 
-**Prerequisites:** Armor Proficiency (light), Armor Profi­ciency
-(medium).
+**Prerequisites:** Armor Proficiency (light), Armor Profi­ciency (medium).
 
 **Benefit:** See Armor Proficiency (light).
 

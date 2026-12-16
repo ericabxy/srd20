@@ -279,15 +279,11 @@ Necromancy \[Death\]
 
 **Spell Resistance:** Yes
 
-You can slay any one living creature within range. The target is
-entitled to a Fortitude saving throw to survive the attack. If the save
-is successful, the creature instead takes 3d6 points of damage +1 point
-per caster level (maximum +25).
+You can slay any one living creature within range. The target is entitled to a Fortitude saving throw to survive the attack. If the save is successful, the creature instead takes 3d6 points of damage +1 point per caster level (maximum +25).
 
-The subject might die from damage even if it succeeds on its saving
-throw.
+The subject might die from damage even if it succeeds on its saving throw.
 
-Fire Seeds
+### Fire Seeds
 
 Conjuration (Creation) \[Fire\]
 
@@ -299,8 +295,7 @@ Conjuration (Creation) \[Fire\]
 
 **Range:** Touch
 
-**Targets:** Up to four touched acorns or up to eight touched holly
-berries
+**Targets:** Up to four touched acorns or up to eight touched holly berries
 
 **Duration:** 10 min./level or until used
 
@@ -308,34 +303,17 @@ berries
 
 **Spell Resistance:** No
 
-Depending on the version of *fire seeds *you choose, you turn acorns
-into splash weapons that you or another character can throw, or you turn
-holly berries into bombs that you can detonate on command.
+Depending on the version of *fire seeds* you choose, you turn acorns into splash weapons that you or another character can throw, or you turn holly berries into bombs that you can detonate on command.
 
-*Acorn Grenades: *As many as four acorns turn into special splash
-weapons that can be hurled as far as 100 feet. A ranged touch attack
-roll is required to strike the intended target. Together, the acorns are
-capable of dealing 1d6 points of fire damage per caster level (maximum
-20d6), divided up among the acorns as you wish.
+*Acorn Grenades:* As many as four acorns turn into special splash weapons that can be hurled as far as 100 feet. A ranged touch attack roll is required to strike the intended target. Together, the acorns are capable of dealing 1d6 points of fire damage per caster level (maximum 20d6), divided up among the acorns as you wish.
 
-Each acorn explodes upon striking any hard surface. In addition to its
-regular fire damage, it deals 1 point of splash damage per die, and it
-ignites any combustible materials within 10 feet. A creature within this
-area that makes a successful Reflex saving throw takes only half damage;
-a creature struck directly is not allowed a saving throw.
+Each acorn explodes upon striking any hard surface. In addition to its regular fire damage, it deals 1 point of splash damage per die, and it ignites any combustible materials within 10 feet. A creature within this area that makes a successful Reflex saving throw takes only half damage; a creature struck directly is not allowed a saving throw.
 
-*Holly Berry Bombs: *You turn as many as eight holly berries into
-special bombs. The holly berries are usually placed by hand, since they
-are too light to make effective thrown weapons (they can be tossed only
-5 feet). If you are within 200 feet and speak a word of command, each
-berry instantly bursts into flame, causing 1d8 points of fire damage +1
-point per caster level to every creature in a 5-foot radius burst and
-igniting any combustible materials within 5 feet. A creature in the area
-that makes a successful Reflex saving throw takes only half damage.
+*Holly Berry Bombs:* You turn as many as eight holly berries into special bombs. The holly berries are usually placed by hand, since they are too light to make effective thrown weapons (they can be tossed only 5 feet). If you are within 200 feet and speak a word of command, each berry instantly bursts into flame, causing 1d8 points of fire damage +1 point per caster level to every creature in a 5-foot radius burst and igniting any combustible materials within 5 feet. A creature in the area that makes a successful Reflex saving throw takes only half damage.
 
-*Material Component: *The acorns or holly berries.
+*Material Component:* The acorns or holly berries.
 
-Fire Shield
+### Fire Shield
 
 Evocation \[Fire or Cold\]
 
@@ -351,39 +329,19 @@ Evocation \[Fire or Cold\]
 
 **Duration:** 1 round/level (D)
 
-This spell wreathes you in flame and causes damage to each creature that
-attacks you in melee. The flames also protect you from either cold-based
-or fire-based attacks (your choice).
+This spell wreathes you in flame and causes damage to each creature that attacks you in melee. The flames also protect you from either cold-based or fire-based attacks (your choice).
 
-Any creature striking you with its body or a handheld weapon deals
-normal damage, but at the same time the attacker takes 1d6 points of
-damage +1 point per caster level (maximum +15). This damage is either
-cold damage (if the *shield *protects against fire-based attacks) or
-fire damage (if the *shield *protects against cold-based attacks). If
-the attacker has spell resistance, it applies to this effect. Creatures
-wielding weapons with exceptional reach are not subject to this damage
-if they attack you.
+Any creature striking you with its body or a handheld weapon deals normal damage, but at the same time the attacker takes 1d6 points of damage +1 point per caster level (maximum +15). This damage is either cold damage (if the *shield *protects against fire-based attacks) or fire damage (if the *shield *protects against cold-based attacks). If the attacker has spell resistance, it applies to this effect. Creatures wielding weapons with exceptional reach are not subject to this damage if they attack you.
 
-When casting this spell, you appear to immolate yourself, but the flames
-are thin and wispy, giving off light equal to only half the illumination
-of a normal torch (10 feet). The color of the flames is determined
-randomly (50% chance of either color)—blue or green if the *chill shield
-*is cast, violet or blue if the *warm shield *is employed. The special
-powers of each version are as follows.
+When casting this spell, you appear to immolate yourself, but the flames are thin and wispy, giving off light equal to only half the illumination of a normal torch (10 feet). The color of the flames is determined randomly (50% chance of either color)—blue or green if the *chill shield* is cast, violet or blue if the *warm shield* is employed. The special powers of each version are as follows.
 
-*Warm Shield: *The flames are warm to the touch. You take only half
-damage from cold-based attacks. If such an attack allows a Reflex save
-for half damage, you take no damage on a successful save.
+*Warm Shield:* The flames are warm to the touch. You take only half damage from cold-based attacks. If such an attack allows a Reflex save for half damage, you take no damage on a successful save.
 
-*Chill Shield: *The flames are cool to the touch. You take only half
-damage from fire-based attacks. If such an attack allows a Reflex save
-for half damage, you take no damage on a successful save.
+*Chill Shield:* The flames are cool to the touch. You take only half damage from fire-based attacks. If such an attack allows a Reflex save for half damage, you take no damage on a successful save.
 
-*Arcane Material Component: *A bit of phosphorus for the *warm shield;
-*a live firefly or glowworm or the tail portions of four dead ones for
-the *chill shield*.
+*Arcane Material Component:* A bit of phosphorus for the *warm shield;* a live firefly or glowworm or the tail portions of four dead ones for the *chill shield*.
 
-Fire Storm
+### Fire Storm
 
 Evocation \[Fire\]
 
@@ -393,7 +351,7 @@ Evocation \[Fire\]
 
 **Casting Time:** 1 round
 
-**Range: **Medium (100 ft. + 10 ft./level)
+**Range:** Medium (100 ft. + 10 ft./level)
 
 **Area:** Two 10-ft. cubes per level (S)
 
@@ -403,13 +361,9 @@ Evocation \[Fire\]
 
 **Spell Resistance:** Yes
 
-When a *fire storm *spell is cast, the whole area is shot through with
-sheets of roaring flame. The raging flames do not harm natural
-vegetation, ground cover, and any plant creatures in the area that you
-wish to exclude from damage. Any other creature within the area takes
-1d6 points of fire damage per caster level (maximum 20d6).
+When a *fire storm* spell is cast, the whole area is shot through with sheets of roaring flame. The raging flames do not harm natural vegetation, ground cover, and any plant creatures in the area that you wish to exclude from damage. Any other creature within the area takes 1d6 points of fire damage per caster level (maximum 20d6).
 
-Fire Trap
+### Fire Trap
 
 Abjuration \[Fire\]
 
@@ -429,40 +383,23 @@ Abjuration \[Fire\]
 
 **Spell Resistance:** Yes
 
-*Fire trap *creates a fiery explosion when an intruder opens the item
-that the trap protects. A *fire trap *can ward any object that can be
-opened and closed.
+*Fire trap* creates a fiery explosion when an intruder opens the item that the trap protects. A *fire trap* can ward any object that can be opened and closed.
 
-When casting *fire trap, *you select a point on the object as the
-spell’s center. When someone other than you opens the object, a fiery
-explosion fills the area within a 5-foot radius around the spell’s
-center. The flames deal 1d4 points of fire damage +1 point per caster
-level (maximum +20). The item protected by the trap is not harmed by
-this explosion.
+When casting *fire trap,* you select a point on the object as the spell’s center. When someone other than you opens the object, a fiery explosion fills the area within a 5-foot radius around the spell’s center. The flames deal 1d4 points of fire damage +1 point per caster level (maximum +20). The item protected by the trap is not harmed by this explosion.
 
-A *fire trapped *item cannot have a second closure or warding spell
-placed on it.
+A *fire trapped* item cannot have a second closure or warding spell placed on it.
 
-A *knock *spell does not bypass a *fire trap*. An unsuccessful *dispel
-magic *spell does not detonate the spell.
+A *knock* spell does not bypass a *fire trap*. An unsuccessful *dispel magic* spell does not detonate the spell.
 
-Underwater, this ward deals half damage and creates a large cloud of
-steam.
+Underwater, this ward deals half damage and creates a large cloud of steam.
 
-You can use the *fire trapped *object without discharging it, as can any
-individual to whom the object was specifically attuned when cast.
-Attuning a *fire trapped *object to an individual usually involves
-setting a password that you can share with friends.
+You can use the *fire trapped* object without discharging it, as can any individual to whom the object was specifically attuned when cast. Attuning a *fire trapped* object to an individual usually involves setting a password that you can share with friends.
 
-*Note: *Magic traps such as *fire trap *are hard to detect and disable.
-A rogue (only) can use the Search skill to find a *fire trap *and
-Disable Device to thwart it. The DC in each case is 25 + spell level (DC
-27 for a druid’s *fire trap *or DC 29 for the arcane version).
+*Note:* Magic traps such as *fire trap* are hard to detect and disable. A rogue (only) can use the Search skill to find a *fire trap* and Disable Device to thwart it. The DC in each case is 25 + spell level (DC 27 for a druid’s *fire trap* or DC 29 for the arcane version).
 
-*Material Component: *A half-pound of gold dust (cost 25 gp) sprinkled
-on the warded object.
+*Material Component:* A half-pound of gold dust (cost 25 gp) sprinkled on the warded object.
 
-Fireball
+### Fireball
 
 Evocation \[Fire\]
 
@@ -482,31 +419,15 @@ Evocation \[Fire\]
 
 **Spell Resistance:** Yes
 
-A *fireball *spell is an explosion of flame that detonates with a low
-roar and deals 1d6 points of fire damage per caster level (maximum 10d6)
-to every creature within the area. Unattended objects also take this
-damage. The explosion creates almost no pressure.
+A *fireball* spell is an explosion of flame that detonates with a low roar and deals 1d6 points of fire damage per caster level (maximum 10d6) to every creature within the area. Unattended objects also take this damage. The explosion creates almost no pressure.
 
-You point your finger and determine the range (distance and height) at
-which the *fireball *is to burst. A glowing, pea-sized bead streaks from
-the pointing digit and, unless it impacts upon a material body or solid
-barrier prior to attaining the prescribed range, blossoms into the
-*fireball *at that point. (An early impact results in an early
-detonation.) If you attempt to send the bead through a narrow passage,
-such as through an arrow slit, you must “hit” the opening with a ranged
-touch attack, or else the bead strikes the barrier and detonates
-prematurely.
+You point your finger and determine the range (distance and height) at which the *fireball* is to burst. A glowing, pea-sized bead streaks from the pointing digit and, unless it impacts upon a material body or solid barrier prior to attaining the prescribed range, blossoms into the *fireball* at that point. (An early impact results in an early detonation.) If you attempt to send the bead through a narrow passage, such as through an arrow slit, you must “hit” the opening with a ranged touch attack, or else the bead strikes the barrier and detonates prematurely.
 
-The *fireball *sets fire to combustibles and damages objects in the
-area. It can melt metals with low melting points, such as lead, gold,
-copper, silver, and bronze. If the damage caused to an interposing
-barrier shatters or breaks through it, the *fireball *may continue
-beyond the barrier if the area permits; otherwise it stops at the
-barrier just as any other spell effect does.
+The *fireball* sets fire to combustibles and damages objects in the area. It can melt metals with low melting points, such as lead, gold, copper, silver, and bronze. If the damage caused to an interposing barrier shatters or breaks through it, the *fireball* may continue beyond the barrier if the area permits; otherwise it stops at the barrier just as any other spell effect does.
 
-*Material Component: *A tiny ball of bat guano and sulfur.
+*Material Component:* A tiny ball of bat guano and sulfur.
 
-Flame Arrow
+### Flame Arrow
 
 Transmutation \[Fire\]
 
@@ -518,8 +439,7 @@ Transmutation \[Fire\]
 
 **Range:** Close (25 ft. + 5 ft./2 levels)
 
-**Target:** Fifty projectiles, all of which must be in contact with each
-other at the time of casting
+**Target:** Fifty projectiles, all of which must be in contact with each other at the time of casting
 
 **Duration:** 10 min./level
 
@@ -527,15 +447,11 @@ other at the time of casting
 
 **Spell Resistance:** No
 
-You turn ammunition (such as arrows, bolts, shuriken, and stones) into
-fiery projectiles. Each piece of ammunition deals an extra 1d6 points of
-fire damage to any target it hits. A flaming projectile can easily
-ignite a flammable object or structure, but it won’t ignite a creature
-it strikes.
+You turn ammunition (such as arrows, bolts, shuriken, and stones) into fiery projectiles. Each piece of ammunition deals an extra 1d6 points of fire damage to any target it hits. A flaming projectile can easily ignite a flammable object or structure, but it won’t ignite a creature it strikes.
 
-*Material Component: *A drop of oil and a small piece of flint.
+*Material Component:* A drop of oil and a small piece of flint.
 
-Flame Blade
+### Flame Blade
 
 Evocation \[Fire\]
 
@@ -555,17 +471,11 @@ Evocation \[Fire\]
 
 **Spell Resistance:** Yes
 
-A 3-foot-long, blazing beam of red-hot fire springs forth from your
-hand. You wield this bladelike beam as if it were a scimitar. Attacks
-with the *flame blade *are melee touch attacks. The blade deals 1d8
-points of fire damage +1 point per two caster levels (maximum +10).
-Since the blade is immaterial, your Strength modifier does not apply to
-the damage. A *flame blade *can ignite combustible materials such as
-parchment, straw, dry sticks, and cloth.
+A 3-foot-long, blazing beam of red-hot fire springs forth from your hand. You wield this bladelike beam as if it were a scimitar. Attacks with the *flame blade* are melee touch attacks. The blade deals 1d8 points of fire damage +1 point per two caster levels (maximum +10). Since the blade is immaterial, your Strength modifier does not apply to the damage. A *flame blade *can ignite combustible materials such as parchment, straw, dry sticks, and cloth.
 
 The spell does not function underwater.
 
-Flame Strike
+### Flame Strike
 
 Evocation \[Fire\]
 
@@ -575,7 +485,7 @@ Evocation \[Fire\]
 
 **Casting Time:** 1 standard action
 
-**Range: **Medium (100 ft. + 10 ft./level)
+**Range:** Medium (100 ft. + 10 ft./level)
 
 **Area:** Cylinder (10-ft. radius, 40 ft. high)
 
@@ -585,13 +495,9 @@ Evocation \[Fire\]
 
 **Spell Resistance:** Yes
 
-A *flame strike *produces a vertical column of divine fire roaring
-downward. The spell deals 1d6 points of damage per caster level (maximum
-15d6). Half the damage is fire damage, but the other half results
-directly from divine power and is therefore not subject to being reduced
-by resistance to fire-based attacks.
+A *flame strike* produces a vertical column of divine fire roaring downward. The spell deals 1d6 points of damage per caster level (maximum 15d6). Half the damage is fire damage, but the other half results directly from divine power and is therefore not subject to being reduced by resistance to fire-based attacks.
 
-Flaming Sphere
+### Flaming Sphere
 
 Evocation \[Fire\]
 
@@ -601,7 +507,7 @@ Evocation \[Fire\]
 
 **Casting Time:** 1 standard action
 
-**Range: **Medium (100 ft. + 10 ft./level)
+**Range:** Medium (100 ft. + 10 ft./level)
 
 **Effect:** 5-ft.-diameter sphere
 
@@ -611,27 +517,13 @@ Evocation \[Fire\]
 
 **Spell Resistance:** Yes
 
-A burning globe of fire rolls in whichever direction you point and burns
-those it strikes. It moves 30 feet per round. As part of this movement,
-it can ascend or jump up to 30 feet to strike a target. If it enters a
-space with a creature, it stops moving for the round and deals 2d6
-points of fire damage to that creature, though a successful Reflex save
-negates that damage. A *flaming sphere *rolls over barriers less than 4
-feet tall. It ignites flammable substances it touches and illuminates
-the same area as a torch would.
+A burning globe of fire rolls in whichever direction you point and burns those it strikes. It moves 30 feet per round. As part of this movement, it can ascend or jump up to 30 feet to strike a target. If it enters a space with a creature, it stops moving for the round and deals 2d6 points of fire damage to that creature, though a successful Reflex save negates that damage. A *flaming sphere* rolls over barriers less than 4 feet tall. It ignites flammable substances it touches and illuminates the same area as a torch would.
 
-The sphere moves as long as you actively direct it (a move action for
-you); otherwise, it merely stays at rest and burns. It can be
-extinguished by any means that would put out a normal fire of its size.
-The surface of the sphere has a spongy, yielding consistency and so does
-not cause damage except by its flame. It cannot push aside unwilling
-creatures or batter down large obstacles. A *flaming sphere *winks out
-if it exceeds the spell’s range.
+The sphere moves as long as you actively direct it (a move action for you); otherwise, it merely stays at rest and burns. It can be extinguished by any means that would put out a normal fire of its size. The surface of the sphere has a spongy, yielding consistency and so does not cause damage except by its flame. It cannot push aside unwilling creatures or batter down large obstacles. A *flaming sphere* winks out if it exceeds the spell’s range.
 
-*Arcane Material Component: *A bit of tallow, a pinch of brimstone, and
-a dusting of powdered iron.
+*Arcane Material Component:* A bit of tallow, a pinch of brimstone, and a dusting of powdered iron.
 
-Flare
+### Flare
 
 Evocation \[Light\]
 
@@ -651,12 +543,9 @@ Evocation \[Light\]
 
 **Spell Resistance:** Yes
 
-This cantrip creates a burst of light. If you cause the light to burst
-directly in front of a single creature, that creature is dazzled for 1
-minute unless it makes a successful Fortitude save. Sightless creatures,
-as well as creatures already dazzled, are not affected by *flare*.
+This cantrip creates a burst of light. If you cause the light to burst directly in front of a single creature, that creature is dazzled for 1 minute unless it makes a successful Fortitude save. Sightless creatures, as well as creatures already dazzled, are not affected by *flare*.
 
-Flesh to Stone
+### Flesh to Stone
 
 Transmutation
 
@@ -666,7 +555,7 @@ Transmutation
 
 **Casting Time:** 1 standard action
 
-**Range: **Medium (100 ft. + 10 ft./level)
+**Range:** Medium (100 ft. + 10 ft./level)
 
 **Target:** One creature
 
@@ -676,17 +565,13 @@ Transmutation
 
 **Spell Resistance:** Yes
 
-The subject, along with all its carried gear, turns into a mindless,
-inert statue. If the statue resulting from this spell is broken or
-damaged, the subject (if ever returned to its original state) has
-similar damage or deformities. The creature is not dead, but it does not
-seem to be alive either when viewed with spells such as *deathwatch*.
+The subject, along with all its carried gear, turns into a mindless, inert statue. If the statue resulting from this spell is broken or damaged, the subject (if ever returned to its original state) has similar damage or deformities. The creature is not dead, but it does not seem to be alive either when viewed with spells such as *deathwatch*.
 
 Only creatures made of flesh are affected by this spell.
 
-*Material Component: *Lime, water, and earth.
+*Material Component:* Lime, water, and earth.
 
-Fly
+### Fly
 
 Transmutation
 
@@ -706,25 +591,13 @@ Transmutation
 
 **Spell Resistance:** Yes (harmless)
 
-The subject can fly at a speed of 60 feet (or 40 feet if it wears medium
-or heavy armor, or if it carries a medium or heavy load). It can ascend
-at half speed and descend at double speed, and its maneuverability is
-good. Using a *fly *spell requires only as much concentration as
-walking, so the subject can attack or cast spells normally. The subject
-of a *fly *spell can charge but not run, and it cannot carry aloft more
-weight than its maximum load, plus any armor it wears.
+The subject can fly at a speed of 60 feet (or 40 feet if it wears medium or heavy armor, or if it carries a medium or heavy load). It can ascend at half speed and descend at double speed, and its maneuverability is good. Using a *fly* spell requires only as much concentration as walking, so the subject can attack or cast spells normally. The subject of a *fly* spell can charge but not run, and it cannot carry aloft more weight than its maximum load, plus any armor it wears.
 
-Should the spell duration expire while the subject is still aloft, the
-magic fails slowly. The subject floats downward 60 feet per round for
-1d6 rounds. If it reaches the ground in that amount of time, it lands
-safely. If not, it falls the rest of the distance, taking 1d6 points of
-damage per 10 feet of fall. Since dispelling a spell effectively ends
-it, the subject also descends in this way if the *fly *spell is
-dispelled, but not if it is negated by an *antimagic field*.
+Should the spell duration expire while the subject is still aloft, the magic fails slowly. The subject floats downward 60 feet per round for 1d6 rounds. If it reaches the ground in that amount of time, it lands safely. If not, it falls the rest of the distance, taking 1d6 points of damage per 10 feet of fall. Since dispelling a spell effectively ends it, the subject also descends in this way if the *fly* spell is dispelled, but not if it is negated by an *antimagic field*.
 
-*Arcane Focus: *A wing feather from any bird.
+*Arcane Focus:* A wing feather from any bird.
 
-Floating Disk
+### Floating Disk
 
 Evocation \[Force\]
 
@@ -744,23 +617,11 @@ Evocation \[Force\]
 
 **Spell Resistance:** No
 
-You create a slightly concave, circular plane of force that follows you
-about and carries loads for you. The disk is 3 feet in diameter and 1
-inch deep at its center. It can hold 100 pounds of weight per caster
-level. (If used to transport a liquid, its capacity is 2 gallons.) The
-disk floats approximately 3 feet above the ground at all times and
-remains level. It floats along horizontally within spell range and will
-accompany you at a rate of no more than your normal speed each round. If
-not otherwise directed, it maintains a constant interval of 5 feet
-between itself and you. The disk winks out of existence when the spell
-duration expires. The disk also winks out if you move beyond range or
-try to take the disk more than 3 feet away from the surface beneath it.
-When the disk winks out, whatever it was supporting falls to the surface
-beneath it.
+You create a slightly concave, circular plane of force that follows you about and carries loads for you. The disk is 3 feet in diameter and 1 inch deep at its center. It can hold 100 pounds of weight per caster level. (If used to transport a liquid, its capacity is 2 gallons.) The disk floats approximately 3 feet above the ground at all times and remains level. It floats along horizontally within spell range and will accompany you at a rate of no more than your normal speed each round. If not otherwise directed, it maintains a constant interval of 5 feet between itself and you. The disk winks out of existence when the spell duration expires. The disk also winks out if you move beyond range or try to take the disk more than 3 feet away from the surface beneath it. When the disk winks out, whatever it was supporting falls to the surface beneath it.
 
-*Material Component: *A drop of mercury.
+*Material Component:* A drop of mercury.
 
-Fog Cloud
+### Fog Cloud
 
 Conjuration (Creation)
 
@@ -770,7 +631,7 @@ Conjuration (Creation)
 
 **Casting Time:** 1 standard action
 
-**Range: **Medium (100 ft. + 10 ft. level)
+**Range:** Medium (100 ft. + 10 ft. level)
 
 **Effect:** Fog spreads in 20-ft. radius, 20 ft. high
 
@@ -780,18 +641,13 @@ Conjuration (Creation)
 
 **Spell Resistance:** No
 
-A bank of fog billows out from the point you designate. The fog obscures
-all sight, including darkvision, beyond 5 feet. A creature within 5 feet
-has concealment (attacks have a 20% miss chance). Creatures farther away
-have total concealment (50% miss chance, and the attacker can’t use
-sight to locate the target).
+A bank of fog billows out from the point you designate. The fog obscures all sight, including darkvision, beyond 5 feet. A creature within 5 feet has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker can’t use sight to locate the target).
 
-A moderate wind (11+ mph) disperses the fog in 4 rounds; a strong wind
-(21+ mph) disperses the fog in 1 round.
+A moderate wind (11+ mph) disperses the fog in 4 rounds; a strong wind (21+ mph) disperses the fog in 1 round.
 
 The spell does not function underwater.
 
-Forbiddance
+### Forbiddance
 
 Abjuration
 
@@ -801,7 +657,7 @@ Abjuration
 
 **Casting Time:** 6 rounds
 
-**Range: **Medium (100 ft. + 10 ft./level)
+**Range:** Medium (100 ft. + 10 ft./level)
 
 **Area:** 60-ft. cube/level (S)
 
@@ -811,46 +667,25 @@ Abjuration
 
 **Spell Resistance:** Yes
 
-*Forbiddance *seals an area against all planar travel into or within it.
-This includes all teleportation spells (such as *dimension door *and
-*teleport), plane shifting, *astral travel, ethereal travel, and all
-summoning spells. Such effects simply fail automatically.
+*Forbiddance* seals an area against all planar travel into or within it. This includes all teleportation spells (such as *dimension door* and *teleport), plane shifting,* astral travel, ethereal travel, and all summoning spells. Such effects simply fail automatically.
 
-In addition, it damages entering creatures whose alignments are
-different from yours. The effect on those attempting to enter the warded
-area is based on their alignment relative to yours (see below). A
-creature inside the area when the spell is cast takes no damage unless
-it exits the area and attempts to reenter, at which time it is affected
-as normal.
+In addition, it damages entering creatures whose alignments are different from yours. The effect on those attempting to enter the warded area is based on their alignment relative to yours (see below). A creature inside the area when the spell is cast takes no damage unless it exits the area and attempts to reenter, at which time it is affected as normal.
 
-*Alignments identical: *No effect. The creature may enter the area
-freely (although not by planar travel).
+*Alignments identical:* No effect. The creature may enter the area freely (although not by planar travel).
 
-*Alignments different with respect to either law/chaos or good/evil:
-*The creature takes 6d6 points of damage. A successful Will save halves
-the damage, and spell resistance applies.
+*Alignments different with respect to either law/chaos or good/evil:* The creature takes 6d6 points of damage. A successful Will save halves the damage, and spell resistance applies.
 
-*Alignments different with respect to both law/chaos and good/evil: *The
-creature takes 12d6 points of damage. A successful Will save halves the
-damage, and spell resistance applies.
+*Alignments different with respect to both law/chaos and good/evil:* The creature takes 12d6 points of damage. A successful Will save halves the damage, and spell resistance applies.
 
-At your option, the abjuration can include a password, in which case
-creatures of alignments different from yours can avoid the damage by
-speaking the password as they enter the area. You must select this
-option (and the password) at the time of casting.
+At your option, the abjuration can include a password, in which case creatures of alignments different from yours can avoid the damage by speaking the password as they enter the area. You must select this option (and the password) at the time of casting.
 
-*Dispel magic *does not dispel a *forbiddance *effect unless the
-dispeller’s level is at least as high as your caster level.
+*Dispel magic* does not dispel a *forbiddance* effect unless the dispeller’s level is at least as high as your caster level.
 
-You can’t have multiple overlapping *forbiddance *effects. In such a
-case, the more recent effect stops at the boundary of the older effect.
+You can’t have multiple overlapping *forbiddance* effects. In such a case, the more recent effect stops at the boundary of the older effect.
 
-*Material Component: *A sprinkling of holy water and rare incenses worth
-at least 1,500 gp, plus 1,500 gp per 60-foot cube. If a password is
-desired, this requires the burning of additional rare incenses worth at
-least 1,000 gp, plus 1,000 gp per 60-foot cube.
+*Material Component:* A sprinkling of holy water and rare incenses worth at least 1,500 gp, plus 1,500 gp per 60-foot cube. If a password is desired, this requires the burning of additional rare incenses worth at least 1,000 gp, plus 1,000 gp per 60-foot cube.
 
-Forcecage
+### Forcecage
 
 Evocation \[Force\]
 
@@ -870,37 +705,19 @@ Evocation \[Force\]
 
 **Spell Resistance:** No
 
-This powerful spell brings into being an immobile, invisible cubical
-prison composed of either bars of force or solid walls of force (your
-choice).
+This powerful spell brings into being an immobile, invisible cubical prison composed of either bars of force or solid walls of force (your choice).
 
-Creatures within the area are caught and contained unless they are too
-big to fit inside, in which case the spell automatically fails.
-Teleportation and other forms of astral travel provide a means of
-escape, but the force walls or bars extend into the Ethereal Plane,
-blocking ethereal travel.
+Creatures within the area are caught and contained unless they are too big to fit inside, in which case the spell automatically fails. Teleportation and other forms of astral travel provide a means of escape, but the force walls or bars extend into the Ethereal Plane, blocking ethereal travel.
 
-Like a *wall of force *spell, a *forcecage *resists *dispel magic, *but
-it is vulnerable to a *disintegrate *spell, and it can be destroyed by a
-*sphere of annihilation *or a *rod of cancellation.*
+Like a *wall of force* spell, a *forcecage* resists *dispel magic,* but it is vulnerable to a *disintegrate* spell, and it can be destroyed by a *sphere of annihilation* or a *rod of cancellation.*
 
-*Barred Cage: *This version of the spell produces a 20-foot cube made of
-bands of force (similar to a *wall of force *spell) for bars. The bands
-are a half-inch wide, with half-inch gaps between them. Any creature
-capable of passing through such a small space can escape; others are
-confined. You can’t attack a creature in a barred cage with a weapon
-unless the weapon can fit between the gaps. Even against such weapons
-(including arrows and similar ranged attacks), a creature in the barred
-cage has cover. All spells and breath weapons can pass through the gaps
-in the bars.
+*Barred Cage:* This version of the spell produces a 20-foot cube made of bands of force (similar to a *wall of force* spell) for bars. The bands are a half-inch wide, with half-inch gaps between them. Any creature capable of passing through such a small space can escape; others are confined. You can’t attack a creature in a barred cage with a weapon unless the weapon can fit between the gaps. Even against such weapons (including arrows and similar ranged attacks), a creature in the barred cage has cover. All spells and breath weapons can pass through the gaps in the bars.
 
-*Windowless Cell: *This version of the spell produces a 10-foot cube
-with no way in and no way out. Solid walls of force form its six sides.
+*Windowless Cell:* This version of the spell produces a 10-foot cube with no way in and no way out. Solid walls of force form its six sides.
 
-*Material Component: *Ruby dust worth 1,500 gp, which is tossed into the
-air and disappears when you cast the spell.
+*Material Component:* Ruby dust worth 1,500 gp, which is tossed into the air and disappears when you cast the spell.
 
-Forceful Hand
+### Forceful Hand
 
 Evocation \[Force\]
 
@@ -908,22 +725,13 @@ Evocation \[Force\]
 
 **Components:** V, S, F
 
-This spell functions like *interposing hand, *except that the *forceful
-hand *pursues and pushes away the opponent that you designate. Treat
-this attack as a bull rush with a +14 bonus on the Strength check (+8
-for Strength 27, +4 for being Large, and a +2 bonus for charging, which
-it always gets). The hand always moves with the opponent to push that
-target back the full distance allowed, and it has no speed limit.
-Directing the spell to a new target is a move action.
+This spell functions like *interposing hand,* except that the *forceful hand* pursues and pushes away the opponent that you designate. Treat this attack as a bull rush with a +14 bonus on the Strength check (+8 for Strength 27, +4 for being Large, and a +2 bonus for charging, which it always gets). The hand always moves with the opponent to push that target back the full distance allowed, and it has no speed limit. Directing the spell to a new target is a move action.
 
-A very strong creature could not push the hand out of its way because
-the latter would instantly reposition itself between the creature and
-you, but an opponent could push the hand up against you by successfully
-bull rushing it.
+A very strong creature could not push the hand out of its way because the latter would instantly reposition itself between the creature and you, but an opponent could push the hand up against you by successfully bull rushing it.
 
-*Focus: *A sturdy glove made of leather or heavy cloth.
+*Focus:* A sturdy glove made of leather or heavy cloth.
 
-Foresight
+### Foresight
 
 Divination
 
@@ -943,26 +751,13 @@ Divination
 
 **Spell Resistance:** No or Yes (harmless)
 
-This spell grants you a powerful sixth sense in relation to yourself or
-another. Once *foresight *is cast, you receive instantaneous warnings of
-impending danger or harm to the subject of the spell. You are never
-surprised or flat-footed. In addition, the spell gives you a general
-idea of what action you might take to best protect yourself and gives
-you a +2 insight bonus to AC and Reflex saves. This insight bonus is
-lost whenever you would lose a Dexterity bonus to AC.
+This spell grants you a powerful sixth sense in relation to yourself or another. Once *foresight* is cast, you receive instantaneous warnings of impending danger or harm to the subject of the spell. You are never surprised or flat-footed. In addition, the spell gives you a general idea of what action you might take to best protect yourself and gives you a +2 insight bonus to AC and Reflex saves. This insight bonus is lost whenever you would lose a Dexterity bonus to AC.
 
-When another creature is the subject of the spell, you receive warnings
-about that creature. You must communicate what you learn to the other
-creature for the warning to be useful, and the creature can be caught
-unprepared in the absence of such a warning. Shouting a warning, yanking
-a person back, and even telepathically communicating (via an appropriate
-spell) can all be accomplished before some danger befalls the subject,
-provided you act on the warning without delay. The subject, however,
-does not gain the insight bonus to AC and Reflex saves.
+When another creature is the subject of the spell, you receive warnings about that creature. You must communicate what you learn to the other creature for the warning to be useful, and the creature can be caught unprepared in the absence of such a warning. Shouting a warning, yanking a person back, and even telepathically communicating (via an appropriate spell) can all be accomplished before some danger befalls the subject, provided you act on the warning without delay. The subject, however, does not gain the insight bonus to AC and Reflex saves.
 
-*Arcane Material Component: *A hummingbird’s feather.
+*Arcane Material Component:* A hummingbird’s feather.
 
-Fox’s Cunning
+### Fox’s Cunning
 
 Transmutation
 
@@ -978,23 +773,15 @@ Transmutation
 
 **Duration:** 1 min./level
 
-**Saving Throw: **Will negates (harmless)
+**Saving Throw:** Will negates (harmless)
 
 **Spell Resistance:** Yes
 
-The transmuted creature becomes smarter. The spell grants a +4
-enhancement bonus to Intelligence, adding the usual benefits to
-Intelligence-based skill checks and other uses of the Intelligence
-modifier. Wizards (and other spellcasters who rely on Intelligence)
-affected by this spell do not gain any additional bonus spells for the
-increased Intelligence, but the save DCs for spells they cast while
-under this spell’s effect do increase. This spell doesn’t grant extra
-skill points.
+The transmuted creature becomes smarter. The spell grants a +4 enhancement bonus to Intelligence, adding the usual benefits to Intelligence-based skill checks and other uses of the Intelligence modifier. Wizards (and other spellcasters who rely on Intelligence) affected by this spell do not gain any additional bonus spells for the increased Intelligence, but the save DCs for spells they cast while under this spell’s effect do increase. This spell doesn’t grant extra skill points.
 
-*Arcane Material Component: *A few hairs, or a pinch of dung, from a
-fox.
+*Arcane Material Component:* A few hairs, or a pinch of dung, from a fox.
 
-Fox’s Cunning, Mass
+### Fox’s Cunning, Mass
 
 Transmutation
 
@@ -1002,13 +789,11 @@ Transmutation
 
 **Range:** Close (25 ft. + 5 ft./2 levels)
 
-**Target:** One creature/level, no two of which can be more than 30 ft.
-apart
+**Target:** One creature/level, no two of which can be more than 30 ft. apart
 
-This spell functions like *fox’s cunning*, except that it affects
-multiple creatures.
+This spell functions like *fox’s cunning*, except that it affects multiple creatures.
 
-Freedom
+### Freedom
 
 Abjuration
 
@@ -1024,18 +809,13 @@ Abjuration
 
 **Duration:** Instantaneous
 
-**Saving Throw: **Will negates (harmless)
+**Saving Throw:** Will negates (harmless)
 
 **Spell Resistance:** Yes
 
-The subject is freed from spells and effects that restrict its movement,
-including *binding*, *entangle*, grappling, *imprisonment*, *maze*,
-paralysis, *petrification*, pinning, *sleep*, *slow*, stunning,
-*temporal stasis*, and *web*. To free a creature from *imprisonment *or
-*maze, *you must know its name and background, and you must cast this
-spell at the spot where it was entombed or banished into the *maze*.
+The subject is freed from spells and effects that restrict its movement, including *binding*, *entangle*, grappling, *imprisonment*, *maze*, paralysis, *petrification*, pinning, *sleep*, *slow*, stunning, *temporal stasis*, and *web*. To free a creature from *imprisonment* or *maze,* you must know its name and background, and you must cast this spell at the spot where it was entombed or banished into the *maze*.
 
-Freedom of Movement
+### Freedom of Movement
 
 Abjuration
 
@@ -1051,27 +831,17 @@ Abjuration
 
 **Duration:** 10 min./level
 
-**Saving Throw: **Will negates (harmless)
+**Saving Throw:** Will negates (harmless)
 
 **Spell Resistance:** Yes (harmless)
 
-This spell enables you or a creature you touch to move and attack
-normally for the duration of the spell, even under the influence of
-magic that usually impedes movement, such as paralysis, *solid fog*,
-*slow*, and *web*. The subject automatically succeeds on any grapple
-check made to resist a grapple attempt, as well as on grapple checks or
-Escape Artist checks made to escape a grapple or a pin.
+This spell enables you or a creature you touch to move and attack normally for the duration of the spell, even under the influence of magic that usually impedes movement, such as paralysis, *solid fog*, *slow*, and *web*. The subject automatically succeeds on any grapple check made to resist a grapple attempt, as well as on grapple checks or Escape Artist checks made to escape a grapple or a pin.
 
-The spell also allows the subject to move and attack normally while
-underwater, even with slashing weapons such as axes and swords or with
-bludgeoning weapons such as flails, hammers, and maces, provided that
-the weapon is wielded in the hand rather than hurled. The *freedom of
-movement *spell does not, however, allow water breathing.
+The spell also allows the subject to move and attack normally while underwater, even with slashing weapons such as axes and swords or with bludgeoning weapons such as flails, hammers, and maces, provided that the weapon is wielded in the hand rather than hurled. The *freedom of movement* spell does not, however, allow water breathing.
 
-*Material Component: *A leather thong, bound around the arm or a similar
-appendage.
+*Material Component:* A leather thong, bound around the arm or a similar appendage.
 
-Freezing Sphere
+### Freezing Sphere
 
 Evocation \[Cold\]
 
@@ -1091,32 +861,15 @@ Evocation \[Cold\]
 
 **Spell Resistance:** Yes
 
-*Freezing sphere *creates a frigid globe of cold energy that streaks
-from your fingertips to the location you select, where it explodes in a
-10-foot-radius burst, dealing 1d6 points of cold damage per caster level
-(maximum 15d6) to each creature in the area. An elemental (water)
-creature instead takes 1d8 points of cold damage per caster level
-(maximum 15d8).
+*Freezing sphere* creates a frigid globe of cold energy that streaks from your fingertips to the location you select, where it explodes in a 10-foot-radius burst, dealing 1d6 points of cold damage per caster level (maximum 15d6) to each creature in the area. An elemental (water) creature instead takes 1d8 points of cold damage per caster level (maximum 15d8).
 
-If the *freezing sphere *strikes a body of water or a liquid that is
-principally water (not including water-based creatures), it freezes the
-liquid to a depth of 6 inches over an area equal to 100 square feet (a
-10- foot square) per caster level (maximum 1,500 square feet). This ice
-lasts for 1 round per caster level. Creatures that were swimming on the
-surface of frozen water become trapped in the ice. Attempting to break
-free is a full-round action. A trapped creature must make a DC 25
-Strength check or a DC 25 Escape Artist check to do so.
+If the *freezing sphere* strikes a body of water or a liquid that is principally water (not including water-based creatures), it freezes the liquid to a depth of 6 inches over an area equal to 100 square feet (a 10-foot square) per caster level (maximum 1,500 square feet). This ice lasts for 1 round per caster level. Creatures that were swimming on the surface of frozen water become trapped in the ice. Attempting to break free is a full-round action. A trapped creature must make a DC 25 Strength check or a DC 25 Escape Artist check to do so.
 
-You can refrain from firing the globe after completing the spell, if you
-wish. Treat this as a touch spell for which you are holding the charge.
-You can hold the charge for as long as 1 round per level, at the end of
-which time the *freezing sphere *bursts centered on you (and you receive
-no saving throw to resist its effect). Firing the globe in a later round
-is a standard action.
+You can refrain from firing the globe after completing the spell, if you wish. Treat this as a touch spell for which you are holding the charge. You can hold the charge for as long as 1 round per level, at the end of which time the *freezing sphere* bursts centered on you (and you receive no saving throw to resist its effect). Firing the globe in a later round is a standard action.
 
-*Focus: *A small crystal sphere.
+*Focus:* A small crystal sphere.
 
-Gaseous Form
+### Gaseous Form
 
 Transmutation
 
@@ -1128,7 +881,7 @@ Transmutation
 
 **Range:** Touch
 
-**Target: **Willing corporeal creature touched
+**Target:** Willing corporeal creature touched
 
 **Duration:** 2 min./level (D)
 
@@ -1136,31 +889,13 @@ Transmutation
 
 **Spell Resistance:** No
 
-The subject and all its gear become insubstantial, misty, and
-translucent. Its material armor (including natural armor) becomes
-worthless, though its size, Dexterity, deflection bonuses, and armor
-bonuses from force effects still apply. The subject gains damage
-reduction 10/magic and becomes immune to poison and critical hits. It
-can’t attack or cast spells with verbal, somatic, material, or focus
-components while in gaseous form. (This does not rule out the use of
-certain spells that the subject may have prepared using the feats Silent
-Spell, Still Spell, and Eschew Materials.) The subject also loses
-supernatural abilities while in gaseous form. If it has a touch spell
-ready to use, that spell is discharged harmlessly when the *gaseous form
-*spell takes effect.
+The subject and all its gear become insubstantial, misty, and translucent. Its material armor (including natural armor) becomes worthless, though its size, Dexterity, deflection bonuses, and armor bonuses from force effects still apply. The subject gains damage reduction 10/magic and becomes immune to poison and critical hits. It can’t attack or cast spells with verbal, somatic, material, or focus components while in gaseous form. (This does not rule out the use of certain spells that the subject may have prepared using the feats Silent Spell, Still Spell, and Eschew Materials.) The subject also loses supernatural abilities while in gaseous form. If it has a touch spell ready to use, that spell is discharged harmlessly when the *gaseous form* spell takes effect.
 
-A gaseous creature can’t run, but it can fly at a speed of 10 feet
-(maneuverability perfect). It can pass through small holes or narrow
-openings, even mere cracks, with all it was wearing or holding in its
-hands, as long as the spell persists. The creature is subject to the
-effects of wind, and it can’t enter water or other liquid. It also can’t
-manipulate objects or activate items, even those carried along with its
-gaseous form. Continuously active items remain active, though in some
-cases their effects may be moot.
+A gaseous creature can’t run, but it can fly at a speed of 10 feet (maneuverability perfect). It can pass through small holes or narrow openings, even mere cracks, with all it was wearing or holding in its hands, as long as the spell persists. The creature is subject to the effects of wind, and it can’t enter water or other liquid. It also can’t manipulate objects or activate items, even those carried along with its gaseous form. Continuously active items remain active, though in some cases their effects may be moot.
 
-*Arcane Material Component: *A bit of gauze and a wisp of smoke.
+*Arcane Material Component:* A bit of gauze and a wisp of smoke.
 
-Gate
+### Gate
 
 Conjuration (Creation or Calling)
 
@@ -1170,99 +905,44 @@ Conjuration (Creation or Calling)
 
 **Casting Time:** 1 standard action
 
-**Range: **Medium (100 ft. + 10 ft./level)
+**Range:** Medium (100 ft. + 10 ft./level)
 
 **Effect:** See text
 
-**Duration:** Instantaneous or concentration (up to 1 round/level); see
-text
+**Duration:** Instantaneous or concentration (up to 1 round/level); see text
 
 **Saving Throw:** None
 
 **Spell Resistance:** No
 
-Casting a *gate *spell has two effects. First, it creates an
-interdimensional connection between your plane of existence and a plane
-you specify, allowing travel between those two planes in either
-direction.
+Casting a *gate* spell has two effects. First, it creates an interdimensional connection between your plane of existence and a plane you specify, allowing travel between those two planes in either direction.
 
-Second, you may then call a particular individual or kind of being
-through the *gate.*
+Second, you may then call a particular individual or kind of being through the *gate.*
 
-The *gate *itself is a circular hoop or disk from 5 to 20 feet in
-diameter (caster’s choice), oriented in the direction you desire when it
-comes into existence (typically vertical and facing you). It is a
-two-dimensional window looking into the plane you specified when casting
-the spell, and anyone or anything that moves through is shunted
-instantly to the other side.
+The *gate* itself is a circular hoop or disk from 5 to 20 feet in diameter (caster’s choice), oriented in the direction you desire when it comes into existence (typically vertical and facing you). It is a two-dimensional window looking into the plane you specified when casting the spell, and anyone or anything that moves through is shunted instantly to the other side.
 
-A *gate *has a front and a back. Creatures moving through the *gate
-*from the front are transported to the other plane; creatures moving
+A *gate* has a front and a back. Creatures moving through the *gate* from the front are transported to the other plane; creatures moving
 through it from the back are not.
 
-*Planar Travel: *As a mode of planar travel, a *gate *spell functions
-much like a *plane shift *spell, except that the *gate *opens precisely
-at the point you desire (a creation effect). Deities and other beings
-who rule a planar realm can prevent a *gate *from opening in their
-presence or personal demesnes if they so desire. Travelers need not join
-hands with you—anyone who chooses to step through the portal is
-transported. A *gate *cannot be opened to another point on the same
-plane; the spell works only for interplanar travel.
+*Planar Travel:* As a mode of planar travel, a *gate* spell functions much like a *plane shift* spell, except that the *gate* opens precisely at the point you desire (a creation effect). Deities and other beings who rule a planar realm can prevent a *gate* from opening in their presence or personal demesnes if they so desire. Travelers need not join hands with you—anyone who chooses to step through the portal is transported. A *gate* cannot be opened to another point on the same plane; the spell works only for interplanar travel.
 
-You may hold the *gate *open only for a brief time (no more than 1 round
-per caster level), and you must concentrate on doing so, or else the
-interplanar connection is severed.
+You may hold the *gate* open only for a brief time (no more than 1 round per caster level), and you must concentrate on doing so, or else the interplanar connection is severed.
 
-*Calling Creatures: *The second effect of the *gate *spell is to call an
-extraplanar creature to your aid (a calling effect). By naming a
-particular being or kind of being as you cast the spell, you cause the
-*gate *to open in the immediate vicinity of the desired creature and
-pull the subject through, willing or unwilling. Deities and unique
-beings are under no compulsion to come through the *gate, *although they
-may choose to do so of their own accord. This use of the spell creates a
-*gate *that remains open just long enough to transport the called
-creatures. This use of the spell has an XP cost (see below).
+*Calling Creatures:* The second effect of the *gate* spell is to call an extraplanar creature to your aid (a calling effect). By naming a particular being or kind of being as you cast the spell, you cause the *gate* to open in the immediate vicinity of the desired creature and pull the subject through, willing or unwilling. Deities and unique beings are under no compulsion to come through the *gate,* although they may choose to do so of their own accord. This use of the spell creates a *gate* that remains open just long enough to transport the called creatures. This use of the spell has an XP cost (see below).
 
-If you choose to call a kind of creature instead of a known individual
-you may call either a single creature (of any HD) or several creatures.
-You can call and control several creatures as long as their HD total
-does not exceed your caster level. In the case of a single creature, you
-can control it if its HD do not exceed twice your caster level. A single
-creature with more HD than twice your caster level can’t be controlled.
-Deities and unique beings cannot be controlled in any event. An
-uncontrolled being acts as it pleases, making the calling of such
-creatures rather dangerous. An uncontrolled being may return to its home
-plane at any time.
+If you choose to call a kind of creature instead of a known individual you may call either a single creature (of any HD) or several creatures. You can call and control several creatures as long as their HD total does not exceed your caster level. In the case of a single creature, you can control it if its HD do not exceed twice your caster level. A single creature with more HD than twice your caster level can’t be controlled. Deities and unique beings cannot be controlled in any event. An uncontrolled being acts as it pleases, making the calling of such creatures rather dangerous. An uncontrolled being may return to its home plane at any time.
 
-A controlled creature can be commanded to perform a service for you.
-Such services fall into two categories: immediate tasks and contractual
-service. Fighting for you in a single battle or taking any other actions
-that can be accomplished within 1 round per caster level counts as an
-immediate task; you need not make any agreement or pay any reward for
-the creature’s help. The creature departs at the end of the spell.
+A controlled creature can be commanded to perform a service for you. Such services fall into two categories: immediate tasks and contractual service. Fighting for you in a single battle or taking any other actions that can be accomplished within 1 round per caster level counts as an immediate task; you need not make any agreement or pay any reward for the creature’s help. The creature departs at the end of the spell.
 
-If you choose to exact a longer or more involved form of service from a
-called creature, you must offer some fair trade in return for that
-service. The service exacted must be reasonable with respect to the
-promised favor or reward; see the *lesser planar ally *spell for
-appropriate rewards. (Some creatures may want their payment in
-“livestock” rather than in coin, which could involve complications.)
-Immediately upon completion of the service, the being is transported to
-your vicinity, and you must then and there turn over the promised
-reward. After this is done, the creature is instantly freed to return to
-its own plane.
+If you choose to exact a longer or more involved form of service from a called creature, you must offer some fair trade in return for that service. The service exacted must be reasonable with respect to the promised favor or reward; see the *lesser planar ally* spell for appropriate rewards. (Some creatures may want their payment in “livestock” rather than in coin, which could involve complications.) Immediately upon completion of the service, the being is transported to your vicinity, and you must then and there turn over the promised reward. After this is done, the creature is instantly freed to return to its own plane.
 
-Failure to fulfill the promise to the letter results in your being
-subjected to service by the creature or by its liege and master, at the
-very least. At worst, the creature or its kin may attack you.
+Failure to fulfill the promise to the letter results in your being subjected to service by the creature or by its liege and master, at the very least. At worst, the creature or its kin may attack you.
 
-*Note: *When you use a calling spell such as *gate *to call an air,
-chaotic, earth, evil, fire, good, lawful, or water creature, it becomes
-a spell of that type.
+*Note:* When you use a calling spell such as *gate* to call an air, chaotic, earth, evil, fire, good, lawful, or water creature, it becomes a spell of that type.
 
-*XP Cost: *1,000 XP (only for the *calling creatures *function).
+*XP Cost:* 1,000 XP (only for the *calling creatures* function).
 
-Geas/Quest
+### Geas/Quest
 
 Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]
 
@@ -1274,24 +954,15 @@ Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]
 
 **Saving Throw:** None
 
-This spell functions similarly to *lesser geas, *except that it affects
-a creature of any HD and allows no saving throw.
+This spell functions similarly to *lesser geas,* except that it affects a creature of any HD and allows no saving throw.
 
-Instead of taking penalties to ability scores (as with *lesser geas*),
-the subject takes 3d6 points of damage each day it does not attempt to
-follow the *geas/quest*. Additionally, each day it must make a Fortitude
-saving throw or become sickened. These effects end 24 hours after the
-creature attempts to resume the *geas/ quest*.
+Instead of taking penalties to ability scores (as with *lesser geas*), the subject takes 3d6 points of damage each day it does not attempt to follow the *geas/quest*. Additionally, each day it must make a Fortitude saving throw or become sickened. These effects end 24 hours after the creature attempts to resume the *geas/ quest*.
 
-A *remove curse *spell ends a *geas/quest *spell only if its caster
-level is at least two higher than your caster level. *Break enchantment
-*does not end a *geas/quest*, but *limited wish*, *miracle*, and *wish
-*do.
+A *remove curse* spell ends a *geas/quest* spell only if its caster level is at least two higher than your caster level. *Break enchantment* does not end a *geas/quest*, but *limited wish*, *miracle*, and *wish* do.
 
-Bards, sorcerers, and wizards usually refer to this spell as *geas,
-*while clerics call the same spell *quest*.
+Bards, sorcerers, and wizards usually refer to this spell as *geas,* while clerics call the same spell *quest*.
 
-Geas, Lesser
+### Geas, Lesser
 
 Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]
 
@@ -1307,36 +978,21 @@ Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]
 
 **Duration:** One day/level or until discharged (D)
 
-**Saving Throw: **Will negates
+**Saving Throw:** Will negates
 
 **Spell Resistance:** Yes
 
-A *lesser geas *places a magical command on a creature to carry out some
-service or to refrain from some action or course of activity, as desired
-by you. The creature must have 7 or fewer Hit Dice and be able to
-understand you. While a *geas *cannot compel a creature to kill itself
-or perform acts that would result in certain death, it can cause almost
-any other course of activity.
+A *lesser geas* places a magical command on a creature to carry out some service or to refrain from some action or course of activity, as desired by you. The creature must have 7 or fewer Hit Dice and be able to understand you. While a *geas* cannot compel a creature to kill itself or perform acts that would result in certain death, it can cause almost any other course of activity.
 
-The *geased *creature must follow the given instructions until the *geas
-*is completed, no matter how long it takes.
+The *geased* creature must follow the given instructions until the *geas* is completed, no matter how long it takes.
 
-If the instructions involve some open-ended task that the recipient
-cannot complete through his own actions the spell remains in effect for
-a maximum of one day per caster level. A clever recipient can subvert
-some instructions:
+If the instructions involve some open-ended task that the recipient cannot complete through his own actions the spell remains in effect for a maximum of one day per caster level. A clever recipient can subvert some instructions:
 
-If the subject is prevented from obeying the *lesser geas *for 24 hours,
-it takes a –2 penalty to each of its ability scores. Each day, another
-–2 penalty accumulates, up to a total of –8. No ability score can be
-reduced to less than 1 by this effect. The ability score penalties are
-removed 24 hours after the subject resumes obeying the *lesser geas.*
+If the subject is prevented from obeying the *lesser geas* for 24 hours, it takes a –2 penalty to each of its ability scores. Each day, another –2 penalty accumulates, up to a total of –8. No ability score can be reduced to less than 1 by this effect. The ability score penalties are removed 24 hours after the subject resumes obeying the *lesser geas.*
 
-A *lesser geas *(and all ability score penalties) can be ended by *break
-enchantment*, *limited wish*, *remove curse*, *miracle*, or *wish*.
-*Dispel magic *does not affect a *lesser geas*.
+A *lesser geas* (and all ability score penalties) can be ended by *break enchantment*, *limited wish*, *remove curse*, *miracle*, or *wish*. *Dispel magic* does not affect a *lesser geas*.
 
-Gentle Repose
+### Gentle Repose
 
 Necromancy
 
@@ -1352,22 +1008,17 @@ Necromancy
 
 **Duration:** One day/level
 
-**Saving Throw: **Will negates (object)
+**Saving Throw:** Will negates (object)
 
 **Spell Resistance:** Yes (object)
 
-You preserve the remains of a dead creature so that they do not decay.
-Doing so effectively extends the time limit on raising that creature
-from the dead (see *raise dead*). Days spent under the influence of this
-spell don’t count against the time limit. Additionally, this spell makes
-transporting a fallen comrade more pleasant.
+You preserve the remains of a dead creature so that they do not decay. Doing so effectively extends the time limit on raising that creature from the dead (see *raise dead*). Days spent under the influence of this spell don’t count against the time limit. Additionally, this spell makes transporting a fallen comrade more pleasant.
 
 The spell also works on severed body parts and the like.
 
-*Arcane Material Component: *A pinch of salt, and a copper piece for
-each eye the corpse has (or had).
+*Arcane Material Component:* A pinch of salt, and a copper piece for each eye the corpse has (or had).
 
-Ghost Sound
+### Ghost Sound
 
 Illusion (Figment)
 
@@ -1383,31 +1034,21 @@ Illusion (Figment)
 
 **Duration:** 1 round/level (D)
 
-**Saving Throw: **Will disbelief (if interacted with)
+**Saving Throw:** Will disbelief (if interacted with)
 
 **Spell Resistance:** No
 
-*Ghost sound *allows you to create a volume of sound that rises,
-recedes, approaches, or remains at a fixed place. You choose what type
-of sound *ghost sound *creates when casting it and cannot thereafter
-change the sound’s basic character.
+*Ghost sound* allows you to create a volume of sound that rises, recedes, approaches, or remains at a fixed place. You choose what type of sound *ghost sound* creates when casting it and cannot thereafter change the sound’s basic character.
 
-The volume of sound created depends on your level. You can produce as
-much noise as four normal humans per caster level (maximum twenty
-humans). Thus, talking, singing, shouting, walking, marching, or running
-sounds can be created. The noise a *ghost sound *spell produces can be
-virtually any type of sound within the volume limit. A horde of rats
-running and squeaking is about the same volume as eight humans running
-and shouting. A roaring lion is equal to the noise from sixteen humans,
-while a roaring dire tiger is equal to the noise from twenty humans.
+The volume of sound created depends on your level. You can produce as much noise as four normal humans per caster level (maximum twenty humans). Thus, talking, singing, shouting, walking, marching, or running sounds can be created. The noise a *ghost sound* spell produces can be virtually any type of sound within the volume limit. A horde of rats running and squeaking is about the same volume as eight humans running and shouting. A roaring lion is equal to the noise from sixteen humans, while a roaring dire tiger is equal to the noise from twenty humans.
 
-*Ghost sound *can enhance the effectiveness of a *silent image *spell.
+*Ghost sound* can enhance the effectiveness of a *silent image* spell.
 
-*Ghost sound *can be made permanent with a *permanency *spell.
+*Ghost sound* can be made permanent with a *permanency* spell.
 
-*Material Component: *A bit of wool or a small lump of wax.
+*Material Component:* A bit of wool or a small lump of wax.
 
-Ghoul Touch
+### Ghoul Touch
 
 Necromancy
 
@@ -1427,20 +1068,13 @@ Necromancy
 
 **Spell Resistance:** Yes
 
-Imbuing you with negative energy, this spell allows you to paralyze a
-single living humanoid for the duration of the spell with a successful
-melee touch attack.
+Imbuing you with negative energy, this spell allows you to paralyze a single living humanoid for the duration of the spell with a successful melee touch attack.
 
-Additionally, the paralyzed subject exudes a carrion stench that causes
-all living creatures (except you) in a 10-foot-radius spread to become
-sickened (Fortitude negates). A *neutralize poison *spell removes the
-effect from a sickened creature, and creatures immune to poison are
-unaffected by the stench.
+Additionally, the paralyzed subject exudes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become sickened (Fortitude negates). A *neutralize poison* spell removes the effect from a sickened creature, and creatures immune to poison are unaffected by the stench.
 
-*Material Component: *A small scrap of cloth taken from clothing worn by
-a ghoul, or a pinch of earth from a ghoul’s lair.
+*Material Component:* A small scrap of cloth taken from clothing worn by a ghoul, or a pinch of earth from a ghoul’s lair.
 
-Giant Vermin
+### Giant Vermin
 
 Transmutation
 
@@ -1452,8 +1086,7 @@ Transmutation
 
 **Range:** Close (25 ft. + 5 ft./2 levels)
 
-**Targets:** Up to three vermin, no two of which can be more than 30 ft.
-apart
+**Targets:** Up to three vermin, no two of which can be more than 30 ft. apart
 
 **Duration:** 1 min./level
 
@@ -1461,18 +1094,9 @@ apart
 
 **Spell Resistance:** Yes
 
-You turn three normal-sized centipedes, two normal-sized spiders, or a
-single normal-sized scorpion into larger forms. Only one type of vermin
-can be transmuted (so a single casting cannot affect both a centipede
-and a spider), and all must be grown to the same size. The size to which
-the vermin can be grown depends on your level; see the table below.
+You turn three normal-sized centipedes, two normal-sized spiders, or a single normal-sized scorpion into larger forms. Only one type of vermin can be transmuted (so a single casting cannot affect both a centipede and a spider), and all must be grown to the same size. The size to which the vermin can be grown depends on your level; see the table below.
 
-Any giant vermin created by this spell do not attempt to harm you, but
-your control of such creatures is limited to simple commands (“Attack,”
-“Defend,” “Stop,” and so forth). Orders to attack a certain creature
-when it appears or guard against a particular occurrence are too complex
-for the vermin to understand. Unless commanded to do otherwise, the
-giant vermin attack whoever or whatever is near them.
+Any giant vermin created by this spell do not attempt to harm you, but your control of such creatures is limited to simple commands (“Attack,” “Defend,” “Stop,” and so forth). Orders to attack a certain creature when it appears or guard against a particular occurrence are too complex for the vermin to understand. Unless commanded to do otherwise, the giant vermin attack whoever or whatever is near them.
 
 <table>
 <tbody>
@@ -1515,7 +1139,7 @@ giant vermin attack whoever or whatever is near them.
 </tbody>
 </table>
 
-Glibness
+### Glibness
 
 Transmutation
 
@@ -1531,19 +1155,11 @@ Transmutation
 
 **Duration:** 10 min./level (D)
 
-Your speech becomes fluent and more believable. You gain a +30 bonus on
-Bluff checks made to convince another of the truth of your words. (This
-bonus doesn’t apply to other uses of the Bluff skill, such as feinting
-in combat, creating a diversion to hide, or communicating a hidden
-message via innuendo.)
+Your speech becomes fluent and more believable. You gain a +30 bonus on Bluff checks made to convince another of the truth of your words. (This bonus doesn’t apply to other uses of the Bluff skill, such as feinting in combat, creating a diversion to hide, or communicating a hidden message via innuendo.)
 
-If a magical effect is used against you that would detect your lies or
-force you to speak the truth the user of the effect must succeed on a
-caster level check (1d20 + caster level) against a DC of 15 + your
-caster level to succeed. Failure means the effect does not detect your
-lies or force you to speak only the truth.
+If a magical effect is used against you that would detect your lies or force you to speak the truth the user of the effect must succeed on a caster level check (1d20 + caster level) against a DC of 15 + your caster level to succeed. Failure means the effect does not detect your lies or force you to speak only the truth.
 
-Glitterdust
+### Glitterdust
 
 Conjuration (Creation)
 
@@ -1559,15 +1175,11 @@ Conjuration (Creation)
 
 **Duration:** 1 round/level
 
-**Saving Throw: **Will negates (blinding only)
+**Saving Throw:** Will negates (blinding only)
 
 **Spell Resistance:** No
 
-A cloud of golden particles covers everyone and everything in the area,
-causing creatures to become blinded and visibly outlining invisible
-things for the duration of the spell. All within the area are covered by
-the dust, which cannot be removed and continues to sparkle until it
-fades.
+A cloud of golden particles covers everyone and everything in the area, causing creatures to become blinded and visibly outlining invisible things for the duration of the spell. All within the area are covered by the dust, which cannot be removed and continues to sparkle until it fades.
 
 Any creature covered by the dust takes a –40 penalty on Hide checks.
 
