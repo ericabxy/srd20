@@ -1,6 +1,11 @@
 ---
-title: Jungle Gnome
+layout:   unearthed-arcana
+title:    Jungle Gnome
 ---
+
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Jungle Gnome
 
 > Jungle gnomes live in and along the mighty rivers that wind through the jungles. A jungle gnome town is often a collection of boats tied together across a river, with channels to allow passing vessels through (after they pay a toll, of course). Jungle gnomes are also seen traveling the rivers, trading what they can find to those they meet along the way.
 

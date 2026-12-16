@@ -9,7 +9,11 @@ level_adjustment:     0
 campaign:             solar_regions
 ---
 
-<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+{% include work-in-progress.html %}
+
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Maenad
 
 > Maenads typically stand more than 6 feet tall and weigh about 200 pounds; males are the same height as and only marginally heavier than maenad females. Maenads have no facial or body hair, and they prefer heavier clothing and armor if possible.
 

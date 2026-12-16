@@ -10,7 +10,11 @@ level_adjustment:     0
 campaign:             solar_regions
 ---
 
-## Xeph
+{% include work-in-progress.html %}
+
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Xeph
 
 Xephs typically stand about 5--1/2 feet tall and usually weigh about 140 pounds, with men typically taller and heavier than women. Their bodies tend to be lean and agile and favor quick movement and alert posture.
 

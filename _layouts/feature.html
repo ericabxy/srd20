@@ -2,10 +2,44 @@
 layout: default
 ---
 
-{% if page.notice %}<p><small>{{ page.notice }}</small></p>{% endif %}
-
-<h1>{{ page.title }}</h1>
-
 {{ content }}
 
-{% include all-features.html %}
+<table>
+  <thead>
+    <tr>
+      <th colspan="2">Features</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>General</th>
+      <td>
+        {% assign docs = site.features | where: "category", "general" %}
+        {% for doc in docs %}
+          <a href='{{ doc.url }}'>{{ doc.title }}</a>
+          {% unless forloop.last %}&bull;{% endunless %}
+        {% endfor %}
+      </td>
+    </tr>
+    <tr>
+      <th>Metamagic</th>
+      <td>
+        {% assign docs = site.features | where: "category", "metamagic" %}
+        {% for doc in docs %}
+          <a href='{{ doc.url }}'>{{ doc.title }}</a>
+          {% unless forloop.last %}&bull;{% endunless %}
+        {% endfor %}
+      </td>
+    </tr>
+    <tr>
+      <th>Item Creation</th>
+      <td>
+        {% assign docs = site.features | where: "category", "item creation" %}
+        {% for doc in docs %}
+          <a href='{{ doc.url }}'>{{ doc.title }}</a>
+          {% unless forloop.last %}&bull;{% endunless %}
+        {% endfor %}
+      </td>
+    </tr>
+  </tbody>
+</table>

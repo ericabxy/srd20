@@ -10,7 +10,9 @@ level_adjustment:     1
 campaign:             solar_regions
 ---
 
-<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+{% include work-in-progress.html %}
+
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
 # Half-giant
 

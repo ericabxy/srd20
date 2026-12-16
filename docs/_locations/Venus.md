@@ -1,11 +1,11 @@
 ---
 alternative_names:    [Amtor, Cosoom, Eurobus, Lucifer, Venus, Wenus]
-title: Wenus
+title: Amtor
 ---
 
-# Wenus
+# Amtor
 
-Wenus is the second-closest plane to Solus. Some of its cultural history is recorded in the [Amtor mythologies](https://www.isfdb.org/cgi-bin/pe.cgi?67312).
+Amtor is the second-closest plane to Solus. Some of its cultural history is recorded in the [Amtor mythologies](https://www.isfdb.org/cgi-bin/pe.cgi?67312).
 
 ## Resources
 
