@@ -10,11 +10,13 @@ level_adjustment:     0
 campaign:             solar_regions
 ---
 
-<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
 # Elan
 
 > Elans typically stand just under 6 feet tall and weigh in the neighborhood of 180 pounds, with men sometimes taller and heavier than women, but not always.
+
+Elans are a variety of medium-size humanoid possessing ethereal beauty and psionic abilities. Collectively they are thought to descent from a more standard humanoid species modified over the millennia by exposure to astral energies. Their smooth skin comes in a range of colours including pale blues, green, and violets as well as less common hues and shades.
 
 ### Elan Traits
 
@@ -30,7 +32,7 @@ Elan characters possess the following background traits.
   * Resistance (Su): As an immediate action, an élan can spend 1 use-per-day to gain a +4 racial bonus on saving throws until the beginning of his next turn.
   * Resilience (Su): As an immediate action, an elan can reduce the damage he is about to take by 2 points for every 1 use-per-day spent.
   * Repletion (Su): By expending 1 use-per-day, an elan does not need to eat or drink for 24 hours.
-* Spontaneous Psionics: An elan spellcaster can “lose” a prepared spell or daily spell slot to gain extra uses of their supernatural abilities. The number of extra uses gained are given in Table: [Extra Uses Per Day](table-extra-uses-per-day) Each of the extra uses from a “lost” spell must be spent immediately or wasted.
+* Spontaneous Psionics: An elan spellcaster can “lose” a prepared spell or daily spell slot to gain extra uses of their supernatural abilities. The number of extra uses gained are given in Table: [Extra Uses Per Day](#table-extra-uses-per-day). Each of the extra uses from a “lost” spell must be spent immediately or wasted.
 
 ## Table: Extra Uses Per Day
 

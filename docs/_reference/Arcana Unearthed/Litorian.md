@@ -70,7 +70,7 @@ __“Class” Skills:__ Balance (Dex), Climb (Str), Craft (Int), Jump (Str), Sea
       <td>+3</td>
       <td>+3</td>
       <td>+1</td>
-      <td> +1 Constitution, +1 Dexterity, <a href="Bite">Bite<a/> feat for free</td>
+      <td> +1 Constitution, +1 Dexterity, <a href="Bite">Bite</a> feat for free</td>
     </tr>
   </tbody>
 </table>

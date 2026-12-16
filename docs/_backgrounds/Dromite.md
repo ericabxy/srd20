@@ -9,11 +9,13 @@ level_adjustment:     1
 campaign:             solar_regions
 ---
 
-<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
 # Dromite
 
 > Dromites stand about 3 feet tall and usually weigh slightly more than 30 pounds. They have iridescent compound eyes. Dromites wear heavy boots and light clothing, and are sometimes content with just a sturdy harness.
+
+Dromites consist of dozens of species evolved from a small insectoid body plan adapted to the low-gravity environments of smaller moons and asteroids in the Solar System.
 
 ### Dromite Traits
 

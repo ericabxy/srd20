@@ -7,9 +7,11 @@ wisdom:             –2
 favored_class:      Sorcerer
 ---
 
-<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
 # Rakshasa
+
+"Rakshasa" is a colloquial term for several species of [Ailuranthrope](https://en.wikipedia.org/wiki/Ailuranthrope), or cat-like humanoids. Their bodies are covered by a fine coat of fur that comes with a variety of colors and markings.
 
 ## Rakshasa Traits
 
@@ -25,4 +27,5 @@ Rakshasa characters possess the following background traits.
 ## References
 
 - [Rakshasas as Characters](MonstersO-R#rakshasas-as-characters)
-- [litorian](Litorian)
+- [Litorian](Litorian)
+- [Ailuranthrope](https://en.wikipedia.org/wiki/Ailuranthrope)

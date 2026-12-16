@@ -12,6 +12,16 @@ Click on any of the ten major planes in the World Mill for details about its set
 
 {% include solar-map.html %}
 
+## Major Peoples of the World Mill
+
+- [Blue](/Blue)
+- [Dromite](/Dromite)
+- [Duergar](/Duergar)
+- [Elan](/Elan)
+- [Half-giant](/Half-giant)
+- [Maenad](/Maenad)
+- [Xeph](/Xeph)
+
 ## The Major Worlds of the World Mill
 
 Below is a more detailed depiction of the possibly-inhabited worlds of the World Mill. None of these are clickable yet, so to get anywhere please refer to the top-level map above.
