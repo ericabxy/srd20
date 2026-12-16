@@ -1,7 +1,9 @@
 ---
 title:       Spot
 keyability:  Wisdom
-notice: This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+notice: >
+  This material is Open Game Content, and is licensed for public use
+  under the terms of the Open Game License v1.0a.
 ---
 
 **Check:** The Spot skill is used to notice items that aren't immediately obvious and people who are attempting to hide. The GM may call for a Spot check by a character who is in a position to notice something. A character can also make a Spot check voluntarily if he or she wants to try to notice something in his or her vicinity.
