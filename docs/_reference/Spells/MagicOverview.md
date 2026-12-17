@@ -1,13 +1,15 @@
 ---
-author: AKSmith
-company: Wizards of the Coast
-date:   2003-07-02 14:30:00 -0800
-title: Magic Overview
+author:   AKSmith
+company:  Wizards of the Coast
+date:     2003-07-02 14:30:00 -0800
+title:    Magic Overview
+group:    Spells
+source:   SRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-## MAGIC OVERVIEW
+# MAGIC OVERVIEW
 
 A spell is a one-time magical effect. Spells come in two types: arcane (cast by bards, sorcerers, and wizards) and divine (cast by clerics, druids, and experienced paladins and rangers). Some spellcasters select their spells from a limited list of spells known, while others have access to a wide variety of options.
 

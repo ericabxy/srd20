@@ -44,4 +44,3 @@ A lock release gun can open a mechanical lock of cheap or average quality withou
 A character with the Cautious feat and at least 1 rank in this skill gets a +2 bonus on all Disable Device checks.
 
 **Time:** Disabling a simple mechanical device is a full-round action. Intricate or complex devices require 2d4 rounds.
-

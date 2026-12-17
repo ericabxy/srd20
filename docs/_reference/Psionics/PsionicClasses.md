@@ -345,7 +345,9 @@ The number of times a psion can manifest powers in a day is limited only by his 
 
 A psion simply knows his powers; they are ingrained in his mind. He does not need to prepare them (in the way that some spellcasters prepare their spells), though he must get a good night's sleep each day to regain all his spent power points.
 
-The Difficulty Class for saving throws against psion powers is 10 + the power's level + the psion's Intelligence modifier. **Maximum Power Level Known:** A psion begins play with the ability to learn 1st-level powers. As he attains higher levels, a psion may gain the ability to master more complex powers.
+The Difficulty Class for saving throws against psion powers is 10 + the power's level + the psion's Intelligence modifier.
+
+**Maximum Power Level Known:** A psion begins play with the ability to learn 1st-level powers. As he attains higher levels, a psion may gain the ability to master more complex powers.
 
 To learn or manifest a power, a psion must have an Intelligence score of at least 10 + the power's level.
 

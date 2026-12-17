@@ -1,10 +1,10 @@
 ---
 author:     asmith
-category:   Psionics
 company:    Wizards of the Coast
 date:       2004-04-07 11:08:00 -0800
-source:     SRD
 title:      Psionic Powers (D-F)
+group:      Psionics
+source:     SRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.

@@ -1,7 +1,9 @@
 ---
-author: AKSmith
-date: 2003-08-29 11:04:00 -0800
-title: Spells
+author:   AKSmith
+date:     2003-08-29 11:04:00 -0800
+title:    Spells
+group:    Modern Basics
+source:   MSRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
@@ -1139,7 +1141,7 @@ An invisible creature gains a +40 bonus on Hide checks if immobile, or a +20 bon
 
 The subject gets an enhancement bonus on Jump checks. The enhancement bonus is +10 at 1st level, +20 at 3rd level, and +30 at 5th level (the maximum).
 
-Keen Edge
+### Keen Edge
 
 **Transmutation**
 

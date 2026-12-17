@@ -43,7 +43,7 @@ The Arcane Arranger’s class skills are: Bluff (Cha), Computer Use (Int), Decip
 
 <table>
 <tbody>
-<tr class="odd">
+<tr>
 <td><h5>Table: The Arcane Arranger</h5></td>
 <td></td>
 <td></td>
@@ -52,8 +52,8 @@ The Arcane Arranger’s class skills are: Bluff (Cha), Computer Use (Int), Decip
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -62,18 +62,18 @@ The Arcane Arranger’s class skills are: Bluff (Cha), Computer Use (Int), Decip
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><p><strong>Special</strong></p></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -82,98 +82,98 @@ The Arcane Arranger’s class skills are: Bluff (Cha), Computer Use (Int), Decip
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+1</p></td>
-<td><p>Word on the street</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>False allegiance</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>Shadow resources</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>Pack rat</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+4</p></td>
-<td><p>Expert in your field</p></td>
-<td><p>+2</p></td>
-<td><p>+4</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+4</p></td>
-<td><p>Up my sleeve</p></td>
-<td><p>+3</p></td>
-<td><p>+4</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>+4</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>+4</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+3</p></td>
-<td><p>+4</p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>Word on the street</td>
+      <td>+0</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>False allegiance</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>Shadow resources</td>
+      <td>+1</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Pack rat</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>Expert in your field</td>
+      <td>+2</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>Up my sleeve</td>
+      <td>+3</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+4</td>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -182,18 +182,18 @@ The Arcane Arranger’s class skills are: Bluff (Cha), Computer Use (Int), Decip
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>10th</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>+5</p></td>
-<td><p>Up my sleeve</p></td>
-<td><p>+3</p></td>
-<td><p>+5</p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>Up my sleeve</td>
+      <td>+3</td>
+      <td>+5</td>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -296,7 +296,7 @@ The Archaic Weaponsmaster’s class skills are as follows: Climb (Str), Craft (m
 
 <table>
 <tbody>
-<tr class="odd">
+<tr>
 <td><h5>Table:The Archaic Weaponsmaster</h5></td>
 <td></td>
 <td></td>
@@ -305,8 +305,8 @@ The Archaic Weaponsmaster’s class skills are as follows: Climb (Str), Craft (m
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -315,18 +315,18 @@ The Archaic Weaponsmaster’s class skills are as follows: Climb (Str), Craft (m
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><p><strong>Special</strong></p></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -335,98 +335,98 @@ The Archaic Weaponsmaster’s class skills are as follows: Climb (Str), Craft (m
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>Weapon specialization</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>Imbue weapon +1</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>+3</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>Quick weapon draw</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+3</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>Expert in your field</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>+4</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>+5</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Weapon stun</p></td>
-<td><p>+4</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>+6</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Imbue weapon +2</p></td>
-<td><p>+4</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>+6</p></td>
-<td><p>+6</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Weapon specialization</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Imbue weapon +1</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Quick weapon draw</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Expert in your field</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Weapon stun</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Imbue weapon +2</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -435,8 +435,8 @@ The Archaic Weaponsmaster’s class skills are as follows: Climb (Str), Craft (m
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
+    </tr>
+    <tr>
 <td><h2>10th</h2></td>
 <td><h2>+7</h2></td>
 <td><h2>+7</h2></td>
@@ -445,8 +445,8 @@ The Archaic Weaponsmaster’s class skills are as follows: Climb (Str), Craft (m
 <td><h2>Increased weapon critical</h2></td>
 <td><h2>+5</h2></td>
 <td><h2>+4</h2></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -525,8 +525,8 @@ The Glamourist’s class skills are as follows: Bluff (Cha), Concentration (Con)
 
 <table>
 <tbody>
-<tr class="odd">
-<td><p><strong>Table:The Glamourist</strong></p></td>
+<tr>
+      <th>Table:The Glamourist</th>
 <td></td>
 <td></td>
 <td></td>
@@ -534,8 +534,8 @@ The Glamourist’s class skills are as follows: Bluff (Cha), Concentration (Con)
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -544,18 +544,18 @@ The Glamourist’s class skills are as follows: Bluff (Cha), Concentration (Con)
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
+    </tr>
+    <tr>
 <td><h5>Level</h5></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><p><strong>Special</strong></p></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -564,98 +564,98 @@ The Glamourist’s class skills are as follows: Bluff (Cha), Concentration (Con)
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-<td><p>Self-confidence</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-<td><p>+3</p></td>
-<td><p>+0</p></td>
-<td><p>Hidden motives</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>Hidden allegiance</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>Audience</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>Daze</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-<td><p>Utterly convincing</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>+4</p></td>
-<td><p>+3</p></td>
-<td><p>+6</p></td>
-<td><p>+3</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Self-confidence</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>Hidden motives</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Hidden allegiance</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Audience</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Daze</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>Utterly convincing</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -664,18 +664,18 @@ The Glamourist’s class skills are as follows: Bluff (Cha), Concentration (Con)
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>10th</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-<td><p>+7</p></td>
-<td><p>+3</p></td>
-<td><p>Charm person</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>Charm person</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -810,16 +810,16 @@ dead*
 
 <table>
 <tbody>
-<tr class="odd">
-<td><p class="heading">Cha Score</p></td>
-<td><p><strong>—Bonus Spells by Spell Level—</strong></p></td>
+<tr>
+<td><p class="heading">Cha Score</td>
+      <th>—Bonus Spells by Spell Level—</th>
 <td></td>
 <td></td>
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -827,17 +827,17 @@ dead*
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
+    </tr>
+    <tr>
 <td></td>
-<td><p><strong>1</strong></p></td>
-<td><p><strong>2</strong></p></td>
-<td><p><strong>3</strong></p></td>
-<td><p><strong>4</strong></p></td>
-<td><p><strong>5</strong></p></td>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
 <td></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -845,53 +845,53 @@ dead*
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>12–13</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
+    </tr>
+    <tr>
+      <td>12–13</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
 <td></td>
-</tr>
-<tr class="even">
-<td><p>14–15</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
+    </tr>
+    <tr>
+      <td>14–15</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>16–17</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
+    </tr>
+    <tr>
+      <td>16–17</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
 <td></td>
-</tr>
-<tr class="even">
-<td><p>18–19</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
+    </tr>
+    <tr>
+      <td>18–19</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>20–21</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
+    </tr>
+    <tr>
+      <td>20–21</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
 <td></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -899,17 +899,17 @@ dead*
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>22–23</p></td>
-<td><p>2</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
+    </tr>
+    <tr>
+      <td>22–23</td>
+      <td>2</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
 <td></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -917,125 +917,125 @@ dead*
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Mystic Level</strong></p></td>
-<td><p><strong>—Spells per Day by Spell Level—</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><p><strong>0</strong></p></td>
-<td><p><strong>1</strong></p></td>
-<td><p><strong>2</strong></p></td>
-<td><p><strong>3</strong></p></td>
-<td><p><strong>4</strong></p></td>
-<td><p><strong>5</strong></p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <th>Mystic Level</th>
+      <th>—Spells per Day by Spell Level—</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+    </tr>
+    <tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+    </tr>
+    <tr>
+<td></td>
+      <th>0</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+    </tr>
+    <tr>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>2</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>3</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>4</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>5</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>6</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>7</p></td>
-<td><p>6</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>8</p></td>
-<td><p>6</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>9</p></td>
-<td><p>6</p></td>
-<td><p>5</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-</tr>
-<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>6</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>6</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -1043,161 +1043,161 @@ dead*
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>10</p></td>
-<td><p>6</p></td>
-<td><p>5</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
 <td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Mystic Level</strong></p></td>
-<td><p><strong>—Mystic Spells Known—</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><p><strong>0</strong></p></td>
-<td><p><strong>1</strong></p></td>
-<td><p><strong>2</strong></p></td>
-<td><p><strong>3</strong></p></td>
-<td><p><strong>4</strong></p></td>
-<td><p><strong>5</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1</p></td>
-<td><p>4</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>2</p></td>
-<td><p>5</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>3</p></td>
-<td><p>5</p></td>
-<td><p>3</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>4</p></td>
-<td><p>6</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>5</p></td>
-<td><p>6</p></td>
-<td><p>4</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>6</p></td>
-<td><p>7</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>7</p></td>
-<td><p>7</p></td>
-<td><p>5</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>8</p></td>
-<td><p>8</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>9</p></td>
-<td><p>8</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>10</p></td>
-<td><p>9</p></td>
-<td><p>5</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-</tr>
-<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+    </tr>
+    <tr>
+      <th>Mystic Level</th>
+      <th>—Mystic Spells Known—</th>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+    </tr>
+    <tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+    </tr>
+    <tr>
+<td></td>
+      <th>0</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+    </tr>
+    <tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>4</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>5</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>5</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>6</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>6</td>
+      <td>4</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>7</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>7</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>8</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>8</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>9</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -1484,7 +1484,7 @@ The Speed Demon’s class skills are as follows: Balance (Dex), Concentration (C
 
 <table>
 <tbody>
-<tr class="odd">
+<tr>
 <td><h5>Table: The Speed Demon</h5></td>
 <td></td>
 <td></td>
@@ -1493,8 +1493,8 @@ The Speed Demon’s class skills are as follows: Balance (Dex), Concentration (C
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -1503,108 +1503,108 @@ The Speed Demon’s class skills are as follows: Balance (Dex), Concentration (C
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><p><strong>Special</strong></p></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-<td><p>Uncanny dodge X</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-<td><p>+3</p></td>
-<td><p>+0</p></td>
-<td><p>Hit the weak spot</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="even">
-<td><p>3rd</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>Bonus feat, vehicle empathy</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>4th</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>Need for speed</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>5th</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>Nursing the turns</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>6th</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>Bonus feat, commandeer</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>7th</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>Leadfoot</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>8th</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-<td><p>Redlining the needle</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>9th</p></td>
-<td><p>+6</p></td>
-<td><p>+3</p></td>
-<td><p>+6</p></td>
-<td><p>+3</p></td>
-<td><p>Bonus feat. restore vehicle</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="odd">
+    </tr>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Uncanny dodge X</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>Hit the weak spot</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Bonus feat, vehicle empathy</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Need for speed</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Nursing the turns</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Bonus feat, commandeer</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Leadfoot</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>Redlining the needle</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>Bonus feat. restore vehicle</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -1613,18 +1613,18 @@ The Speed Demon’s class skills are as follows: Balance (Dex), Concentration (C
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td><p>10th</p></td>
-<td><p>+7</p></td>
-<td><p>+3</p></td>
-<td><p>+7</p></td>
-<td><p>+3</p></td>
-<td><p>One with the machine</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="odd">
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>One with the machine</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -1815,7 +1815,7 @@ The Swashbuckler’s class skills are as follows: Balance (Dex), Climb (Str), Es
 
 <table>
 <tbody>
-<tr class="odd">
+<tr>
 <td><h5>Table: The Swashbuckler</h5></td>
 <td></td>
 <td></td>
@@ -1824,8 +1824,8 @@ The Swashbuckler’s class skills are as follows: Balance (Dex), Climb (Str), Es
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -1834,18 +1834,18 @@ The Swashbuckler’s class skills are as follows: Balance (Dex), Climb (Str), Es
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><p><strong>Special</strong></p></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -1854,98 +1854,98 @@ The Swashbuckler’s class skills are as follows: Balance (Dex), Climb (Str), Es
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-<td><p>Weapon focus</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-<td><p>+0</p></td>
-<td><p>Quick weapon draw</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>Weapon specialization</p></td>
-<td><p>+3</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>Find the mark</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>+4</p></td>
-<td><p>+3</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>+5</p></td>
-<td><p>+4</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>Greater weapon specialization</p></td>
-<td><p>+5</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>+6</p></td>
-<td><p>+4</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-<td><p>Deflect missiles</p></td>
-<td><p>+6</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>+6</p></td>
-<td><p>+4</p></td>
-<td><p>+6</p></td>
-<td><p>+3</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Weapon focus</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>Quick weapon draw</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Weapon specialization</td>
+      <td>+3</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Find the mark</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Greater weapon specialization</td>
+      <td>+5</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>Deflect missiles</td>
+      <td>+6</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+6</td>
+      <td>+2</td>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -1954,18 +1954,18 @@ The Swashbuckler’s class skills are as follows: Balance (Dex), Climb (Str), Es
 <td></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td><p>10th</p></td>
-<td><p>+7</p></td>
-<td><p>+5</p></td>
-<td><p>+7</p></td>
-<td><p>+3</p></td>
-<td><p>Touché</p></td>
-<td><p>+7</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+5</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>Touché</td>
+      <td>+7</td>
+      <td>+2</td>
+    </tr>
+    <tr>
 <td></td>
 <td></td>
 <td></td>
@@ -2044,23 +2044,123 @@ The Techno Mage’s class skills are as follows: Computer Use (Int), Concentrati
 
 **Skill Points at Each Level:** 7 + Intelligence modifier.
 
-|                            |                       |               |              |               |                                           |                   |                      |
-|----------------------------|-----------------------|---------------|--------------|---------------|-------------------------------------------|-------------------|----------------------|
-| **Table: The Techno Mage** |                       |               |              |               |                                           |                   |                      |
-|                            |                       |               |              |               |                                           |                   |                      |
-| **Level**                  | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**                               | **Defense Bonus** | **Reputation Bonus** |
-| 1st                        | +0                    | +0            | +1           | +0            | Arcane skills, arcane spells              | +1                | +0                   |
-| 2nd                        | +1                    | +0            | +2           | +0            | Machine empathy, arcane spells            | +1                | +0                   |
-| 3rd                        | +1                    | +1            | +2           | +1            | Bonus feat, arcane spells, program spell  | +2                | +1                   |
-| 4th                        | +2                    | +1            | +2           | +1            | Create homunculus, arcane spells          | +2                | +1                   |
-| 5th                        | +2                    | +1            | +3           | +1            | Arcane spontaneous casting, arcane spells | +3                | +1                   |
-| 6th                        | +3                    | +2            | +3           | +2            | Bonus feat, arcane spells                 | +3                | +2                   |
-| 7th                        | +3                    | +2            | +4           | +2            | Spell focus, arcane spells                | +4                | +2                   |
-| 8th                        | +4                    | +2            | +4           | +2            | Online casting, arcane spells             | +4                | +2                   |
-| 9th                        | +4                    | +3            | +4           | +3            | Bonus feat, arcane spells                 | +5                | +3                   |
-|                            |                       |               |              |               |                                           |                   |                      |
-| 10th                       | +5                    | +3            | +5           | +3            | Quicken spells, arcane spells             | +5                | +3                   |
-|                            |                       |               |              |               |                                           |                   |                      |
+<table>
+  <caption id="table-the-techno-mage">Table: The Techno Mage</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>Arcane skills, arcane spells</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Machine empathy, arcane spells</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Bonus feat, arcane spells, program spell</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Create homunculus, arcane spells</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Arcane spontaneous casting, arcane spells</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>Bonus feat, arcane spells</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Spell focus, arcane spells</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Online casting, arcane spells</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>Bonus feat, arcane spells</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>Quicken spells, arcane spells</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
@@ -2071,43 +2171,30 @@ The following features pertain to the Techno Mage advanced class.
 The Techno Mage can become proficient in the use of armor, and while his limitations are not as great as the traditional Mage, he still has a difficult time casting most arcane spells while wearing it. Armor restricts movement, making the complicated gestures needed to cast spells with somatic components harder to perform. When casting an arcane spell with a somatic component, the chance of arcane spell failure depends on the type of armor being worn, as shown below.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h5>Armor Type</h5></td>
-<td><p><strong>Arcane Spell Failure, Proficient</strong></p></td>
-<td><p><strong>Arcane Spell Failure, Nonproficient</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Light</p></td>
-<td><p>0%</p></td>
-<td><p>10%</p></td>
-</tr>
-<tr class="even">
-<td><p>Medium</p></td>
-<td><p>10%</p></td>
-<td><p>20%</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>Heavy</p></td>
-<td><p>20%</p></td>
-<td><p>30%</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <thead>
+    <tr>
+      <th>Armor Type</th>
+      <th>Arcane Spell Failure, Proficient</th>
+      <th>Arcane Spell Failure, Nonproficient</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Light</td>
+      <td>0%</td>
+      <td>10%</td>
+    </tr>
+    <tr>
+      <td>Medium</td>
+      <td>10%</td>
+      <td>20%</td>
+    </tr>
+    <tr>
+      <td>Heavy</td>
+      <td>20%</td>
+      <td>30%</td>
+    </tr>
+  </tbody>
 </table>
 
 **Spellfiles**
@@ -2327,10 +2414,8 @@ The Wildlord’s class skills are as follows: Climb (Str), Concentration (Con), 
 
 **Skill Points at Each Level:** 5 + Intelligence modifier.
 
-|                         |                       |               |              |               |                                 |                   |                      |
-|-------------------------|-----------------------|---------------|--------------|---------------|---------------------------------|-------------------|----------------------|
-| **Table: The Wildlord** |                       |               |              |               |                                 |                   |                      |
-|                         |                       |               |              |               |                                 |                   |                      |
+| **Table: The Wildlord** |
+
 | **Level**               | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**                     | **Defense Bonus** | **Reputation Bonus** |
 | 1st                     | +0                    | +2            | +0           | +2            | Animal empathy                  | +1                | +1                   |
 | 2nd                     | +1                    | +3            | +0           | +3            | Track, animal companion         | +1                | +1                   |
@@ -2399,7 +2484,7 @@ At 7th level, the Wildlord is considered to be a master of nature lore, animals,
 
 **Command/Rebuke Animals**
 
-At 8th level, the Wildlord may spend an action point to turn, command, or rebuke animals. This functions in the same manner as the ability to turn undead for the Acolyte*.*
+At 8th level, the Wildlord may spend an action point to turn, command, or rebuke animals. This functions in the same manner as the ability to turn undead for the Acolyte.
 
 **Transform Companion**
 
@@ -2409,43 +2494,39 @@ The Wildlord may, as a move action or part of a move action, cast the object to 
 
 **Command/Rebuke Magical Beasts**
 
-At 10th level, the Wildlord may spend an action point to turn, command, or rebuke magical beasts. This functions in the same manner as the ability to turn, command, or rebuke undead for the Acolyte*.*
+At 10th level, the Wildlord may spend an action point to turn, command, or rebuke magical beasts. This functions in the same manner as the ability to turn, command, or rebuke undead for the Acolyte.
 
 #### Animal Companions
 
 As the Wildlord grows in power and ability, so too does the power of her animal companion.
 
-|                 |              |                   |                 |                    |
-|-----------------|--------------|-------------------|-----------------|--------------------|
 | **Class Level** | **Bonus HD** | **Natural Armor** | **Str/DexAdj.** | **Special**        |
-|                 |              |                   |                 |                    |
+|-----------------|--------------|-------------------|-----------------|--------------------|
 | 2-3             | +0           | 0                 | +0              | Link, share spells |
 | 4–5             | +2           | 2                 | +1              | Evasion            |
 | 6               | +4           | 4                 | +2              | Devotion           |
 | 7               | +6           | 6                 | +3              | Multiattack        |
 | 8               | +8           | 8                 | +4              |                    |
 | 9               | +10          | 10                | +5              | Improved evasion   |
-|                 |              |                   |                 |                    |
 | 10              | +12          | 12                | +6              |                    |
-|                 |              |                   |                 |                    |
 
-*Class Level: *The level of the Wildlord.
+*Class Level:* The level of the Wildlord.
 
-*Bonus HD: *These are extra eight-sided (d8) Hit Dice, each of which gains a Constitution modifier, as normal. Remember that extra Hit Dice improve the animal companion’s base attack and base save bonuses. An animal companion’s base attack bonus is equal to a Wildlord whose level equals the animal’s HD. An animal companion has good Fortitude and Reflex saves (treat it as a character whose level equals the animal’s HD). The animal companion doesn’t gain any extra skill points or feats for bonus HD.
+*Bonus HD:* These are extra eight-sided (d8) Hit Dice, each of which gains a Constitution modifier, as normal. Remember that extra Hit Dice improve the animal companion’s base attack and base save bonuses. An animal companion’s base attack bonus is equal to a Wildlord whose level equals the animal’s HD. An animal companion has good Fortitude and Reflex saves (treat it as a character whose level equals the animal’s HD). The animal companion doesn’t gain any extra skill points or feats for bonus HD.
 
-*Natural Armor: *The number listed here is an improvement to the animal companion’s natural armor rating.
+*Natural Armor:* The number listed here is an improvement to the animal companion’s natural armor rating.
 
-*Str/Dex Adj.: *Add this figure to the animal companion’s Strength and Dexterity scores.
+*Str/Dex Adj.:* Add this figure to the animal companion’s Strength and Dexterity scores.
 
-*Link (Ex): *The Wildlord gains a +4 circumstance bonus on Animal Empathy and Handle Animal checks made regarding the animal companion.
+*Link (Ex):* The Wildlord gains a +4 circumstance bonus on Animal Empathy and Handle Animal checks made regarding the animal companion.
 
-*Evasion (Ex): *If the animal companion is subjected to an attack that normally allows a Reflex saving throw for half damage, it takes no damage if it makes a successful saving throw.
+*Evasion (Ex):* If the animal companion is subjected to an attack that normally allows a Reflex saving throw for half damage, it takes no damage if it makes a successful saving throw.
 
-*Devotion (Ex): *The animal companion’s devotion to its master is so complete, it gains a +4 morale bonus on all Will saves against Enchantment spells and effects.
+*Devotion (Ex):* The animal companion’s devotion to its master is so complete, it gains a +4 morale bonus on all Will saves against Enchantment spells and effects.
 
-*Multiattack (Ex): *The animal companion gains the Multiattack feat, if it has 3 or more natural attacks. If it does not have the requisite 3 or more natural attacks, the animal companion instead gains a second attack with its primary natural attack, albeit at a –5 to the base attack bonus.
+*Multiattack (Ex):* The animal companion gains the Multiattack feat, if it has 3 or more natural attacks. If it does not have the requisite 3 or more natural attacks, the animal companion instead gains a second attack with its primary natural attack, albeit at a –5 to the base attack bonus.
 
-*Improved Evasion (Ex): *If the animal companion is subjected to an attack that normally allows a Reflex saving throw for half damage, it takes no damage if it makes a successful saving throw and only half damage if the saving throw fails.
+*Improved Evasion (Ex):* If the animal companion is subjected to an attack that normally allows a Reflex saving throw for half damage, it takes no damage if it makes a successful saving throw and only half damage if the saving throw fails.
 
 ## PRESTIGE CLASSES
 
@@ -2481,10 +2562,8 @@ The Archmage’s class skills are as follows: Computer Use (Int), Concentration 
 
 **Skill Points at Each Level:** 7 + Intelligence modifier.
 
-|                         |                       |               |              |               |                      |                   |                      |
-|-------------------------|-----------------------|---------------|--------------|---------------|----------------------|-------------------|----------------------|
-| **Table: The Archmage** |                       |               |              |               |                      |                   |                      |
-|                         |                       |               |              |               |                      |                   |                      |
+| **Table: The Archmage** |
+
 | **Level**               | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**          | **Defense Bonus** | **Reputation Bonus** |
 | 1st                     | +0                    | +0            | +0           | +2            | Total spellcasting   | +1                | +2                   |
 | 2nd                     | +1                    | +0            | +0           | +3            | Increased spells/day | +1                | +2                   |
@@ -2545,108 +2624,69 @@ The Artificer’s class skills are as follows: Computer Use (Int), Concentration
 **Skill Points at Each Level:** 7 + Intelligence modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h5>Table: The Artificer</h5></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><p><strong>Special</strong></p></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>Craft artifice</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-<td><p>+3</p></td>
-<td><p>Craft artifice, bonus feat</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>3rd</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>Craft artifice</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>4th</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>Craft artifice, bonus feat</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>Craft artifice</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-the-artificer">Table: The Artificer</caption>
+  <tbody>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Craft artifice</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Craft artifice, bonus feat</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Craft artifice</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Craft artifice, bonus feat</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Craft artifice</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Class Features
@@ -2722,108 +2762,71 @@ The Ecclesiarch’s class skills are as follows: Concentration (Con), Craft (che
 **Skill Points at Each Level:** 5 + Intelligence modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h5>Table: The Ecclesiarch</h5></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><p><strong>Special</strong></p></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>Total spellcasting</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+3</p></td>
-<td><p>Increased spells/day</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>3rd</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>Total turning</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>4th</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>Increased spells/day</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>Innovative turning</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-the-ecclesiarch">Table: The Ecclesiarch</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Total spellcasting</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Increased spells/day</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Total turning</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Increased spells/day</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Innovative turning</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Class Features
@@ -2898,108 +2901,71 @@ The Holy/Unholy Knight’s class skills are as follows: Climb (Str), Diplomacy (
 **Skill Points at Each Level:** 5 + Intelligence modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h5>Table: The Holy/Unholy Knight</h5></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><p><strong>Special</strong></p></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
-<td><p>1st</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>Divine grace, divine spells</p></td>
-<td><p>+0</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>2nd</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-<td><p>+0</p></td>
-<td><p>+3</p></td>
-<td><p>Sense allegiance, divine spells</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>3rd</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>Smite allegiance, divine spells</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>4th</p></td>
-<td><p>+4</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>Divine touch, divine spells</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+5</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>Turn undead, divine spells</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-the-holy-unholy-knight">Table: The Holy/Unholy Knight</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Divine grace, divine spells</td>
+      <td>+0</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Sense allegiance, divine spells</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Smite allegiance, divine spells</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Divine touch, divine spells</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Turn undead, divine spells</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Class Features
@@ -3015,85 +2981,55 @@ The Holy/Unholy Knight doesn’t acquire spells from books, scrolls, or files, n
 The Holy/Unholy Knight receives no benefit to number of spells due to higher ability scores.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h5>Knight Level</h5></td>
-<td><p><strong>—Spells per Day by Spell Level—</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><h5>0</h5></td>
-<td><h5>1</h5></td>
-<td><h5>2</h5></td>
-<td><h5>3</h5></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>2</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>4</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <thead>
+    <tr>
+      <th rowspan="2">Knight Level</th>
+      <th colspan="4">Spells per Day by Spell Level</th>
+    </tr>
+    <tr>
+      <th>0</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+  </tbody>
 </table>
 
 **Divine Grace**

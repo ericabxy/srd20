@@ -363,8 +363,7 @@ If you have the ability to turn or rebuke more than one kind of creature each of
 
 **Benefit:** When you use a projectile weapon, such as a bow, its range increment increases by one-half (multiply by 1-1/2). When you use a thrown weapon, its range increment is doubled.
 
-**Special:** A fighter may select Far Shot as one of his fighter bonus
-feats.
+**Special:** A fighter may select Far Shot as one of his fighter bonus feats.
 
 ### FORGE RING \[ITEM CREATION\]
 
@@ -498,7 +497,7 @@ This feat allows spellcasters to acquire a new familiar from a nonstandard list,
 **Benefit:** When choosing a familiar, the creatures listed below are also available to the spellcaster. The spellcaster may choose a familiar with an alignment up to one step away on each of the alignment axes (lawful through chaotic, good through evil).
 
 | Familiar       | Alignment      | Arcane Spellcaster Level
-| -------------- | -------------- | ---
+| -------------- | -------------- | ------------------------
 | Shocker lizard | Neutral        | 5th
 | Stirge         | Neutral        | 5th
 | Formian worker | Lawful neutral | 7th
@@ -902,7 +901,7 @@ A 2nd-level ranger who has chosen the archery combat style is treated as having 
 
 **Special:** A fighter may select Ride-By Attack as one of his fighter bonus feats.
 
-### RUN \[GENERAL\] {#run}
+### RUN \[GENERAL\]
 
 **Benefit:** When running, you move five times your normal speed (if wearing medium, light, or no armor and carrying no more than a medium load) or four times your speed (if wearing heavy armor or carrying a heavy load). If you make a jump after a running start (see the Jump skill description), you gain a +4 bonus on your Jump check. While running, you retain your Dexterity bonus to AC.
 

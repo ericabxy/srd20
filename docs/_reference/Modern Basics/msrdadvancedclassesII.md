@@ -1,13 +1,16 @@
 ---
-author: AKSmith
-date: 2003-10-30 16:05:00
-title: Advanced Classes II
-source: MSRD
+author:   AKSmith
+date:     2003-10-30 16:05:00
+title:    Advanced Classes II
+group:    Modern Basics
+source:   MSRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-## CAMPAIGN ADVANCE CLASSES
+# ADVANCED CLASSES II
+
+## CAMPAIGN ADVANCED CLASSES
 
 ### SHADOW SLAYER
 
@@ -40,168 +43,121 @@ Balance (Dex), Climb (Str), Concentration (Con), Gather Information (Cha), Intim
 **Skill Points at Each Level:** 3 + Int modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h2>Table: The Shadow Slayer</h2></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><h2>Class Level</h2></td>
-<td><h2>Base Attack Bonus</h2></td>
-<td><h2>Fort Save</h2></td>
-<td><h2>Ref Save</h2></td>
-<td><h2>Will Save</h2></td>
-<td><h2>Special</h2></td>
-<td><h2>Defense Bonus</h2></td>
-<td><h2>Reputation Bonus</h2></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><h2>1st</h2></td>
-<td><h2>+1</h2></td>
-<td><h2>+1</h2></td>
-<td><h2>+1</h2></td>
-<td><h2>+1</h2></td>
-<td><h2>Detect Shadow</h2></td>
-<td><h2>+1</h2></td>
-<td><h2>+0</h2></td>
-</tr>
-<tr class="even">
-<td><h2>2nd</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>Shadow immunity</h2></td>
-<td><h2>+1</h2></td>
-<td><h2>+0</h2></td>
-</tr>
-<tr class="odd">
-<td><h2>3rd</h2></td>
-<td><h2>+3</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>Bonus feat</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>+0</h2></td>
-</tr>
-<tr class="even">
-<td><h2>4th</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>Slayer weapon</h2></td>
-<td><h2>+2</h2></td>
-<td><h2>+0</h2></td>
-</tr>
-<tr class="odd">
-<td><h2>5th</h2></td>
-<td><h2>+5</h2></td>
-<td><h2>+3</h2></td>
-<td><h2>+3</h2></td>
-<td><h2>+3</h2></td>
-<td><h2>Shadow enemy</h2></td>
-<td><h2>+3</h2></td>
-<td><h2>+1</h2></td>
-</tr>
-<tr class="even">
-<td><h2>6th</h2></td>
-<td><h2>+6</h2></td>
-<td><h2>+3</h2></td>
-<td><h2>+3</h2></td>
-<td><h2>+3</h2></td>
-<td><h2>Bonus feat</h2></td>
-<td><h2>+3</h2></td>
-<td><h2>+1</h2></td>
-</tr>
-<tr class="odd">
-<td><h2>7th</h2></td>
-<td><h2>+7</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>Shadow enemy</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>+1</h2></td>
-</tr>
-<tr class="even">
-<td><h2>8th</h2></td>
-<td><h2>+8</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>Fast healing</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>+1</h2></td>
-</tr>
-<tr class="odd">
-<td><h2>9th</h2></td>
-<td><h2>+9</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>+4</h2></td>
-<td><h2>Bonus feat</h2></td>
-<td><h2>+5</h2></td>
-<td><h2>+2</h2></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><h2>10th</h2></td>
-<td><h2>+10</h2></td>
-<td><h2>+5</h2></td>
-<td><h2>+5</h2></td>
-<td><h2>+5</h2></td>
-<td><h2>Word of slaying</h2></td>
-<td><h2>+5</h2></td>
-<td><h2>+2</h2></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-the-shadow-slayer">Table: The Shadow Slayer</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Detect Shadow</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Shadow immunity</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Slayer weapon</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Shadow enemy</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+7</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Shadow enemy</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+8</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Fast healing</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+9</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+10</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>Word of slaying</td>
+      <td>+5</td>
+      <td>+2</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Class Features
@@ -223,89 +179,60 @@ The amount of information gleaned by this uncanny awareness depends on how long 
 *Shadow Aura:* A creature of Shadow emanates an aura that links it to the supernatural dimension. The power of a Shadow aura depends on the type of creature or object emitting the aura and its Hit Dice or caster level.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3><sup>Creature/Object</sup></h3></td>
-<td><h3><sup>Rating</sup></h3></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Outsider</p></td>
-<td><p>HD</p></td>
-</tr>
-<tr class="even">
-<td><p>Magic item or spell</p></td>
-<td><p>Caster level x 1/2</p></td>
-</tr>
-<tr class="odd">
-<td><p>Aberration, construct, dragon, elemental, undead
-creature</p></td>
-<td><p>HD x 1/2</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>All other denizens of Shadow</p></td>
-<td><p>HD x 1/5</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong><sup>Rating</sup></strong></p></td>
-<td><p><strong><sup>Aura Power</sup></strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1 or lower</p></td>
-<td><p>Faint</p></td>
-</tr>
-<tr class="even">
-<td><p>2–4</p></td>
-<td><p>Moderate</p></td>
-</tr>
-<tr class="odd">
-<td><p>5–10</p></td>
-<td><p>Strong</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>11 or higher</p></td>
-<td><p>Overwhelming</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <th>Creature/Object</th>
+      <th>Rating</th>
+    </tr>
+    <tr>
+      <td>Outsider</td>
+      <td>HD</td>
+    </tr>
+    <tr>
+      <td>Magic item or spell</td>
+      <td>Caster level x 1/2</td>
+    </tr>
+    <tr>
+      <td>Aberration, construct, dragon, elemental, undead creature</td>
+      <td>HD &times; 1/2</td>
+    </tr>
+    <tr>
+      <td>All other denizens of Shadow</td>
+      <td>HD &times; 1/5</td>
+    </tr>
+    <tr>
+      <th>Rating</th>
+      <th>Aura Power</th>
+    </tr>
+    <tr>
+      <td>1 or lower</td>
+      <td>Faint</td>
+    </tr>
+    <tr>
+      <td>2–4</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <td>5–10</td>
+      <td>Strong</td>
+    </tr>
+    <tr>
+      <td>11 or higher</td>
+      <td>Overwhelming</td>
+    </tr>
+  </tbody>
 </table>
 
 If an aura falls into more than one strength category (for instance, if a creature and a magic item are in the same place and each emits an aura), the ability indicates the stronger of the two.
 
 **Length Aura Lingers:** How long a Shadow aura lingers after the creature or object has vacated the location depends on the aura’s original strength.
 
-|                                      |                         |
-|--------------------------------------|-------------------------|
-| **<sup>Original\ Aura\ Power</sup>** | **<sup>Duration</sup>** |
-|                                      |                         |
-| Faint                                | 1d6 minutes             |
-| Moderate                             | 1d6 x 10 minutes        |
-| Strong                               | 1d6 hours               |
-|                                      |                         |
-| Overwhelming                         | 1d6 days                |
-|                                      |                         |
+| Original Aura Power | Duration
+| ------------------- | --------
+| Faint               | 1d6 minutes
+| Moderate            | 1d6 &times; 10 minutes
+| Strong              | 1d6 hours
+| Overwhelming        | 1d6 days
 
 Each round, a Shadow Slayer can turn to detect the presence of Shadow in a new area. The ability can penetrate barriers, but 1 foot of stone, 1 inch of metal, or 3 feet of wood or dirt blocks it.
 
@@ -332,56 +259,47 @@ At 5th and 7th level, a Shadow Slayer selects a type of Shadow creature as a fav
 At each level after 5th, the Shadow Slayer may add +1 to the value of the bonus against each of his favored enemy types.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3><sup>Shadow Enemy Type</sup></h3></td>
-</tr>
-<tr class="even">
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Aberration</p></td>
-</tr>
-<tr class="even">
-<td><p>Construct</p></td>
-</tr>
-<tr class="odd">
-<td><p>Dragon</p></td>
-</tr>
-<tr class="even">
-<td><p>Elemental</p></td>
-</tr>
-<tr class="odd">
-<td><p>Fey</p></td>
-</tr>
-<tr class="even">
-<td><p>Giant</p></td>
-</tr>
-<tr class="odd">
-<td><p>Humanoid</p></td>
-</tr>
-<tr class="even">
-<td><p>Lycanthrope</p></td>
-</tr>
-<tr class="odd">
-<td><p>Magical beast</p></td>
-</tr>
-<tr class="even">
-<td><p>Monstrous humanoid</p></td>
-</tr>
-<tr class="odd">
-<td><p>Outsider</p></td>
-</tr>
-<tr class="even">
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Undead</p></td>
-</tr>
-<tr class="even">
-<td></td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <th>Shadow Enemy Type</th>
+    </tr>
+    <tr>
+      <td>Aberration</td>
+    </tr>
+    <tr>
+      <td>Construct</td>
+    </tr>
+    <tr>
+      <td>Dragon</td>
+    </tr>
+    <tr>
+      <td>Elemental</td>
+    </tr>
+    <tr>
+      <td>Fey</td>
+    </tr>
+    <tr>
+      <td>Giant</td>
+    </tr>
+    <tr>
+      <td>Humanoid</td>
+    </tr>
+    <tr>
+      <td>Lycanthrope</td>
+    </tr>
+    <tr>
+      <td>Magical beast</td>
+    </tr>
+    <tr>
+      <td>Monstrous humanoid</td>
+    </tr>
+    <tr>
+      <td>Outsider</td>
+    </tr>
+    <tr>
+      <td>Undead</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Fast Healing
@@ -392,16 +310,12 @@ Starting at 8th level, a Shadow Slayer gains the ability of fast healing. Every 
 
 At 10th level, a Shadow Slayer comes into his full power. By spending 1 action point and using an attack action, the Shadow Slayer can utter a word of power that can devastate creatures of Shadow. The word of slaying affects any denizens of Shadow within 15 feet of the Slayer. The ill effects depend on the Hit Dice of the creatures, as shown below.
 
-|                   |                       |
-|-------------------|-----------------------|
-| **<sup>HD</sup>** | **<sup>Effect</sup>** |
-|                   |                       |
-| 12 or more        | Dazed                 |
-| 8–11              | Stunned               |
-| 4–7               | Paralyzed             |
-|                   |                       |
-| 3 or less         | Killed                |
-|                   |                       |
+| HD         | Effect
+| ---------- | ------
+| 12 or more | Dazed
+| 8–11       | Stunned
+| 4–7        | Paralyzed
+| 3 or less  | Killed
 
 A dazed creature can’t act for 1d4 rounds. A stunned creature is stunned for 2d4 rounds. A paralyzed creature can’t move or act for 1d10 minutes. A killed creature dies (if it is living) or is destroyed (if it is a construct or an undead).
 
@@ -438,168 +352,121 @@ Craft (visual arts, writing) (Int), Decipher Script (Int), Drive (Dex), Escape A
 **Skill Points at Each Level:** 5 + Int modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Table: The Occultist</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Class Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><h3>Special</h3></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+1</p></td>
-<td><p>Arcane skills, spell resistance</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>Arcane research (scrolls)</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>Shadow contact</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>Bind Shadow creature</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+4</p></td>
-<td><p>Arcane research (items)</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+4</p></td>
-<td><p>Bind Shadow creature</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>+4</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>+4</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>10th</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>+5</p></td>
-<td><p>Banish</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-the-occultist">Table: The Occultist</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>Arcane skills, spell resistance</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Arcane research (scrolls)</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>Shadow contact</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Bind Shadow creature</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>Arcane research (items)</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>Bind Shadow creature</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>Banish</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Class Features
@@ -630,19 +497,15 @@ When you’re attempting to activate a magic item using this skill, you do so as
 
 You make Use Magic Device checks each time you activate a device such as a scroll or a wand. If you are using the check to emulate some quality in an ongoing manner, you need to make the checks once per hour.
 
-|                          |                   |
-|--------------------------|-------------------|
-| **<sup>Task</sup>**      | **<sup>DC</sup>** |
-|                          |                   |
+| Task                     | DC                |
+| ------------------------ | ----------------- |
 | Activate blindly         | 25                |
 | Decipher a written spell | 25 + spell level  |
 | Emulate class feature    | 20                |
 | Emulate ability score    | See text          |
 | Emulate allegiance       | 30                |
 | Use a scroll             | 20 + caster level |
-|                          |                   |
 | Use a wand               | 20                |
-|                          |                   |
 
 **Activate Blindly:** Some magic items are activated by special words, thoughts, or actions. You can activate such items as if you were using the activation word, thought, or action even if you’re not, and even if you don’t know it. You do have to use something equivalent. You have to speak, wave the item around, or otherwise attempt to get it to activate. You get a +2 bonus on the check if you’ve activated the item at least once in the past.
 
@@ -674,27 +537,23 @@ In addition, casting a spell from a scroll requires a minimum score of 10 + the 
 
 An Occultist has spell resistance equal to 5 + her Occultist level. It never interferes with her own spells, and she can voluntarily lower her spell resistance at any time.
 
-**Arcane Research (Scrolls)**
+#### Arcane Research (Scrolls)
 
 Starting at 2nd level, an Occultist can research spells and scribe scrolls. Indeed, the only way for an Occultist to cast an arcane spell is by using a scroll. The method and process is unique to the Occultist, and it differs from the Mage’s scribe scroll ability. There is no purchase DC or XP cost for the scrolls the Occultist gains with each new level attained in this class.
 
 When the Occultist attains 2nd level, and upon attaining each new level thereafter, she uncovers spell scrolls through arcane research and study. The GM randomly selects the spells contained on the scrolls, though the Occultist can make a Research check to select a certain number of her own spells. The table below shows how many scrolls of each spell level the Occultist receives upon gaining a new level, and how many of these can be researched at each level. A failed Research check indicates that the Occultist instead discovers all random spells.
 
-|                      |                  |                  |                  |                  |                         |
-|----------------------|------------------|------------------|------------------|------------------|-------------------------|
-| **<sup>Level</sup>** | **<sup>1</sup>** | **<sup>2</sup>** | **<sup>3</sup>** | **<sup>4</sup>** | **<sup>Research</sup>** |
-|                      |                  |                  |                  |                  |                         |
-| 2nd                  | 3                | —                | —                | —                | 1 (DC 20)               |
-| 3rd                  | 4                | —                | —                | —                | 2 (DC 23)               |
-| 4th                  | 5                | 2                | —                | —                | 3 (DC 25)               |
-| 5th                  | 5                | 3                | —                | —                | 4 (DC 28)               |
-| 6th                  | 5                | 4                | —                | —                | 5 (DC 30)               |
-| 7th                  | 6                | 5                | 2                | —                | 6 (DC 33)               |
-| 8th                  | 6                | 5                | 3                | —                | 7 (DC 35)               |
-| 9th                  | 6                | 5                | 4                | —                | 8 (DC 38)               |
-|                      |                  |                  |                  |                  |                         |
-| 10th                 | 7                | 6                | 5                | 2                | 9 (DC 40)               |
-|                      |                  |                  |                  |                  |                         |
+| Level | 1 | 2 | 3 | 4 | Research  |
+| ----- | - | - | - | - | --------- |
+| 2nd   | 3 | — | — | — | 1 (DC 20) |
+| 3rd   | 4 | — | — | — | 2 (DC 23) |
+| 4th   | 5 | 2 | — | — | 3 (DC 25) |
+| 5th   | 5 | 3 | — | — | 4 (DC 28) |
+| 6th   | 5 | 4 | — | — | 5 (DC 30) |
+| 7th   | 6 | 5 | 2 | — | 6 (DC 33) |
+| 8th   | 6 | 5 | 3 | — | 7 (DC 35) |
+| 9th   | 6 | 5 | 4 | — | 8 (DC 38) |
+| 10th  | 7 | 6 | 5 | 2 | 9 (DC 40) |
 
 So, at 2nd level, the Occultist gains three 1st-level arcane spell scrolls. One of these spells can be selected by the Occultist if she makes a successful Research check (DC 20); the other two spells are selected randomly. These are all the spell scrolls the Occultist has until she attains 3rd level. Once a spell is used, it disappears from the scroll that contained it. The Occultist may find other scrolls in the course of her adventures.
 
@@ -720,7 +579,7 @@ At 5th level, the Occultist can bind a Shadow creature with 2 HD or less.
 
 At 8th level, the Occultist can bind a Shadow creature with 4 HD or less.
 
-**Arcane Research (Items)**
+#### Arcane Research (Items)
 
 Starting at 7th level, an Occultist can perform research to find magic items. The method and process is unique to the Occultist. There is no purchase DC or XP cost for the magic items the Occultist gains with each new level attained in this class.
 
@@ -746,7 +605,7 @@ To qualify to become a Telepath, a character must fulfill the following criteria
 
 **Feat:** Wild Talent
 
-**Class Information**
+#### Class Information
 
 The following information pertains to the Telepath advanced class.
 
@@ -766,24 +625,123 @@ Autohypnosis (Wis), Bluff (Cha), Concentration (Con), Diplomacy (Cha), Gather In
 
 **Skill Points at Each Level:** 5 + Int modifier.
 
-|                         |                       |               |              |               |                                      |                   |                      |
-|-------------------------|-----------------------|---------------|--------------|---------------|--------------------------------------|-------------------|----------------------|
-| **Table: The Telepath** |                       |               |              |               |                                      |                   |                      |
-|                         |                       |               |              |               |                                      |                   |                      |
-| **Class Level**         | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**                          | **Defense Bonus** | **Reputation Bonus** |
-|                         |                       |               |              |               |                                      |                   |                      |
-| 1st                     | +0                    | +0            | +0           | +2            | Psionic skills, psionic powers       | +0                | +1                   |
-| 2nd                     | +1                    | +0            | +0           | +3            | Trigger power, psionic powers        | +1                | +1                   |
-| 3rd                     | +1                    | +1            | +1           | +3            | Bonus feat, psionic powers           | +1                | +1                   |
-| 4th                     | +2                    | +1            | +1           | +4            | Power crystal, psionic powers        | +1                | +2                   |
-| 5th                     | +2                    | +1            | +1           | +4            | Trigger power, psionic powers        | +2                | +2                   |
-| 6th                     | +3                    | +2            | +2           | +5            | Bonus feat, psionic powers           | +2                | +2                   |
-| 7th                     | +3                    | +2            | +2           | +5            | Combat manifestation, psionic powers | +2                | +3                   |
-| 8th                     | +4                    | +2            | +2           | +6            | Trigger power, psionic powers        | +3                | +3                   |
-| 9th                     | +4                    | +3            | +3           | +6            | Bonus feat, psionic powers           | +3                | +3                   |
-|                         |                       |               |              |               |                                      |                   |                      |
-| 10th                    | +5                    | +3            | +3           | +7            | Maximize power, psionic powers       | +3                | +4                   |
-|                         |                       |               |              |               |                                      |                   |                      |
+<table>
+  <caption id="table-the-telepath">Table: The Telepath</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Psionic skills, psionic powers</td>
+      <td>+0</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Trigger power, psionic powers</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Bonus feat, psionic powers</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Power crystal, psionic powers</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Trigger power, psionic powers</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Bonus feat, psionic powers</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Combat manifestation, psionic powers</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Trigger power, psionic powers</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Bonus feat, psionic powers</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Maximize power, psionic powers</td>
+      <td>+3</td>
+      <td>+4</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
@@ -797,42 +755,12 @@ A Telepath has access to the following psionic skills. These skills are consider
 
 **Check:** The DC and effect depend on the task you attempt.
 
-<table>
-<tbody>
-<tr class="odd">
-<td><h3><sup>Task</sup></h3></td>
-<td><h3><sup>DC</sup></h3></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Resist fear</p></td>
-<td><p>15</p></td>
-</tr>
-<tr class="even">
-<td><p>Memorize</p></td>
-<td><p>15</p></td>
-</tr>
-<tr class="odd">
-<td><p>Tolerate poison</p></td>
-<td><p>Poison’s DC</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Willpower</p></td>
-<td><p>20</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
+| Task            | DC          |
+| --------------- | ----------- |
+| Resist fear     | 15          |
+| Memorize        | 15          |
+| Tolerate poison | Poison’s DC |
+| Willpower       | 20          |
 
 **Resist Fear:** In response to a fear effect, you can make an Autohypnosis check on your next action even if you’ve been overcome by fear. A successful check grants you another saving throw with a +4 morale bonus to resist the fear effect.
 
@@ -862,16 +790,12 @@ If the check succeeds, you may continue with the action as normal. If the check 
 
 **Check:** You can identify psionic powers and effects.
 
-|                   |                                                                                                                                                     |
-|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| **<sup>DC</sup>** | **<sup>Task</sup>**                                                                                                                                 |
-|                   |                                                                                                                                                     |
-| 15 + power level  | Identify a psionic power as it manifests. (You must sense the power’s display or see some visible effect to identify a power.) You can’t try again. |
-| 20 + power level  | Identify a power that’s already in place and in effect. (You must be able to see or detect the effects of the power.) You can’t try again.          |
-| 20 + power level  | Identify materials created or shaped by psionics. You can’t try again.                                                                              |
-|                   |                                                                                                                                                     |
-| 30 or higher      | Understand a strange or unique psionic effect. You can’t try again.                                                                                 |
-|                   |                                                                                                                                                     |
+| DC                | Task
+| ----------------- | ----
+| 15 + power level  | Identify a psionic power as it manifests. (You must sense the power’s display or see some visible effect to identify a power.) You can’t try again.
+| 20 + power level  | Identify a power that’s already in place and in effect. (You must be able to see or detect the effects of the power.) You can’t try again.
+| 20 + power level  | Identify materials created or shaped by psionics. You can’t try again.
+| 30 or higher      | Understand a strange or unique psionic effect. You can’t try again.
 
 **Try Again?:** See above.
 
@@ -890,216 +814,160 @@ The Telepath’s selection of powers is extremely limited, although he enjoys ul
 The DC for saving throws to resist a psionic power is 10 + the power’s level + the Telepath’s key ability modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong><sup>Telepath Level</sup></strong></p></td>
-<td></td>
-<td><p><strong><sup>—</sup><sup>—</sup><sup> Powers Discovered by Level
-</sup><sup>—</sup><sup>—</sup></strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><h5><sup>Pts/Day</sup></h5></td>
-<td><p><strong><sup>0</sup></strong></p></td>
-<td><p><strong><sup>1</sup></strong></p></td>
-<td><p><strong><sup>2</sup></strong></p></td>
-<td><p><strong><sup>3</sup></strong></p></td>
-<td><p><strong><sup>4</sup></strong></p></td>
-<td><p><strong><sup>5</sup></strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>2</p></td>
-<td><p>3</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>7</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>10</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>15</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>20</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>27</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>34</p></td>
-<td><p>5</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>10th</p></td>
-<td><p>43</p></td>
-<td><p>6</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <thead>
+    <tr>
+      <th rowspan="2">Telepath Level</th>
+      <th rowspan="2">Pts/Day</th>
+      <th colspan="6">Powers Discovered by Level</th>
+    </tr>
+    <tr>
+      <th>0</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>2</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>7</td>
+      <td>4</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>10</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>15</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>20</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>27</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>34</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>43</td>
+      <td>6</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+  </tbody>
 </table>
 
 A Telepath can manifest a certain number of powers per day based on his available power points. (0-level powers have a special cost; see FX Basics.) He just pays the power point cost of a power to manifest it, no preparation necessary. The base number of power points available per day is shown on the table above. This number is improved by bonus points determined by the Telepath’s Charisma score, as shown on the table below.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3><sup>Cha Score</sup></h3></td>
-<td><h3><sup>Bonus Power Points per Day</sup></h3></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>12–13</p></td>
-<td><p>1</p></td>
-</tr>
-<tr class="even">
-<td><p>14–15</p></td>
-<td><p>3</p></td>
-</tr>
-<tr class="odd">
-<td><p>16–17</p></td>
-<td><p>5</p></td>
-</tr>
-<tr class="even">
-<td><p>18–19</p></td>
-<td><p>7</p></td>
-</tr>
-<tr class="odd">
-<td><p>20–21</p></td>
-<td><p>9</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>22–23</p></td>
-<td><p>11</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <thead>
+    <tr>
+      <th>Cha Score</th>
+      <th>Bonus Power Points per Day</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12–13</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>14–15</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>16–17</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>18–19</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>20–21</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>22–23</td>
+      <td>11</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Trigger Power
@@ -1167,168 +1035,121 @@ Autohypnosis (Wis), Balance (Dex), Climb (Str), Concentration (Con), Craft (visu
 **Skill Points at Each Level:** 3 + Int modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Table: The Battle Mind</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Class Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><h3>Special</h3></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>Psionic skills, psionic powers</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>Psi-blade, imprint tattoo, psionic powers</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>Bonus feat, psionic powers</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>+3</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>Psychic shield, psionic powers</p></td>
-<td><p>+3</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+3</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>Combat manifestation, psionic powers</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>+4</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Bonus feat, psionic powers</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>+5</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Improved psi-blade, psionic powers</p></td>
-<td><p>+5</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>+6</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Improved psychic shield, psionic powers</p></td>
-<td><p>+6</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>+6</p></td>
-<td><p>+6</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>Bonus feat, psionic powers</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>10th</p></td>
-<td><p>+7</p></td>
-<td><p>+7</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>Ultimate psi-blade, psionic powers</p></td>
-<td><p>+7</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-the-battle-mind">Table: The Battle Mind</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Psionic skills, psionic powers</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Psi-blade, imprint tattoo, psionic powers</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Bonus feat, psionic powers</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Psychic shield, psionic powers</td>
+      <td>+3</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Combat manifestation, psionic powers</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat, psionic powers</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Improved psi-blade, psionic powers</td>
+      <td>+5</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Improved psychic shield, psionic powers</td>
+      <td>+6</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat, psionic powers</td>
+      <td>+6</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Ultimate psi-blade, psionic powers</td>
+      <td>+7</td>
+      <td>+2</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Class Features
@@ -1343,16 +1164,12 @@ A Battle Mind has access to the following psionic skills. These skills are consi
 
 **Check:** The DC and effect depend on the task you attempt.
 
-|                     |                   |
-|---------------------|-------------------|
-| **<sup>Task</sup>** | **<sup>DC</sup>** |
-|                     |                   |
-| Resist fear         | 15                |
-| Memorize            | 15                |
-| Tolerate poison     | Poison’s DC       |
-|                     |                   |
-| Willpower           | 20                |
-|                     |                   |
+| Task            | DC          |
+| --------------- | ----------- |
+| Resist fear     | 15          |
+| Memorize        | 15          |
+| Tolerate poison | Poison’s DC |
+| Willpower       | 20          |
 
 **Resist Fear:** In response to a fear effect, you can make an Autohypnosis check on your next action even if you’ve been overcome by fear. A successful check grants you another saving throw with a +4 morale bonus to resist the fear effect.
 
@@ -1391,152 +1208,112 @@ The Battle Mind’s selection of powers is extremely limited and tied to combat.
 The DC for saving throws to resist a psionic power is 10 + the power’s level + the Battle Mind’s key ability modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong><sup>Battle Mind Level</sup></strong></p></td>
-<td></td>
-<td><h5><sup>Powers Discovered by Level</sup></h5></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><p><strong><sup>Pts/Day</sup></strong></p></td>
-<td><p><strong><sup>0</sup></strong></p></td>
-<td><p><strong><sup>1</sup></strong></p></td>
-<td><p><strong><sup>2</sup></strong></p></td>
-<td><p><strong><sup>3</sup></strong></p></td>
-<td><p><strong><sup>4</sup></strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>2</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>5</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>8</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>11</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>16</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>21</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>26</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>10th</p></td>
-<td><p>33</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <thead>
+    <tr>
+      <th rowspan="2">Battle Mind Level</th>
+      <th rowspan="2">Pts/Day</th>
+      <th colspan="5">Powers Discovered by Level</th>
+    </tr>
+    <tr>
+      <th>0</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>2</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>3</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>4</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>8</td>
+      <td>3</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>11</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>16</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>21</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>26</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>33</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+  </tbody>
 </table>
 
 A Battle Mind can manifest a certain number of powers per day based on her available power points. She just pays the power point cost of a power to manifest it, no preparation necessary. The number of power points available per day is shown above.
@@ -1614,168 +1391,121 @@ Computer Use (Int), Concentration (Con), Craft (chemical) (Int), Craft (pharmace
 **Skill Points at Each Level:** 7 + Int modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Table: The Mage</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Class Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><h3>Special</h3></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>Arcane skills, arcane spells, summon familiar</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+3</p></td>
-<td><p>Scribe scroll, arcane spells</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>Bonus feat, arcane spells, brew potion</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>Scribe tattoo, arcane spells</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+4</p></td>
-<td><p>Spell mastery, arcane spells</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+5</p></td>
-<td><p>Bonus feat, arcane spells</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+5</p></td>
-<td><p>Combat casting, arcane spells</p></td>
-<td><p>+4</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+6</p></td>
-<td><p>Spell mastery, arcane spells</p></td>
-<td><p>+4</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>+4</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>+6</p></td>
-<td><p>Bonus feat, arcane spells</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>10th</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>+7</p></td>
-<td><p>Maximize spell, arcane spells</p></td>
-<td><p>+5</p></td>
-<td><p>+4</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-the-mage">Table: The Mage</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Arcane skills, arcane spells, summon familiar</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Scribe scroll, arcane spells</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Bonus feat, arcane spells, brew potion</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Scribe tattoo, arcane spells</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Spell mastery, arcane spells</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Bonus feat, arcane spells</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Combat casting, arcane spells</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Spell mastery, arcane spells</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Bonus feat, arcane spells</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Maximize spell, arcane spells</td>
+      <td>+5</td>
+      <td>+4</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Class Features
@@ -1810,282 +1540,203 @@ Additionally, certain spells allow you to gain information about magic provided 
 
 **Time:** Unless otherwise indicated, using the Spellcraft skill is a move action.
 
-|                  |                                                                                                                                                                                                          |
-|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **DC**           | **Task**                                                                                                                                                                                                 |
-|                  |                                                                                                                                                                                                          |
-| 15 + spell level | Identify a spell being cast. (You must see or hear the spell’s verbal or somatic components.) You can’t try again.                                                                                       |
-| 15 + spell level | Learn a spell from a spellbook or scroll. You can’t try again for that spell until you gain at least 1 rank in Spellcraft.                                                                               |
-| 15 + spell level | Prepare a spell from a borrowed spellbook. One try per day.                                                                                                                                              |
-| 15 + spell level | When casting detect magical aura, determine the school of magic involved in the aura of a single item or creature you can see. (If the aura isn’t a spell effect, the DC is 15 + one-half caster level.) |
-| 20 + spell level | Identify a spell that’s already in place and in effect. (You must be able to see or detect the effects of the spell.) You can’t try again.                                                               |
-| 20 + spell level | Identify materials created or shaped by magic, such as noting that an iron wall is the result of a wall of iron spell. You can’t try again.                                                              |
-| 20 + spell level | Decipher a written spell (such as a scroll) without using read magic. One try per day.                                                                                                                   |
-| 25 + spell level | After rolling a saving throw against a spell targeted at you, determine what spell was cast upon you. This is a reaction.                                                                                |
-| 25               | Identify a potion. This takes 1 minute.                                                                                                                                                                  |
-|                  |                                                                                                                                                                                                          |
-| 30 or higher     | Understand a strange or unique magical effect. You can’t try again.                                                                                                                                      |
-|                  |                                                                                                                                                                                                          |
+| DC               | Task
+| ---------------- | ----
+| 15 + spell level | Identify a spell being cast. (You must see or hear the spell’s verbal or somatic components.) You can’t try again.
+| 15 + spell level | Learn a spell from a spellbook or scroll. You can’t try again for that spell until you gain at least 1 rank in Spellcraft.
+| 15 + spell level | Prepare a spell from a borrowed spellbook. One try per day.
+| 15 + spell level | When casting detect magical aura, determine the school of magic involved in the aura of a single item or creature you can see. (If the aura isn’t a spell effect, the DC is 15 + one-half caster level.)
+| 20 + spell level | Identify a spell that’s already in place and in effect. (You must be able to see or detect the effects of the spell.) You can’t try again.
+| 20 + spell level | Identify materials created or shaped by magic, such as noting that an iron wall is the result of a wall of iron spell. You can’t try again.
+| 20 + spell level | Decipher a written spell (such as a scroll) without using read magic. One try per day.
+| 25 + spell level | After rolling a saving throw against a spell targeted at you, determine what spell was cast upon you. This is a reaction.
+| 25               | Identify a potion. This takes 1 minute.
+| 30 or higher     | Understand a strange or unique magical effect. You can’t try again.
 
 #### Arcane Spells
 
 The Mage’s key characteristic is the ability to cast arcane spells. He is limited to a certain number of spells of each spell level per day, according to his Mage class level. In addition, the Mage receives bonus spells based on his Intelligence score. Determine the Mage’s total number of spells per day by consulting the two tables below.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3>Mage Level</h3></td>
-<td><p><strong>———— Spells per Day by Spell Level ————</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><p><strong>0</strong></p></td>
-<td><p><strong>1</strong></p></td>
-<td><p><strong>2</strong></p></td>
-<td><p><strong>3</strong></p></td>
-<td><p><strong>4</strong></p></td>
-<td><p><strong>5</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>3</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>4</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>4</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>4</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>4</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>4</p></td>
-<td><p>4</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>10th</p></td>
-<td><p>4</p></td>
-<td><p>4</p></td>
-<td><p>4</p></td>
-<td><p>3</p></td>
-<td><p>3</p></td>
-<td><p>2</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Int Score</strong></p></td>
-<td><p><strong>———— Bonus Spells by Spell Level ————</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><p><strong>0</strong></p></td>
-<td><p><strong>1</strong></p></td>
-<td><p><strong>2</strong></p></td>
-<td><p><strong>3</strong></p></td>
-<td><p><strong>4</strong></p></td>
-<td><p><strong>5</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>12–13</p></td>
-<td><p>—</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>14–15</p></td>
-<td><p>—</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>16–17</p></td>
-<td><p>—</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>18–19</p></td>
-<td><p>—</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>20–21</p></td>
-<td><p>—</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>22–23</p></td>
-<td><p>—</p></td>
-<td><p>2</p></td>
-<td><p>2</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-<td><p>1</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <thead>
+    <tr>
+      <th rowspan="2">Mage Level</th>
+      <th colspan="6">Spells per Day by Spell Level</th>
+    </tr>
+    <tr>
+      <th>0</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>4</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>4</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Int Score</th>
+      <th colspan="6">Bonus Spells by Spell Level</th>
+    </tr>
+    <tr>
+      <th>0</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12–13</td>
+      <td>—</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>14–15</td>
+      <td>—</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>16–17</td>
+      <td>—</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>18–19</td>
+      <td>—</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>20–21</td>
+      <td>—</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>22–23</td>
+      <td>—</td>
+      <td>2</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+  </tbody>
 </table>
 
 The Mage must prepare spells ahead of time by resting for 8 hours and spending 1 hour studying his spellbook. While studying, the Mage decides which spells to prepare. To learn, prepare, or cast a spell, the Mage must have an Intelligence score of at least 10 + the spell’s level.
@@ -2098,21 +1749,17 @@ The Difficulty Class for saving throws to resist the effects of a Mage’s spell
 
 The Mage can become proficient in the use of armor, but he still has a difficult time casting most arcane spells while wearing it. Armor restricts movement, making it harder to perform the complicated gestures needed to cast spells with somatic components. When casting an arcane spell with a somatic component, the chance of arcane spell failure depends on the type of armor being worn and whether the Mage has the appropriate Armor Proficiency feat, as shown below.
 
-|                |                                       |                                          |
-|----------------|---------------------------------------|------------------------------------------|
-| **Armor Type** | **Arcane Spell Failure (Proficient)** | **Arcane Spell Failure (Nonproficient)** |
-|                |                                       |                                          |
-| Light          | 10%                                   | 20%                                      |
-| Medium         | 20%                                   | 30%                                      |
-|                |                                       |                                          |
-| Heavy          | 30%                                   | 40%                                      |
-|                |                                       |                                          |
+| Armor Type | Arcane Spell Failure (Proficient) | Arcane Spell Failure (Nonproficient) |
+| ---------- | --------------------------------- | ------------------------------------ |
+| Light      | 10%                               | 20%                                  |
+| Medium     | 20%                               | 30%                                  |
+| Heavy      | 30%                               | 40%                                  |
 
 #### Spellbooks
 
 The Mage must study his spellbook each day to prepare his spells. The Mage can’t prepare any spell not recorded in his spellbook (except for read magic, which the Mage can prepare from memory). The Mage begins play with a spellbook containing all 0-level arcane spells and three 1st-level arcane spells of the player’s choice. For each point of Intelligence bonus the Mage has, his spellbook holds one additional 1st-level arcane spell. Each time the character attains a new level of Mage, he gains two new spells of any level or levels that he can cast, according to his new level. The Mage can also add spells found in other Mages’ spellbooks.
 
-### <sup>A\ spellbook\ can\ be\ an\ actual\ book\ or\ any\ other\ information\ storage\ device,\ such\ as\ a\ notebook\ computer,\ desktop\ computer,\ or\ PDA\ (personal\ data\ assistant).</sup>
+A spellbook can be an actual book or any other information storage device, such as a notebook computer, desktop computer, or PDA (personal data assistant).
 
 #### Summon Familiar
 
@@ -2160,8 +1807,8 @@ Depending on what kind of creature the familiar is, the master gains a special b
 
 *Spell Resistance (Ex):* The familiar of a Mage of 9th level or higher gains spell resistance equal to the Mage’s level + 5.
 
-|   Familiar         |   Special Benefit                                      |
-|--------------------|--------------------------------------------------------|
+| Familiar           | Special Benefit                                        |
+| ------------------ | ------------------------------------------------------ |
 | Bat                | Mage gains +3 bonus on Listen checks                   |
 | Cat                | Mage gains +3 bonus on Move Silently checks            |
 | Ferret             | Mage gains +2 bonus on Reflex saves                    |
@@ -2171,7 +1818,7 @@ Depending on what kind of creature the familiar is, the master gains a special b
 | Snake (Tiny viper) | Mage gains +3 bonus on Bluff checks                    |
 | Toad               | Mage gains +3 hit points                               |
 
-**Scribe Scroll**
+#### Scribe Scroll
 
 Starting at 2nd level, a Mage can create scrolls from which he or another spellcaster can cast a scribed spell. You can create a scroll of any spell you know. Scribing a scroll takes one day. The purchase DC for the raw materials to scribe a scroll is 13 + the scroll’s spell level + the scroll’s caster level.
 
@@ -2260,119 +1907,121 @@ Concentration (Con), Craft (structural, visual arts, writing) (Int), Diplomacy (
 **Skill Points at Each Level:** 5 + Int modifier.
 
 <table>
-<tr>
-  <th colspan=8>Table: The Acolyte</th>
-</tr>
-<tr>
-  <th>Class Level</th>
-  <th>Base Attack Bonus</th>
-  <th>Fort Save</th>
-  <th>Ref Save</th>
-  <th>Will Save</th>
-  <th>Special</th>
-  <th>Defense Bonus</th>
-  <th>Reputation Bonus</th>
-</tr>
-<tr>
-  <td>1st</td>
-  <td>+0</td>
-  <td>+2</td>
-  <td>+0</td>
-  <td>+2</td>
-  <td>Divine skills, divine spells</td>
-  <td>+1</td>
-  <td>+2</td>
-</tr>
-<tr>
-  <td>2nd</td>
-  <td>+1</td>
-  <td>+3</td>
-  <td>+0</td>
-  <td>+3</td>
-  <td>Turn or rebuke undead, divine spells</td>
-  <td>+1</td>
-  <td>+2</td>
-</tr>
-<tr>
-  <td>3rd</td>
-  <td>+2</td>
-  <td>+3</td>
-  <td>+1</td>
-  <td>+3</td>
-  <td>Bonus feat, divine spells</td>
-  <td>+2</td>
-  <td>+2</td>
-</tr>
-<tr>
-  <td>4th</td>
-  <td>+3</td>
-  <td>+4</td>
-  <td>+1</td>
-  <td>+4</td>
-  <td>Spontaneous cast, divine spells</td>
-  <td>+2</td>
-  <td>+3</td>
-</tr>
-<tr>
-  <td>5th</td>
-  <td>+3</td>
-  <td>+4</td>
-  <td>+1</td>
-  <td>+4</td>
-  <td>Combat casting, divine spells</td>
-  <td>+3</td>
-  <td>+3</td>
-</tr>
-<tr>
-  <td>6th</td>
-  <td>+4</td>
-  <td>+5</td>
-  <td>+2</td>
-  <td>+5</td>
-  <td>Bonus feat, divine spells</td>
-  <td>+3</td>
-  <td>+3</td>
-</tr>
-<tr>
-  <td>7th</td>
-  <td>+5</td>
-  <td>+5</td>
-  <td>+2</td>
-  <td>+5</td>
-  <td>Turn or rebuke magical beast, divine spells</td>
-  <td>+4</td>
-  <td>+4</td>
-</tr>
-<tr>
-  <td>8th</td>
-  <td>+6</td>
-  <td>+6</td>
-  <td>+2</td>
-  <td>+6</td>
-  <td>Turn or rebuke outsider, divine spells</td>
-  <td>+4</td>
-  <td>+4</td>
-</tr>
-<tr>
-  <td>9th</td>
-  <td>+6</td>
-  <td>+6</td>
-  <td>+3</td>
-  <td>+6</td>
-  <td>Bonus feat, divine spells</td>
-  <td>+5</td>
-  <td>+4</td>
-</tr>
-<tr>
-  <td>10th</td>
-  <td>+7</td>
-  <td>+7</td>
-  <td>+3</td>
-  <td>+7</td>
-  <td>Maximize spell, divine spells</td>
-  <td>+5</td>
-  <td>+5</td>
-</tr>
+  <caption id="table-the-acolyte">Table: The Acolyte</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Divine skills, divine spells</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Turn or rebuke undead, divine spells</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Bonus feat, divine spells</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Spontaneous cast, divine spells</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Combat casting, divine spells</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Bonus feat, divine spells</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Turn or rebuke magical beast, divine spells</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Turn or rebuke outsider, divine spells</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Bonus feat, divine spells</td>
+      <td>+5</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Maximize spell, divine spells</td>
+      <td>+5</td>
+      <td>+5</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Class Features
@@ -2423,177 +2072,185 @@ The Acolyte’s key characteristic is the ability to cast divine spells. (See Ch
 The Acolyte is limited to a certain number of spells of each spell level per day, according to her Acolyte class level. In addition, the Acolyte receives bonus spells based on her Wisdom score. Determine the Acolyte’s total number of spells per day by consulting the two tables below.
 
 <table>
-<tr>
-  <th rowspan=2>Acolyte Level</th>
-  <th colspan=6>Spells per Day by Spell Level</th>
-</tr>
-<tr>
-  <th>0</th>
-  <th>1</th>
-  <th>2</th>
-  <th>3</th>
-  <th>4</th>
-  <th>5</th>
-</tr>
-<tr>
-  <td>1st</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>2nd</td>
-  <td>4</td>
-  <td>3</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>3rd</td>
-  <td>4</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>4th</td>
-  <td>5</td>
-  <td>4</td>
-  <td>3</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>5th</td>
-  <td>5</td>
-  <td>4</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>6th</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>7th</td>
-  <td>6</td>
-  <td>5</td>
-  <td>4</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>8th</td>
-  <td>6</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>9th</td>
-  <td>6</td>
-  <td>5</td>
-  <td>5</td>
-  <td>4</td>
-  <td>3</td>
-  <td>2</td>
-</tr>
-<tr>
-  <td>10th</td>
-  <td>6</td>
-  <td>5</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-</tr>
+  <thead>
+    <tr>
+      <th rowspan=2>Acolyte Level</th>
+      <th colspan=6>Spells per Day by Spell Level</th>
+    </tr>
+    <tr>
+      <th>0</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>6</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>6</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+  </tbody>
 </table>
 
 <table>
-<tr>
-  <th rowspan=2>Wis Score</th>
-  <th colspan=6>Bonus Spells by Spell Level</th>
-</tr>
-<tr>
-  <th>0</th>
-  <th>1</th>
-  <th>2</th>
-  <th>3</th>
-  <th>4</th>
-  <th>5</th>
-</tr>
-<tr>
-  <td>12–13</td>
-  <td>—</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>14–15</td>
-  <td>—</td>
-  <td>1</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>16–17</td>
-  <td>—</td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>18–19</td>
-  <td>—</td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>20–21</td>
-  <td>—</td>
-  <td>2</td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>22–23</td>
-  <td>—</td>
-  <td>2</td>
-  <td>2</td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-</tr>
+  <thead>
+    <tr>
+      <th rowspan=2>Wis Score</th>
+      <th colspan=6>Bonus Spells by Spell Level</th>
+    </tr>
+    <tr>
+      <th>0</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12–13</td>
+      <td>—</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>14–15</td>
+      <td>—</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>16–17</td>
+      <td>—</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>18–19</td>
+      <td>—</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>20–21</td>
+      <td>—</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>22–23</td>
+      <td>—</td>
+      <td>2</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+  </tbody>
 </table>
 
 The Acolyte meditates or prays for her spells, receiving them through her own strength of faith or as divine inspiration. The Acolyte must spend 1 hour each day in quiet contemplation or supplication to regain her daily allotment of spells. Time spent resting has no effect on the Acolyte’s spell preparation. To learn, prepare, or cast a spell, an Acolyte must have a Wisdom score of at least 10 + the spell’s level.
@@ -2616,17 +2273,17 @@ Starting at 2nd level, an Acolyte gains the supernatural ability to affect undea
 
 *Turning Check:* First, roll a turning check to determine how powerful a creature you can turn. This is a Charisma check (1d20 + Charisma modifier). The table below shows the Hit Dice of the most powerful creature you can affect, relative to your Acolyte level. With a given turning attempt, you can’t turn any creature whose Hit Dice exceeds the result of your turning check.
 
-|   Turning Check Result   |   Most Powerful Creature Affected (Maximum Hit Dice)   |
-|--------------------------|--------------------------------------------------------|
-| 0 or lower               | Acolyte level –4                                       |
-| 1–3                      | Acolyte level –3                                       |
-| 4–6                      | Acolyte level –2                                       |
-| 7–9                      | Acolyte level –1                                       |
-| 10–12                    | Acolyte level                                          |
-| 13–15                    | Acolyte level +1                                       |
-| 16–18                    | Acolyte level +2                                       |
-| 19–21                    | Acolyte level +3                                       |
-| 22 or higher             | Acolyte level +4                                       |
+| Turning Check Result | Most Powerful Creature Affected (Maximum Hit Dice) |
+| -------------------- | -------------------------------------------------- |
+| 0 or lower           | Acolyte level –4                                   |
+| 1–3                  | Acolyte level –3                                   |
+| 4–6                  | Acolyte level –2                                   |
+| 7–9                  | Acolyte level –1                                   |
+| 10–12                | Acolyte level                                      |
+| 13–15                | Acolyte level +1                                   |
+| 16–18                | Acolyte level +2                                   |
+| 19–21                | Acolyte level +3                                   |
+| 22 or higher         | Acolyte level +4                                   |
 
 *Turning Damage:* If your turning check result is high enough to let you turn at least some of the undead (or other appropriate) creatures within 60 feet, roll 2d6 and add your Acolyte level and your Charisma modifier to the result to determine turning damage. That’s how many total Hit Dice of undead (or other) creatures you can turn on this attempt.
 
@@ -2672,7 +2329,7 @@ At 7th level, the Acolyte gains the supernatural ability to affect magical beast
 
 At 8th level, the Acolyte gains the supernatural ability to affect outsiders. This ability works just like turning undead and magical beasts, except the creature type is outsider. Outsiders, unlike undead creatures, can’t be destroyed or commanded. All other rules pertaining to turning apply. The number of times per day the Acolyte can make a turning attempt (3 + Cha modifier) does not increase.
 
-**Maximize Spell**
+#### Maximize Spell
 
 At 10th level, an Acolyte learns to cast some of her spells to maximum effect. All variable, numeric effects of a maximized spell automatically achieve their maximum values. A maximized spell deals the most possible points of damage, affects the maximum number of targets, and so forth, as appropriate. Saving throws and opposed checks are not affected. Spells without random variables are not affected.
 

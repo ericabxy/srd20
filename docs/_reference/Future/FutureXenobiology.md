@@ -1,13 +1,13 @@
 ---
-author: asmith
-date: 2004-08-24 13:43:00
-operator: Andy Smith
-title: Xenobiology
+author:     asmith
+date:       2004-08-24 13:43:00
+operator:   Andy Smith
+title:      Xenobiology
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-##### XENOBIOLOGY
+# XENOBIOLOGY
 
 ## XENOBIOLOGICAL HAZARDS
 

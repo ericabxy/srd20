@@ -34,7 +34,7 @@ layout: default
     <tr>
       <th>Item Creation</th>
       <td>
-        {% assign docs = site.features | where: "category", "item creation" %}
+        {% assign docs = site.features | where: "category", "item-creation" %}
         {% for doc in docs %}
           <a href='{{ doc.url }}'>{{ doc.title }}</a>
           {% unless forloop.last %}&bull;{% endunless %}
