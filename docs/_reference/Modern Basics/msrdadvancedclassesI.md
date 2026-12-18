@@ -56,168 +56,121 @@ The Soldier’s class skills (and the key ability for each skill) are: Demolitio
 **Skill Points at Each Level:** 5 + Int modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Table: The Soldier</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Class Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><h3>Special</h3></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation bonus</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-<td><p>Weapon Focus</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-<td><p>Weapon specialization</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>Tactical aid</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>Improved critical</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>+4</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>+5</p></td>
-<td><p>+4</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-<td><p>Improved reaction</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>+6</p></td>
-<td><p>+4</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-<td><p>Greater weapon specialization</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>+6</p></td>
-<td><p>+4</p></td>
-<td><p>+4</p></td>
-<td><p>+3</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>10th</p></td>
-<td><p>+7</p></td>
-<td><p>+5</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-<td><p>Critical strike</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-the-soldier">Table: The Soldier</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>Weapon Focus</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Weapon specialization</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Tactical aid</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Improved critical</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Improved reaction</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Greater weapon specialization</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>Critical strike</td>
+      <td>+5</td>
+      <td>+2</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Class Features
@@ -286,24 +239,123 @@ The Martial Artist’s class skills (and the key ability for each skill) are: Ba
 
 **Skill Points at Each Level:** 3 + Int modifier.
 
-|                               |                       |               |              |               |                         |                   |                      |
-|-------------------------------|-----------------------|---------------|--------------|---------------|-------------------------|-------------------|----------------------|
-| **Table: The Martial Artist** |                       |               |              |               |                         |                   |                      |
-|                               |                       |               |              |               |                         |                   |                      |
-| **Class Level**               | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**             | **Defense Bonus** | **Reputation Bonus** |
-|                               |                       |               |              |               |                         |                   |                      |
-| 1st                           | +1                    | +0            | +2           | +0            | Living weapon 1d6       | +1                | +0                   |
-| 2nd                           | +2                    | +0            | +3           | +0            | Flying kick             | +2                | +0                   |
-| 3rd                           | +3                    | +1            | +3           | +1            | Bonus feat              | +2                | +0                   |
-| 4th                           | +4                    | +1            | +4           | +1            | Living weapon 1d8       | +3                | +0                   |
-| 5th                           | +5                    | +1            | +4           | +1            | Iron fist (one attack)  | +4                | +1                   |
-| 6th                           | +6                    | +2            | +5           | +2            | Bonus feat              | +4                | +1                   |
-| 7th                           | +7                    | +2            | +5           | +2            | Flurry of blows         | +5                | +1                   |
-| 8th                           | +8                    | +2            | +6           | +2            | Living weapon 1d10      | +6                | +1                   |
-| 9th                           | +9                    | +3            | +6           | +3            | Bonus feat              | +6                | +2                   |
-|                               |                       |               |              |               |                         |                   |                      |
-| 10th                          | +10                   | +3            | +7           | +3            | Iron fist (all attacks) | +7                | +2                   |
-|                               |                       |               |              |               |                         |                   |                      |
+<table>
+  <caption id="table-the-martial-artist">Table: The Martial Artist</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Living weapon 1d6</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>Flying kick</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Living weapon 1d8</td>
+      <td>+3</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+5</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Iron fist (one attack)</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+7</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Flurry of blows</td>
+      <td>+5</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+8</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>Living weapon 1d10</td>
+      <td>+6</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+9</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+6</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+10</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>Iron fist (all attacks)</td>
+      <td>+7</td>
+      <td>+2</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Class Features
 
@@ -362,158 +414,121 @@ The Gunslinger’s class skills (and the key ability for each skill) are: Bluff 
 **Skill Points at Each Level:** 5 + Int modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3>Table: The Gunslinger</h3></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Class Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><p><strong>Special</strong></p></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>Close combat shot</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Weapon focus</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="even">
-<td><p>3rd</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>4th</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Defensive position</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>5th</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>Lightning shot</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>6th</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+3</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>7th</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>+4</p></td>
-<td><p>+4</p></td>
-<td><p>Sharp-shooting</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>8th</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-<td><p>+4</p></td>
-<td><p>+4</p></td>
-<td><p>Greater weapon focus</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>9th</p></td>
-<td><p>+6</p></td>
-<td><p>+3</p></td>
-<td><p>+4</p></td>
-<td><p>+4</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>10th</p></td>
-<td><p>+7</p></td>
-<td><p>+3</p></td>
-<td><p>+5</p></td>
-<td><p>+5</p></td>
-<td><p>Bullseye</p></td>
-<td><p>+5</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-the-gunslinger">Table: The Gunslinger</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Close combat shot</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Weapon focus</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Defensive position</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Lightning shot</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Sharp-shooting</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Greater weapon focus</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>Bullseye</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+  </tbody>
 </table>
 
 **Class Features**
@@ -584,19 +599,123 @@ The Infiltrator’s class skills (and the key ability for each skill) are: Balan
 
 The following features pertain to the Infiltrator advanced class.
 
-| **Table: The Infiltrator** |
-
-| **Class Level**            | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**              | **Defense Bonus** | **Reputation Bonus** |
-| 1st                        | +0                    | +0            | +2           | +0            | Sweep                    | +1                | +1                   |
-| 2nd                        | +1                    | +0            | +3           | +0            | Improvised implements    | +2                | +1                   |
-| 3rd                        | +1                    | +1            | +3           | +1            | Bonus feat               | +2                | +1                   |
-| 4th                        | +2                    | +1            | +4           | +1            | Improved evasion         | +3                | +2                   |
-| 5th                        | +2                    | +1            | +4           | +1            | Skill mastery            | +4                | +2                   |
-| 6th                        | +3                    | +2            | +5           | +2            | Bonus feat               | +4                | +2                   |
-| 7th                        | +3                    | +2            | +5           | +2            | Improvised weapon damage | +5                | +3                   |
-| 8th                        | +4                    | +2            | +6           | +2            | Improved sweep           | +6                | +3                   |
-| 9th                        | +4                    | +3            | +6           | +3            | Bonus feat               | +6                | +3                   |
-| 10th                       | +5                    | +3            | +7           | +3            | Without a trace          | +7                | +4                   |
+<table>
+  <caption id="table-the-infiltrator">Table: The Infiltrator</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Sweep</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>Improvised implements</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Improved evasion</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Skill mastery</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Improvised weapon damage</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>Improved sweep</td>
+      <td>+6</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+6</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>Without a trace</td>
+      <td>+7</td>
+      <td>+4</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Sweep
 
@@ -663,170 +782,121 @@ The Daredevil’s class skills (and the key ability for each skill) are: Balance
 **Skill Points at Each Level:** 5 + Int modifier.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Table: The Daredevil</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Class Level</strong></p></td>
-<td><p><strong>Base Attack Bonus</strong></p></td>
-<td><p><strong>Fort Save</strong></p></td>
-<td><p><strong>Ref Save</strong></p></td>
-<td><p><strong>Will Save</strong></p></td>
-<td><p><strong>Special</strong></p></td>
-<td><p><strong>Defense Bonus</strong></p></td>
-<td><p><strong>Reputation Bonus</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1st</p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>Fearless</p></td>
-<td><p>+1</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="even">
-<td><p>2nd</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>+0</p></td>
-<td><p>+0</p></td>
-<td><p>Nip-up</p></td>
-<td><p>+2</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>+1</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>+2</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>Action boost</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>5th</p></td>
-<td><p>+2</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>Adrenaline rush</p>
-<p>(one ability score)</p></td>
-<td><p>+4</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>6th</p></td>
-<td><p>+3</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>7th</p></td>
-<td><p>+3</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Delay damage</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td><p>8th</p></td>
-<td><p>+4</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>Adrenaline rush</p>
-<p>(two ability scores)</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>9th</p></td>
-<td><p>+4</p></td>
-<td><p>+6</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>Bonus feat</p></td>
-<td><p>+6</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>10th</p></td>
-<td><p>+5</p></td>
-<td><p>+7</p></td>
-<td><p>+3</p></td>
-<td><p>+3</p></td>
-<td><p>Damage threshold</p></td>
-<td><p>+7</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-the-daredevil">Table: The Daredevil</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Fearless</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Nip-up</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Action boost</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Adrenaline rush (one ability score)</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Delay damage</td>
+      <td>+5</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Adrenaline rush (two ability scores)</td>
+      <td>+6</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+6</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Damage threshold</td>
+      <td>+7</td>
+      <td>+3</td>
+    </tr>
+  </tbody>
 </table>
 
 ### Class Features
@@ -891,19 +961,123 @@ The Bodyguard’s class skills (and the key ability for each skill) are: Concent
 
 **Skill Points at Each Level:** 3 + Int modifier.
 
-| **Table: The Bodyguard** |
-
-| **Class Level**          | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**           | **Defense Bonus** | **Reputation Bonus** |
-| 1st                      | +0                    | +1            | +2           | +0            | Harm’s way            | +1                | +0                   |
-| 2nd                      | +1                    | +2            | +3           | +0            | Combat sense +1       | +1                | +0                   |
-| 3rd                      | +2                    | +2            | +3           | +1            | Bonus feat            | +2                | +1                   |
-| 4th                      | +3                    | +2            | +4           | +1            | Sudden action         | +2                | +1                   |
-| 5th                      | +3                    | +3            | +4           | +1            | Improved charge       | +3                | +1                   |
-| 6th                      | +4                    | +3            | +5           | +2            | Bonus feat            | +3                | +2                   |
-| 7th                      | +5                    | +4            | +5           | +2            | Defensive strike      | +4                | +2                   |
-| 8th                      | +6                    | +4            | +6           | +2            | Combat sense +2       | +4                | +2                   |
-| 9th                      | +6                    | +4            | +6           | +3            | Bonus feat            | +5                | +3                   |
-| 10th                     | +7                    | +5            | +7           | +3            | Blanket protection +5 | +3                |                      |
+<table>
+  <caption id="table-the-bodyguard">Table: The Bodyguard</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Harm’s way</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>Combat sense +1</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Sudden action</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Improved charge</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Defensive strike</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>Combat sense +2</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+5</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>Blanket protection +5</td>
+      <td>+3</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
 
 ### Class Features
 
@@ -967,31 +1141,133 @@ The Field Scientist’s class skills (and the key ability for each skill) are: C
 
 **Skill Points at Each Level:** 7 + Int modifier.
 
-| **Table: The Field Scientist** |
-
-| **Class Level**                | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**              | **Defense Bonus** | **Reputation Bonus** |
-|                                |                       |               |              |               |                          |                   |                      |
-| 1st                            | +0                    | +1            | +1           | +0            | Smart defense            | +0                | +0                   |
-| 2nd                            | +1                    | +2            | +2           | +0            | Scientific improvisation | +1                | +0                   |
-| 3rd                            | +1                    | +2            | +2           | +1            | Bonus feat               | +1                | +1                   |
-| 4th                            | +2                    | +2            | +2           | +1            | Skill mastery            | +1                | +1                   |
-| 5th                            | +2                    | +3            | +3           | +1            | Minor breakthrough       | +2                | +1                   |
-| 6th                            | +3                    | +3            | +3           | +2            | Bonus feat               | +2                | +2                   |
-| 7th                            | +3                    | +4            | +4           | +2            | Smart survival           | +2                | +2                   |
-| 8th                            | +4                    | +4            | +4           | +2            | Smart weapon             | +3                | +2                   |
-| 9th                            | +4                    | +4            | +4           | +3            | Bonus feat               | +3                | +3                   |
-|                                |                       |               |              |               |                          |                   |                      |
-| 10th                           | +5                    | +5            | +5           | +3            | Major breakthrough       | +3                | +3                   |
+<table>
+  <caption id="table-the-field-scientist">Table: The Field Scientist</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>Smart defense</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Scientific improvisation</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Skill mastery</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Minor breakthrough</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Smart survival</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Smart weapon</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>Major breakthrough</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Class Features
 
 The following features pertain to the Field Scientist advanced class.
 
-## Smart Defense
+#### Smart Defense
 
 A Field Scientist applies his or her Intelligence bonus and his or her Dexterity bonus to his or her Defense. Any situation that would deny the Field Scientist his or her Dexterity bonus to Defense also denies the Intelligence bonus.
 
-### Scientific Improvisation
+#### Scientific Improvisation
 
 At 2nd level, a Field Scientist gains the ability to improvise solutions using common objects and scientific know-how. This ability lets the Field Scientist create objects in a dramatic situation quickly and cheaply, but that have a limited duration.
 
@@ -1001,31 +1277,31 @@ Only objects that can normally be used more than once can be improvised.
 
 Electronic devices, special tools, weapons, mechanical devices, and more can be built with scientific improvisation. It takes a full-round action to make an object with scientific improvisation. The object, when put into use, lasts for a number of rounds equal to the Field Scientist’s class level, or until the end of the current encounter, before it breaks down. It can’t be repaired.
 
-### Bonus Feats
+#### Bonus Feats
 
 At 3rd, 6th, and 9th level, the Field Scientist gets a bonus feat. The bonus feat must be selected from the following list, and the Field Scientist must meet all the prerequisites of the feat to select it.
 
 Archaic Weapons Proficiency, Attentive, Cautious, Combat Expertise, Educated, Gearhead, Personal Firearms Proficiency, Point Blank Shot, Renown, Studious.
 
-### Skill Mastery
+#### Skill Mastery
 
 At 4th level, a Field Scientist selects a number of skills from his or her class list equal to 3 + his or her Intelligence modifier. When making a skill check using one of these skills, the Field Scientist may take 10 even if stress and distractions would normally prevent him or her from doing so.
 
-### Minor Breakthrough
+#### Minor Breakthrough
 
 Upon attaining 5th level, a Field Scientist receives credit for a minor scientific breakthrough that earns him or her the recognition of her peers. The Field Scientist chooses one of the following Knowledge skills: behavioral sciences, earth and life sciences, physical sciences, or technology. When dealing with others with at least 1 rank in the same Knowledge skill, the Field Scientist gains a +2 bonus on Reputation checks.
 
 This minor breakthrough also provides the Field Scientist with a +3 Wealth bonus increase.
 
-### Smart Survival
+#### Smart Survival
 
 A Field Scientist of 7th level or higher can spend 1 action point to reduce the damage dealt by a single attack or effect by 5 points.
 
-### Smart Weapon
+#### Smart Weapon
 
 At 8th level, the Field Scientist selects one weapon that he or she is proficient in and can use with one hand. With the selected weapon, the Field Scientist can use his or her Intelligence modifier instead of Strength or Dexterity modifier on attack rolls.
 
-### Major Breakthrough
+#### Major Breakthrough
 
 At 10th level, the Field Scientist gains a +2 bonus on Reputation checks when dealing with individuals who have at least 1 rank in any of the following Knowledge skills: behavioral sciences, earth and life sciences, physical sciences, or technology. This bonus stacks with the bonus provided by the minor breakthrough ability.
 
@@ -1053,24 +1329,122 @@ The Techie’s class skills (and the key ability for each skill) are: Computer U
 
 **Skill Points at Each Level:** 7 + Int modifier.
 
-|                       |                       |               |              |               |                 |                   |                      |
-|-----------------------|-----------------------|---------------|--------------|---------------|-----------------|-------------------|----------------------|
-| **Table: The Techie** |                       |               |              |               |                 |                   |                      |
-|                       |                       |               |              |               |                 |                   |                      |
-| **Class Level**       | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**     | **Defense Bonus** | **Reputation Bonus** |
-|                       |                       |               |              |               |                 |                   |                      |
-| 1st                   | +0                    | +0            | +0           | +2            | Jury-rig +2     | +1                | +0                   |
-| 2nd                   | +1                    | +0            | +0           | +3            | Extreme machine | +1                | +0                   |
-| 3rd                   | +1                    | +1            | +1           | +3            | Bonus feat      | +2                | +1                   |
-| 4th                   | +2                    | +1            | +1           | +4            | Build robot     | +2                | +1                   |
-| 5th                   | +2                    | +1            | +1           | +4            | Mastercraft     | +3                | +1                   |
-| 6th                   | +3                    | +2            | +2           | +5            | Bonus feat      | +3                | +2                   |
-| 7th                   | +3                    | +2            | +2           | +5            | Jury-rig +4     | +4                | +2                   |
-| 8th                   | +4                    | +2            | +2           | +6            | Mastercraft     | +4                | +2                   |
-| 9th                   | +4                    | +3            | +3           | +6            | Bonus feat      | +5                | +3                   |
-|                       |                       |               |              |               |                 |                   |                      |
-| 10th                  | +5                    | +3            | +3           | +7            | Mastercraft     | +5                | +3                   |
-|                       |                       |               |              |               |                 |                   |                      |
+<table>
+  <caption id="table-the-techie">Table: The Techie</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Jury-rig +2</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Extreme machine | +1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Build robot</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Mastercraft</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Jury-rig +4</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Mastercraft</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Mastercraft</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Class Features
 
@@ -1124,32 +1498,20 @@ Follow these steps to build a robot.
 **Wealth Check:** The purchase DC for the components needed to construct a robot is based on the robot’s size.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3>Size</h3></td>
-<td><h3>Purchase DC</h3></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Diminutive</p></td>
-<td><p>18</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Tiny</p></td>
-<td><p>15</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <th>Size</th>
+      <th>Purchase DC</th>
+    </tr>
+    <tr>
+      <td>Diminutive</td>
+      <td>18</td>
+    </tr>
+    <tr>
+      <td>Tiny</td>
+      <td>15</td>
+    </tr>
+  </tbody>
 </table>
 
 Make the Wealth check to purchase and gather the necessary components prior to starting construction.
@@ -1157,113 +1519,89 @@ Make the Wealth check to purchase and gather the necessary components prior to s
 **Construct Frame:** The robot’s body determines its size, shape, locomotion, and hit points. The DC of the Craft (mechanical) check is set by the robot’s size and modified by the form of locomotion selected.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Size</strong></p></td>
-<td><p><strong>Craft DC</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Diminutive</p></td>
-<td><p>15</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Tiny</p></td>
-<td><p>12</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Components</strong></p></td>
-<td><h4>DC Modifier</h4></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Frame Shape and Locomotion<strong> <sup>1</sup></strong></p></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>Bipedal</p></td>
-<td><p>+4</p></td>
-</tr>
-<tr class="odd">
-<td><p>Quadruped</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td><p>Treads</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>Wheels</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p>External Components <strong><sup>2</sup></strong></p></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Manipulators <strong><sup>3</sup></strong></p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td><p>Audio/visual sensor</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>Remote Range <strong><sup>1</sup></strong></p></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>Remote control link, 100 feet</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>Remote control link, 200 feet</p></td>
-<td><p>+3</p></td>
-</tr>
-<tr class="even">
-<td><p>Remote control link, 300 feet</p></td>
-<td><p>+5</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>1 Select only one of the options in this category.</p></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>2 Select one or more of the options in this category.</p></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>3 Necessary for a robot built to use any skill except Listen or
-Spot.</p></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <thead>
+    <tr>
+      <th>Size</th>
+      <th>Craft DC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Diminutive</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>Tiny</td>
+      <td>12</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th>Components</th>
+      <th>DC Modifier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="2">Frame Shape and Locomotion<sup>1</sup></td>
+    </tr>
+    <tr>
+      <td>&emsp;Bipedal</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>&emsp;Quadruped</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>&emsp;Treads</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>&emsp;Wheels</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td colspan="2">External Components<sup>2</sup></td>
+    </tr>
+    <tr>
+      <td>&emsp;Manipulators<sup>3</sup></td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>&emsp;Audio/visual sensor</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td colspan="2">Remote Range<sup>1</sup></td>
+    </tr>
+    <tr>
+      <td>&emsp;Remote control link, 100 feet</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>&emsp;Remote control link, 200 feet</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>&emsp;Remote control link, 300 feet</td>
+      <td>+5</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="2">1 Select only one of the options in this category.</td>
+    </tr>
+    <tr>
+      <td colspan="2">2 Select one or more of the options in this category.</td>
+    </tr>
+    <tr>
+      <td colspan="2">3 Necessary for a robot built to use any skill except Listen or Spot.</td>
+    </tr>
+  </tfoot>
 </table>
 
 Select a frame size and form, add manipulators and sensors as necessary, and choose a type of remote control link. Add all the modifiers to determine the check’s DC. Make the Craft (mechanical) check to construct the robot’s frame.
@@ -1326,24 +1664,123 @@ The Field Medic’s class skills (and the key ability for each skill) are: Compu
 
 **Skill Points at Each Level:** 5 + Int modifier.
 
-|                            |                       |               |              |               |                       |                   |                      |
-|----------------------------|-----------------------|---------------|--------------|---------------|-----------------------|-------------------|----------------------|
-| **Table: The Field Medic** |                       |               |              |               |                       |                   |                      |
-|                            |                       |               |              |               |                       |                   |                      |
-| **Class Level**            | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**           | **Defense Bonus** | **Reputation Bonus** |
-|                            |                       |               |              |               |                       |                   |                      |
-| 1st                        | +0                    | +2            | +0           | +1            | Medical specialist +1 | +1                | +1                   |
-| 2nd                        | +1                    | +3            | +0           | +2            | Expert healer         | +1                | +1                   |
-| 3rd                        | +1                    | +3            | +1           | +2            | Bonus feat            | +2                | +1                   |
-| 4th                        | +2                    | +4            | +1           | +2            | Medical mastery       | +2                | +2                   |
-| 5th                        | +2                    | +4            | +1           | +3            | Medical specialist +2 | +3                | +2                   |
-| 6th                        | +3                    | +5            | +2           | +3            | Bonus feat            | +3                | +2                   |
-| 7th                        | +3                    | +5            | +2           | +4            | Minor medical miracle | +4                | +3                   |
-| 8th                        | +4                    | +6            | +2           | +4            | Medical specialist +3 | +4                | +3                   |
-| 9th                        | +4                    | +6            | +3           | +4            | Bonus feat            | +5                | +3                   |
-|                            |                       |               |              |               |                       |                   |                      |
-| 10th                       | +5                    | +7            | +3           | +5            | Medical miracle       | +5                | +4                   |
-|                            |                       |               |              |               |                       |                   |                      |
+<table>
+  <caption id="table-the-field-medic">Table: The Field Medic</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>Medical specialist +1</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Expert healer</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>Medical mastery</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Medical specialist +2</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>Minor medical miracle</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>Medical specialist +3</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>Medical miracle</td>
+      <td>+5</td>
+      <td>+4</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Class Features
 
@@ -1403,19 +1840,123 @@ The Investigator’s class skills (and the key ability for each skill) are: Bluf
 
 **Skill Points at Each Level:** 5 + Int modifier.
 
-| **Table: The Investigator** |
-
-| **Class Level**             | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**         | **Defense Bonus** | **Reputation Bonus** |
-| 1st                         | +0                    | +0            | +1           | +1            | Profile             | +1                | +1                   |
-| 2nd                         | +1                    | +0            | +2           | +2            | Contact, low-level  | +1                | +1                   |
-| 3rd                         | +2                    | +1            | +2           | +2            | Bonus feat          | +2                | +1                   |
-| 4th                         | +3                    | +1            | +2           | +2            | Nonlethal force     | +2                | +2                   |
-| 5th                         | +3                    | +1            | +3           | +3            | Contact, mid-level  | +3                | +2                   |
-| 6th                         | +4                    | +2            | +3           | +3            | Bonus feat          | +3                | +2                   |
-| 7th                         | +5                    | +2            | +4           | +4            | Discern lie         | +4                | +3                   |
-| 8th                         | +6                    | +2            | +4           | +4            | Contact, high-level | +4                | +3                   |
-| 9th                         | +6                    | +3            | +4           | +4            | Bonus feat          | +5                | +3                   |
-| 10th                        | +7                    | +3            | +5           | +5            | Sixth sense         | +5                | +4                   |
+<table>
+  <caption id="table-the-investigator">Table: The Investigator</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Profile</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Contact, low-level</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Nonlethal force</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Contact, mid-level</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Discern lie</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Contact, high-level</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>Sixth sense</td>
+      <td>+5</td>
+      <td>+4</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Class Features
 
@@ -1485,19 +2026,123 @@ The Personality’s class skills (and the key ability for each skill) are: Bluff
 
 **Skill Points at Each Level:** 5 + Int modifier.
 
-| **Table: The Personality** |
-
-| **Class Level**            | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**            | **Defense Bonus** | **Reputation Bonus** |
-| 1st                        | +0                    | +1            | +1           | +0            | Unlimited access       | +0                | +2                   |
-| 2nd                        | +1                    | +2            | +2           | +0            | Bonus class skill      | +1                | +2                   |
-| 3rd                        | +1                    | +2            | +2           | +1            | Bonus feat             | +1                | +2                   |
-| 4th                        | +2                    | +2            | +2           | +1            | Royalty                | +1                | +3                   |
-| 5th                        | +2                    | +3            | +3           | +1            | Winning smile          | +2                | +3                   |
-| 6th                        | +3                    | +3            | +3           | +2            | Bonus feat             | +2                | +3                   |
-| 7th                        | +3                    | +4            | +4           | +2            | Bonus class skill      | +2                | +4                   |
-| 8th                        | +4                    | +4            | +4           | +2            | Royalty                | +3                | +4                   |
-| 9th                        | +4                    | +4            | +4           | +3            | Bonus feat             | +3                | +4                   |
-| 10th                       | +5                    | +5            | +5           | +3            | Compelling performance | +3                | +5                   |
+<table>
+  <caption id="table-the-personality">Table: The Personality</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>Unlimited access</td>
+      <td>+0</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Bonus class skill</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Royalty</td>
+      <td>+1</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Winning smile</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Bonus class skill</td>
+      <td>+2</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Royalty</td>
+      <td>+3</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>Compelling performance</td>
+      <td>+3</td>
+      <td>+5</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Class Features
 
@@ -1510,43 +2155,31 @@ When others would normally make a Diplomacy check or Bluff check to smooth-talk 
 When a Personality buys a ticket to a show or for transportation, he or she can make a Diplomacy check to get that ticket upgraded. DCs are given below.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Upgrade</strong></p></td>
-<td><h3>Diplomacy DC</h3></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Seat at sporting event to field pass</p></td>
-<td><p>10</p></td>
-</tr>
-<tr class="even">
-<td><p>Hotel room to suite</p></td>
-<td><p>15</p></td>
-</tr>
-<tr class="odd">
-<td><p>Concert or theater ticket to backstage pass</p></td>
-<td><p>20</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Economy transportation to first-class</p></td>
-<td><p>25</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <th>Upgrade</th>
+      <th>Diplomacy DC</th>
+    </tr>
+    <tr>
+      <td>Seat at sporting event to field pass</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>Hotel room to suite</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>Concert or theater ticket to backstage pass</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>Economy transportation to first-class</td>
+      <td>25</td>
+    </tr>
+  </tbody>
 </table>
 
-**Bonus Class Skill**
+### Bonus Class Skill
 
 At 2nd and again at 7th level, the Personality designates one cross-class skill as a class skill. Once designated, the skill is considered a class skill every time the character adds a new level of Personality.
 
@@ -1608,19 +2241,123 @@ The Negotiator’s class skills (and the key ability for each skill) are: Bluff 
 
 **Skill Points at Each Level:** 5 + Int modifier.
 
-| **Table: The Negotiator** |
-
-| **Class Level**           | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**                 | **Defense Bonus** | **Reputation Bonus** |
-| 1st                       | +0                    | +1            | +0           | +2            | Conceal motive              | +0                | +1                   |
-| 2nd                       | +1                    | +2            | +0           | +3            | React first                 | +1                | +1                   |
-| 3rd                       | +2                    | +2            | +1           | +3            | Bonus feat                  | +1                | +1                   |
-| 4th                       | +3                    | +2            | +1           | +4            | Talk down one opponent      | +1                | +2                   |
-| 5th                       | +3                    | +3            | +1           | +4            | No sweat                    | +2                | +2                   |
-| 6th                       | +4                    | +3            | +2           | +5            | Bonus feat                  | +2                | +2                   |
-| 7th                       | +5                    | +4            | +2           | +5            | Talk down several opponents | +2                | +3                   |
-| 8th                       | +6                    | +4            | +2           | +6            | Sow distrust                | +3                | +3                   |
-| 9th                       | +6                    | +4            | +3           | +6            | Bonus feat                  | +3                | +3                   |
-| 10th                      | +7                    | +5            | +3           | +7            | Talk down all opponents     | +3                | +4                   |
+<table>
+  <caption id="table-the-negotiator">Table: The Negotiator</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Conceal motive</td>
+      <td>+0</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>React first</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Talk down one opponent</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>No sweat</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Talk down several opponents</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Sow distrust</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Talk down all opponents</td>
+      <td>+3</td>
+      <td>+4</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Class Features
 

@@ -4,25 +4,22 @@ title: Ione
 
 # Ione, Moon of Iovis
 
-Ione is the fifth satellite of Iovis and the innermost to possess adequate gravity and atmosphere for habitation. It has a yellowish surface marked with volcanoes and fault lines. Geothermal vents provide warmth on its otherwise frigid surface. Water streams from mysterious aquifers and pools in shallow seas. The moon is home to thousands of people and myriad cultures. The thin atmosphere grants a clear view of Iovis slowly rotating overhead.
+<figure>
+  <img src="assets/GeraldEichstädtThomasThomopoulosCCByPJ_60_53_2_VOK.png" alt="Satellite view of Ione from somewhere above the Lerna Regio" style="float:left;padding-right:.5em;" width="240" />
+  <figcaption>Image: <a href="https://www.missionjuno.swri.edu/junocam/processing?id=16433">"IO PJ 60 53"</a> NASA / JPL / SwRI / MSSS / Gerald Eichstädt / Thomas Thomopoulos © cc by</figcaption>
+</figure>
 
-The moon is a young world on the cosmic scale. Long ago it was much more volcanically active, but those processes have settled to an intermediate stage where ashfall serves as a sort of proto-soil and waters cycle through underground caverns and surface seas. Mediating it all is what can only be described as an ancient terraforming process started by unknown benefactors. Huge enigmatic machines process and stabilize the thin atmosphere, convert geothermal heat into usable energy, and produce useful minerals and gasses.
+Ione is the innermost satellite of Iovis to possess ample gravity and atmosphere for habitation. Its surface has a yellowish appearance due to the sulfur ashfall mixed into its fertile soil.
 
-Ione is part of the [Outer Sky](OuterSky) campaign setting.
+The moon is a young world with lots of geothermal activity. Millennia of terraforming efforts have grown stable habitable zones on its surface with local water cycles, agricultural plains, rainforests, and large bodies of water all nestled between geothermal fault belts that power atmosphere generators and weather controllers.
 
-## Locations
-
-[The Ashen Reach](AshenReach)
+One such habitable zone is the [Ashen Reach](/AshenReach), an agrarian society with several cities nestled between a great sea and an inhospitable mountain range.
 
 ## The Earth-Shapers
 
-Long before known or recorded history, a technologically-advanced community set into motion a world-wide geological process on Ione, slowly making the surface habitable to Solar life.
+Long before known or recorded history, a technologically-advanced society set into motion a world-wide geological process on Ione, slowly making the surface habitable to Solar life.
 
-## Images
-
-![Satellite view of Ione from somewhere above the Lerna Regio](assets/GeraldEichstädtThomasThomopoulosCCByPJ_60_53_2_VOK.png 'Ione')
-
-Image Credit: "IO PJ 60 53" NASA / JPL / SwRI / MSSS / Gerald Eichstädt / Thomas Thomopoulos © cc by <https://www.missionjuno.swri.edu/junocam/processing?id=16433>
+Ione's sulfur-laced earth is still considered a kind of proto-soil, but even at this stage it is remarkably fertile. In some places the planet's waters cycle through underground caverns and surface seas instead of through the air as rain. Mediating it all is an ancient <span title="known as Earth-shaping to some locals">terraforming</span> process started by forgotten benefactors. Huge enigmatic machines process and stabilize the thin atmosphere, convert geothermal heat into usable energy, and produce useful minerals and gasses.
 
 ## External Resources
 

@@ -2,7 +2,7 @@
 title:      Cleric Group
 ---
 
-# Cleric Group
+# Cleric Group (Divine)
 
 __Hit Die:__ Eight-sided (d8).
 
@@ -10,18 +10,24 @@ __Skill Points:__ 2 + Int modifier.
 
 __Base Attack Bonus:__ Average (HD &times;&frac34;).
 
-## Cleric
+__Good Save Bonuses:__ Fortitude and Will.
 
-## Druid
+## Base Classes
 
-Two additional skill points per level.
+### Strict
 
-## Monk
+__[Cleric](/ClassesI#cleric)__
 
-Four additional skill points per level.
+__[Druid](/ClassesI#druid)__
 
-## Ranger
+__[Monk](/ClassesI#monk):__ Good Fort, Ref, and Will saves.
 
-Four additional skill points per level.
+## Prestige Classes
 
-+1 to base attack bonus at 1st, 5th, 9th, 13th, and 17th level.
+## Complete Divine
+
+__Favored Soul:__ d8; 2 + Int; Average Bab; Good Fort, Ref, and Will.
+
+__Shugenja:__ d6; 4 + Int; Poor Bab; Good Will.
+
+__Spirit Shaman:__ d8; 4 + Int; Average Bab; Good Fort and Will.

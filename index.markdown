@@ -9,10 +9,6 @@ list_title: Latest Posts
     <center><a href="/License">Read the License</a></center>
 </p>
 
-## Open Game Content
-
-The Srd20 Project maintains a reproduction of content designated Open Game Content by various authors writing sourcebooks for the D20 System. The main publications are the [_System Reference Document_](/SystemReferenceDocument) and the [_Modern System Reference Document_](/ModernSystemReferenceDocument).
-
 ## The World Mill
 
 The [_World Mill_](/WorldMill) is a science fiction setting spanning dozens of locations in the Solar System. Currently the setting includes [Ashen Reach](/AshenReach), a populated region on the Jovian moon Io.

@@ -2,7 +2,7 @@
 title:      Fighter Group
 ---
 
-# Fighter Group
+# Fighter Group (Warrior)
 
 __Hit Die:__ Ten-sided (d10).
 
@@ -10,16 +10,24 @@ __Skill Points:__ 2 + Int modifier.
 
 __Base Attack Bonus:__ Good (HD &times;1).
 
-## Barbarian
+__Good Saving Throw:__ Fortitude.
 
-Two additional hit points per level.
+## Base Classes
 
-Two additional skill points per level.
+__[Fighter](/ClassesI#fighter)__
 
-## Fighter
+__[Paladin](/ClassesII#paladin)__
 
-## Paladin
+__[Ranger (3e version)](/Ranger3E)__
 
-## Ranger
+## Prestige Classes
 
-Two additional skill points per level.
+[__Blackguard__](/PrestigeClasses#blackguard)
+
+## Complete Warrior
+
+__Hexblade:__ d10; 2 + Int; Good Bab; Good Will.
+
+__Samurai:__ d10; 2 + Int; Good Bab; Good Fort.
+
+__Swashbuckler:__ d10; 4 + Int; Good Bab; Good Fort.

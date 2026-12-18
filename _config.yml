@@ -26,6 +26,9 @@ collections:
   locations:
     output: true
     permalink: /:title
+  pages:
+    output: true
+    permalink: /:title
   powers:
     output: true
     permalink: /:title

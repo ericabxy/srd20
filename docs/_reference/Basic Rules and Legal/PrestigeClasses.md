@@ -743,48 +743,148 @@ The blackguard's class skills (and the key ability for each skill) are Concentra
 
 **Skill Points at Each Level:** 2 + Int modifier.
 
-#### Table: The Blackguard
-
-| Level | Base Attack Bonus | Fort Save | Ref Save | Will Save
-| ----- | :---------------: | :-------: | :------: | :-------:
-| 1st   | +1                | +2        |  0       |  0
-| 2nd   | +2                | +3        |  0       |  0
-| 3rd   | +3                | +3        | +1       | +1
-| 4th   | +4                | +4        | +1       | +1 
-| 5th   | +5                | +4        | +1       | +1 
-| 6th   | +6                | +5        | +2       | +2 
-| 7th   | +7                | +5        | +2       | +2
-| 8th   | +8                | +6        | +2       | +2 
-| 9th   | +9                | +6        | +3       | +3 
-| 10th  | +10               | +7        | +3       | +3
-
-| Level | Special
-| ----- | -------
-| 1st   | Aura of evil, *detect good,* poison use
-| 2nd   | Dark blessing, smite good 1/day
-| 3rd   | Command undead, aura of despair
-| 4th   | Sneak attack +1d6 
-| 5th   | Fiendish servant, smite good 2/day 
-| 6th   |
-| 7th   | Sneak attack +2d6
-| 8th   |
-| 9th   |
-| 10th  | Sneak attack +3d6, smite good 3/day
-
-#### Table: Blackguard Spells per Day
-
-| Level | 1st | 2nd | 3rd | 4th
-| ----- | :-: | :-: | :-: | :-:
-| 1st   |  0  | --- | --- | ---
-| 2nd   |  1  | --- | --- | ---
-| 3rd   |  1  |  0  | --- | ---
-| 4th   |  1  |  1  | --- | ---
-| 5th   |  1  |  1  |  0  | ---
-| 6th   |  1  |  1  |  1  | ---
-| 7th   |  2  |  1  |  1  |  0
-| 8th   |  2  |  1  |  1  |  1
-| 9th   |  2  |  2  |  1  |  1
-| 10th  |  2  |  2  |  2  |  1
+<table>
+  <caption id="table-the-blackguard">Table: The Blackguard</caption>
+  <thead>
+    <tr>
+      <th rowspan="2">Level</th>
+      <th rowspan="2">Base Attack Bonus</th>
+      <th rowspan="2">Fort Save</th>
+      <th rowspan="2">Ref Save</th>
+      <th rowspan="2">Will Save</th>
+      <th rowspan="2">Special</th>
+      <th colspan="4">Spells per Day</th>
+    </tr>
+    <tr>
+      <th>1st</th>
+      <th>2nd</th>
+      <th>3rd</th>
+      <th>4th</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Aura of evil, <em>detect good,</em> poison use</td>
+      <td>0</td>
+      <td>&mdash;</td>
+      <td>&mdash;</td>
+      <td>&mdash;</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Dark blessing, smite good 1/day</td>
+      <td>1</td>
+      <td>&mdash;</td>
+      <td>&mdash;</td>
+      <td>&mdash;</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Command undead, aura of despair</td>
+      <td>1</td>
+      <td>0</td>
+      <td>&mdash;</td>
+      <td>&mdash;</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Sneak attack +1d6</td>
+      <td>1</td>
+      <td>1</td>
+      <td>&mdash;</td>
+      <td>&mdash;</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Fiendish servant, smite good 2/day</td>
+      <td>1</td>
+      <td>1</td>
+      <td>0</td>
+      <td>&mdash;</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+6</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td></td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>&mdash;</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+7</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Sneak attack +2d6</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+8</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td></td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+9</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td></td>
+      <td>2</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+10</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Sneak attack +3d6, smite good 3/day</td>
+      <td>2</td>
+      <td>2</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Class Features
 
@@ -930,40 +1030,118 @@ The dragon disciple's class skills (and the key ability for each skill) are Conc
 
 **Skill Points at Each Level:** 2 + Int modifier.
 
-#### Table: The Dragon Disciple
-
-| Level | Base Attack Bonus | Fort Save | Ref Save | Will Save
-| ----- | :---------------: | :-------: | :------: | :-------:
-| 1st   | +0                | +2        | +0       | +2
-| 2nd   | +1                | +3        | +0       | +3
-| 3rd   | +2                | +3        | +1       | +3
-| 4th   | +3                | +4        | +1       | +4
-| 5th   | +3                | +4        | +1       | +4
-| 6th   | +4                | +5        | +2       | +5
-| 7th   | +5                | +5        | +2       | +5
-| 8th   | +6                | +6        | +2       | +6
-| 9th   | +6                | +6        | +3       | +6
-| 10th  | +7                | +7        | +3       | +7
-
-| Level | Special                                             | Bonus Spells
-| ----- | --------------------------------------------------- | :----------:
-| 1st   | Natural armor increase (+1)                         | 1
-| 2nd   | Ability boost (Str +2), claws and bite              | 1
-| 3rd   | Breath weapon (2d8)                                 | 0
-| 4th   | Ability boost (Str +2), natural armor increase (+2) | 1
-| 5th   | Blindsense 30 ft.                                   | 1
-| 6th   | Ability boost (Con +2)                              | 1
-| 7th   | Breath weapon (4d8), natural armor increase (+3)    | 0
-| 8th   | Ability boost (Int +2)                              | 1
-| 9th   | Wings                                               | 1
-| 10th  | Blindsense 60 ft., dragon apotheosis                | 0
+<table>
+  <caption id="table-the-dragon-disciple">Table: The Dragon Disciple</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Bonus Spells</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Natural armor increase (+1)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Ability boost (Str +2), claws and bite</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Breath weapon (2d8)</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Ability boost (Str +2), natural armor increase (+2)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Blindsense 30 ft.</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Ability boost (Con +2)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Breath weapon (4d8), natural armor increase (+3)</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Ability boost (Int +2)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Wings</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Blindsense 60 ft., dragon apotheosis</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Class Features
 
 All of the following are Class Features of the dragon disciple prestige class.
 
-**Weapon and Armor Proficiency:** Dragon disciples gain no proficiency
-with any weapon or armor.
+**Weapon and Armor Proficiency:** Dragon disciples gain no proficiency with any weapon or armor.
 
 **Bonus Spells:** Dragon disciples gain bonus spells as they gain levels in this prestige class, as if from having a high ability score, as given on [Table: The Dragon Disciple](#table-the-dragon-disciple). A bonus spell can be added to any level of spells the disciple already has the ability to cast.
 
@@ -1037,97 +1215,99 @@ The duelist's class skills (and the key ability for each skill) are Balance (Dex
 **Skill Points at Each Level:** 4 + Int modifier.
 
 <table>
-  <tr>
-    <th colspan=6>Table: The Duelist</th>
-  </tr>
-  <tr>
-    <th>Level</th>
-    <th>Base Attack Bonus</th>
-    <th>Fort Save</th>
-    <th>Ref Save</th>
-    <th>Will Save</th>
-    <th>Special</th>
-  </tr>
-  <tr>
-    <td>1st</td>
-    <td>+1</td>
-    <td>+0</td>
-    <td>+2</td>
-    <td>+0</td>
-    <td>Canny defense</td>
-  </tr>
-  <tr>
-    <td>2nd</td>
-    <td>+2</td>
-    <td>+0</td>
-    <td>+3</td>
-    <td>+0</td>
-    <td>Improved reaction +2</td>
-  </tr>
-  <tr>
-    <td>3rd</td>
-    <td>+3</td>
-    <td>+1</td>
-    <td>+3</td>
-    <td>+1</td>
-    <td>Enhanced mobility</td>
-  </tr>
-  <tr>
-    <td>4th</td>
-    <td>+4</td>
-    <td>+1</td>
-    <td>+4</td>
-    <td>+1</td>
-    <td>Grace</td>
-  </tr>
-  <tr>
-    <td>5th</td>
-    <td>+5</td>
-    <td>+1</td>
-    <td>+4</td>
-    <td>+1</td>
-    <td>Precise strike +1d6</td>
-  </tr>
-  <tr>
-    <td>6th</td>
-    <td>+6</td>
-    <td>+2</td>
-    <td>+5</td>
-    <td>+2</td>
-    <td>Acrobatic charge</td>
-  </tr>
-  <tr>
-    <td>7th</td>
-    <td>+7</td>
-    <td>+2</td>
-    <td>+5</td>
-    <td>+2</td>
-    <td>Elaborate parry</td>
-  </tr>
-  <tr>
-    <td>8th</td>
-    <td>+8</td>
-    <td>+2</td>
-    <td>+6</td>
-    <td>+2</td>
-    <td>Improved reaction +4</td>
-  </tr>
-  <tr>
-    <td>9th</td>
-    <td>+9</td>
-    <td>+3</td>
-    <td>+6</td>
-    <td>+3</td>
-    <td>Deflect Arrows</td>
-  </tr>
-  <tr>
-    <td>10th</td>
-    <td>+10</td>
-    <td>+3</td>
-    <td>+7</td>
-    <td>+3</td>
-    <td>Precise strike +2d6</td>
-  </tr>
+  <caption id="table-the-duelist">Table: The Duelist</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Canny defense</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>Improved reaction +2</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Enhanced mobility</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Grace</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+5</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Precise strike +1d6</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Acrobatic charge</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+7</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Elaborate parry</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+8</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>Improved reaction +4</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+9</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>Deflect Arrows</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+10</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>Precise strike +2d6</td>
+    </tr>
+  </tbody>
 </table>
 
 ### Class Features
