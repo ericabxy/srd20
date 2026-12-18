@@ -1,4 +1,6 @@
 ---
+title:      License - Unearthed Arcana
+permalink:  /LicenseUnearthedArcana
 ---
 
 OPEN GAME LICENSE Version 1.0a

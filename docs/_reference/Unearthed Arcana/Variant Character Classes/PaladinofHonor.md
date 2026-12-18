@@ -1,0 +1,3 @@
+---
+title:      Paladin of Honor
+---

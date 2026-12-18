@@ -1,5 +1,6 @@
 ---
-title: Copying
+title:      Copying - Unearthed Arcana
+permalink:  /CopyingUnearthedArcana
 ---
 
 __Product Identity:__ The following items are hereby identiﬁed as Product Identity, as deﬁned in the Open Gaming License version 1.0a, Section 1(e), and are not Open Content: All trademarks, registered trademarks, proper names (characters, deities, artifacts, places, etc.), artwork, trade dress, and the names and game statistics for the following monsters: beholder, displacer beast, gauth, githyanki, githzerai, mind ﬂayer, slaad, umber hulk, and yuan-ti.

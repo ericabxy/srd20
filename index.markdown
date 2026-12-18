@@ -6,7 +6,6 @@ list_title: Latest Posts
 <p>
     <center><big>Welcome to the Srd20 Project,</big></center>
     <center>a collection of rules, characters, and scenarios that are free to copy, modify, and distribute.</center>
-    <center><a href="/License">Read the License</a></center>
 </p>
 
 ## The World Mill
