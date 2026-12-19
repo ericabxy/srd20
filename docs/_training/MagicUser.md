@@ -28,7 +28,11 @@ __Skill Points:__ 2 + Intelligence modifier.
 
 __Bonus Feat:__ 1st, 5th, 10th, 15th, and 20th level.
 
-__Spells:__ A magic-user can prepare and cast three 0-level spells per day. She begins play knowing all of the following 0-level spells: _[daze](/Daze), [detect magical aura](/DetectMagicalAura), [light](/Light), [mage hand](/MageHand), [message](/Message), [prestidigitation](/Prestidigitation), [read magic](/ReadMagic),_ and _[resistance](/Resistance)_.
+__Spells:__ 
+
+_0-level Spells:_ A magic-user can prepare and cast three 0-level spells per day. This capacity increases to 4/day at caster level 2nd.
+
+She begins play knowing all of the following 0-level spells: _[daze](/Daze), [detect magical aura](/DetectMagicalAura), [light](/Light), [mage hand](/MageHand), [message](/Message), [prestidigitation](/Prestidigitation), [read magic](/ReadMagic),_ and _[resistance](/Resistance)_.
 
 _1st-level Spells:_ A wizard can prepare and cast one 1st-level spell per day. This capacity increases to 2/day at caster level 2nd, 3/day at caster level 4th, and 4/day at caster level 7th.
 
