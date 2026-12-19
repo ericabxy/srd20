@@ -287,11 +287,9 @@ The aboleth mage uses a number of spells, such as *displacement*, *greater invis
 
 *Typical Wizard Spells Prepared* (4/6/5/4/4/3; save DC 15 + spell level): 0---*daze, detect magic* (2), *resistance*; 1st---*alarm, charm person, color spray, mage armor, magic missile* (2); 2nd---*blur, bulls strength, darkness, fox's cunning, see invisibilty;* 3rd---*dispel magic, displacement, fly, lightning bolt;* 4th---*greater invisibility*, *phantasmal killer, scrying, stoneskin;* 5th---*hold monster,* empowered *lightning bolt, wall of force.*
 
-ACHAIERAI
+## ACHAIERAI
 
-  ---------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------
-                                          | Large Outsider (Evil, Extraplanar, Lawful)
-                                           
+|                           | Large Outsider (Evil, Extraplanar, Lawful)
 | **Hit Dice:**             | 6d8+12 (39 hp)
 | **Initiative:**           | +1
 | **Speed:**                | 50 ft. (10 squares)
@@ -312,41 +310,25 @@ ACHAIERAI
 | **Treasure:**             | Double standard
 | **Alignment:**            | Always lawful evil
 | **Advancement:**          | 7--12 HD (Large); 13--18 HD (Huge)
-                                           
 | **Level Adjustment:**     | ---
-                                           
-  ---------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------
 
-Achaierais are massive, 15-foot-tall flightless birds that inhabit
-lawful planes of battle and are only occasionally encountered elsewhere.
-
+Achaierais are massive, 15-foot-tall flightless birds that inhabit lawful planes of battle and are only occasionally encountered elsewhere.
 
 Achaierais speak Infernal. They weigh about 750 pounds.
 
-COMBAT
+### COMBAT
 
-In close combat, an achaierai lashes out with two of its four legs and
-snaps with its powerful beak. It makes frequent use of its Spring Attack
-feat to strike quickly and then retreat out of range before an enemy can
-counterattack.
+In close combat, an achaierai lashes out with two of its four legs and snaps with its powerful beak. It makes frequent use of its Spring Attack feat to strike quickly and then retreat out of range before an enemy can counterattack.
 
-An achaierai's natural weapons, as well as any weapons it wields, are
-treated as evil-aligned and lawfulaligned for the purpose of overcoming
-damage reduction.
+An achaierai's natural weapons, as well as any weapons it wields, are treated as evil-aligned and lawful-aligned for the purpose of overcoming damage reduction.
 
-**Black Cloud (Ex):** Up to three times per day an
-achaierai can release a choking, toxic black cloud.
+**Black Cloud (Ex):** Up to three times per day an achaierai can release a choking, toxic black cloud.
 
-Those other than achaierai within 10 feet instantly take 2d6 points of
-damage. They must also succeed on a DC 15 Fortitude save or be affected
-for 3 hours as though by an *[insanity *[spell
-(caster level 16th). The save DC is Constitution-based.
+Those other than achaierai within 10 feet instantly take 2d6 points of damage. They must also succeed on a DC 15 Fortitude save or be affected for 3 hours as though by an *insanity* spell (caster level 16th). The save DC is Constitution-based.
 
 ## ALLIP
 
-  ---------------------------------------- --------------------------------------------------------------------------------------------------------
-                                           Medium Undead (Incorporeal)
-                                           
+|                           | Medium Undead (Incorporeal)
 | **Hit Dice:**             | 4d12 (26 hp)
 | **Initiative:**           | +5
 | **Speed:**                | Fly 30 ft. (perfect) (6 squares)
@@ -367,37 +349,21 @@ for 3 hours as though by an *[insanity *[spell
 | **Treasure:**             | None
 | **Alignment:**            | Always neutral evil
 | **Advancement:**          | 5--12 HD (Medium)
-                                           
 | **Level Adjustment:**     | ---
-                                           
-  ---------------------------------------- --------------------------------------------------------------------------------------------------------
 
-An allip is the spectral remains of someone driven to suicide by a
-madness that afflicted it in life. It craves only revenge and
-unrelentingly pursues those who tormented it in life and pushed it over
-the brink. 
+An allip is the spectral remains of someone driven to suicide by a madness that afflicted it in life. It craves only revenge and unrelentingly pursues those who tormented it in life and pushed it over the brink.
 
 An allip cannot speak intelligibly.
 
-COMBAT
+### COMBAT
 
-An allip is unable to cause physical harm, although it doesn't appear
-to know that. It keeps flailing away at enemies, yet it inflicts no
-wounds.
+An allip is unable to cause physical harm, although it doesn't appear to know that. It keeps flailing away at enemies, yet it inflicts no wounds.
 
-**Babble (Su):** An allip constantly mutters and whines
-to itself, creating a hypnotic effect. All sane creatures within 60 feet
-of the allip must succeed on a DC 16 Will save or be affected as though
-by a *[hypnotism *[spell for 2d4 rounds. This
-is a sonic mind-affecting compulsion effect.
+**Babble (Su):** An allip constantly mutters and whines to itself, creating a hypnotic effect. All sane creatures within 60 feet of the allip must succeed on a DC 16 Will save or be affected as though by a *hypnotism* spell for 2d4 rounds. This is a sonic mind-affecting compulsion effect.
 
-Creatures that successfully save cannot be affected by the same allip's
-babble for 24 hours. The save DC is Charisma-based.
+Creatures that successfully save cannot be affected by the same allip's babble for 24 hours. The save DC is Charisma-based.
 
-**Madness (Su):** Anyone targeting an allip with a
-thought detection, mind control, or telepathic ability makes direct
-contact with its tortured mind and takes 1d4 points of Wisdom
-damage.
+**Madness (Su):** Anyone targeting an allip with a thought detection, mind control, or telepathic ability makes direct contact with its tortured mind and takes 1d4 points of Wisdom damage.
 
 **Wisdom Drain (Su):** An allip causes 1d4 points of Wisdom drain each time it hits with its incorporeal touch attack. On each such successful attack, it gains 5 temporary hit points.
 
@@ -429,19 +395,18 @@ otherwise noted in a creature's entry).
 
 ---*Protective Aura (Su):* Against attacks made or effects created by evil creatures, this ability provides a +4 deflection bonus to AC and a +4 resistance bonus on saving throws to anyone within 20 feet of the angel. Otherwise, it functions as a *magic circle against evil* effect and a *lesser globe of invulnerability,* both with a radius of 20 feet (caster level equals angel's HD). This aura can be dispelled, but the angel can create it again as a free action on its next turn. (The defensive benefits from the circle are not included in an angel's statistics block.)
 
----*Tongues (Su):* All angels can speak with any creature that has a language, as though using a *tongues *spell (caster level equal to angel's Hit Dice). This ability is always active.
+---*Tongues (Su):* All angels can speak with any creature that has a language, as though using a *tongues* spell (caster level equal to angel's Hit Dice). This ability is always active.
 
 ### ANGEL, ASTRAL DEVA
 
-                                          | Medium Outsider (Angel, Extraplanar, Good)
-                                           
+|                           | Medium Outsider (Angel, Extraplanar, Good)
 | **Hit Dice:**             | 12d8+48 (102 hp)
 | **Initiative:**           | +8
 | **Speed:**                | 50 ft. (10 squares), fly 100 ft. (good)
 | **Armor Class:**          | 29 (+4 Dex, +15 natural), touch 14, flat-footed 25
 | **Base Attack/Grapple:**  | +12/+18
-| **Attack:**                *[+3 heavy mace of disruption *[+21 melee (1d8+12 plus stun) or slam +18 melee (1d8+9)
-| **Full Attack:**           *[+3 heavy mace of disruption *[+21/+16/+11 melee (1d8+12 plus stun) or slam +18 melee (1d8+9)
+| **Attack:**               | *+3 heavy mace of disruption* +21 melee (1d8+12 plus stun) or slam +18 melee (1d8+9)
+| **Full Attack:**          | *+3 heavy mace of disruption* +21/+16/+11 melee (1d8+12 plus stun) or slam +18 melee (1d8+9)
 | **Space/Reach:**          | 5 ft./5 ft.
 | **Special Attacks:**      | Spell-like abilities, stun
 | **Special Qualities:**    | Damage reduction 10/evil, darkvision 60 ft., low-light vision, immunity to acid, cold, and petrification, protective aura, resistance to electricity 10 and fire 10, spell resistance 30, tongues, uncanny dodge
@@ -455,10 +420,7 @@ otherwise noted in a creature's entry).
 | **Treasure:**             | No coins; double goods; standard items
 | **Alignment:**            | Always good (any)
 | **Advancement:**          | 13--18 HD (Medium); 19--36 HD (Large)
-                                           
 | **Level Adjustment:**     | +8
-                                           
-  ---------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 An astral deva is about 7-1/2 feet tall and weighs about 250 pounds.
 
@@ -482,8 +444,8 @@ An astral deva's natural weapons, as well as any weapons it wields, are treated 
 | **Speed:**                | 30 ft. (6 squares), fly 90 ft. (good)
 | **Armor Class:**          | 32 (--1 size, +4 Dex, +19 natural), touch 13, flat-footed 28
 | **Base Attack/Grapple:**  | +14/+25
-| **Attack:**                *[+3 greatsword *[+23 melee (3d6+13/19--20) or slam +20 melee (2d8+10)
-| **Full Attack:**           *[+3 greatsword *[+23/+18/+13 melee (3d6+13/19--20) or slam +20 melee (2d8+10)
+| **Attack:**               | *+3 greatsword* +23 melee (3d6+13/19--20) or slam +20 melee (2d8+10)
+| **Full Attack:**          | *+3 greatsword* +23/+18/+13 melee (3d6+13/19--20) or slam +20 melee (2d8+10)
 | **Space/Reach:**          | 10 ft./10 ft.
 | **Special Attacks:**      | Spell-like abilities, spells
 | **Special Qualities:**    | Damage reduction 10/evil, darkvision 60 ft., low-light vision, immunity to acid, cold, and petrification, protective aura, regeneration 10, resistance to electricity 10 and fire 10, spell resistance 30, tongues
@@ -497,9 +459,8 @@ An astral deva's natural weapons, as well as any weapons it wields, are treated 
 | **Treasure:**             | No coins; double goods; standard items
 | **Alignment:**            | Always good (any)
 | **Advancement:**          | 15--21 HD (Large); 22--42 HD (Huge)
-                                           
 | **Level Adjustment:**     | ---
-                                           
+
 A planetar is nearly 9 feet tall and weighs about 500 pounds.
 
 ### COMBAT
@@ -528,8 +489,8 @@ The following abilities are always active on the planetar's person, as the spell
 | **Speed:**                | 50 ft. (10 squares), fly 150 ft. (good)
 | **Armor Class:**          | 35 (--1 size, +5 Dex, +21 natural), touch 14, flat-footed 30
 | **Base Attack/Grapple:**  | +22/+35
-| **Attack:**                *[+5 dancing greatsword *[+35 melee (3d6+18/19--20) or *[+2 composite longbow *[(+5 Str bonus) +28 ranged (2d6+7/x3 plus slaying) or slam +30 melee (2d8+13)
-| **Full Attack:**           *[+5 dancing greatsword *[+35/+30/+25/+20 melee (3d6+18/19--20) or *[+2 composite longbow *[(+5 Str bonus) +28/+23/+18/+13 ranged (2d6+7/x3 plus slaying) or slam +30 melee (2d8+13)
+| **Attack:**               | *+5 dancing greatsword* +35 melee (3d6+18/19--20) or *+2 composite longbow* (+5 Str bonus) +28 ranged (2d6+7/x3 plus slaying) or slam +30 melee (2d8+13)
+| **Full Attack:**          | *+5 dancing greatsword* +35/+30/+25/+20 melee (3d6+18/19--20) or *+2 composite longbow* (+5 Str bonus) +28/+23/+18/+13 ranged (2d6+7/x3 plus slaying) or slam +30 melee (2d8+13)
 | **Space/Reach:**          | 10 ft./10 ft.
 | **Special Attacks:**      | Spell-like abilities, spells
 | **Special Qualities:**    | Damage reduction 15/epic and evil, darkvision 60 ft., low-light vision, immunity to acid, cold, and petrification, protective aura, regeneration 15, resistance to electricity 10 and fire 10, spell resistance 32, tongues
@@ -570,377 +531,377 @@ The following abilities are always active on a solar's person, as the spells (ca
 ## ANIMATED OBJECT
 
 <table>
-<tr>
-  <td rowspan=2></td>
-  <th>Animated Object, Tiny</th>
-  <th>Animated Object, Small</th>
-  <th>Animated Object, Medium</th>
-</tr>
-<tr>
-  <th>Tiny Construct</th>
-  <th>Small Construct</th>
-  <th>Medium Construct</th>
-</tr>
-<tr>
-  <th>Hit Dice:</th>
-  <td>1/2 d10 (2 hp)</td>
-  <td>1d10+10 (15 hp)</td>
-  <td>2d10+20 (31 hp)</td>
-</tr>
-<tr>
-  <th>Initiative:</th>
-  <td>+2</td>
-  <td>+1</td>
-  <td>+0</td>
-</tr>
-<tr>
-  <th>Speed:</th>
-  <td>40 ft. (8 squares); 50 ft. legs, 60 ft. multiple legs; 80 ft. wheels</td>
-  <td>30 ft. (6 squares); 40 ft. legs, 50 ft. multiple legs, 70 ft. wheels</td>
-  <td>30 ft. (6 squares); 40 ft. legs, 50 ft. multiple legs, 70 ft. wheels</td>
-</tr>
-<tr>
-  <th>Armor Class:</th>
-  <td>14 (+2 size, +2 Dex), touch 14, flat-footed 12</td>
-  <td>14 (+1 size, +1 Dex, +2 natural), touch 12, flat-footed 13</td>
-  <td>14 (+4 natural), touch 10, flat-footed 14</td>
-</tr>
-<tr>
-  <th>Base Attack/Grapple:</th>
-  <td>+0/–9</td>
-  <td>+0/–4</td>
-  <td>+1/+2</td>
-</tr>
-<tr>
-  <th>Attack:</th>
-  <td>Slam +1 melee (1d3–1)</td>
-  <td>Slam +1 melee (1d4)</td>
-  <td>Slam +2 melee (1d6+1)</td>
-</tr>
-<tr>
-  <th>Full Attack:</th>
-  <td>Slam +1 melee (1d3–1)</td>
-  <td>Slam +1 melee (1d4)</td>
-  <td>Slam +2 melee (1d6+1)</td>
-</tr>
-<tr>
-  <th>Space/Reach:</th>
-  <td>2-1/2 ft./0 ft.</td>
-  <td>5 ft./5 ft.</td>
-  <td>5 ft./5 ft.</td>
-</tr>
-<tr>
-  <th>Special Attacks:</th>
-  <td>See text</td>
-  <td>See text</td>
-  <td>See text</td>
-</tr>
-<tr>
-  <th>Special Qualities:</th>
-  <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
-  <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
-  <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
-</tr>
-<tr>
-  <th>Saves:</th>
-  <td>Fort +0, Ref +2, Will –5</td>
-  <td>Fort +0, Ref +1, Will –5</td>
-  <td>Fort +0, Ref +0, Will –5</td>
-</tr>
-<tr>
-  <th>Abilities:</th>
-  <td>Str 8, Dex 14, Con —, Int —, Wis 1, Cha 1</td>
-  <td>Str 10, Dex 12, Con —, Int —, Wis 1, Cha 1</td>
-  <td>Str 12, Dex 10, Con —, Int —, Wis 1, Cha 1</td>
-</tr>
-<tr>
-  <th>Skills:</th>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <th>Feats:</th>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <th>Environment:</th>
-  <td>Any</td>
-  <td>Any</td>
-  <td>Any</td>
-</tr>
-<tr>
-  <th>Organization:</th>
-  <td>Group (4)</td>
-  <td>Pair</td>
-  <td>Solitary</td>
-</tr>
-<tr>
-  <th>Challenge Rating:</th>
-  <td>1/2</td>
-  <td>1</td>
-  <td>2</td>
-</tr>
-<tr>
-  <th>Treasure:</th>
-  <td>None</td>
-  <td>None</td>
-  <td>None</td>
-</tr>
-<tr>
-  <th>Alignment:</th>
-  <td>Always neutral</td>
-  <td>Always neutral</td>
-  <td>Always neutral</td>
-</tr>
-<tr>
-  <th>Advancement:</th>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <th>Level Adjustment:</th>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
+  <tr>
+    <td rowspan=2></td>
+    <th>Animated Object, Tiny</th>
+    <th>Animated Object, Small</th>
+    <th>Animated Object, Medium</th>
+  </tr>
+  <tr>
+    <td>Tiny Construct</td>
+    <td>Small Construct</td>
+    <td>Medium Construct</td>
+  </tr>
+  <tr>
+    <th>Hit Dice:</th>
+    <td>1/2 d10 (2 hp)</td>
+    <td>1d10+10 (15 hp)</td>
+    <td>2d10+20 (31 hp)</td>
+  </tr>
+  <tr>
+    <th>Initiative:</th>
+    <td>+2</td>
+    <td>+1</td>
+    <td>+0</td>
+  </tr>
+  <tr>
+    <th>Speed:</th>
+    <td>40 ft. (8 squares); 50 ft. legs, 60 ft. multiple legs; 80 ft. wheels</td>
+    <td>30 ft. (6 squares); 40 ft. legs, 50 ft. multiple legs, 70 ft. wheels</td>
+    <td>30 ft. (6 squares); 40 ft. legs, 50 ft. multiple legs, 70 ft. wheels</td>
+  </tr>
+  <tr>
+    <th>Armor Class:</th>
+    <td>14 (+2 size, +2 Dex), touch 14, flat-footed 12</td>
+    <td>14 (+1 size, +1 Dex, +2 natural), touch 12, flat-footed 13</td>
+    <td>14 (+4 natural), touch 10, flat-footed 14</td>
+  </tr>
+  <tr>
+    <th>Base Attack/Grapple:</th>
+    <td>+0/–9</td>
+    <td>+0/–4</td>
+    <td>+1/+2</td>
+  </tr>
+  <tr>
+    <th>Attack:</th>
+    <td>Slam +1 melee (1d3–1)</td>
+    <td>Slam +1 melee (1d4)</td>
+    <td>Slam +2 melee (1d6+1)</td>
+  </tr>
+  <tr>
+    <th>Full Attack:</th>
+    <td>Slam +1 melee (1d3–1)</td>
+    <td>Slam +1 melee (1d4)</td>
+    <td>Slam +2 melee (1d6+1)</td>
+  </tr>
+  <tr>
+    <th>Space/Reach:</th>
+    <td>2-1/2 ft./0 ft.</td>
+    <td>5 ft./5 ft.</td>
+    <td>5 ft./5 ft.</td>
+  </tr>
+  <tr>
+    <th>Special Attacks:</th>
+    <td>See text</td>
+    <td>See text</td>
+    <td>See text</td>
+  </tr>
+  <tr>
+    <th>Special Qualities:</th>
+    <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
+    <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
+    <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
+  </tr>
+  <tr>
+    <th>Saves:</th>
+    <td>Fort +0, Ref +2, Will –5</td>
+    <td>Fort +0, Ref +1, Will –5</td>
+    <td>Fort +0, Ref +0, Will –5</td>
+  </tr>
+  <tr>
+    <th>Abilities:</th>
+    <td>Str 8, Dex 14, Con —, Int —, Wis 1, Cha 1</td>
+    <td>Str 10, Dex 12, Con —, Int —, Wis 1, Cha 1</td>
+    <td>Str 12, Dex 10, Con —, Int —, Wis 1, Cha 1</td>
+  </tr>
+  <tr>
+    <th>Skills:</th>
+    <td>—</td>
+    <td>—</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <th>Feats:</th>
+    <td>—</td>
+    <td>—</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <th>Environment:</th>
+    <td>Any</td>
+    <td>Any</td>
+    <td>Any</td>
+  </tr>
+  <tr>
+    <th>Organization:</th>
+    <td>Group (4)</td>
+    <td>Pair</td>
+    <td>Solitary</td>
+  </tr>
+  <tr>
+    <th>Challenge Rating:</th>
+    <td>1/2</td>
+    <td>1</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <th>Treasure:</th>
+    <td>None</td>
+    <td>None</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <th>Alignment:</th>
+    <td>Always neutral</td>
+    <td>Always neutral</td>
+    <td>Always neutral</td>
+  </tr>
+  <tr>
+    <th>Advancement:</th>
+    <td>—</td>
+    <td>—</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <th>Level Adjustment:</th>
+    <td>—</td>
+    <td>—</td>
+    <td>—</td>
+  </tr>
 </table>
 
 <table>
-<tr>
-  <td rowspan=2></td>
-  <th>Animated Object, Large</th>
-  <th>Animated Object, Huge</th>
-  <th>Animated Object, Gargantuan</th>
-</tr>
-<tr>
-  <th>Large Construct</th>
-  <th>Huge Construct</th>
-  <th>Gargantuan Construct</th>
-</tr>
-<tr>
-  <th>Hit Dice:</th>
-  <td>4d10+30 (52 hp)</td>
-  <td>8d10+40 (84 hp)</td>
-  <td>16d10+60 (148 hp)</td>
-</tr>
-<tr>
-  <th>Initiative:</th>
-  <td>+0</td>
-  <td>–1</td>
-  <td>–2</td>
-</tr>
-<tr>
-  <th>Speed:</th>
-  <td>20 ft. (4 squares); 30 ft. legs, 40 ft. multiple legs, 60 ft. wheels</td>
-  <td>20 ft. (4 squares); 30 ft. legs, 40 ft. multiple legs, 60 ft. wheels</td>
-  <td>10 ft. (2 squares); 20 ft. legs, 30 ft. multiple legs, 50 ft. wheels</td>
-</tr>
-<tr>
-  <th>Armor Class:</th>
-  <td>14 (–1 size, +5 natural), touch 9, flat-footed 14</td>
-  <td>13 (–2 size, –1 Dex, +6 natural), touch 7, flat-footed 13</td>
-  <td>12 (–4 size, –2 Dex, +8 natural), touch 4, flat-footed 12</td>
-</tr>
-<tr>
-  <th>Base Attack/Grapple:</th>
-  <td>+3/+10</td>
-  <td>+6/+19</td>
-  <td>+12/+31</td>
-</tr>
-<tr>
-  <th>Attack:</th>
-  <td>Slam +5 melee (1d8+4)</td>
-  <td>Slam +9 melee (2d6+7)</td>
-  <td>Slam +15 melee (2d8+10)</td>
-</tr>
-<tr>
-  <th>Full Attack:</th>
-  <td>Slam +5 melee (1d8+4)</td>
-  <td>Slam +9 melee (2d6+7)</td>
-  <td>Slam +15 melee (2d8+10)</td>
-</tr>
-<tr>
-  <th>Space/Reach:</th>
-  <td>10 ft./5 ft. (long) 10 ft./10 ft. (tall)</td>
-  <td>15 ft./10 ft. (long) 15 ft./15 ft. (tall)</td>
-  <td>20 ft./15 ft. (long) 20 ft./20 ft. (tall)</td>
-</tr>
-<tr>
-  <th>Special Attacks:</th>
-  <td>See text</td>
-  <td>See text</td>
-  <td>See text</td>
-</tr>
-<tr>
-  <th>Special Qualities:</th>
-  <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
-  <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
-  <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
-</tr>
-<tr>
-  <th>Saves:</th>
-  <td>Fort +1, Ref +1, Will –4</td>
-  <td>Fort +2, Ref +1, Will –3</td>
-  <td>Fort +5, Ref +3, Will +0</td>
-</tr>
-<tr>
-  <th>Abilities:</th>
-  <td>Str 16, Dex 10, Con —, Int —, Wis 1, Cha 1</td>
-  <td>Str 20, Dex 8, Con —, Int —, Wis 1, Cha 1</td>
-  <td>Str 24, Dex 6, Con —, Int —, Wis 1, Cha 1</td>
-</tr>
-<tr>
-  <th>Skills:</th>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <th>Feats:</th>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <th>Environment:</th>
-  <td>Any</td>
-  <td>Any</td>
-  <td>Any</td>
-</tr>
-<tr>
-  <th>Organization:</th>
-  <td>Solitary</td>
-  <td>Solitary</td>
-  <td>Solitary</td>
-</tr>
-<tr>
-  <th>Challenge Rating:</th>
-  <td>3</td>
-  <td>5</td>
-  <td>7</td>
-</tr>
-<tr>
-  <th>Treasure:</th>
-  <td>None</td>
-  <td>None</td>
-  <td>None</td>
-</tr>
-<tr>
-  <th>Alignment:</th>
-  <td>Always neutral</td>
-  <td>Always neutral</td>
-  <td>Always neutral</td>
-</tr>
-<tr>
-  <th>Advancement:</th>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <th>Level Adjustment:</th>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
+  <tr>
+    <td rowspan=2></td>
+    <th>Animated Object, Large</th>
+    <th>Animated Object, Huge</th>
+    <th>Animated Object, Gargantuan</th>
+  </tr>
+  <tr>
+    <td>Large Construct</td>
+    <td>Huge Construct</td>
+    <td>Gargantuan Construct</td>
+  </tr>
+  <tr>
+    <th>Hit Dice:</th>
+    <td>4d10+30 (52 hp)</td>
+    <td>8d10+40 (84 hp)</td>
+    <td>16d10+60 (148 hp)</td>
+  </tr>
+  <tr>
+    <th>Initiative:</th>
+    <td>+0</td>
+    <td>–1</td>
+    <td>–2</td>
+  </tr>
+  <tr>
+    <th>Speed:</th>
+    <td>20 ft. (4 squares); 30 ft. legs, 40 ft. multiple legs, 60 ft. wheels</td>
+    <td>20 ft. (4 squares); 30 ft. legs, 40 ft. multiple legs, 60 ft. wheels</td>
+    <td>10 ft. (2 squares); 20 ft. legs, 30 ft. multiple legs, 50 ft. wheels</td>
+  </tr>
+  <tr>
+    <th>Armor Class:</th>
+    <td>14 (–1 size, +5 natural), touch 9, flat-footed 14</td>
+    <td>13 (–2 size, –1 Dex, +6 natural), touch 7, flat-footed 13</td>
+    <td>12 (–4 size, –2 Dex, +8 natural), touch 4, flat-footed 12</td>
+  </tr>
+  <tr>
+    <th>Base Attack/Grapple:</th>
+    <td>+3/+10</td>
+    <td>+6/+19</td>
+    <td>+12/+31</td>
+  </tr>
+  <tr>
+    <th>Attack:</th>
+    <td>Slam +5 melee (1d8+4)</td>
+    <td>Slam +9 melee (2d6+7)</td>
+    <td>Slam +15 melee (2d8+10)</td>
+  </tr>
+  <tr>
+    <th>Full Attack:</th>
+    <td>Slam +5 melee (1d8+4)</td>
+    <td>Slam +9 melee (2d6+7)</td>
+    <td>Slam +15 melee (2d8+10)</td>
+  </tr>
+  <tr>
+    <th>Space/Reach:</th>
+    <td>10 ft./5 ft. (long) 10 ft./10 ft. (tall)</td>
+    <td>15 ft./10 ft. (long) 15 ft./15 ft. (tall)</td>
+    <td>20 ft./15 ft. (long) 20 ft./20 ft. (tall)</td>
+  </tr>
+  <tr>
+    <th>Special Attacks:</th>
+    <td>See text</td>
+    <td>See text</td>
+    <td>See text</td>
+  </tr>
+  <tr>
+    <th>Special Qualities:</th>
+    <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
+    <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
+    <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
+  </tr>
+  <tr>
+    <th>Saves:</th>
+    <td>Fort +1, Ref +1, Will –4</td>
+    <td>Fort +2, Ref +1, Will –3</td>
+    <td>Fort +5, Ref +3, Will +0</td>
+  </tr>
+  <tr>
+    <th>Abilities:</th>
+    <td>Str 16, Dex 10, Con —, Int —, Wis 1, Cha 1</td>
+    <td>Str 20, Dex 8, Con —, Int —, Wis 1, Cha 1</td>
+    <td>Str 24, Dex 6, Con —, Int —, Wis 1, Cha 1</td>
+  </tr>
+  <tr>
+    <th>Skills:</th>
+    <td>—</td>
+    <td>—</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <th>Feats:</th>
+    <td>—</td>
+    <td>—</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <th>Environment:</th>
+    <td>Any</td>
+    <td>Any</td>
+    <td>Any</td>
+  </tr>
+  <tr>
+    <th>Organization:</th>
+    <td>Solitary</td>
+    <td>Solitary</td>
+    <td>Solitary</td>
+  </tr>
+  <tr>
+    <th>Challenge Rating:</th>
+    <td>3</td>
+    <td>5</td>
+    <td>7</td>
+  </tr>
+  <tr>
+    <th>Treasure:</th>
+    <td>None</td>
+    <td>None</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <th>Alignment:</th>
+    <td>Always neutral</td>
+    <td>Always neutral</td>
+    <td>Always neutral</td>
+  </tr>
+  <tr>
+    <th>Advancement:</th>
+    <td>—</td>
+    <td>—</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <th>Level Adjustment:</th>
+    <td>—</td>
+    <td>—</td>
+    <td>—</td>
+  </tr>
 </table>
 
 <table>
-<tr>
-  <td rowspan=2></td>
-  <th>Animated Object, Colossal</th>
-</tr>
-<tr>
-  <th>Colossal Construct</th>
-</tr>
-<tr>
-  <th>Hit Dice:</th>
-  <td>32d10+80 (256 hp)</td>
-</tr>
-<tr>
-  <th>Initiative:</th>
-  <td>–3</td>
-</tr>
-<tr>
-  <th>Speed:</th>
-  <td>10 ft. (2 squares); 20 ft. legs, 30 ft. multiple legs, 50 ft. wheels</td>
-</tr>
-<tr>
-  <th>Armor Class:</th>
-  <td>11 (–8 size, –3 Dex, +12 natural), touch –1, flat-footed 11</td>
-</tr>
-<tr>
-  <th>Base Attack/Grapple:</th>
-  <td>+24/+49</td>
-</tr>
-<tr>
-  <th>Attack:</th>
-  <td>Slam +25 melee (4d6+13)</td>
-</tr>
-<tr>
-  <th>Full Attack:</th>
-  <td>Slam +25 melee (4d6+13)</td>
-</tr>
-<tr>
-  <th>Space/Reach:</th>
-  <td>30 ft./20 ft. (long) 30 ft./30 ft. (tall)</td>
-</tr>
-<tr>
-  <th>Special Attacks:</th>
-  <td>See text</td>
-</tr>
-<tr>
-  <th>Special Qualities:</th>
-  <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
-</tr>
-<tr>
-  <th>Saves:</th>
-  <td>Fort +10, Ref +7, Will +5</td>
-</tr>
-<tr>
-  <th>Abilities:</th>
-  <td>Str 28, Dex 4, Con —, Int —, Wis 1, Cha 1</td>
-</tr>
-<tr>
-  <th>Skills:</th>
-  <td>—</td>
-</tr>
-<tr>
-  <th>Feats:</th>
-  <td>—</td>
-</tr>
-<tr>
-  <th>Environment:</th>
-  <td>Any</td>
-</tr>
-<tr>
-  <th>Organization:</th>
-  <td>Solitary</td>
-</tr>
-<tr>
-  <th>Challenge Rating:</th>
-  <td>10</td>
-</tr>
-<tr>
-  <th>Treasure:</th>
-  <td>None</td>
-</tr>
-<tr>
-  <th>Alignment:</th>
-  <td>Always neutral</td>
-</tr>
-<tr>
-  <th>Advancement:</th>
-  <td>—</td>
-</tr>
-<tr>
-  <th>Level Adjustment:</th>
-  <td>—</td>
-</tr>
+  <tr>
+    <td rowspan=2></td>
+    <th>Animated Object, Colossal</th>
+  </tr>
+  <tr>
+    <td>Colossal Construct</td>
+  </tr>
+  <tr>
+    <th>Hit Dice:</th>
+    <td>32d10+80 (256 hp)</td>
+  </tr>
+  <tr>
+    <th>Initiative:</th>
+    <td>–3</td>
+  </tr>
+  <tr>
+    <th>Speed:</th>
+    <td>10 ft. (2 squares); 20 ft. legs, 30 ft. multiple legs, 50 ft. wheels</td>
+  </tr>
+  <tr>
+    <th>Armor Class:</th>
+    <td>11 (–8 size, –3 Dex, +12 natural), touch –1, flat-footed 11</td>
+  </tr>
+  <tr>
+    <th>Base Attack/Grapple:</th>
+    <td>+24/+49</td>
+  </tr>
+  <tr>
+    <th>Attack:</th>
+    <td>Slam +25 melee (4d6+13)</td>
+  </tr>
+  <tr>
+    <th>Full Attack:</th>
+    <td>Slam +25 melee (4d6+13)</td>
+  </tr>
+  <tr>
+    <th>Space/Reach:</th>
+    <td>30 ft./20 ft. (long) 30 ft./30 ft. (tall)</td>
+  </tr>
+  <tr>
+    <th>Special Attacks:</th>
+    <td>See text</td>
+  </tr>
+  <tr>
+    <th>Special Qualities:</th>
+    <td>Construct traits, darkvision 60 ft., low-light vision; also see text</td>
+  </tr>
+  <tr>
+    <th>Saves:</th>
+    <td>Fort +10, Ref +7, Will +5</td>
+  </tr>
+  <tr>
+    <th>Abilities:</th>
+    <td>Str 28, Dex 4, Con —, Int —, Wis 1, Cha 1</td>
+  </tr>
+  <tr>
+    <th>Skills:</th>
+    <td>—</td>
+  </tr>
+  <tr>
+    <th>Feats:</th>
+    <td>—</td>
+  </tr>
+  <tr>
+    <th>Environment:</th>
+    <td>Any</td>
+  </tr>
+  <tr>
+    <th>Organization:</th>
+    <td>Solitary</td>
+  </tr>
+  <tr>
+    <th>Challenge Rating:</th>
+    <td>10</td>
+  </tr>
+  <tr>
+    <th>Treasure:</th>
+    <td>None</td>
+  </tr>
+  <tr>
+    <th>Alignment:</th>
+    <td>Always neutral</td>
+  </tr>
+  <tr>
+    <th>Advancement:</th>
+    <td>—</td>
+  </tr>
+  <tr>
+    <th>Level Adjustment:</th>
+    <td>—</td>
+  </tr>
 </table>
 
 Animated objects come in all sizes, shapes, and colors. They owe their existence as creatures to spells such as *animate objects* or similar supernatural abilities.
@@ -1126,143 +1087,124 @@ A lantern archon has little reason to get within melee range. It usually hovers 
 
 ### HOUND ARCHON
 
-+----------------------+----------------------+----------------------+
-|                      | **Hound             | #### Hound Arch     |
-|                      | A                    | on Hero, 11th-Level  |
-|                      | rchon** | Paladin |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      | [Medium Outsider     | [Medium Outsider     |
-|                      | (Archon,             | (Archon,             |
-|                      | Extraplanar, Good,   | Extraplanar, Good,   |
-|                      | Lawful) | Lawful) |
-+----------------------+----------------------+----------------------+
-| **Hit               | [6d8+6 (33           | [6d8+18 plus         |
-| Dice:** | hp)     | 11d10+33 (143        |
-|                      |                      | hp)     |
-+----------------------+----------------------+----------------------+
-| **Initia            | [+4     | [+4     |
-| tive:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **S                 | [40 ft. (8           | [30 ft. in full      |
-| peed:** | s                    | plate armor (6       |
-|                      | quares) | squares); base speed |
-|                      |                      | 40 ft.  |
-+----------------------+----------------------+----------------------+
-| **Armor             | [19 (+9 natural),    | [30 (+9 natural, +11 |
-| C                    | touch 10,            | *[+3    |
-| lass:** | flat-footed          | full plate           |
-|                      | 19      | ar                   |
-|                      |                      | mor*[), |
-|                      |                      | touch 10,            |
-|                      |                      | flat-footed          |
-|                      |                      | 30      |
-+----------------------+----------------------+----------------------+
-| **Base              | [+6/+8  | [                    |
-| Attack/Gra           |                      | +17/+22 |
-| pple:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **At                | [Bite +8 melee       | *[+2 cold iron       |
-| tack:** | (1d8+2) or           | greatsword           |
-|                      | greatsword +8 melee  | *[+25   |
-|                      | (2d6+3/              | melee (2d6+9/19--20) |
-|                      | 19--20) | or bite +22 melee    |
-|                      |                      | (1d8+5) |
-+----------------------+----------------------+----------------------+
-| **Full              | [Bite +8 melee       | *[+2 cold iron       |
-| At                   | (1d8+2) and slam +3  | greatsword           |
-| tack:** | melee (1d4+1); or    | ]{.underli           |
-|                      | greatsword +8/+3     | ne}*[+25/+20/+15/+10 |
-|                      | melee (2d6+3/19--20) | melee (2d6+9/19--20) |
-|                      | and bite +3 melee    | and bite +17 melee   |
-|                      | (1d8+1) | (1d8+2); or bite +22 |
-|                      |                      | melee (1d8+5) and    |
-|                      |                      | slam +17 melee       |
-|                      |                      | (1d4+2) |
-+----------------------+----------------------+----------------------+
-| **Space/R           | [5 ft./5             | [5 ft./5             |
-| each:** | ft.     | ft.     |
-+----------------------+----------------------+----------------------+
-| **Special           | [Spell-like          | [Smite evil, spells, |
-| Att                  | ab                   | spell-like           |
-| acks:** | ilities | abilities, turn      |
-|                      |                      | undead               |
-|                      |                      | 6/day   |
-+----------------------+----------------------+----------------------+
-| **Special           | [Aura of menace,     | [Aura of menace,     |
-| Quali                | change shape, damage | change shape, damage |
-| ties:** | reduction 10/evil,   | reduction 10/evil,   |
-|                      | darkvision 60 ft.,   | darkvision 60 ft.,   |
-|                      | immunity to          | immunity to          |
-|                      | electricity and      | electricity and      |
-|                      | petrification, magic | petrification, magic |
-|                      | circle against evil, | circle against evil, |
-|                      | scent, spell         | paladin abilities,   |
-|                      | resistance 16,       | scent, spell         |
-|                      | teleport,            | resistance 27,       |
-|                      | tongues | teleport,            |
-|                      |                      | tongues |
-+----------------------+----------------------+----------------------+
-| **S                 | [Fort +6 (+10        | [Fort +18 (+22       |
-| aves:** | against poison), Ref | against poison), Ref |
-|                      | +5, Will             | +11, Will            |
-|                      | +6      | +13     |
-+----------------------+----------------------+----------------------+
-| **Abili             | [Str 15, Dex 10, Con | [Str 21, Dex 10, Con |
-| ties:** | 13, Int 10, Wis 13,  | 16, Int 8, Wis 14,   |
-|                      | Cha 12  | Cha 16  |
-+----------------------+----------------------+----------------------+
-| **Sk                | [Concentration +10,  | [Concentration +20,  |
-| ills:** | Diplomacy +3, Hide   | Diplomacy +19, Hide  |
-|                      | +9\*, Jump +15,      | +2\*, Jump +0,       |
-|                      | Listen +10, Move     | Listen +10, Ride     |
-|                      | Silently +9, Sense   | +14, Sense Motive    |
-|                      | Motive +10, Spot     | +19, Spot +10,       |
-|                      | +10, Survival +10\*  | Survival             |
-|                      | (+12 following       | +2\*    |
-|                      | tracks) |                      |
-+----------------------+----------------------+----------------------+
-| **F                 | [Improved            | [Improved            |
-| eats:** | Initiative, Power    | Initiative,          |
-|                      | Attack,              | Leadership, Mounted  |
-|                      | Track   | Combat, Ride-By      |
-|                      |                      | Attack, Track,       |
-|                      |                      | Weapon Focus         |
-|                      |                      | (greatsword)         |
-|                      |                      |         |
-+----------------------+----------------------+----------------------+
-| **Enviro            | [A lawful            | [A lawful            |
-| nment** | good-aligned         | good-aligned         |
-|                      | plane   | plane   |
-+----------------------+----------------------+----------------------+
-| **Organiza          | [Solitary, pair, or  | [Solitary or with    |
-| tion:** | squad                | juvenile bronze      |
-|                      | (3--5)  | dragon  |
-+----------------------+----------------------+----------------------+
-| **Challenge         | [4      | [16     |
-| Ra                   |                      |                      |
-| ting:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Trea              | [No coins; double    | [S                   |
-| sure:** | goods; standard      | tandard |
-|                      | items   |                      |
-+----------------------+----------------------+----------------------+
-| **Align             | [Always lawful       | [Always lawful       |
-| ment:** | good    | good    |
-+----------------------+----------------------+----------------------+
-| **Advance           | [7--9 HD (Medium);   | [By character        |
-| ment:** | 10--18 HD            | class   |
-|                      | (Large) |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Level             | [+5     | [+5     |
-| Adjust               |                      |                      |
-| ment:** |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
+<table>
+  <tbody>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Hound Archon</th>
+      <th>Hound Archon Hero, 11th-Level Paladin</th>
+    </tr>
+    <tr>
+      <td>Medium Outsider (Archon, Extraplanar, Good, Lawful)</td>
+      <td>Medium Outsider (Archon, Extraplanar, Good, Lawful)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>6d8+6 (33 hp)</td>
+      <td>6d8+6 plus 11d10+33 (143 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>40 ft. (8 squares)</td>
+      <td>30 ft. in full plate armor (6 squares); base speed 40 ft.</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>19 (+9 natural), touch 10, flat-footed 19</td>
+      <td>30 (+9 natural, +11 <em>+3 full plate armor</em>), touch 10, flat-footed 30</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+6/+8</td>
+      <td>+17/+22</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Bite +8 melee (1d8+2) or greatsword +8 melee (2d6+3/19--20)</td>
+      <td><em>+2 cold iron greatsword</em> +25 melee (2d6+9/19--20) or bite +22 melee (1d8+5)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Bite +8 melee (1d8+2) and slam +3 melee (1d4+1); or greatsword +8/+3 melee (2d6+3/19–20) and bite +3 melee (1d8+1)</td>
+      <td><em>+2 cold iron greatsword</em> +25/+20/+15/+10 melee (2d6+9/19–20) and bite +17 melee (1d8+2); or bite +22 melee (1d8+5) and slam +17 melee (1d4+2)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+      <td>5 ft./5 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Spell-like abilities</td>
+      <td>Smite evil, spells, spell-like abilities, turn undead 6/day</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Aura of menace, change shape, damage reduction 10/evil, darkvision 60 ft., immunity to electricity and petrification, magic circle against evil, scent, spell resistance 16, teleport, tongues</td>
+      <td>Aura of menace, change shape, damage reduction 10/evil, darkvision 60 ft., immunity to electricity and petrification, magic circle against evil, paladin abilities, scent, spell resistance 27, teleport, tongues</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +6 (+10 against poison), Ref +5, Will +6</td>
+      <td>Fort +18 (+22 against poison), Ref +11, Will +13</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 15, Dex 10, Con 13, Int 10, Wis 13, Cha 12</td>
+      <td>Str 21, Dex 10, Con 16, Int 8, Wis 14, Cha 16</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Concentration +10, Diplomacy +3, Hide +9\*, Jump +15, Listen +10, Move Silently +9, Sense Motive +10, Spot +10, Survival +10\* (+12 following tracks)</td>
+      <td>Concentration +20, Diplomacy +19, Hide +2\*, Jump +0, Listen +10, Ride +14, Sense Motive +19, Spot +10, Survival +2\*</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Improved Initiative, Power Attack, Track</td>
+      <td>Improved Initiative, Leadership, Mounted Combat, Ride-By Attack, Track, Weapon Focus (greatsword)</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>A lawful good-aligned plane</td>
+      <td>A lawful good-aligned plane</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary, pair, or squad (3–5)</td>
+      <td>Solitary or with juvenile bronze dragon</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>4</td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>No coins; double goods; standard items</td>
+      <td>Standard</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Always lawful good</td>
+      <td>Always lawful good</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>7--9 HD (Medium); 10--18 HD (Large)</td>
+      <td>By character class</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>+5</td>
+      <td>+5</td>
+    </tr>
+  </tbody>
+</table>
 
 Hound archons look like well-muscled humans with canine heads.
 
@@ -1348,8 +1290,8 @@ Hound archon characters possess the following racial traits.
 | **Speed:**                | 40 ft. (8 squares), fly 90 ft. (good)
 | **Armor Class:**          | 27 (+3 Dex, +14 natural), touch 13, flat-footed 24
 | **Base Attack/Grapple:**  | +12/+17
-| **Attack:**                *[+4 greatsword *[+21 melee (2d6+11/19--20)
-| **Full Attack:**           *[+4 greatsword *[+21/+16/+11 melee (2d6+11/19--20)
+| **Attack:**               | *+4 greatsword* +21 melee (2d6+11/19--20)
+| **Full Attack:**          | *+4 greatsword* +21/+16/+11 melee (2d6+11/19--20)
 | **Space/Reach:**          | 5 ft./5 ft.
 | **Special Attacks:**      | Spell-like abilities, spells, trumpet
 | **Special Qualities:**    | Aura of menace, damage reduction 10/evil, darkvision 60 ft., immunity to electricity and petrification, magic circle against evil, spell resistance 29, teleport, tongues
@@ -1389,10 +1331,8 @@ If a trumpet is ever stolen, it becomes a chunk of useless metal until the owner
 
 ## ARROWHAWK
 
-  ---------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-                                         | **Juvenile Arrowhawk**                                                                                                                                                                                            | **Adult Arrowhawk**                                                                                                                                                                                                       | **Elder Arrowhawk**
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
-                                          | Small Outsider (Air, Extraplanar)                                                                                                                                                                                  | Medium Outsider (Air, Extraplanar)                                                                                                                                                                                         | Large Outsider (Air, Extraplanar)
+|                           | **Juvenile Arrowhawk**                                                                                                                                                                                             | **Adult Arrowhawk**                                                                                                                                                                                                        | **Elder Arrowhawk**
+|                           | Small Outsider (Air, Extraplanar)                                                                                                                                                                                  | Medium Outsider (Air, Extraplanar)                                                                                                                                                                                         | Large Outsider (Air, Extraplanar)
 | **Hit Dice:**             | 3d8+3 (16 hp)                                                                                                                                                                                                      | 7d8+7 (38 hp)                                                                                                                                                                                                              | 15d8+45 (112 hp)
 | **Initiative:**           | +5                                                                                                                                                                                                                 | +5                                                                                                                                                                                                                         | +5
 | **Speed:**                | Fly 60 ft. (perfect) (12 squares)                                                                                                                                                                                  | Fly 60 ft. (perfect) (12 squares)                                                                                                                                                                                          | Fly 60 ft. (perfect) (12 squares)
@@ -1413,10 +1353,7 @@ If a trumpet is ever stolen, it becomes a chunk of useless metal until the owner
 | **Treasure:**             | None                                                                                                                                                                                                               | None                                                                                                                                                                                                                       | None
 | **Alignment:**            | Always neutral                                                                                                                                                                                                     | Always neutral                                                                                                                                                                                                             | Always neutral
 | **Advancement:**          | 4--6 HD (Small)                                                                                                                                                                                                    | 8--14 HD (Medium)                                                                                                                                                                                                          | 16--24 HD (Large); 25--32 HD (Gargantuan)
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
 | **Level Adjustment:**     | ---                                                                                                                                                                                                                | ---                                                                                                                                                                                                                        | ---
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
-  ---------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 An arrowhawk is a predator and scavenger from the Elemental Plane of Air. By twisting its body and varying the cadence of its wingbeats, an arrowhawk can fly at top speed in any direction. A juvenile arrowhawk (1 to 10 years old) is about 5 feet long from beak to tail, with the body accounting for about one-third of that length. Its wingspan is about 7 feet, and it weighs about 20 pounds. An adult (11 to 40 years old) is about 10 feet long from beak to tail, with a wingspan of about 15 feet and a weight of about 100 pounds. An elder arrowhawk (41 to 75 years old) is about 20 feet long with a wingspan of 30 feet and a weight of about 800 pounds.
 
@@ -1430,9 +1367,7 @@ Arrowhawks are extremely territorial and always hungry. They attack almost any o
 
 ## ASSASSIN VINE
 
-  ---------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------
-                                          | Large Plant
-                                           
+|                           | Large Plant
 | **Hit Dice:**             | 4d8+12 (30 hp)
 | **Initiative:**           | +0
 | **Speed:**                | 5 ft. (1 square)
@@ -1451,10 +1386,7 @@ Arrowhawks are extremely territorial and always hungry. They attack almost any o
 | **Treasure:**             | 1/10th coins; 50% goods; 50% items
 | **Alignment:**            | Always neutral
 | **Advancement:**          | 5--16 HD (Huge); 17--32 HD (Gargantuan); 33+ HD (Colossal)
-                                           
 | **Level Adjustment:**     | ---
-                                           
-  ---------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------
 
 The assassin vine is a semi-mobile plant that collects its own grisly fertilizer by grabbing and crushing animals and depositing the carcasses near its roots.
 
@@ -1490,9 +1422,7 @@ Anyone with ranks in Survival or Knowledge (nature) can use one of those skills 
 
 ## ATHACH
 
-  ---------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-                                          | Huge Aberration
-                                           
+|                           | Huge Aberration
 | **Hit Dice:**             | 14d8+70 (133 hp)
 | **Initiative:**           | +1
 | **Speed:**                | 35 ft. in hide armor (7 squares); base speed 50 ft.
@@ -1512,10 +1442,7 @@ Anyone with ranks in Survival or Knowledge (nature) can use one of those skills 
 | **Treasure:**             | 1/2 coins; double goods; standard items
 | **Alignment:**            | Often chaotic evil
 | **Advancement:**          | 15--28 HD (Huge)
-                                           
 | **Level Adjustment:**     | +5
-                                           
-  ---------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 The athach is a hulking, misshapen biped. An adult stands some 18 feet tall and weighs about 4,500 pounds. Athachs speak a crude dialect of Giant.
 
@@ -1527,9 +1454,7 @@ Athachs charge into melee combat unless their opponents are out of reach, in whi
 
 ## AVORAL
 
-  ---------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-                                          | Medium Outsider (Extraplanar, Good)
-                                           
+|                           | Medium Outsider (Extraplanar, Good)
 | **Hit Dice:**             | 7d8+35 (66 hp)
 | **Initiative:**           | +6
 | **Speed:**                | 40 ft. (8 squares), fly 90 ft. (good)
@@ -1550,10 +1475,7 @@ Athachs charge into melee combat unless their opponents are out of reach, in whi
 | **Treasure:**             | No coins; double goods; standard items
 | **Alignment:**            | Always neutral good
 | **Advancement:**          | 8--14 HD (Medium); 15--21 HD (Large)
-                                           
 | **Level Adjustment:**     | ---
-                                           
-  ---------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 An avoral's bones are strong but hollow, so even the largest specimens weigh no more than 120 pounds. An avoral is about 7 feet tall. Each of an avoral's wings has a small hand at the midpoint. When the wings are folded, these appendages are about where human hands would be and can do nearly anything hands can do.
 
@@ -1581,14 +1503,11 @@ An avoral's natural weapons, as well as any weapons it wields, are treated as go
 
 ## AZER
 
-  ----------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-                                                       | Medium Outsider (Extraplanar, Fire)
-                                                        
+|                                        | Medium Outsider (Extraplanar, Fire)
 | **Hit Dice:**                          | 2d8+2 (11 hp)
 | **Initiative:**                        | +1
 | **Speed:**                             | 20 ft. in scale mail (4 squares); base speed 30 ft.
-| **Armor Class:**                       | 23 (+1 Dex, +6 natural, +4 scale mail, +2 heavy
-| **shield), touch 11, flat-footed 22**   
+| **Armor Class:**                       | 23 (+1 Dex, +6 natural, +4 scale mail, +2 heavy shield), touch 11, flat-footed 22
 | **Base Attack/Grapple:**               | +2/+3
 | **Attack:**                            | Warhammer +3 melee (1d8+1/x3 plus 1 fire) or shortspear +3 ranged (1d6+1 plus 1 fire)
 | **Full Attack:**                       | Warhammer +3 melee (1d8+1/x3 plus 1 fire) or shortspear +3 ranged (1d6+1 plus 1 fire)
@@ -1605,10 +1524,7 @@ An avoral's natural weapons, as well as any weapons it wields, are treated as go
 | **Treasure:**                          | Standard coins; double goods (nonflammables only); standard items (nonflammables only)
 | **Alignment:**                         | Always lawful neutral
 | **Advancement:**                       | By character class
-                                                        
 | **Level Adjustment:**                  | +4
-                                                        
-  ----------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Azers are dwarflike beings native to the Elemental Plane of Fire. They wear kilts of brass, bronze, or copper, and speak Ignan and Common.
 

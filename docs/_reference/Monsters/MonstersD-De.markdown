@@ -164,8 +164,8 @@ A babau’s natural weapons, as well as any weapons it wields, are treated as ch
 | **Speed:**               | 40 ft. (8 squares), fly 90 ft. (good)
 | **Armor Class:**         | 35 (–1 size, +7 Dex, +19 natural), touch 16, flat-footed 28
 | **Base Attack/Grapple:** | +20/+36
-| **Attack:**              | *+1 vorpal longsword *+33 melee (2d6+8/19–20)
-| **Full Attack:**         | *+1 vorpal longsword *+31/+26/+21/+16 melee (2d6+8/19–20) and *+1 flaming whip *+30/+25 melee (1d4+4 plus 1d6 fire plus entangle); or 2 slams +31 melee (1d10+7)
+| **Attack:**              | *+1 vorpal longsword* +33 melee (2d6+8/19–20)
+| **Full Attack:**         | *+1 vorpal longsword* +31/+26/+21/+16 melee (2d6+8/19–20) and *+1 flaming whip* +30/+25 melee (1d4+4 plus 1d6 fire plus entangle); or 2 slams +31 melee (1d10+7)
 | **Space/Reach:**         | 10 ft./10 ft. (20 ft. with *+1 flaming whip*)
 | **Special Attacks:**     | Death throes, entangle, spell-like abilities, *summon demon*, vorpal sword
 | **Special Qualities:**   | Damage reduction 15/cold iron and good, darkvision 60 ft., flaming body, immunity to electricity, fire, and poison, resistance to acid 10 and cold 10, spell resistance 28, telepathy 100 ft., true seeing
@@ -176,7 +176,7 @@ A babau’s natural weapons, as well as any weapons it wields, are treated as ch
 | **Environment:**         | A chaotic evil-aligned plane
 | **Organization:**        | Solitary or troupe (1 balor, 1 marilith, and 2–5 hezrous)
 | **Challenge Rating:**    | 20
-| **Treasure:**            | Standard coins; double goods; standard items, plus *+1 vorpal greatsword *and *+1 flaming whip*
+| **Treasure:**            | Standard coins; double goods; standard items, plus *+1 vorpal greatsword* and *+1 flaming whip*
 | **Alignment:**           | Always chaotic evil
 | **Advancement:**         | 21–30 HD (Large); 31–60 HD (Huge)
 | **Level Adjustment:**    | —
@@ -199,7 +199,7 @@ A balor’s natural weapons, as well as any weapons it wields, are treated as ch
 
 **Vorpal Sword (Su):** Every balor carries a *+1 vorpal longsword* that looks like a flame or a bolt of lightning.
 
-***Summon Demon *(Sp):** Once per day a balor can automatically summon 4d10 dretches, 1d4 hezrous, or one nalfeshnee, glabrezu, marilith, or balor. This ability is the equivalent of a 9th-level spell.
+***Summon Demon* (Sp):** Once per day a balor can automatically summon 4d10 dretches, 1d4 hezrous, or one nalfeshnee, glabrezu, marilith, or balor. This ability is the equivalent of a 9th-level spell.
 
 **Flaming Body (Su):** The body of a balor is wreathed in flame.
 
