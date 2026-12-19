@@ -31,3 +31,11 @@ __Warlock:__ d6; 2 + Int; Average Bab; Good Will.
 __Warmage:__ d6; 2 + Int; Poor Bab; Good Will.
 
 __Wu Jen:__ d4; 2 + Int; Poor Bab; Good Will.
+
+## Arcana Unearthed
+
+__Greenbond:__ d6; 2 + Int; Poor Bab; Good Will.
+
+__Magister:__ d6; 2 + Int; Poor Bab; Good Will.
+
+__Runethane:__ d6; 4 + Int; Poor Bab; Good Will.

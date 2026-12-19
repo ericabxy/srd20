@@ -1,7 +1,8 @@
 ---
-layout:     power
-title:      Detect Magical Aura
-school:     universal
+layout:       power
+title:        Detect Magical Aura
+school:       universal
+strip_title:  yes
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
