@@ -119,7 +119,7 @@ Skills requiring force of personality or charm, such as Intimidate and Gather In
 
 Anything with no Charisma score is an object, not a creature. Anything without a Charisma score also has no Wisdom score, and vice versa.
 
-# Scores of 0 and None
+## Scores of 0 and None
 
 One or more of a character’s ability scores might fall to 0 during the course of an adventure. The results are as follows:
 

@@ -544,16 +544,11 @@ Cone of cold creates an area of extreme cold, originating at the caster’s hand
 
 Creatures affected by this spell behave randomly, as indicated on the following table.
 
-|              |                                             |
-|--------------|---------------------------------------------|
 | **d10 Roll** | **Behavior**                                |
-|              |                                             |
 | 1            | Wander away for 1 minute (unless prevented) |
 | 2–6          | Do nothing for 1 round                      |
 | 7–9          | Attack nearest creature for 1 round         |
-|              |                                             |
 | 10           | Act normally for 1 round                    |
-|              |                                             |
 
 Except on a result of 1, roll again each round on the creature’s turn to see what the subject does in that round. Wandering creatures leave the scene as if disinterested. Attackers are not at any special advantage when attacking them. Any confused creature who is attacked automatically attacks its attackers on its next turn.
 
@@ -659,96 +654,24 @@ Magical areas, multiple types of magic, or strong local magical emanations may c
 
 Aura Strength: An aura’s magical power and strength depend on a spell’s functioning spell level or an item’s caster level.
 
-<table>
-<tbody>
-<tr class="odd">
-<td><h4>Functioning Spell Level</h4></td>
-<td><h4>Item Caster Level</h4></td>
-<td><h4>Aura Power</h4></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>0-level or lingering aura</p></td>
-<td><p>Lingering aura</p></td>
-<td><p>Dim</p></td>
-</tr>
-<tr class="even">
-<td><p>1st–2nd</p></td>
-<td><p>1st–3rd</p></td>
-<td><p>Faint</p></td>
-</tr>
-<tr class="odd">
-<td><p>3rd</p></td>
-<td><p>4th–5th</p></td>
-<td><p>Moderate</p></td>
-</tr>
-<tr class="even">
-<td><p>4th</p></td>
-<td><p>6th–7th</p></td>
-<td><p>Strong</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>5th</p></td>
-<td><p>8th–10th</p></td>
-<td><p>Overwhelming</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
+| Functioning Spell Level   | Item Caster Level | Aura Power
+| ------------------------- | ----------------- | ----------
+| 0-level or lingering aura | Lingering aura    | Dim
+| 1st–2nd                   | 1st–3rd           | Faint
+| 3rd                       | 4th–5th           | Moderate
+| 4th                       | 6th–7th           | Strong
+| 5th                       | 8th–10th          | Overwhelming
 
 If an aura falls into more than one category, detect magical aura indicates the stronger of the two.
 
 **Length Aura Lingers:** How long a magical aura lingers after the source has vacated the location depends on the aura’s original strength.
 
-<table>
-<tbody>
-<tr class="odd">
-<td><h4>Original Strength</h4></td>
-<td><h4>Duration</h4></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Faint</p></td>
-<td><p>1d6 minutes</p></td>
-</tr>
-<tr class="even">
-<td><p>Moderate</p></td>
-<td><p>1d6 x 10 minutes</p></td>
-</tr>
-<tr class="odd">
-<td><p>Strong</p></td>
-<td><p>1d6 hours</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Overwhelming</p></td>
-<td><p>1d6 days</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
+| Original Strength | Duration
+| ----------------- | --------
+| Faint             | 1d6 minutes
+| Moderate          | 1d6 &times; 10 minutes
+| Strong            | 1d6 hours
+| Overwhelming      | 1d6 days
 
 Each round, the caster can turn to detect things in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
@@ -1295,7 +1218,7 @@ Note that spell effects are not disrupted unless their effects enter the globe<u
 
 If a given spell has more than one level depending on which character class is casting it, use the level appropriate to the caster to determine whether minor globe of invulnerability stops it.
 
-Neutralize Poison
+### Neutralize Poison
 
 **Conjuration (Healing)**
 
@@ -1307,7 +1230,7 @@ The creature is immune to any poison it is exposed to during the duration of the
 
 This spell can instead neutralize the poison in a poisonous creature or object for the duration of the spell, at the caster’s option.
 
-## Passwall
+### Passwall
 
 #### Transmutation
 
@@ -1315,7 +1238,7 @@ This spell can instead neutralize the poison in a poisonous creature or object f
 
 The caster creates a passage through wooden, plaster, or stone walls, but not through metal or other harder materials. If the wall’s thickness is more than 1 foot per caster level, then a single passwall simply makes a niche or short tunnel. Several passwall spells can then form a continuing passage to breach very thick walls. When passwall ends, creatures within the passage are ejected out the nearest exit. If someone dispels the passwall or the caster dismisses it, creatures in the passage are ejected out the far exit if there is one or out the sole exit if there is only one.
 
-## Phantom Watchdog
+### Phantom Watchdog
 
 **Conjuration (Creation)**
 
@@ -1495,7 +1418,7 @@ Alternatively, the caster can target this spell against a single solid object, r
 
 Targeted against a crystalline creature (of any weight), shatter deals 1d6 points of sonic damage per caster level (maximum 10d6), with a Fortitude save for half damage.
 
-## Shield
+### Shield
 
 #### Abjuration \[Force\]
 
@@ -1503,7 +1426,7 @@ Targeted against a crystalline creature (of any weight), shatter deals 1d6 point
 
 Shield creates an invisible, mobile disk of force that hovers in front of the caster. It negates magic missile attacks directed at the caster. The disk also intercepts attacks, providing a +4 bonus to Defense. The shield carries no armor penalty or arcane spell failure chance.
 
-Shield of Faith
+### Shield of Faith
 
 #### Abjuration
 
@@ -1545,7 +1468,7 @@ Sleep does not affect unconscious creatures, constructs, or undead creatures.
 
 **Note:** Additional hit points given along with a creature’s Hit Dice are irrelevant for determining how many Hit Dice a creature has.
 
-## Slow
+### Slow
 
 #### Transmutation
 

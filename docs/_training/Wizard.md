@@ -17,6 +17,8 @@ Such a person may be known as a wizard or by several other names such as thaumat
 
 ## Game Rule Information
 
+Wizards have the following game statistics.
+
 __Hit Die:__ Four-sided (d4).
 
 __Base Attack Bonus:__ HD &times; &frac12; (Poor).

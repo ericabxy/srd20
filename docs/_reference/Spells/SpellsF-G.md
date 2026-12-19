@@ -30,23 +30,15 @@ Transmutation
 
 **Spell Resistance:** No
 
-You convert material of one sort into a product that is of the same
-material. Creatures or magic items cannot be created or transmuted by
-the *fabricate *spell. The quality of items made by this spell is
-commensurate with the quality of material used as the basis for the new
-fabrication. If you work with a mineral, the target is reduced to 1
-cubic foot per level instead of 10 cubic feet.
+You convert material of one sort into a product that is of the same material. Creatures or magic items cannot be created or transmuted by the *fabricate* spell. The quality of items made by this spell is commensurate with the quality of material used as the basis for the new fabrication. If you work with a mineral, the target is reduced to 1 cubic foot per level instead of 10 cubic feet.
 
-You must make an appropriate Craft check to fabricate articles requiring
-a high degree of craftsmanship.
+You must make an appropriate Craft check to fabricate articles requiring a high degree of craftsmanship.
 
-Casting requires 1 round per 10 cubic feet (or 1 cubic foot) of material
-to be affected by the spell.
+Casting requires 1 round per 10 cubic feet (or 1 cubic foot) of material to be affected by the spell.
 
-*Material Component: *The original material, which costs the same amount
-as the raw materials required to craft the item to be created.
+*Material Component:* The original material, which costs the same amount as the raw materials required to craft the item to be created.
 
-Faerie Fire
+### Faerie Fire
 
 Evocation \[Light\]
 
@@ -66,17 +58,9 @@ Evocation \[Light\]
 
 **Spell Resistance:** Yes
 
-A pale glow surrounds and outlines the subjects. Outlined subjects shed
-light as candles. Outlined creatures do not benefit from the concealment
-normally provided by darkness (though a 2nd-level or higher magical
-*darkness *effect functions normally), *blur*, displacement,
-invisibility, or similar effects. The light is too dim to have any
-special effect on undead or dark-dwelling creatures vulnerable to light.
-The *faerie fire *can be blue, green, or violet, according to your
-choice at the time of casting. The *faerie fire *does not cause any harm
-to the objects or creatures thus outlined.
+A pale glow surrounds and outlines the subjects. Outlined subjects shed light as candles. Outlined creatures do not benefit from the concealment normally provided by darkness (though a 2nd-level or higher magical *darkness* effect functions normally), *blur*, displacement, invisibility, or similar effects. The light is too dim to have any special effect on undead or dark-dwelling creatures vulnerable to light. The *faerie fire* can be blue, green, or violet, according to your choice at the time of casting. The *faerie fire* does not cause any harm to the objects or creatures thus outlined.
 
-False Life
+### False Life
 
 Necromancy
 
@@ -92,15 +76,11 @@ Necromancy
 
 **Duration:** 1 hour/level or until discharged; see text
 
-You harness the power of unlife to grant yourself a limited ability to
-avoid death. While this spell is in effect, you gain temporary hit
-points equal to 1d10 +1 per caster level (maximum +10).
+You harness the power of unlife to grant yourself a limited ability to avoid death. While this spell is in effect, you gain temporary hit points equal to 1d10 +1 per caster level (maximum +10).
 
-*Material Component: *A small amount of alcohol or distilled spirits,
-which you use to trace certain sigils on your body during casting. These
-sigils cannot be seen once the alcohol or spirits evaporate.
+*Material Component:* A small amount of alcohol or distilled spirits, which you use to trace certain sigils on your body during casting. These sigils cannot be seen once the alcohol or spirits evaporate.
 
-False Vision
+### False Vision
 
 Illusion (Glamer)
 
@@ -120,16 +100,11 @@ Illusion (Glamer)
 
 **Spell Resistance:** No
 
-Any divination (scrying) spell used to view anything within the area of
-this spell instead receives a false image (as the *major image *spell),
-as defined by you at the time of casting. As long as the duration lasts,
-you can concentrate to change the image as desired. While you aren’t
-concentrating, the image remains static.
+Any divination (scrying) spell used to view anything within the area of this spell instead receives a false image (as the *major image* spell), as defined by you at the time of casting. As long as the duration lasts, you can concentrate to change the image as desired. While you aren’t concentrating, the image remains static.
 
-*Arcane Material Component: *The ground dust of a piece of jade worth at
-least 250 gp, which is sprinkled into the air when the spell is cast.
+*Arcane Material Component:* The ground dust of a piece of jade worth at least 250 gp, which is sprinkled into the air when the spell is cast.
 
-Fear
+### Fear
 
 Necromancy \[Fear, Mind-Affecting\]
 
@@ -145,14 +120,11 @@ Necromancy \[Fear, Mind-Affecting\]
 
 **Duration:** 1 round/level or 1 round; see text
 
-**Saving Throw: **Will partial
+**Saving Throw:** Will partial
 
 **Spell Resistance:** Yes
 
-An invisible cone of terror causes each living creature in the area to
-become panicked unless it succeeds on a Will save. If cornered, a
-panicked creature begins cowering. If the Will save succeeds, the
-creature is shaken for 1 round.
+An invisible cone of terror causes each living creature in the area to become panicked unless it succeeds on a Will save. If cornered, a panicked creature begins cowering. If the Will save succeeds, the creature is shaken for 1 round.
 
 *Material Component:* Either the heart of a hen or a white feather.
 
@@ -471,7 +443,7 @@ Evocation \[Fire\]
 
 **Spell Resistance:** Yes
 
-A 3-foot-long, blazing beam of red-hot fire springs forth from your hand. You wield this bladelike beam as if it were a scimitar. Attacks with the *flame blade* are melee touch attacks. The blade deals 1d8 points of fire damage +1 point per two caster levels (maximum +10). Since the blade is immaterial, your Strength modifier does not apply to the damage. A *flame blade *can ignite combustible materials such as parchment, straw, dry sticks, and cloth.
+A 3-foot-long, blazing beam of red-hot fire springs forth from your hand. You wield this bladelike beam as if it were a scimitar. Attacks with the *flame blade* are melee touch attacks. The blade deals 1d8 points of fire damage +1 point per two caster levels (maximum +10). Since the blade is immaterial, your Strength modifier does not apply to the damage. A *flame blade* can ignite combustible materials such as parchment, straw, dry sticks, and cloth.
 
 The spell does not function underwater.
 
