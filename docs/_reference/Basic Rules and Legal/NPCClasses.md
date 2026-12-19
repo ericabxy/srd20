@@ -1,8 +1,10 @@
 ---
-author: AKSmith
-date:   2003-07-02 13:25:00 -0800
-company: Wizards of the Coast
-title: NPC Classes
+author:   AKSmith
+date:     2003-07-02 13:25:00 -0800
+company:  Wizards of the Coast
+title:    NPC Classes
+group:    Basic Rules and Legal
+source:   SRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
@@ -22,306 +24,308 @@ The adept's class skills (and the key ability for each skill) are Concentration 
 **Skill Points at Each Additional Level:** 2 + Int modifier.
 
 <table>
-<tr>
-  <th colspan=12>Table: The Adept</th>
-</tr>
-<tr>
-  <th rowspan=2>NPC Level</th>
-  <th rowspan=2>Base Attack Bonus</th>
-  <th rowspan=2>Fort Save</th>
-  <th rowspan=2>Ref Save</th>
-  <th rowspan=2>Will Save</th>
-  <th rowspan=2>Special</th>
-  <th colspan=6>Spells per Day</th>
-</tr>
-<tr>
-  <th>0</th>
-  <th>1st</th>
-  <th>2nd</th>
-  <th>3rd</th>
-  <th>4th</th>
-  <th>5th</th>
-</tr>
-<tr>
-  <td>1st</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>2</td>
-  <td></td>
-  <td>3</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>2nd</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>3</td>
-  <td>Summon familiar</td>
-  <td>3</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>3rd</td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>3</td>
-  <td></td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>4th</td>
-  <td>2</td>
-  <td>1</td>
-  <td>1</td>
-  <td>4</td>
-  <td></td>
-  <td>3</td>
-  <td>2</td>
-  <td>0</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>5th</td>
-  <td>2</td>
-  <td>1</td>
-  <td>1</td>
-  <td>4</td>
-  <td></td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>6th</td>
-  <td>3</td>
-  <td>2</td>
-  <td>2</td>
-  <td>5</td>
-  <td></td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>7th</td>
-  <td>3</td>
-  <td>2</td>
-  <td>2</td>
-  <td>5</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>8th</td>
-  <td>4</td>
-  <td>2</td>
-  <td>2</td>
-  <td>6</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>0</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>9th</td>
-  <td>4</td>
-  <td>3</td>
-  <td>3</td>
-  <td>6</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>10th</td>
-  <td>5</td>
-  <td>3</td>
-  <td>3</td>
-  <td>7</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>11th</td>
-  <td>5</td>
-  <td>3</td>
-  <td>3</td>
-  <td>7</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>12th</td>
-  <td>+6/+1</td>
-  <td>4</td>
-  <td>4</td>
-  <td>8</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>0</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>13th</td>
-  <td>+6/+1</td>
-  <td>4</td>
-  <td>4</td>
-  <td>8</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>14th</td>
-  <td>+7/+2</td>
-  <td>4</td>
-  <td>4</td>
-  <td>9</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>15th</td>
-  <td>+7/+2</td>
-  <td>5</td>
-  <td>5</td>
-  <td>9</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>16th</td>
-  <td>+8/+3</td>
-  <td>5</td>
-  <td>5</td>
-  <td>10</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>0</td>
-</tr>
-<tr>
-  <td>17th</td>
-  <td>+8/+3</td>
-  <td>5</td>
-  <td>5</td>
-  <td>10</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>18th</td>
-  <td>+9/+4</td>
-  <td>6</td>
-  <td>6</td>
-  <td>11</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>19th</td>
-  <td>+9/+4</td>
-  <td>6</td>
-  <td>6</td>
-  <td>11</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-</tr>
-<tr>
-  <td>20th</td>
-  <td>+10/+5</td>
-  <td>6</td>
-  <td>6</td>
-  <td>12</td>
-  <td></td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-</tr>
+  <caption id="table-the-adept">Table: The Adept</caption>
+  <thead>
+    <tr>
+      <th rowspan=2>NPC Level</th>
+      <th rowspan=2>Base Attack Bonus</th>
+      <th rowspan=2>Fort Save</th>
+      <th rowspan=2>Ref Save</th>
+      <th rowspan=2>Will Save</th>
+      <th rowspan=2>Special</th>
+      <th colspan=6>Spells per Day</th>
+    </tr>
+    <tr>
+      <th>0</th>
+      <th>1st</th>
+      <th>2nd</th>
+      <th>3rd</th>
+      <th>4th</th>
+      <th>5th</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td></td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Summon familiar</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td></td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td></td>
+      <td>3</td>
+      <td>2</td>
+      <td>0</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td></td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td></td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>0</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>11th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>12th</td>
+      <td>+6/+1</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+8</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>0</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>13th</td>
+      <td>+6/+1</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+8</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>14th</td>
+      <td>+7/+2</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+9</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>15th</td>
+      <td>+7/+2</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+9</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>16th</td>
+      <td>+8/+3</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+10</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>17th</td>
+      <td>+8/+3</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+10</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>18th</td>
+      <td>+9/+4</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+11</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>19th</td>
+      <td>+9/+4</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+11</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>20th</td>
+      <td>+10/+5</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+12</td>
+      <td></td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Class Features
@@ -348,28 +352,17 @@ Each adept has a particular holy symbol (as a divine focus) depending on the ade
 
 Adepts choose their spells from the following list.
 
-0 Level: *create water, cure minor wounds, detect magic, ghost sound,
-guidance, light, mending, purify food and drink, read magic, touch of
-fatigue.*
+0 Level: *create water, cure minor wounds, detect magic, ghost sound, guidance, light, mending, purify food and drink, read magic, touch of fatigue.*
 
-1st Level: *bless, burning hands, cause fear, command, comprehend
-languages, cure light wounds, detect chaos, detect evil, detect good,
-detect law, endure elements, obscuring mist, protection from chaos,
-protection from evil, protection from good, protection from law, sleep.*
+1st Level: *bless, burning hands, cause fear, command, comprehend languages, cure light wounds, detect chaos, detect evil, detect good, detect law, endure elements, obscuring mist, protection from chaos, protection from evil, protection from good, protection from law, sleep.*
 
-2nd Level: *aid, animal trance, bear's endurance, bull's strength, cat's
-grace, cure moderate wounds, darkness, delay poison, invisibility,
-mirror image, resist energy, scorching ray, see invisibility, web.*
+2nd Level: *aid, animal trance, bear's endurance, bull's strength, cat's grace, cure moderate wounds, darkness, delay poison, invisibility, mirror image, resist energy, scorching ray, see invisibility, web.*
 
-3rd Level: *animate dead, bestow curse, contagion, continual flame, cure
-serious wounds, daylight, deeper darkness, lightning bolt, neutralize
-poison, remove curse, remove disease, tongues.*
+3rd Level: *animate dead, bestow curse, contagion, continual flame, cure serious wounds, daylight, deeper darkness, lightning bolt, neutralize poison, remove curse, remove disease, tongues.*
 
-4th Level: *cure critical wounds, minor creation, polymorph,
-restoration, stoneskin, wall of fire.*
+4th Level: *cure critical wounds, minor creation, polymorph, restoration, stoneskin, wall of fire.*
 
-5th Level: *baleful polymorph, break enchantment, commune, heal, major
-creation, raise dead, true seeing, wall of stone.*
+5th Level: *baleful polymorph, break enchantment, commune, heal, major creation, raise dead, true seeing, wall of stone.*
 
 ### ARISTOCRAT
 
@@ -377,51 +370,172 @@ creation, raise dead, true seeing, wall of stone.*
 
 #### Class Skills
 
-The aristocrat's class skills (and the key ability for each skill) are
-Appraise (Int), Bluff (Cha), Diplomacy (Cha), Disguise (Cha), Forgery
-(Int), Gather Information (Cha), Handle Animal (Cha), Intimidate (Cha),
-Knowledge (all skills taken individually) (Int), Listen (Wis), Perform
-(Cha), Ride (Dex), Sense Motive (Wis), Speak Language, Spot (Wis), Swim
-(Str), and Survival (Wis).
+The aristocrat's class skills (and the key ability for each skill) are Appraise (Int), Bluff (Cha), Diplomacy (Cha), Disguise (Cha), Forgery (Int), Gather Information (Cha), Handle Animal (Cha), Intimidate (Cha), Knowledge (all skills taken individually) (Int), Listen (Wis), Perform (Cha), Ride (Dex), Sense Motive (Wis), Speak Language, Spot (Wis), Swim (Str), and Survival (Wis).
 
 **Skill Points at 1st Level:** (4 + Int modifier) x4.
 
 **Skill Points at Each Additional Level:** 4 + Int modifier.
 
-#### Table: The Aristocrat
-
-| NPC Level | Base Attack | Fort | Ref  | Will \
-|           | Bonus       | Save | Save | Save |
-|---------- | ----------- | ---- | ---- | ---- |
-| 1st       | +0          | +0   | +0   | +2   |
-| 2nd       | +1          | +0   | +0   | +3   |
-| 3rd       | +2          | +1   | +1   | +3   |
-| 4th       | +3          | +1   | +1   | +4   |
-| 5th       | +3          | +1   | +1   | +4   |
-| 6th       | +4          | +2   | +2   | +5   |
-| 7th       | +5          | +2   | +2   | +5   |
-| 8th       | +6/+1       | +2   | +2   | +6   |
-| 9th       | +6/+1       | +3   | +3   | +6   |
-| 10th      | +7/+2       | +3   | +3   | +7   |
-| 11th      | +8/+3       | +3   | +3   | +7   |
-| 12th      | +9/+4       | +4   | +4   | +8   |
-| 13th      | +9/+4       | +4   | +4   | +8   |
-| 14th      | +10/+5      | +4   | +4   | +9   |
-| 15th      | +11/+6/+1   | +5   | +5   | +9   |
-| 16th      | +12/+7/+2   | +5   | +5   | +10  |
-| 17th      | +12/+7/+2   | +5   | +5   | +10  |
-| 18th      | +13/+8/+3   | +6   | +6   | +11  |
-| 19th      | +14/+9/+4   | +6   | +6   | +11  |
-| 20th      | +15/+10/+5  | +6   | +6   | +12  |
-{:aria-labelledby='table-the-aristocrat'}
+<table>
+  <caption id="table-the-aristocrat">Table: The Aristocrat</caption>
+  <thead>
+    <tr>
+      <th>NPC Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6/+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6/+1</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7/+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+    </tr>
+    <tr>
+      <td>11th</td>
+      <td>+8/+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+    </tr>
+    <tr>
+      <td>12th</td>
+      <td>+9/+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+8</td>
+    </tr>
+    <tr>
+      <td>13th</td>
+      <td>+9/+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+8</td>
+    </tr>
+    <tr>
+      <td>14th</td>
+      <td>+10/+5</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+9</td>
+    </tr>
+    <tr>
+      <td>15th</td>
+      <td>+11/+6/+1</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+9</td>
+    </tr>
+    <tr>
+      <td>16th</td>
+      <td>+12/+7/+2</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+10</td>
+    </tr>
+    <tr>
+      <td>17th</td>
+      <td>+12/+7/+2</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+10</td>
+    </tr>
+    <tr>
+      <td>18th</td>
+      <td>+13/+8/+3</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+11</td>
+    </tr>
+    <tr>
+      <td>19th</td>
+      <td>+14/+9/+4</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+11</td>
+    </tr>
+    <tr>
+      <td>20th</td>
+      <td>+15/+10/+5</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+12</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
 The following is a class feature of the aristocrat NPC class.
 
-**Weapon and Armor Proficiency:** The aristocrat is proficient in the
-use of all simple and martial weapons and with all types of armor and
-shields.
+**Weapon and Armor Proficiency:** The aristocrat is proficient in the use of all simple and martial weapons and with all types of armor and shields.
 
 ### COMMONER
 
@@ -429,49 +543,172 @@ shields.
 
 #### Class Skills
 
-The commoner's class skills (and the key ability for each skill) are
-Climb (Str), Craft (Int), Handle Animal (Cha), Jump (Str), Listen (Wis),
-Profession (Wis), Ride (Dex), Spot (Wis), Swim (Str), and Use Rope
-(Dex).
+The commoner's class skills (and the key ability for each skill) are Climb (Str), Craft (Int), Handle Animal (Cha), Jump (Str), Listen (Wis), Profession (Wis), Ride (Dex), Spot (Wis), Swim (Str), and Use Rope (Dex).
 
 **Skill Points at 1st Level:** (2 + Int modifier) × 4.
 
 **Skill Points at Each Additional Level:** 2 + Int modifier.
 
-#### Table: The Commoner
-
-| NPC Level | Base Attack | Fort | Ref  | Will \
-|           | Bonus       | Save | Save | Save |
-|---------- | ----------- | :--: | :--: | :--: |
-| 1st       | +0          | +0   | +0   | +0   |
-| 2nd       | +1          | +0   | +0   | +0   |
-| 3rd       | +1          | +1   | +1   | +1   |
-| 4th       | +2          | +1   | +1   | +1   |
-| 5th       | +2          | +1   | +1   | +1   |
-| 6th       | +3          | +2   | +2   | +2   |
-| 7th       | +3          | +2   | +2   | +2   |
-| 8th       | +4          | +2   | +2   | +2   |
-| 9th       | +4          | +3   | +3   | +3   |
-| 10th      | +5          | +3   | +3   | +3   |
-| 11th      | +5          | +3   | +3   | +3   |
-| 12th      | +6/+1       | +4   | +4   | +4   |
-| 13th      | +6/+1       | +4   | +4   | +4   |
-| 14th      | +7/+2       | +4   | +4   | +4   |
-| 15th      | +7/+2       | +5   | +5   | +5   |
-| 16th      | +8/+3       | +5   | +5   | +5   |
-| 17th      | +8/+3       | +5   | +5   | +5   |
-| 18th      | +9/+4       | +6   | +6   | +6   |
-| 19th      | +9/+4       | +6   | +6   | +6   |
-| 20th      | +10/+5      | +6   | +6   | +6   |
-{:aria-labelledby='table-the-commoner'}
+<table>
+  <caption id="table-the-commoner">Table: The Commoner</caption>
+  <thead>
+    <tr>
+      <th>NPC Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>11th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>12th</td>
+      <td>+6/+1</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>13th</td>
+      <td>+6/+1</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>14th</td>
+      <td>+7/+2</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>15th</td>
+      <td>+7/+2</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <td>16th</td>
+      <td>+8/+3</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <td>17th</td>
+      <td>+8/+3</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <td>18th</td>
+      <td>+9/+4</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+6</td>
+    </tr>
+    <tr>
+      <td>19th</td>
+      <td>+9/+4</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+6</td>
+    </tr>
+    <tr>
+      <td>20th</td>
+      <td>+10/+5</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+6</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
 The following is a class feature of the commoner NPC class.
 
-**Weapon and Armor Proficiency:** The commoner is proficient with one
-simple weapon. He is not proficient with any other weapons, nor is he
-proficient with any type of armor or shields.
+**Weapon and Armor Proficiency:** The commoner is proficient with one simple weapon. He is not proficient with any other weapons, nor is he proficient with any type of armor or shields.
 
 ### EXPERT
 
@@ -485,39 +722,166 @@ The expert can choose any ten skills to be class skills.
 
 **Skill Points at Each Additional Level:** 6 + Int modifier.
 
-#### Table: The Expert
-
-| NPC Level | Base Attack | Fort | Ref  | Will \
-|           | Bonus       | Save | Save | Save |
-| --------- | ----------- | :--: | :--: | :--: |
-| 1st       | +0          | +0   | +0   | +2   |
-| 2nd       | +1          | +0   | +0   | +3   |
-| 3rd       | +2          | +1   | +1   | +3   |
-| 4th       | +3          | +1   | +1   | +4   |
-| 5th       | +3          | +1   | +1   | +4   |
-| 6th       | +4          | +2   | +2   | +5   |
-| 7th       | +5          | +2   | +2   | +5   |
-| 8th       | +6/+1       | +2   | +2   | +6   |
-| 9th       | +6/+1       | +3   | +3   | +6   |
-| 10th      | +7/+2       | +3   | +3   | +7   |
-| 11th      | +8/+3       | +3   | +3   | +7   |
-| 12th      | +9/+4       | +4   | +4   | +8   |
-| 13th      | +9/+4       | +4   | +4   | +8   |
-| 14th      | +10/+5      | +4   | +4   | +9   |
-| 15th      | +11/+6/+1   | +5   | +5   | +9   |
-| 16th      | +12/+7/+2   | +5   | +5   | +10  |
-| 17th      | +12/+7/+2   | +5   | +5   | +10  |
-| 18th      | +13/+8/+3   | +6   | +6   | +11  |
-| 19th      | +14/+9/+4   | +6   | +6   | +11  |
-| 20th      | +15/+10/+5  | +6   | +6   | +12  |
-{:aria-labelledby='table-the-expert'}
+<table>
+  <caption id="table-the-expert">Table: The Expert</caption>
+  <thead>
+    <tr>
+      <th>NPC Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6/+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6/+1</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7/+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+    </tr>
+    <tr>
+      <td>11th</td>
+      <td>+8/+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+    </tr>
+    <tr>
+      <td>12th</td>
+      <td>+9/+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+8</td>
+    </tr>
+    <tr>
+      <td>13th</td>
+      <td>+9/+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+8</td>
+    </tr>
+    <tr>
+      <td>14th</td>
+      <td>+10/+5</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+9</td>
+    </tr>
+    <tr>
+      <td>15th</td>
+      <td>+11/+6/+1</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+9</td>
+    </tr>
+    <tr>
+      <td>16th</td>
+      <td>+12/+7/+2</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+10</td>
+    </tr>
+    <tr>
+      <td>17th</td>
+      <td>+12/+7/+2</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+10</td>
+    </tr>
+    <tr>
+      <td>18th</td>
+      <td>+13/+8/+3</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+11</td>
+    </tr>
+    <tr>
+      <td>19th</td>
+      <td>+14/+9/+4</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+11</td>
+    </tr>
+    <tr>
+      <td>20th</td>
+      <td>+15/+10/+5</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+12</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
 The following is a class feature of the expert NPC class.
 
-**Weapon and Armor Proficiency:** The expert is proficient in the use of
-all simple weapons and with light armor but not shields.
+**Weapon and Armor Proficiency:** The expert is proficient in the use of all simple weapons and with light armor but not shields.
 
 ### WARRIOR
 
@@ -525,44 +889,169 @@ all simple weapons and with light armor but not shields.
 
 #### Class Skills
 
-The warrior's class skills (and the key ability for each skill) are
-Climb (Str), Handle Animal (Cha), Intimidate (Cha), Jump (Str), Ride
-(Dex), and Swim (Str).
+The warrior's class skills (and the key ability for each skill) are Climb (Str), Handle Animal (Cha), Intimidate (Cha), Jump (Str), Ride (Dex), and Swim (Str).
 
 **Skill Points at 1st Level:** (2 + Int modifier) × 4.
 
 **Skill Points at Each Additional Level:** 2 + Int modifier.
 
-#### Table: The Warrior
-
-| NPC Level | Base Attack    | Fort | Ref  | Will \
-|           | Bonus          | Save | Save | Save |
-| --------- | -------------- | ---- | ---- | ---- |
-| 1st       | +1             | +2   | +0   | +0   |
-| 2nd       | +2             | +3   | +0   | +0   |
-| 3rd       | +3             | +3   | +1   | +1   |
-| 4th       | +4             | +4   | +1   | +1   |
-| 5th       | +5             | +4   | +1   | +1   |
-| 6th       | +6/+1          | +5   | +2   | +2   |
-| 7th       | +7/+2          | +5   | +2   | +2   |
-| 8th       | +8/+3          | +6   | +2   | +2   |
-| 9th       | +9/+4          | +6   | +3   | +3   |
-| 10th      | +10/+5         | +7   | +3   | +3   |
-| 11th      | +11/+6/+1      | +7   | +3   | +3   |
-| 12th      | +12/+7/+2      | +8   | +4   | +4   |
-| 13th      | +13/+8/+3      | +8   | +4   | +4   |
-| 14th      | +14/+9/+4      | +9   | +4   | +4   |
-| 15th      | +15/+10/+5     | +9   | +5   | +5   |
-| 16th      | +16/+11/+6/+1  | +10  | +5   | +5   |
-| 17th      | +17/+12/+7/+2  | +10  | +5   | +5   |
-| 18th      | +18/+13/+8/+3  | +11  | +6   | +6   |
-| 19th      | +19/+14/+9/+4  | +11  | +6   | +6   |
-| 20th      | +20/+15/+10/+5 | +12  | +6   | +6   |
-{:aria-labelledby='table-the-warrior'}
+<table>
+  <caption id="table-the-warrior">Table: The Warrior</caption>
+  <thead>
+    <tr>
+      <th>NPC Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+6/+1</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+7/+2</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+8/+3</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+9/+4</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+10/+5</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>11th</td>
+      <td>+11/+6/+1</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>12th</td>
+      <td>+12/+7/+2</td>
+      <td>+8</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>13th</td>
+      <td>+13/+8/+3</td>
+      <td>+8</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>14th</td>
+      <td>+14/+9/+4</td>
+      <td>+9</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>15th</td>
+      <td>+15/+10/+5</td>
+      <td>+9</td>
+      <td>+5</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <td>16th</td>
+      <td>+16/+11/+6/+1</td>
+      <td>+10</td>
+      <td>+5</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <td>17th</td>
+      <td>+17/+12/+7/+2</td>
+      <td>+10</td>
+      <td>+5</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <td>18th</td>
+      <td>+18/+13/+8/+3</td>
+      <td>+11</td>
+      <td>+6</td>
+      <td>+6</td>
+    </tr>
+    <tr>
+      <td>19th</td>
+      <td>+19/+14/+9/+4</td>
+      <td>+11</td>
+      <td>+6</td>
+      <td>+6</td>
+    </tr>
+    <tr>
+      <td>20th</td>
+      <td>+20/+15/+10/+5</td>
+      <td>+12</td>
+      <td>+6</td>
+      <td>+6</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
 The following is a class feature of the warrior NPC class.
 
-**Weapon and Armor Proficiency:** The warrior is proficient in the use
-of all simple and martial weapons and all armor and shields.
+**Weapon and Armor Proficiency:** The warrior is proficient in the use of all simple and martial weapons and all armor and shields.

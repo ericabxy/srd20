@@ -1427,7 +1427,8 @@ Anyone with ranks in Survival or Knowledge (nature) can use one of those skills 
 | **Initiative:**           | +1
 | **Speed:**                | 35 ft. in hide armor (7 squares); base speed 50 ft.
 | **Armor Class:**          | 20 (--2 size, +1 Dex, +3 hide armor, +8 natural), touch 9, flat-footed 19
-| **Base Attack/Grapple:**  | +10/+26 Attack:Morningstar +16 melee (3d6+8) or rock +9 ranged (2d6+8)
+| **Base Attack/Grapple:**  | +10/+26 
+| **Attack:**               | Morningstar +16 melee (3d6+8) or rock +9 ranged (2d6+8)
 | **Full Attack:**          | Morningstar +12/+7 melee (3d6+8), and 2 morningstars +12 melee (3d6+4), and bite +12 melee (2d8+4 plus poison); or rock +5 ranged (2d6+8), and 2 rocks +5 ranged (2d6+4)
 | **Space/Reach:**          | 15 ft./15 ft.
 | **Special Attacks:**      | Poison
@@ -1468,7 +1469,7 @@ Athachs charge into melee combat unless their opponents are out of reach, in whi
 | **Saves:**                | Fort +10 (+14 against poison), Ref +11, Will +8
 | **Abilities:**            | Str 15, Dex 23, Con 20, Int 15, Wis 16, Cha 16
 | **Skills:**               | Bluff +13, Concentration +15, Diplomacy +7, Disguise +3 (+5 acting), Handle Animal +13, Hide +16, Intimidate +5, Knowledge (any one) +12, Listen +13, Move Silently +16, Ride +8, Sense Motive +13, Spellcraft +12, Spot +21
-| **Feats:**                | Empower Spell-Like Ability (*[magic missile*[), Flyby Attack, Weapon Finesse
+| **Feats:**                | Empower Spell-Like Ability (*magic missile*), Flyby Attack, Weapon Finesse
 | **Environment:**          | A good-aligned plane.
 | **Organization:**         | Solitary, pair, or squad (3--5)
 | **Challenge Rating:**     | 9
