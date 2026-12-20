@@ -18,7 +18,7 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 **List Format:** Spells in the following lists are presented in order of spell level (from lowest to highest) and alphabetized within each level group. A brief description of the spell’s effect is provided.
 
-# Arcane Spells
+## Arcane Spells
 
 **0-Level Mage Spells**
 
@@ -182,7 +182,7 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 **Wall of Stone:** Creates a stone wall that can be shaped.
 
-### Divine Spells
+## Divine Spells
 
 **0-Level Acolyte Spells**
 
@@ -322,11 +322,11 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 **Wall of Stone:** Creates a stone wall that can be shaped: Cures 4d8 +1/level damage (max +10).
 
-Spell Descriptions
+## Spell Descriptions
 
 The spells herein are presented in alphabetical order.
 
-## Aid
+### Aid
 
 #### Enchantment \[Mind-Affecting\]
 
@@ -334,7 +334,7 @@ The spells herein are presented in alphabetical order.
 
 Aid grants the target a +1 morale bonus on attack rolls and saves against fear effects, plus a number of temporary hit points equal to 1d8 +1 per caster level (maximum 1d8+10 temporary hit points).
 
-## Animate Dead
+### Animate Dead
 
 #### Necromancy \[Evil\]
 
@@ -352,7 +352,7 @@ Zombies: A zombie can be created only from a mostly intact corpse; the creature 
 
 **Material Component:** Purchase DC 15 + 1 per 2 HD of the undead.
 
-## Arcane Eye
+### Arcane Eye
 
 #### Divination
 
@@ -362,7 +362,7 @@ The caster creates an invisible magical sensor that sends him or her visual info
 
 The caster must concentrate to use the eye. If the caster does not concentrate, the eye is inert until the caster again concentrates.
 
-## Arcane Lock
+### Arcane Lock
 
 #### Abjuration
 
@@ -372,7 +372,7 @@ An arcane lock spell cast upon a door, cabinet, chest, or portal magically locks
 
 **Material Component:** Purchase DC 15.
 
-## Augury
+### Augury
 
 #### Divination
 
@@ -394,7 +394,7 @@ If the spell fails, the caster gets the “nothing” result. A divine caster wh
 
 The augury can see into the future only about half an hour, so anything that might happen after that does not affect the augury. All augury spells cast by the same person about the same topic use the same result as the first augury.
 
-## Bane
+### Bane
 
 #### Enchantment \[Mind-Affecting\]
 
@@ -404,7 +404,7 @@ The caster’s enemies suffer a –1 penalty on their attack rolls and a –1 pe
 
 Bane counters and dispels bless.
 
-## Bestow Curse
+### Bestow Curse
 
 #### Necromancy
 
@@ -424,7 +424,7 @@ The curse cannot be dispelled, but it can be removed with a break enchantment or
 
 Bestow curse counters remove curse.
 
-## Bless
+### Bless
 
 #### Enchantment \[Mind-Affecting\]
 
@@ -434,7 +434,7 @@ The caster’s allies gain a morale bonus of +1 on their attack rolls and a mora
 
 Bless counters and dispels bane.
 
-## Blur
+### Blur
 
 #### Illusion
 
@@ -444,7 +444,7 @@ The subject’s outline appears blurred, shifting and wavering. This distortion 
 
 A see invisibility spell does not counteract the blur effect, but a true seeing spell does. Opponents who cannot see the subject ignore the spell’s effect.
 
-## Break Enchantment
+### Break Enchantment
 
 #### Abjuration
 
@@ -454,7 +454,7 @@ This spell frees creatures from enchantments, transmutations, curses, and petrif
 
 If the effect comes from some permanent magic item break enchantment does not remove the curse from the item but merely frees the victim from the item’s effects, leaving the item cursed.
 
-## Burning Hands
+### Burning Hands
 
 #### Transmutation \[Fire\]
 
@@ -462,7 +462,7 @@ If the effect comes from some permanent magic item break enchantment does not re
 
 A thin sheet of flame shoots from the caster’s outspread fingertips. The caster must hold his or her hands with the thumbs touching and fingers spread. The sheet of flame is about as thick as the caster’s thumbs. Any creature in the area of the flames takes 1d4 points of fire damage per caster level (maximum 5d4). Flammable materials such as cloth, paper, parchment, and thin wood burn if the flames touch them. A character can extinguish burning items as a full-round action.
 
-## Cause Fear
+### Cause Fear
 
 #### Necromancy \[Fear, Mind-Affecting\]
 
@@ -472,7 +472,7 @@ The affected creature suffers a –2 morale penalty on attack rolls, weapon dama
 
 **Note:** Mind-affecting spells do not affect nonintelligent creatures, and fear spells do not affect undead.
 
-## Change Self
+### Change Self
 
 #### Illusion
 
@@ -486,7 +486,7 @@ If a character uses this spell to create a disguise, he or she gets a +10 bonus 
 
 **Note:** Creatures get a Will save to recognize the illusion if they interact with it.
 
-## Cloudkill
+### Cloudkill
 
 **Conjuration (Creation)**
 
@@ -498,7 +498,7 @@ The cloudkill moves away from the character at 10 feet per round, rolling along 
 
 A moderate wind (11+ mph) disperses the fog in 4 rounds; a strong wind (21+ mph) disperses the fog in 1 round.
 
-## Command
+### Command
 
 #### Enchantment \[Language-Dependent, Mind-Affecting\]
 
@@ -518,7 +518,7 @@ Halt: The subject stands in place for 1 round. The subject may not take any acti
 
 If the subject can’t carry out the caster’s command on his or her next turn, the spell automatically fails.
 
-## Comprehend Languages
+### Comprehend Languages
 
 #### Divination
 
@@ -528,7 +528,7 @@ The caster can understand words spoken or written in a language he or she does n
 
 Written material can be read at the rate of one page (250 words) per minute. Magical writing cannot be read, other than to know it is magical. This spell can be foiled by certain warding magic. It does not decipher codes or reveal messages concealed in otherwise normal text.
 
-## Cone of Cold
+### Cone of Cold
 
 #### Evocation \[Cold\]
 
@@ -536,7 +536,7 @@ Written material can be read at the rate of one page (250 words) per minute. Mag
 
 Cone of cold creates an area of extreme cold, originating at the caster’s hand and extending outward in a cone. It drains heat, causing 1d6 points of cold damage per caster level (maximum 10d6).
 
-## Confusion
+### Confusion
 
 #### Enchantment \[Mind-Affecting\]
 
@@ -544,15 +544,16 @@ Cone of cold creates an area of extreme cold, originating at the caster’s hand
 
 Creatures affected by this spell behave randomly, as indicated on the following table.
 
-| **d10 Roll** | **Behavior**                                |
-| 1            | Wander away for 1 minute (unless prevented) |
-| 2–6          | Do nothing for 1 round                      |
-| 7–9          | Attack nearest creature for 1 round         |
-| 10           | Act normally for 1 round                    |
+| d10 Roll | Behavior
+| -------- | --------
+| 1        | Wander away for 1 minute (unless prevented)
+| 2–6      | Do nothing for 1 round
+| 7–9      | Attack nearest creature for 1 round
+| 10       | Act normally for 1 round
 
 Except on a result of 1, roll again each round on the creature’s turn to see what the subject does in that round. Wandering creatures leave the scene as if disinterested. Attackers are not at any special advantage when attacking them. Any confused creature who is attacked automatically attacks its attackers on its next turn.
 
-## Create Water
+### Create Water
 
 **Conjuration (Creation)**
 
@@ -562,7 +563,7 @@ This spell generates wholesome, drinkable water, just like clean rainwater. Wate
 
 **Note:** This spell cannot create water within a creature. Water weighs about 8 pounds per gallon. One cubic foot of water contains rough­ly 8 gallons and weighs about 60 pounds.
 
-## Cure Critical Wounds
+### Cure Critical Wounds
 
 **Conjuration (Healing)**
 
@@ -572,7 +573,7 @@ The caster lays his or her hand upon a living creature and channels positive ene
 
 Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can attempt a Will save to take half damage.
 
-## Cure Light Wounds
+### Cure Light Wounds
 
 **Conjuration (Healing)**
 
@@ -582,7 +583,7 @@ The caster lays his or her hand upon a living creature and channels positive ene
 
 Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can attempt a Will save to take half damage.
 
-## Cure Minor Wounds
+### Cure Minor Wounds
 
 **Conjuration (Healing)**
 
@@ -592,7 +593,7 @@ The caster lays his or her hand upon a living creature and channels positive ene
 
 Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can attempt a Will save to take half damage.
 
-## Cure Moderate Wounds
+### Cure Moderate Wounds
 
 **Conjuration (Healing)**
 
@@ -602,7 +603,7 @@ The caster lays his or her hand upon a living creature and channels positive ene
 
 Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can attempt a Will save to take half damage.
 
-## Cure Serious Wounds
+### Cure Serious Wounds
 
 **Conjuration (Healing)**
 
@@ -612,7 +613,7 @@ The caster lays his or her hand upon a living creature and channels positive ene
 
 Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can attempt a Will save to take half damage.
 
-## Darkvision
+### Darkvision
 
 #### Transmutation
 
@@ -620,7 +621,7 @@ Since undead are powered by negative energy, this spell deals damage to them ins
 
 The subject gains the ability to see 60 feet even in total darkness. Darkvision is black and white only but otherwise like normal sight. Darkvision does not grant the ability to see in magical darkness.
 
-## Daze
+### Daze
 
 #### Enchantment \[Mind-Affecting\]
 
@@ -628,7 +629,7 @@ The subject gains the ability to see 60 feet even in total darkness. Darkvision 
 
 This enchantment clouds the mind of a humanoid of Medium-size or smaller so that he takes no actions. Humanoids of 5 or more HD are not affected. The dazed subject is not stunned (so attackers get no special advantage against him or her), but the subject can’t move, cast spells, use mental abilities, or perform any other actions requiring awareness or concentration.
 
-## Delay Poison
+### Delay Poison
 
 **Conjuration (Healing)**
 
@@ -636,7 +637,7 @@ This enchantment clouds the mind of a humanoid of Medium-size or smaller so that
 
 The subject becomes temporarily immune to poison. Any poison in the subject’s system, or any poison the subject is exposed to during the spell’s duration, does not affect the subject until the spell has expired. Delay poison does not cure any damage that a poison may have already dealt.
 
-## Detect Magical Aura
+### Detect Magical Aura
 
 #### Universal
 
@@ -675,7 +676,7 @@ If an aura falls into more than one category, detect magical aura indicates the 
 
 Each round, the caster can turn to detect things in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
-## Dimension Door
+### Dimension Door
 
 **Conjuration (Teleporting)**
 
@@ -685,7 +686,7 @@ The caster instantly transfers him or herself from his or her current location t
 
 If the caster arrives in a place that is already occupied by a solid body, he or she is transported to a random open space on a suitable surface within 100 feet of the intended location. If there is no free space within 100 feet, the caster appears in a free space within 1,000 feet. If there’s no free space within 1,000 feet, the spell fails and the caster remains where he or she is.
 
-## Discern Lies
+### Discern Lies
 
 #### Divination
 
@@ -693,7 +694,7 @@ If the caster arrives in a place that is already occupied by a solid body, he or
 
 Each round, the caster concentrates on one subject, who must be in range. The caster knows if the subject deliberately and knowingly speaks a lie. The spell does not reveal the truth, uncover unintentional inaccuracies, or necessarily reveal evasions. Each round, the caster may concentrate on a different subject.
 
-## Dispel Magic
+### Dispel Magic
 
 #### Abjuration
 
@@ -725,7 +726,7 @@ For each ongoing spell whose area overlaps that of the dispel, the caster makes 
 
 A caster may choose to automatically succeed on dispel checks against any spell that he or she has cast.
 
-## Displacement
+### Displacement
 
 #### Illusion
 
@@ -735,7 +736,7 @@ The subject appears to be about 2 feet away from his or her true location. The s
 
 **Material Component:** Purchase DC 9.
 
-## Energy Trap
+### Energy Trap
 
 #### Abjuration
 
@@ -755,7 +756,7 @@ A successful Search check (DC 29) finds an energy trap, and a successful Disable
 
 **Material Components:** Purchase DC 10.
 
-## Enhance Ability
+### Enhance Ability
 
 #### Transmutation
 
@@ -765,7 +766,7 @@ The spell grants a temporary +5 enhancement bonus to one ability score (Strength
 
 A temporary increase to Intelligence or Wisdom does not allow arcane or divine casters to gain extra spells, but the save DCs for their spells increase. A temporary increase in Intelligence doesn’t grant extra skill points.
 
-## Faith’s Fury
+### Faith’s Fury
 
 #### Evocation
 
@@ -779,7 +780,7 @@ An outsider with the designated allegiance instead suffers 1d6 points of damage 
 
 In addition to the obvious effects, a blinded creature suffers a 50% miss chance in combat (all opponents have total concealment), loses any Dexterity bonus to Defense, grants a +2 bonus on opponents’ attack rolls (they are effectively invisible), moves at half speed, and takes a –4 penalty on Search checks and most Strength- and Dexterity-based skill checks.
 
-## Fear
+### Fear
 
 #### Necromancy \[Fear, Mind-Affecting\]
 
@@ -787,7 +788,7 @@ In addition to the obvious effects, a blinded creature suffers a 50% miss chance
 
 An invisible cone of terror causes living creatures to become panicked. They suffer a –2 morale penalty on saving throws, and they flee from the caster. A panicked creature has a 50% chance to drop what it’s holding, chooses its path randomly (as long as it is getting away from immediate danger), and flees any other dangers that confront it. If cornered, a panicked creature cowers. A cowering creature loses its Dexterity bonus, can take no actions, and takes a –2 penalty to its Defense.
 
-## Feather Fall
+### Feather Fall
 
 #### Transmutation
 
@@ -801,7 +802,7 @@ This spell has no effect on ranged weapons unless they are falling quite a dista
 
 The spell works only upon free-falling objects. It does not affect melee weapon attacks or charging or flying creatures.
 
-## Fireball
+### Fireball
 
 #### Evocation \[Fire\]
 
@@ -813,7 +814,7 @@ The caster points his or her finger and determines the range (distance and heigh
 
 The fireball sets fire to combustibles and damages objects in the area. It can melt metals with a low melting point. If the damage caused to an interposing barrier shatters or breaks through it, the fireball may continue beyond the barrier if the area permits; otherwise it stops at the barrier just as any other spell effect does.
 
-## Flaming Projectiles
+### Flaming Projectiles
 
 #### Transmutation \[Fire\]
 
@@ -821,7 +822,7 @@ The fireball sets fire to combustibles and damages objects in the area. It can m
 
 The caster turns ammunition (such as arrows, bolts, bullets, and shuriken) into fiery projectiles. Each projectile deals an extra 1d6 points of fire damage to any target it hits. The flaming projectiles can easily ignite flammable materials or structures, but won’t ignite creatures struck.
 
-## Flaming Wrath
+### Flaming Wrath
 
 #### Evocation \[Fire\]
 
@@ -829,7 +830,7 @@ The caster turns ammunition (such as arrows, bolts, bullets, and shuriken) into 
 
 This spell produces a vertical column of divine fire roaring downward. The spell deals 1d6 points of fire damage per caster level (maximum 10d6).
 
-## Freedom of Movement
+### Freedom of Movement
 
 #### Abjuration
 
@@ -839,7 +840,7 @@ This spell enables the caster or the creature touched to move and attack normall
 
 The spell also allows a character to move and attack normally while underwater, even with slashing and bludgeoning weapons, provided that the weapon is wielded in the hand rather than hurled. The freedom of movement spell does not, however, allow water breathing.
 
-## Glitterdust
+### Glitterdust
 
 **Conjuration (Creation)**
 
@@ -849,7 +850,7 @@ A cloud of particles covers everyone and everything in the area, blinding creatu
 
 In addition to the obvious effects, a blinded creature suffers a 50% miss chance in combat (all opponents have full concealment), loses any Dexterity bonus to Defense, grants a +2 bonus on opponents’ attack rolls (they are effectively invisible), moves at half speed, and suffers a –4 penalty on Search checks and most Strength- and Dexterity-based skill checks.
 
-## Glyph of Warding
+### Glyph of Warding
 
 #### Abjuration
 
@@ -875,7 +876,7 @@ Depending on the version selected, a glyph either blasts the intruder or activat
 
 **Material Component:** Purchase DC 15.
 
-## Greater Command
+### Greater Command
 
 Enchantment \[Language-Dependent, Mind-Affecting\]
 
@@ -897,7 +898,7 @@ If a subject can’t carry out the caster’s command on his or her next turn, t
 
 At the start of each commanded creature’s action after the first, it gets another Will save to attempt to break free from the spell.
 
-Greater Magic Weapon
+### Greater Magic Weapon
 
 #### Transmutation
 
@@ -909,7 +910,7 @@ Alternatively, the caster can affect up to fifty arrows, bolts, or individual bu
 
 A caster can’t cast this spell on a natural weapon such as an unarmed strike
 
-## Halt Undead
+### Halt Undead
 
 #### Necromancy
 
@@ -917,7 +918,7 @@ A caster can’t cast this spell on a natural weapon such as an unarmed strike
 
 This spell renders up to three undead creatures immobile. Nonintelligent undead get no saving throw; intelligent undead do. If the spell is successful, it renders the undead immobile for the duration of the spell. The effect is broken if the halted creatures are attacked or take ­damage.
 
-## Haste
+### Haste
 
 #### Transmutation
 
@@ -933,7 +934,7 @@ All of the subject’s modes of movement (including normal movement, burrow, cli
 
 Haste dispels and counters slow.
 
-## Hold Monster
+### Hold Monster
 
 #### Enchantment \[Mind-Affecting\]
 
@@ -943,7 +944,7 @@ The subject freezes in place, standing helpless. The subject is aware and breath
 
 A winged creature who is held cannot flap its wings and falls. A swimmer can’t swim and may drown.
 
-## Hold Person
+### Hold Person
 
 #### Enchantment \[Mind-Affecting\]
 
@@ -953,7 +954,7 @@ The subject freezes in place, standing helpless. The subject is aware and breath
 
 A winged creature who is held cannot flap its wings and falls. A swimmer can’t swim and may drown.
 
-## Hold Portal
+### Hold Portal
 
 #### Abjuration
 
@@ -961,7 +962,7 @@ A winged creature who is held cannot flap its wings and falls. A swimmer can’t
 
 This spell magically bars a door, gate, window, or shutter of wood, metal, or stone. The magic holds the portal fast, just as if it were securely closed and normally locked. A knock spell or a successful dispel magic spell can negate the hold portal. For a portal affected by this spell, add 5 to the normal DC for forcing the portal.
 
-## Ice Storm
+### Ice Storm
 
 #### Evocation \[Cold\]
 
@@ -969,7 +970,7 @@ This spell magically bars a door, gate, window, or shutter of wood, metal, or st
 
 Hail falls for one full round, dealing 3d6 points of bludgeoning damage and 2d6 points of cold damage to creatures in their path. Listen checks made within the ice storm’s effect take a –4 penalty, and all ground movement within its area is at half speed. At the end of the duration, the hail disappears, leaving no aftereffects (other than the damage inflicted).
 
-## Inflict Critical Wounds
+### Inflict Critical Wounds
 
 #### Necromancy
 
@@ -979,7 +980,7 @@ The caster lays his or her hand upon a creature and channels negative energy tha
 
 Since undead are powered by negative energy, this spell cures them of a like amount of damage rather than harming them.
 
-## Inflict Light Wounds
+### Inflict Light Wounds
 
 #### Necromancy
 
@@ -989,7 +990,7 @@ The caster lays his or her hand upon a creature and channels negative energy tha
 
 Since undead are powered by negative energy, this spell cures them of a like amount of damage rather than harming them.
 
-## Inflict Minor Wounds
+### Inflict Minor Wounds
 
 #### Necromancy
 
@@ -999,7 +1000,7 @@ The caster lays his or her hand upon a creature and channels negative energy tha
 
 Since undead are powered by negative energy, this spell cures them of a like amount of damage rather than harming them.
 
-## Inflict Moderate Wounds
+### Inflict Moderate Wounds
 
 #### Necromancy
 
@@ -1009,7 +1010,7 @@ The caster lays his or her hand upon a creature and channels negative energy tha
 
 Since undead are powered by negative energy, this spell cures them of a like amount of damage rather than harming them.
 
-## Inflict Serious Wounds
+### Inflict Serious Wounds
 
 #### Necromancy
 
@@ -1019,7 +1020,7 @@ The caster lays his or her hand upon a creature and channels negative energy tha
 
 Since undead are powered by negative energy, this spell cures them of a like amount of damage rather than harming them.
 
-## Insect Plague
+### Insect Plague
 
 #### Conjuration (Summoning) \[see text\]
 
@@ -1029,7 +1030,7 @@ A horde of insects swarm in a thick cloud when this spell is cast. The insects l
 
 Heavy smoke drives off insects within its bounds. Fire also drives insects away. The insects return as soon as the fire is extinguished. A single torch is ineffective against this vast horde of insects. Lightning, cold, and ice are likewise ineffective, while a strong wind (21+ mph) that covers the entire plague area disperses the insects and ends the spell.
 
-## Invisibility
+### Invisibility
 
 #### Illusion
 
@@ -1043,20 +1044,19 @@ The subject is not magically silenced, and certain other conditions can render t
 
 An invisible creature gains a +40 bonus on Hide checks if immobile, or a +20 bonus on Hide checks if moving. Pinpointing the location of an invisible character who isn’t attempting to hide requires a Spot check against DC 40 if immobile or DC 20 if moving.
 
-Invisibility Sphere
+### Invisibility Sphere
 
 #### Illusion
 
 **Level:** Mage 3; **Components:** V, S, M; **Casting Time:** Attack action; **Range:** Personal or touch; **Area:** 10-ft.-radius sphere around the creature or object touched; **Duration:** 1 minute/level (D); **Saving Throw:** Will negates (harmless) or Will negates (harmless, object); **Spell Resistance:** Yes (harmless) or Yes (harmless, object)
 
-All creatures within 10 feet of the recipient, including the recipient, vanish from sight, even from darkvision. The center of the effect is mobile with the recipient. If the creatures are carrying gear, the gear vanishes, too. Those affected by this spell cannot see each other but can see themselves. Any affected creature moving out of the area becomes visible, but creatures moving into the area after the spell is cast do not become invisible. Items dropped or put down by an invisible creature become visible; items picked up disappear if tucked into the clothing
-worn by the creature. Light, however, never becomes invisible, although a source of light can become so. Any part of an item that the subject carries but that extends more than 10 feet beyond the range of the spell becomes visible.
+All creatures within 10 feet of the recipient, including the recipient, vanish from sight, even from darkvision. The center of the effect is mobile with the recipient. If the creatures are carrying gear, the gear vanishes, too. Those affected by this spell cannot see each other but can see themselves. Any affected creature moving out of the area becomes visible, but creatures moving into the area after the spell is cast do not become invisible. Items dropped or put down by an invisible creature become visible; items picked up disappear if tucked into the clothing worn by the creature. Light, however, never becomes invisible, although a source of light can become so. Any part of an item that the subject carries but that extends more than 10 feet beyond the range of the spell becomes visible.
 
 The subjects are not magically silenced, and certain other conditions can render a recipient detectable. Affected creatures (other than the recipient) who attack negate the invisibility only for themselves. If the spell recipient attacks, the invisibility sphere ends. For purposes of this spell, an “attack” includes any spell targeting a foe or whose area or effect includes a foe. (Exactly who is a foe depends on the invisible character’s perceptions.) Actions directed at unattended objects do not break the spell. Causing harm indirectly is not an attack. If a subject attacks directly, however, it immediately becomes visible along with all its gear. Note that spells that specifically affect allies but not foes are not attacks for this purpose, even when they include foes in their area.
 
 An invisible creature gains a +40 bonus on Hide checks if immobile, or a +20 bonus on Hide checks if moving. Pinpointing the location of an invisible character who isn’t attempting to hide requires a Spot check against DC 40 if immobile or DC 20 if moving.
 
-## Jump
+### Jump
 
 #### Transmutation
 
@@ -1074,7 +1074,7 @@ This transmutation doubles the threat range of the weapon. A threat range of 20 
 
 This spell cannot be cast on a natural weapon, such as an unarmed strike.
 
-## Knock
+### Knock
 
 #### Transmutation
 
@@ -1082,7 +1082,7 @@ This spell cannot be cast on a natural weapon, such as an unarmed strike.
 
 The knock spell opens stuck, barred, locked, or magically held or sealed doors. It opens secret doors, as well as locked or trick-opening boxes or chests. It also loosens welds, shackles, or chains (provided they serve to hold closures shut). In all other cases, the door does not relock itself or become stuck again on its own. Knock does not raise barred gates or similar impediments, nor does it affect ropes, vines, and the like. Note that the effect is limited by the area. Each spell can undo up to two means of preventing egress.
 
-## Lesser Restoration
+### Lesser Restoration
 
 **Conjuration (Healing)**
 
@@ -1090,7 +1090,7 @@ The knock spell opens stuck, barred, locked, or magically held or sealed doors. 
 
 Lesser restoration dispels any magical effects reducing one of the subject’s ability scores or cures 1d4 points of temporary ability damage to one of the subject’s ability scores. It does not restore permanent ability drain.
 
-## Levitate
+### Levitate
 
 #### Transmutation
 
@@ -1100,7 +1100,7 @@ A creature must be willing to be levitated, and an object must be unattended or 
 
 A levitating creature that attacks with a melee or ranged weapon finds itself increasingly unstable; the first attack is made with a –1 penalty, the second –2, and so on, up to a maximum penalty of –5. A full round spent stabilizing allows the creature to begin again at –1.
 
-## Light
+### Light
 
 #### Evocation \[Light\]
 
@@ -1108,7 +1108,7 @@ A levitating creature that attacks with a melee or ranged weapon finds itself in
 
 This spell causes an object to glow, shedding light in a 20-foot radius from the point the caster touches. The effect is immobile, but it can be cast on a movable object. Light taken into an area of magical darkness does not function.
 
-## Lightning Bolt
+### Lightning Bolt
 
 #### Evocation \[Electricity\]
 
@@ -1116,7 +1116,7 @@ This spell causes an object to glow, shedding light in a 20-foot radius from the
 
 The caster releases a bolt of electrical energy that deals 1d6 points of damage per caster level (maximum 10d6) to each creature within its area. The bolt begins at the caster. The lightning bolt sets fire to combustibles and damages objects in its path. It can melt metals with a low melting point. If the damage caused to an interposing barrier shatters or breaks through it, the bolt may continue beyond the ­barrier if the spell’s range permits; otherwise, it stops at the barrier just as any other spell effect does.
 
-## Locate Object
+### Locate Object
 
 #### Divination
 
@@ -1126,7 +1126,7 @@ The caster senses the direction of a well-known or clearly visualized object. Th
 
 The spell is blocked by even a thin sheet of lead. Creatures cannot be found by this spell.
 
-## Mage Armor
+### Mage Armor
 
 #### Conjuration (Creation) \[Force\]
 
@@ -1134,7 +1134,7 @@ The spell is blocked by even a thin sheet of lead. Creatures cannot be found by 
 
 An invisible but tangible field of force surrounds the subject of mage armor, providing a +4 equipment bonus to Defense. Unlike mundane armor, mage armor carries no armor penalty, maximum Dexterity bonus, arcane spell failure chance, or speed reduction.
 
-## Mage Hand
+### Mage Hand
 
 #### Transmutation
 
@@ -1142,7 +1142,7 @@ An invisible but tangible field of force surrounds the subject of mage armor, pr
 
 The caster can lift an object and move it at will from a distance. As a move action, the caster can move the object up to 15 feet in any direction, though the spell ends if the distance between the caster and the object ever exceeds the spell’s range.
 
-## Magic Missile
+### Magic Missile
 
 #### Evocation \[Force\]
 
@@ -1154,7 +1154,7 @@ The missile strikes unerringly, even if the target is in melee or has anything l
 
 For every two levels of experience past 1st, the caster gains an additional missile. He or she has two at 3rd level, three at 5th level, four at 7th level, and the maximum of five missiles at 9th level. If the caster shoots multiple missiles, they can be targeted at a single creature or several creatures. A single missile can strike only one creature. The caster must designate targets before rolling for spell resistance or roll damage.
 
-## Magic Mouth
+### Magic Mouth
 
 #### Illusion
 
@@ -1168,7 +1168,7 @@ The range limit of a trigger is 15 feet per caster level. Regardless of range, t
 
 **Material Component:** Purchase DC 12.
 
-## Magic Weapon
+### Magic Weapon
 
 #### Transmutation
 
@@ -1178,7 +1178,7 @@ Magic weapon gives a weapon a +1 enhancement bonus on attack and damage rolls.
 
 This spell cannot be cast on a natural weapon, such as an unarmed strike.
 
-## Mass Cure Light Wounds
+### Mass Cure Light Wounds
 
 **Conjuration (Healing)**
 
@@ -1188,7 +1188,7 @@ Positive energy spreads out in all directions from the point of origin, curing 1
 
 Mass cure light wounds deals damage to undead in its area rather than curing them.
 
-## Mass Inflict Light Wounds
+### Mass Inflict Light Wounds
 
 #### Necromancy
 
@@ -1198,7 +1198,7 @@ Negative energy spreads out in all directions from the point of origin, dealing 
 
 Mass inflict light wounds heals undead in its area rather than damaging them.
 
-## Message
+### Message
 
 #### Transmutation \[Language-Dependent\]
 
@@ -1206,7 +1206,7 @@ Mass inflict light wounds heals undead in its area rather than damaging them.
 
 The caster can whisper messages and receive whispered replies with little chance of being overheard. The caster designates each creature to be included in the spell effect. When the caster whispers, the whispered message is audible to all of the targeted creatures who are within range. Magical silence, 1 foot of stone, 1 inch of common metal (or a thin sheet of lead), or 3 feet of wood or dirt blocks the spell. The message, however, does not have to travel in a straight line. It can circumvent a barrier if there is an open path between the caster and the subject, and the path’s entire length lies within the spell’s range. The creatures who receive the message can whisper a reply that the caster hears. The spell transmits sound, not meaning. It doesn’t transcend language barriers.
 
-## Minor Globe of Invulnerability
+### Minor Globe of Invulnerability
 
 #### Abjuration
 
@@ -1214,7 +1214,7 @@ The caster can whisper messages and receive whispered replies with little chance
 
 An immobile, faintly shim­mering magical sphere surrounds the caster and excludes all spell effects of 3rd level and lower. The area or effect of any such spells does not include the area of the minor globe of invulnerability. Such spells fail to affect any target located within the globe. This includes spell-like abilities and spells or spell-like effects from objects. However, any type of spell can be cast through or out of the magical globe. Spells of 4th level and higher are not affected by the globe. The globe can be brought down by a targeted dispel magic spell, but not by an area dispel magic. The caster can leave and return to the globe without penalty.
 
-Note that spell effects are not disrupted unless their effects enter the globe<u>,</u> and even then they are merely suppressed, not dispelled.
+Note that spell effects are not disrupted unless their effects enter the globe, and even then they are merely suppressed, not dispelled.
 
 If a given spell has more than one level depending on which character class is casting it, use the level appropriate to the caster to determine whether minor globe of invulnerability stops it.
 
@@ -1252,7 +1252,7 @@ The spell lasts for 1 hour per caster level, but once the hound begins barking, 
 
 **Material Component:** Purchase DC 3 for the lot.
 
-## Power Device
+### Power Device
 
 #### Transmutation
 
@@ -1262,7 +1262,7 @@ This spell provides power to an electrical or mechanical device that does not ha
 
 This spell can affect any household or handheld device, scratch-built robot, or general-purpose vehicle. Larger or more intricate devices cannot be powered with this spell.
 
-## Prayer
+### Prayer
 
 **Conjuration (Creation)**
 
@@ -1270,7 +1270,7 @@ This spell can affect any household or handheld device, scratch-built robot, or 
 
 The caster brings special favor upon him or herself and allies while bringing disfavor to his or her enemies. The caster and allies gain a +1 luck bonus on attack rolls, weapon damage rolls, saves, and skill checks, while foes take a –1 penalty on such rolls.
 
-## Prestidigitation
+### Prestidigitation
 
 #### Universal
 
@@ -1278,7 +1278,7 @@ The caster brings special favor upon him or herself and allies while bringing di
 
 Once cast, the prestidigitation spell enables the caster to perform simple magical effects for 1 hour. The effects are minor and have severe limitations. Prestidigitations can slowly lift 1 pound of material. They can color, clean, or soil items in a 1-foot cube each round. They can chill, warm, or flavor 1 pound of nonliving material. They cannot deal damage or affect the concentration of spellcasters. Prestidigitation can create small objects, but they look crude and artificial. The materials created by a prestidigitation spell are extremely fragile, and they cannot be used as tools, weapons, or spell components. Finally, a prestidigitation spell lacks the power to duplicate any other spell effects. Any actual change to an object (beyond just moving, cleaning, or soiling it) persists only 1 hour.
 
-## Protection from Arrows/Bullets
+### Protection from Arrows/Bullets
 
 #### Abjuration
 
@@ -1286,7 +1286,7 @@ Once cast, the prestidigitation spell enables the caster to perform simple magic
 
 The warded creature gains resistance to ranged weapons that fire arrows, bullets, or crossbow bolts. The subject gains damage reduction 10/+1 against those ranged weapons. The damage reduction increases with the caster level to 10/+2 at 5th and 10/+3 at 10th. Once the spell has prevented a total of 10 points of damage per caster level (maximum 100 points), it is discharged.
 
-## Raise Dead
+### Raise Dead
 
 **Conjuration (Healing)**
 
@@ -1302,7 +1302,7 @@ The subject of the spell loses one level when it is raised, just as if it had lo
 
 **Material Component:** Purchase DC 26.
 
-## Ray of Fatigue
+### Ray of Fatigue
 
 #### Necromancy
 
@@ -1310,7 +1310,7 @@ The subject of the spell loses one level when it is raised, just as if it had lo
 
 The caster must succeed at a ranged touch attack with the ray to strike a target. The subject is immediately fatigued for the spell’s duration. A fatigued character suffers a –2 penalty to Strength and Dexterity and can’t run or charge. This spell has no effect on a creature who is already fatigued.
 
-## Read Magic
+### Read Magic
 
 #### Universal
 
@@ -1318,7 +1318,7 @@ The caster must succeed at a ranged touch attack with the ray to strike a target
 
 This spell allows the caster to read magical inscriptions on objects that would otherwise be unintelligible. This deciphering does not invoke the magic contained in the writing. Furthermore, once the spell is cast and the caster has read the magical inscription, he or she is thereafter able to read that particular writing without recourse to the use of read magic. The caster can read at the rate of one page (250 words) per minute.
 
-## Remove Curse
+### Remove Curse
 
 #### Abjuration
 
@@ -1328,7 +1328,7 @@ Remove curse instantaneously removes any curses on a creature. Certain special c
 
 Remove curse counters bestow curse.
 
-## Remove Disease
+### Remove Disease
 
 **Conjuration (Healing)**
 
@@ -1336,7 +1336,7 @@ Remove curse counters bestow curse.
 
 Remove disease cures all treatable diseases afflicting the subject. It does not rid the subject of a disease for which no cure exists. Since the spell’s duration is instan­taneous, it does not prevent reinfection after a new exposure to the same disease at a later date.
 
-## Remove Fear
+### Remove Fear
 
 #### Abjuration
 
@@ -1346,7 +1346,7 @@ The caster grants the target a +4 morale bonus against fear effects for 10 minut
 
 Remove fear counters and dispels cause fear.
 
-## Remove Paralysis
+### Remove Paralysis
 
 **Conjuration (Healing)**
 
@@ -1356,7 +1356,7 @@ The caster can free one or more creatures from the effects of any temporary para
 
 The spell does not restore ability scores reduced by penalties, damage, or loss.
 
-## Resist Energy
+### Resist Energy
 
 #### Abjuration
 
@@ -1366,7 +1366,7 @@ This abjuration grants a creature limited protection to damage from whichever on
 
 Resist energy absorbs only damage. The character could still suffer unfortunate side effects.
 
-## Resistance
+### Resistance
 
 #### Abjuration
 
@@ -1374,7 +1374,7 @@ Resist energy absorbs only damage. The character could still suffer unfortunate 
 
 The subject is granted a +1 resistance bonus on saving throws.
 
-## Restoration
+### Restoration
 
 **Conjuration (Healing)**
 
@@ -1386,7 +1386,7 @@ Restoration does not restore level loss or Constitution point loss as a result o
 
 **Material Component:** Purchase DC 20.
 
-## Searing Light
+### Searing Light
 
 #### Evocation
 
@@ -1394,7 +1394,7 @@ Restoration does not restore level loss or Constitution point loss as a result o
 
 The caster must succeed at a ranged touch attack to strike his or her target. A creature struck by this ray of light takes 1d8 points of damage per two caster levels (maximum 5d8). Undead creatures take 1d6 points of damage per caster level (maximum 10d6), and undead creatures particularly vulnerable to sunlight take 1d8 points of damage per caster level (maximum 10d8). Constructs and inanimate objects take only 1d6 points of damage per two caster levels (maximum 5d6).
 
-## See Invisibility
+### See Invisibility
 
 #### Divination
 
@@ -1406,7 +1406,7 @@ The spell does not reveal the method used to obtain invisibility. It does not re
 
 **Material Components:** Purchase DC 7.
 
-## Shatter
+### Shatter
 
 **Evocation \[Sonic\]**
 
@@ -1434,7 +1434,7 @@ Shield creates an invisible, mobile disk of force that hovers in front of the ca
 
 This spell creates a shimmering, magical field around the touched creature that averts attacks. The spell grants the subject a +2 deflection bonus, with an additional +1 to the bonus at 6th caster level.
 
-## Shout
+### Shout
 
 #### Evocation \[Sonic\]
 
@@ -1446,7 +1446,7 @@ A deafened character, in addition to the obvious effects, suffers a –4 penalty
 
 The shout spell cannot penetrate the spell silence.
 
-## Silence
+### Silence
 
 #### Illusion
 
@@ -1454,7 +1454,7 @@ The shout spell cannot penetrate the spell silence.
 
 Upon the casting of this spell, complete silence prevails in the affected area. All sound is stopped: Conversation is impossible, spells with verbal components cannot be cast, and no noise whatsoever issues from, enters, or passes through the area. The spell can be cast on a point in space, but the effect is stationary unless cast on a mobile object. The spell can be centered on a creature, and the effect then radiates from the creature and moves as it moves. An unwilling creature can attempt a Will save to negate the spell and can use spell resistance, if any. Items in a creature’s possession or magic items that emit sound receive saves and spell resistance, but unattended objects and points in space do not. This spell provides a defense against sonic or language-based attacks.
 
-## Sleep
+### Sleep
 
 #### Enchantment \[Mind-Affecting\]
 
@@ -1478,7 +1478,7 @@ Affected creatures move and attack at a drastically slowed rate. Slowed creature
 
 Slow counters and dispels haste but does not otherwise affect magically speeded or slowed creatures.
 
-## Spider Climb
+### Spider Climb
 
 #### Transmutation
 
@@ -1486,7 +1486,7 @@ Slow counters and dispels haste but does not otherwise affect magically speeded 
 
 The subject can climb and travel on vertical surfaces or even traverse ceilings. The affected creature must have its hands free to climb in this manner. The subject gains a climb speed of 20 feet and need not make Climb checks to scale a surface.
 
-## Status
+### Status
 
 #### Divination
 
@@ -1494,7 +1494,7 @@ The subject can climb and travel on vertical surfaces or even traverse ceilings.
 
 Status allows a divine caster to mentally monitor the relative positions and general condition of his or her companions. The caster is aware of direction and distance to the creatures and their status: unharmed, wounded, disabled, staggered, unconscious, dying, dead, and so forth. Once the spell has been cast upon the subjects, the distance between them and the caster does not affect the spell.
 
-## Stoneskin
+### Stoneskin
 
 #### Abjuration
 
@@ -1504,7 +1504,7 @@ The subject gains damage reduction 10/— against physical attacks. Once the spe
 
 **Material Components:** Purchase DC 23.
 
-## Telekinesis
+### Telekinesis
 
 #### Transmutation
 
@@ -1524,7 +1524,7 @@ The caster must succeed at attack rolls (one per creature or object thrown) to h
 
 Creatures who fall within the weight capacity of the spell can be hurled, but they are allowed Will saves to negate the effect, as are those whose held possessions are targeted by the spell. If a telekinesed creature is hurled against a solid surface, it takes damage as if it had fallen 10 feet.
 
-## Tongues
+### Tongues
 
 #### Divination
 
@@ -1532,7 +1532,7 @@ Creatures who fall within the weight capacity of the spell can be hurled, but th
 
 This spell grants the creature touched the ability to speak and understand the language of any intelligent creature, whether it is a species language or a regional dialect. Tongues does not enable the subject to speak with creatures who don’t speak. The subject can make him or herself understood as far as her voice carries. This spell does not predispose any creature addressed toward the subject in any way.
 
-## True Seeing
+### True Seeing
 
 #### Divination
 
@@ -1544,7 +1544,7 @@ True seeing, however, does not penetrate solid objects. It in no way confers X-r
 
 **Material Component:** Purchase DC 16.
 
-## True Strike
+### True Strike
 
 #### Divination
 
@@ -1552,7 +1552,7 @@ True seeing, however, does not penetrate solid objects. It in no way confers X-r
 
 The caster’s next single attack roll (if it is made before the end of the next round) gains a +20 insight bonus. Additionally, the caster is not affected by the miss chance that applies to attacks against a concealed target.
 
-## Virtue
+### Virtue
 
 #### Transmutation
 
@@ -1560,7 +1560,7 @@ The caster’s next single attack roll (if it is made before the end of the next
 
 The subject gains 1 temporary hit point.
 
-## Wall of Fire
+### Wall of Fire
 
 #### Evocation \[Fire\]
 
@@ -1572,7 +1572,7 @@ If the caster evokes the wall so that it appears where creatures are, each creat
 
 If any 5-foot length of wall takes 20 points of cold damage or more in 1 round, that length goes out. (Do not divide cold damage by 4, as normal for objects.)
 
-## Wall of Force
+### Wall of Force
 
 #### Evocation \[Force\]
 
@@ -1584,7 +1584,7 @@ The caster can form the wall into a flat, vertical plane whose area is up to one
 
 The wall of force must be continuous and unbroken when formed. If its surface is broken by any object or creature, the spell fails.
 
-## Wall of Ice
+### Wall of Ice
 
 #### Evocation \[Cold\]
 
@@ -1602,7 +1602,7 @@ Hemisphere: The wall takes the form of a hemisphere whose maximum radius is 3 fe
 
 The caster can create the hemisphere so that it traps one or more creatures, though these creatures can avoid being trapped by the hemisphere by making successful Reflex saves.
 
-## Wall of Iron
+### Wall of Iron
 
 **Conjuration (Creation)**
 
@@ -1618,7 +1618,7 @@ Like any iron wall, this wall is subject to rust, perforation, and other natural
 
 **Material Component:** Purchase DC 18.
 
-## Wall of Stone
+### Wall of Stone
 
 **Conjuration (Creation)**
 
@@ -1632,7 +1632,7 @@ Like any other stone wall, this one can be destroyed by explosives or brought do
 
 It is possible to trap mobile opponents within or under a wall of stone, provided the wall is shaped so it can hold the creatures. Creatures avoid entrapment with successful Reflex saves.
 
-## Water Breathing
+### Water Breathing
 
 #### Transmutation
 
@@ -1640,7 +1640,7 @@ It is possible to trap mobile opponents within or under a wall of stone, provide
 
 The transmuted creatures can breathe water freely. Divide the duration evenly among all the creatures touched. The spell does not make creatures unable to breathe air.
 
-## Web
+### Web
 
 **Conjuration (Creation)**
 
@@ -1656,7 +1656,7 @@ The web provides one-quarter cover for every 5 feet of the substance between the
 
 The strands of a web spell are flammable. Any fire can set them alight and burn away 5 square feet in 1 round. All creatures within flaming webs take 2d4 points of damage from the flames.
 
-## Zone of Truth
+### Zone of Truth
 
 #### Enchantment \[Mind-Affecting\]
 

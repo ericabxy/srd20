@@ -6,9 +6,9 @@ title:      Wizard Group
 
 __Hit Die:__ Four-sided (d4).
 
-__Skill Points:__ 2 + Int modifier.
-
 __Base Attack Bonus:__ Poor (HD &times;&frac12;).
+
+__Skill Points:__ 2 + Int modifier.
 
 ## Base Classes
 

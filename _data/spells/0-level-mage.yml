@@ -1,0 +1,24 @@
+Daze:
+  description: Subject takes no actions for 1 round.
+  permalink: /DazeSpell
+Detect Magical Aura:
+  description: Detects spells and magic items within 60 ft.
+  permalink: /DetectMagicalAura
+Light:
+  description: Object shines like a torch.
+  permalink: /LightSpell
+Mage Hand:
+  description: 5-pound telekinesis.
+  permalink: /MageHand
+Message:
+  description: Whispered conversation at distance.
+  permalink: /MessageSpell
+Prestidigitation:
+  description: Perform minor tricks.
+  permalink: /Prestidigitation
+Read Magic:
+  description: Read scrolls, spellbooks, and magical writing.
+  permalink: /ReadMagic
+Resistance:
+  description: Subject gains +1 on saving throws.
+  permalink: /Resistance

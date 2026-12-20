@@ -1,0 +1,27 @@
+Cloudkill:
+  description: Kills 3 HD or less; 4–6 HD save or die.
+  permalink: /Cloudkill
+Cone of Cold:
+  description: 1d6 cold damage/level.
+  permalink: /ConeOfCold
+Hold Monster:
+  description: As hold person, but any creature.
+  permalink: /HoldMonster
+Passwall:
+  description: Breaches walls 1 ft. thick/level.
+  permalink: /Passwall
+Phantom Watchdog:
+  description: Spectral dog can guard or attack.
+  permalink: /PhantomWatchdog
+Telekinesis:
+  description: Lifts or moves 25 lb./level at long range.
+  permalink: /Telekinesis
+Wall of Force:
+  description: Wall is immune to damage.
+  permalink: /WallOfForce
+Wall of Iron:
+  description: 30 hp/four levels; can topple onto foes.
+  permalink: /WallOfIron
+Wall of Stone:
+  description: Creates a stone wall that can be shaped.
+  permalink: /WallOfStone

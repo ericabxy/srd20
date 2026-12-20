@@ -1,0 +1,39 @@
+Animate Dead:
+  description: Creates undead skeletons and zombies.
+  permalink: /AnimateDead
+Bestow Curse:
+  description: –6 to an ability; –4 on attacks, saves, and checks; or 50% chance of losing each action.
+  permalink: /BestowCurse
+Cure Serious Wounds:
+  description: Cures 3d8 +1/level damage (max +10).
+  permalink: /CureSeriousWounds
+Dispel Magic:
+  description: Cancels magical spells and effects.
+  permalink: /DispelMagic
+Glyph of Warding:
+  description: Inscription harms those who pass it.
+  permalink: /GlyphOfWarding
+Inflict Serious Wounds:
+  description: Touch attack, 3d8 +1/level damage (max +10).
+  permalink: /InflictSeriousWounds
+Locate Object:
+  description: Senses direction toward object (specific or type).
+  permalink: /LocateObject
+Prayer:
+  description: Allies gain +1 on most rolls, and enemies suffer –1.
+  permalink: /PrayerSpell
+Remove Curse:
+  description: Frees object or person from curse.
+  permalink: /RemoveCurse
+Remove Disease:
+  description: Cures all diseases affecting subject.
+  permalink: /RemoveDisease
+Searing Light:
+  description: Ray deals 1d8/two levels, more against undead.
+  permalink: /SearingLight
+Status:
+  description: Monitors condition and position of one ally per 3 caster levels.
+  permalink: /StatusSpell
+Water Breathing:
+  description: Subjects can breathe underwater.
+  permalink: /WaterBreathing

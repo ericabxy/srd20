@@ -22,6 +22,8 @@ __Base Attack Bonus:__ Class level &times; &frac12; (as wizard).
 
 __Good Save Bonus:__ Will.
 
+### Class Skills
+
 __Skill Points:__ 2 + Intelligence modifier.
 
 ### Class Features

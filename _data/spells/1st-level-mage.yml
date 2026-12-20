@@ -1,0 +1,45 @@
+Burning Hands:
+  description: 1d4 fire damage/level (max 5d4).
+  permalink: /BurningHands
+Cause Fear:
+  description: One creature flees for 1d4 rounds.
+  permalink: /CauseFear
+Change Self:
+  description: Changes your appearance.
+  permalink: /ChangeSelf
+Comprehend Languages:
+  description: Understands all spoken and written languages.
+  permalink: /ComprehendLanguages
+Feather Fall:
+  description: Objects or creatures fall slowly.
+  permalink: /FeatherFall
+Hold Portal:
+  description: Holds door shut.
+  permalink: /HoldPortal
+Jump:
+  description: Subject gets bonus on Jump checks.
+  permalink: /JumpSpell
+Mage Armor:
+  description: Gives subject +4 Defense bonus.
+  permalink: /MageArmor
+Magic Missile:
+  description: 1d4+1 damage; +1 missile/two levels above 1st (max 5).
+  permalink: /MagicMissile
+Magic Weapon:
+  description: Weapon gains +1 bonus.
+  permalink: /MagicWeaponSpell
+Power Device:
+  description: Powers one inoperative electrical or mechanical device.
+  permalink: /PowerDevice
+Ray of Fatigue:
+  description: Ray fatigues target.
+  permalink: /RayOfFatigue
+Shield:
+  description: Invisible disc gives cover, blocks magic missiles.
+  permalink: /ShieldSpell
+Sleep:
+  description: Put 2d4 HD of creatures into comatose slumber.
+  permalink: /SleepSpell
+True Strike:
+  description: Adds +20 bonus to your next attack roll.
+  permalink: /TrueStrike 

@@ -1,0 +1,45 @@
+Arcane Lock:
+  description: Magically locks a portal or chest.
+  permalink: /ArcaneLock
+Blur:
+  description: Attacks miss subject 20% of the time.
+  permalink: /BlurSpell
+Darkvision:
+  description: See 60 ft. in total darkness.
+  permalink: /DarkvisionSpell
+Enhance Ability:
+  description: Subject gains +5 bonus to one ability score for 1 min./Level.
+  permalink: /EnhanceAbility
+Glitterdust:
+  description: Blinds creatures, outlines invisible creatures.
+  permalink: /Glitterdust
+Invisibility:
+  description: Subject is invisible for 10 min./level or until it attacks.
+  permalink: /InvisibilitySpell
+Knock:
+  description: Opens locked or magically sealed door.
+  permalink: /Knock
+Levitate:
+  description: Subject moves up and down at your direction.
+  permalink: /Levitate
+Locate Object:
+  description: Senses direction toward object (specific or type).
+  permalink: /LocateObject
+Magic Mouth:
+  description: Speaks once when triggered.
+  permalink: /MagicMouth
+Protection from Arrows/Bullets:
+  description: Subject immune to most ranged attacks.
+  permalink: /ProtectionFromArrowsBullets
+Resist Energy:
+  description: Ignores 10 points of damage/round from one energy type.
+  permalink: /ResistEnergy
+See Invisibility:
+  description: Reveals invisible creatures or objects.
+  permalink: /SeeInvisibility
+Spider Climb:
+  description: Grants ability to travel on walls and ceilings.
+  permalink: /SpiderClimb
+Web:
+  description: Fills 20-ft.-radius spread with sticky spider webs.
+  permalink: /WebSpell

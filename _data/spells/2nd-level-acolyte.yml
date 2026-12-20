@@ -1,0 +1,42 @@
+Aid:
+  description: +1 attack, +1 on saves against fear, 1d8 temporary hit points.
+  permalink: /AidSpell
+Augury:
+  description: Learn whether an action will be good or bad.
+  permalink: /AugurySpell
+Cure Moderate Wounds:
+  description: Cures 2d8 +1/level damage (max +10).
+  permalink: /CureModerateWounds
+Delay Poison:
+  description: Stops poison from harming subject for 1 hour/level.
+  permalink: /DelayPoison
+Enhance Ability:
+  description: Subject gains +5 bonus to one ability score for 1 min./level.
+  permalink: /EnhanceAbility
+Hold Person:
+  description: Holds one person helpless; 1 round/level.
+  permalink: /HoldPerson
+Inflict Moderate Wounds:
+  description: Touch attack, 2d8 +1/level damage (max +10).
+  permalink: /InflictModerateWounds
+Lesser Restoration:
+  description: Dispels magic ability penalty or repairs 1d4 ability damage.
+  permalink: /LesserRestoration
+Remove Paralysis:
+  description: Frees one or more creatures from paralysis, hold, or slow.
+  permalink: /RemoveParalysis
+Resist Energy:
+  description: Ignores 10 points of damage/round from one energy type.
+  permalink: /ResistEnergy
+Shatter:
+  description: Sonic vibration damages objects or crystalline creatures.
+  permalink: /ShatterSpell
+Silence:
+  description: Negates sound in 15-ft. radius.
+  permalink: /SilenceSpell
+Spider Climb:
+  description: Grants ability to travel on walls and ceilings.
+  permalink: /SpiderClimb
+Zone of Truth:
+  description: Subjects within range cannot lie.
+  permalink: /ZoneOfTruth

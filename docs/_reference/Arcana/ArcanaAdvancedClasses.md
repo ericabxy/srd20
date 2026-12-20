@@ -23,7 +23,7 @@ To qualify to become an Arcane Arranger, a character must fulfill the following 
 
 **Skills:** Diplomacy 6 ranks, Gather Information 6 ranks, any Knowledge (arcane law, business, current events, popular culture, or streetwise) 6 ranks.
 
-**Class Information**
+#### Class Information
 
 The following information pertains to the Arcane Arranger advanced class.
 
@@ -42,27 +42,8 @@ The Arcane Arranger’s class skills are: Bluff (Cha), Computer Use (Int), Decip
 **Skill Points at Each Level:** 7 + Intelligence modifier.
 
 <table>
-<tbody>
-<tr>
-<td><h5>Table: The Arcane Arranger</h5></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
+  <caption id="table-the-arcane-arranger">Table: The Arcane Arranger</caption>
+  <thead>
     <tr>
       <th>Level</th>
       <th>Base Attack Bonus</th>
@@ -73,16 +54,8 @@ The Arcane Arranger’s class skills are: Bluff (Cha), Computer Use (Int), Decip
       <th>Defense Bonus</th>
       <th>Reputation Bonus</th>
     </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>1st</td>
       <td>+0</td>
@@ -174,16 +147,6 @@ The Arcane Arranger’s class skills are: Bluff (Cha), Computer Use (Int), Decip
       <td>+4</td>
     </tr>
     <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
       <td>10th</td>
       <td>+5</td>
       <td>+3</td>
@@ -193,17 +156,7 @@ The Arcane Arranger’s class skills are: Bluff (Cha), Computer Use (Int), Decip
       <td>+3</td>
       <td>+5</td>
     </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  </tbody>
 </table>
 
 #### Class Features
@@ -232,19 +185,14 @@ Arcane Skills, Armor Proficiency (light), Attentive, Builder, Combat Expertise, 
 
 At 4th level, the Arcane Arranger is well-enough wired into the social system to be able to get the names and numbers of individuals with particular abilities and talents. Even if away from his home stomping ground a phone call can produce a contact with the needed resource. Make a level check, adding all Arcane Arranger levels and any levels of Charismatic Hero. The difficulty of this task is based on how common the required abilities are:
 
-|                                                                                                                                        |                         |
-|----------------------------------------------------------------------------------------------------------------------------------------|-------------------------|
-| **Common Skill **(Ride, Pilot, Treat Injury)                                                                                           | DC 10                   |
-|                                                                                                                                        |                         |
-| **Uncommon Skill **(subgroups of other skills such as Knowledge (arcane lore) or Craft (structural))                                   | DC 15                   |
-| **Rare Skill **(skills available for a particular class—Spellcraft, Psicraft, Use Magic Device)                                        | DC 20                   |
-| **Specific Feat **                                                                                                                     | DC 20                   |
-| **Class Feature **(spellcasting, turn undead, psionics)                                                                                | DC 20                   |
-| **Specific Combination **of Skills, Feats, and Abilities (someone with Knowledge (business) and the ability to cast the *augury*spell) | DC 25                   |
-| Finding someone willing to perform activities secretly or illegally                                                                    | DC +5                   |
-|                                                                                                                                        |                         |
-| Finding someone with a specific level of ability                                                                                       | Add desired ranks to DC |
-|                                                                                                                                        |                         |
+| **Common Skill** (Ride, Pilot, Treat Injury) | DC 10
+| **Uncommon Skill** (subgroups of other skills such as Knowledge (arcane lore) or Craft (structural)) | DC 15
+| **Rare Skill** (skills available for a particular class—Spellcraft, Psicraft, Use Magic Device) | DC 20
+| **Specific Feat** | DC 20
+| **Class Feature** (spellcasting, turn undead, psionics) | DC 20
+| **Specific Combination** of Skills, Feats, and Abilities (someone with Knowledge (business) and the ability to cast the *augury* spell) | DC 25
+| Finding someone willing to perform activities secretly or illegally | DC +5
+| Finding someone with a specific level of ability | Add desired ranks to DC
 
 A successful check indicates that the individual is available, and the Arcane Arranger knows about him. It does not guarantee the character contacted will be willing to perform the requested service—the party requesting the service must still negotiate for that person’s services. An unsuccessful check means that no such individual is immediately known or available to the Arcane Arranger. This does not negate trying again for a different skill, nor from trying to locate a skill resource through more traditional methods. The resource the Arcane Arranger knows about will have total ranks in the needed skill of at least the Arcane Arranger’s total character level +3.
 
@@ -295,27 +243,8 @@ The Archaic Weaponsmaster’s class skills are as follows: Climb (Str), Craft (m
 **Skill Points at Each Level:** 3 + Intelligence modifier.
 
 <table>
-<tbody>
-<tr>
-<td><h5>Table:The Archaic Weaponsmaster</h5></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
+  <caption id="table-the-archaic-weaponsmaster">Table: The Archaic Weaponsmaster</caption>
+  <thead>
     <tr>
       <th>Level</th>
       <th>Base Attack Bonus</th>
@@ -326,16 +255,8 @@ The Archaic Weaponsmaster’s class skills are as follows: Climb (Str), Craft (m
       <th>Defense Bonus</th>
       <th>Reputation Bonus</th>
     </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>1st</td>
       <td>+0</td>
@@ -427,36 +348,16 @@ The Archaic Weaponsmaster’s class skills are as follows: Climb (Str), Craft (m
       <td>+3</td>
     </tr>
     <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Increased weapon critical</td>
+      <td>+5</td>
+      <td>+4</td>
     </tr>
-    <tr>
-<td><h2>10th</h2></td>
-<td><h2>+7</h2></td>
-<td><h2>+7</h2></td>
-<td><h2>+3</h2></td>
-<td><h2>+3</h2></td>
-<td><h2>Increased weapon critical</h2></td>
-<td><h2>+5</h2></td>
-<td><h2>+4</h2></td>
-    </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  </tbody>
 </table>
 
 #### Class Features
@@ -524,29 +425,10 @@ The Glamourist’s class skills are as follows: Bluff (Cha), Concentration (Con)
 **Skill Points at Each Level:** 5 + Intelligence modifier.
 
 <table>
-<tbody>
-<tr>
-      <th>Table:The Glamourist</th>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
+  <caption id="table-the-glamourist">Table:The Glamourist</caption>
+  <thead>
     <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
-<td><h5>Level</h5></td>
+      <th>Level</th>
       <th>Base Attack Bonus</th>
       <th>Fort Save</th>
       <th>Ref Save</th>
@@ -555,16 +437,8 @@ The Glamourist’s class skills are as follows: Bluff (Cha), Concentration (Con)
       <th>Defense Bonus</th>
       <th>Reputation Bonus</th>
     </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>1st</td>
       <td>+0</td>
@@ -656,16 +530,6 @@ The Glamourist’s class skills are as follows: Bluff (Cha), Concentration (Con)
       <td>+3</td>
     </tr>
     <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
       <td>10th</td>
       <td>+5</td>
       <td>+3</td>
@@ -675,17 +539,7 @@ The Glamourist’s class skills are as follows: Bluff (Cha), Concentration (Con)
       <td>+5</td>
       <td>+3</td>
     </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  </tbody>
 </table>
 
 #### Class Features
@@ -716,7 +570,7 @@ At 5th level, the Glamourist may extend any Charismatic hero talents to a number
 
 **Daze**
 
-At 7th level, the Glamourist gains the spell-like ability to *daze *an individual of her choice. This ability may be used once per day, and functions identically to the *daze *psionic power.
+At 7th level, the Glamourist gains the spell-like ability to *daze* an individual of her choice. This ability may be used once per day, and functions identically to the *daze* psionic power.
 
 **Utterly Convincing**
 
@@ -756,24 +610,123 @@ The Mystic’s class skills are as follows: Concentration (Con), Craft (chemical
 
 **Skill Points at Each Level:** 5 + Intelligence modifier.
 
-|                       |                       |               |              |               |                               |                   |                      |
-|-----------------------|-----------------------|---------------|--------------|---------------|-------------------------------|-------------------|----------------------|
-| **Table: The Mystic** |                       |               |              |               |                               |                   |                      |
-|                       |                       |               |              |               |                               |                   |                      |
-| **Level**             | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**                   | **Defense Bonus** | **Reputation Bonus** |
-|                       |                       |               |              |               |                               |                   |                      |
-| 1st                   | +0                    | +2            | +1           | +1            | Arcane skills, divine spells  | +1                | +2                   |
-| 2nd                   | +1                    | +3            | +2           | +2            | Turn undead, divine spells    | +1                | +2                   |
-| 3rd                   | +1                    | +3            | +2           | +2            | Bonus feat, divine spells     | +2                | +2                   |
-| 4th                   | +2                    | +4            | +2           | +2            | Combat casting, divine spells | +2                | +3                   |
-| 5th                   | +2                    | +4            | +3           | +3            | Brew potion, divine spells    | +3                | +3                   |
-| 6th                   | +3                    | +5            | +3           | +3            | Bonus feat, divine spells     | +3                | +3                   |
-| 7th                   | +3                    | +5            | +4           | +4            | Discern lie, divine spells    | +4                | +4                   |
-| 8th                   | +4                    | +6            | +4           | +4            | Turn humans, divine spells    | +4                | +4                   |
-| 9th                   | +4                    | +6            | +4           | +4            | Bonus feat, divine spells     | +5                | +4                   |
-|                       |                       |               |              |               |                               |                   |                      |
-| 10th                  | +5                    | +7            | +5           | +5            | Empower spell, divine spells  | +5                | +5                   |
-|                       |                       |               |              |               |                               |                   |                      |
+<table>
+  <caption id="table-the-mystic">Table: The Mystic</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Arcane skills, divine spells</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Turn undead, divine spells</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat, divine spells</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Combat casting, divine spells</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Brew potion, divine spells</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat, divine spells</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Discern lie, divine spells</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Turn humans, divine spells</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Bonus feat, divine spells</td>
+      <td>+5</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+7</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>Empower spell, divine spells</td>
+      <td>+5</td>
+      <td>+5</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
@@ -805,46 +758,20 @@ Mystics do not have “cure” or “inflict” spells in their spell lists. Mys
 
 4th-level: *Cure critical wounds, inflict critical wounds*
 
-5th-level: *Mass cure light wounds, mass inflict light wounds, raise
-dead*
+5th-level: *Mass cure light wounds, mass inflict light wounds, raise dead*
 
 <table>
-<tbody>
-<tr>
-<td><p class="heading">Cha Score</td>
-      <th>—Bonus Spells by Spell Level—</th>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+  <tbody>
+    <tr>
+      <th rowspan="2">Cha Score</th>
+      <th colspan="5">—Bonus Spells by Spell Level—</th>
     </tr>
     <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
-<td></td>
       <th>1</th>
       <th>2</th>
       <th>3</th>
       <th>4</th>
       <th>5</th>
-<td></td>
-    </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
     </tr>
     <tr>
       <td>12–13</td>
@@ -853,7 +780,6 @@ dead*
       <td>—</td>
       <td>—</td>
       <td>—</td>
-<td></td>
     </tr>
     <tr>
       <td>14–15</td>
@@ -862,7 +788,6 @@ dead*
       <td>—</td>
       <td>—</td>
       <td>—</td>
-<td></td>
     </tr>
     <tr>
       <td>16–17</td>
@@ -871,7 +796,6 @@ dead*
       <td>1</td>
       <td>—</td>
       <td>—</td>
-<td></td>
     </tr>
     <tr>
       <td>18–19</td>
@@ -880,7 +804,6 @@ dead*
       <td>1</td>
       <td>1</td>
       <td>—</td>
-<td></td>
     </tr>
     <tr>
       <td>20–21</td>
@@ -889,16 +812,6 @@ dead*
       <td>1</td>
       <td>1</td>
       <td>1</td>
-<td></td>
-    </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
     </tr>
     <tr>
       <td>22–23</td>
@@ -907,37 +820,17 @@ dead*
       <td>1</td>
       <td>1</td>
       <td>1</td>
-<td></td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Mystic Level</th>
+      <th colspan="6">—Spells per Day by Spell Level—</th>
     </tr>
     <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
-      <th>Mystic Level</th>
-      <th>—Spells per Day by Spell Level—</th>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
-<td></td>
       <th>0</th>
       <th>1</th>
       <th>2</th>
@@ -945,15 +838,8 @@ dead*
       <th>4</th>
       <th>5</th>
     </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>1</td>
       <td>3</td>
@@ -1034,15 +920,6 @@ dead*
       <td>4</td>
       <td>3</td>
       <td>2</td>
-    </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
     </tr>
     <tr>
       <td>10</td>
@@ -1053,35 +930,16 @@ dead*
       <td>4</td>
       <td>3</td>
     </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
     <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+      <th rowspan="2">Mystic Level</th>
+      <th colspan="6">—Mystic Spells Known—</th>
     </tr>
     <tr>
-      <th>Mystic Level</th>
-      <th>—Mystic Spells Known—</th>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
-<td></td>
       <th>0</th>
       <th>1</th>
       <th>2</th>
@@ -1089,15 +947,8 @@ dead*
       <th>4</th>
       <th>5</th>
     </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>1</td>
       <td>4</td>
@@ -1178,15 +1029,6 @@ dead*
       <td>3</td>
       <td>2</td>
       <td>1</td>
-    </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
     </tr>
     <tr>
       <td>10</td>
@@ -1197,16 +1039,7 @@ dead*
       <td>3</td>
       <td>2</td>
     </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  </tbody>
 </table>
 
 **Turn or Rebuke Undead**
@@ -1285,23 +1118,123 @@ The Shadow Hunter’s class skills are as follows: Bluff (Cha), Diplomacy (Cha),
 
 **Skill Points at Each Level:** 5 + Intelligence modifier.
 
-|                             |                       |               |              |               |                           |                   |                      |
-|-----------------------------|-----------------------|---------------|--------------|---------------|---------------------------|-------------------|----------------------|
-| **Table:The Shadow Hunter** |                       |               |              |               |                           |                   |                      |
-|                             |                       |               |              |               |                           |                   |                      |
-| **Level **                  | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special **              | **Defense Bonus** | **Reputation Bonus** |
-| 1st                         | +0                    | +1            | +1           | +1            | Target bonus +1           | +1                | +0                   |
-| 2nd                         | +1                    | +2            | +2           | +2            | Swift track               | +2                | +0                   |
-| 3rd                         | +2                    | +2            | +2           | +2            | Bonus feat                | +2                | +0                   |
-| 4th                         | +3                    | +2            | +2           | +2            | No trace, target bonus +2 | +3                | +0                   |
-| 5th                         | +3                    | +3            | +3           | +3            | Play a hunch              | +4                | +1                   |
-| 6th                         | +4                    | +3            | +3           | +3            | Bonus feat                | +4                | +1                   |
-| 7th                         | +5                    | +4            | +4           | +4            | Target bonus +3           | +5                | +1                   |
-| 8th                         | +6                    | +4            | +4           | +4            | Detect magical aura       | +6                | +2                   |
-| 9th                         | +6                    | +4            | +4           | +4            | Bonus feat                | +6                | +2                   |
-|                             |                       |               |              |               |                           |                   |                      |
-| 10th                        | +7                    | +5            | +5           | +5            | Locate target             | +7                | +2                   |
-|                             |                       |               |              |               |                           |                   |                      |
+<table>
+  <caption id="table-the-shadow-hunter">Table:The Shadow Hunter</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Target bonus +1</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Swift track</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>No trace, target bonus +2</td>
+      <td>+3</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Play a hunch</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Target bonus +3</td>
+      <td>+5</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Detect magical aura</td>
+      <td>+6</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Bonus feat</td>
+      <td>+6</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>Locate target</td>
+      <td>+7</td>
+      <td>+2</td>
+    </tr>
+  </tbody>
+</table>
 
 **Class Features**
 
@@ -1371,23 +1304,123 @@ The Shadowjack’s class skills are as follows: Computer Use (Int), Craft (elect
 
 **Skill Points at Each Level:** 7 + Intelligence modifier.
 
-|                           |                       |               |              |               |                      |                   |                      |
-|---------------------------|-----------------------|---------------|--------------|---------------|----------------------|-------------------|----------------------|
-| **Table: The Shadowjack** |                       |               |              |               |                      |                   |                      |
-|                           |                       |               |              |               |                      |                   |                      |
-| **Level**                 | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**          | **Defense Bonus** | **Reputation Bonus** |
-| 1st                       | +0                    | +0            | +0           | +2            | Read/write code      | +1                | +0                   |
-| 2nd                       | +1                    | +0            | +0           | +3            | Online presence      | +1                | +0                   |
-| 3rd                       | +1                    | +1            | +1           | +3            | Bonus feat           | +2                | +1                   |
-| 4th                       | +2                    | +1            | +1           | +4            | Shadowjack abilities | +2                | +1                   |
-| 5th                       | +2                    | +1            | +1           | +4            | Shadowjack abilities | +3                | +1                   |
-| 6th                       | +3                    | +2            | +2           | +5            | Bonus feat           | +3                | +2                   |
-| 7th                       | +3                    | +2            | +2           | +5            | Shadowjack abilities | +4                | +2                   |
-| 8th                       | +4                    | +2            | +2           | +6            | Shadowjack abilities | +4                | +2                   |
-| 9th                       | +4                    | +3            | +3           | +6            | Bonus feat           | +5                | +3                   |
-|                           |                       |               |              |               |                      |                   |                      |
-| 10th                      | +5                    | +3            | +3           | +7            | Virtual incantations | +5                | +3                   |
-|                           |                       |               |              |               |                      |                   |                      |
+<table>
+  <caption id="table-the-shadowjack">Table: The Shadowjack</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Read/write code</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Online presence</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Shadowjack abilities</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Shadowjack abilities</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Shadowjack abilities</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Shadowjack abilities</td>
+      <td>+4</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Virtual incantations</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+  </tbody>
+</table>
 
 **Class Features**
 
@@ -1411,38 +1444,34 @@ At 3rd, 6th, and 9th level, the Shadowjack gets a bonus feat. The bonus feat mus
 
 Beginning at 4th level, the Shadowjack gains the following abilities:
 
-*Electronic Empathy:*** **The Shadowjack gains a +2 competence bonus when repairing or disabling electronic devices. This is in addition to any synergy bonuses for related skills.
+*Electronic Empathy:* The Shadowjack gains a +2 competence bonus when repairing or disabling electronic devices. This is in addition to any synergy bonuses for related skills.
 
-*Careful Progress:*** **When the Shadowjack attempts to defeat computer security, the administrator is alerted only if the Shadowjack fails his Computer Use check by 10 or more. At 5th level, the Shadowjack gains the following abilities:
+*Careful Progress:* When the Shadowjack attempts to defeat computer security, the administrator is alerted only if the Shadowjack fails his Computer Use check by 10 or more. At 5th level, the Shadowjack gains the following abilities:
 
-*False Trail:*** **When covering his electronically tracks through the internet, the Shadowjack can lay in a false trail. With a successful DC 25 Computer Use check, the Shadowjack imposes a –5 penalty on any attempt to trace him (as described in the *Defend Security *function of the Computer Use skill). If the trace fails by 10 or more points, the tracker follows the Shadowjack’s false trail to an innocent internet address. If the trace fails by less than 10 points, the tracker realizes the trail is bogus and gives up.
+*False Trail:* When covering his electronically tracks through the internet, the Shadowjack can lay in a false trail. With a successful DC 25 Computer Use check, the Shadowjack imposes a –5 penalty on any attempt to trace him (as described in the *Defend Security* function of the Computer Use skill). If the trace fails by 10 or more points, the tracker follows the Shadowjack’s false trail to an innocent internet address. If the trace fails by less than 10 points, the tracker realizes the trail is bogus and gives up.
 
-*Install Backdoor:*** **After successfully breaking into a specific computer system, the Shadowjack can install a “backdoor” to the system. A backdoor is a piece of code that makes it easier for the Shadowjack to break into that particular system in the future. Writing and installing the program requires a Computer Use check (see chart below), but once successfully installed it automatically defeats that systems’ security upon return trips—the Shadowjack no longer needs to make Computer Use checks to enter that system.
+*Install Backdoor:* After successfully breaking into a specific computer system, the Shadowjack can install a “backdoor” to the system. A backdoor is a piece of code that makes it easier for the Shadowjack to break into that particular system in the future. Writing and installing the program requires a Computer Use check (see chart below), but once successfully installed it automatically defeats that systems’ security upon return trips—the Shadowjack no longer needs to make Computer Use checks to enter that system.
 
-|                       |        |
-|-----------------------|--------|
-| **Level of Security** | **DC** |
-|                       |        |
-| Minimum               | 25     |
-| Average               | 30º    |
-| Exceptional           | 40     |
-|                       |        |
-| Maximum               | 45     |
-|                       |        |
+| Level of Security | DC  |
+| ----------------- | --- |
+| Minimum           | 25  |
+| Average           | 30º |
+| Exceptional       | 40  |
+| Maximum           | 45  |
 
 It is important to keep backdoors hidden from the system administrator, who will always be on the lookout for such invasions. A backdoor automatically allows the Shadowjack entrance to a particular system, but every time he uses it he must make an opposed Computer Use check against the administrator. Failure means the backdoor is discovered and will be deleted before the next time the Shadowjack returns.
 
 At 7th level, the Shadowjack gains the following abilities:
 
-*Online Spell Resistance: *The Shadowjack becomes harder to hurt by spells and spell-like abilities sent through email and electronic devices, including the Techno Mage’s online spellcasting ability as well as magical items which use electronic components. The Shadowjack gains Spell Resistance equal to 10 + his Shadowjack levels. This is a supernatural ability.
+*Online Spell Resistance:* The Shadowjack becomes harder to hurt by spells and spell-like abilities sent through email and electronic devices, including the Techno Mage’s online spellcasting ability as well as magical items which use electronic components. The Shadowjack gains Spell Resistance equal to 10 + his Shadowjack levels. This is a supernatural ability.
 
-*Improved Degradation:*** **The Shadowjack’s attempts to alter and degrade existing programming get more insidious. The degradation is installed as normal (as described in the
+*Improved Degradation:* The Shadowjack’s attempts to alter and degrade existing programming get more insidious. The degradation is installed as normal (as described in the
 
-*Degrade Programming *function of the Computer Use skill). However, unless the Computer Use check to fix the degraded program exceeds the DC by 5, the degradation returns within 6 hours—this happens automatically, the Shadowjack does not have to make a second check.
+*Degrade Programming* function of the Computer Use skill). However, unless the Computer Use check to fix the degraded program exceeds the DC by 5, the degradation returns within 6 hours—this happens automatically, the Shadowjack does not have to make a second check.
 
 At 8th level, the Shadowjack gains the following abilities:
 
-*Passfirewall: *When the Shadowjack attempts to defeat computer security, the administrator is alerted only if the Shadowjack rolls a 1 on his Computer Use check.
+*Passfirewall:* When the Shadowjack attempts to defeat computer security, the administrator is alerted only if the Shadowjack rolls a 1 on his Computer Use check.
 
 *Walking Database: *The Shadowjack gains the supernatural ability to recall vast amounts of information gleaned while traveling through cyberspace. He may spend an action point and then substitute his Computer Use score instead of a Knowledge score for the purposes of one check.
 
@@ -1483,27 +1512,8 @@ The Speed Demon’s class skills are as follows: Balance (Dex), Concentration (C
 **Skill Points at Each Level:** 5 + Intelligence modifier.
 
 <table>
-<tbody>
-<tr>
-<td><h5>Table: The Speed Demon</h5></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
+  <caption id="table-the-speed-demon">Table: The Speed Demon</caption>
+  <thead>
     <tr>
       <th>Level</th>
       <th>Base Attack Bonus</th>
@@ -1514,6 +1524,8 @@ The Speed Demon’s class skills are as follows: Balance (Dex), Concentration (C
       <th>Defense Bonus</th>
       <th>Reputation Bonus</th>
     </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>1st</td>
       <td>+0</td>
@@ -1605,16 +1617,6 @@ The Speed Demon’s class skills are as follows: Balance (Dex), Concentration (C
       <td>+3</td>
     </tr>
     <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
       <td>10th</td>
       <td>+7</td>
       <td>+3</td>
@@ -1624,17 +1626,7 @@ The Speed Demon’s class skills are as follows: Balance (Dex), Concentration (C
       <td>+5</td>
       <td>+3</td>
     </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  </tbody>
 </table>
 
 **Class Features**
@@ -1725,23 +1717,123 @@ The Street Warrior’s class skills are as follows: Bluff (Cha), Diplomacy (Cha)
 
 **Skill Points at Each Level:** 5 + Intelligence modifier.
 
-|                               |                       |               |              |               |                          |                   |                      |
-|-------------------------------|-----------------------|---------------|--------------|---------------|--------------------------|-------------------|----------------------|
-| **Table: The Street Warrior** |                       |               |              |               |                          |                   |                      |
-|                               |                       |               |              |               |                          |                   |                      |
-| **Level**                     | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**              | **Defense Bonus** | **Reputation Bonus** |
-| 1st                           | +1                    | +2            | +0           | +0            | Urban survival           | +1                | +1                   |
-| 2nd                           | +2                    | +3            | +0           | +0            | Improvised weapons       | +1                | +1                   |
-| 3rd                           | +3                    | +3            | +1           | +1            | Bonus feat               | +2                | +1                   |
-| 4th                           | +4                    | +4            | +1           | +1            | Street cred              | +2                | +2                   |
-| 5th                           | +5                    | +4            | +1           | +1            | Improved streetfighting  | +3                | +2                   |
-| 6th                           | +6                    | +5            | +2           | +2            | Bonus feat               | +3                | +2                   |
-| 7th                           | +7                    | +5            | +2           | +2            | Weapon specialization    | +4                | +3                   |
-| 8th                           | +8                    | +6            | +2           | +2            | Improvised weapon damage | +4                | +3                   |
-| 9th                           | +9                    | +6            | +3           | +3            | Bonus feat               | +5                | +3                   |
-|                               |                       |               |              |               |                          |                   |                      |
-| 10th                          | +10                   | +7            | +3           | +3            | Advanced streetfighting  | +5                | +4                   |
-|                               |                       |               |              |               |                          |                   |                      |
+<table>
+  <caption id="table-the-street-warrior">Table: The Street Warrior</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Urban survival</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Improvised weapons</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Street cred</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Improved streetfighting</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+6</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+7</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Weapon specialization</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+8</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Improvised weapon damage</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+9</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+10</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Advanced streetfighting</td>
+      <td>+5</td>
+      <td>+4</td>
+    </tr>
+  </tbody>
+</table>
 
 **Class Features**
 
@@ -1814,27 +1906,8 @@ The Swashbuckler’s class skills are as follows: Balance (Dex), Climb (Str), Es
 **Skill Points at Each Level:** 5 + Intelligence modifier.
 
 <table>
-<tbody>
-<tr>
-<td><h5>Table: The Swashbuckler</h5></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
+  <caption id="table-the-swashbuckler">Table: The Swashbuckler</caption>
+  <thead>
     <tr>
       <th>Level</th>
       <th>Base Attack Bonus</th>
@@ -1845,16 +1918,8 @@ The Swashbuckler’s class skills are as follows: Balance (Dex), Climb (Str), Es
       <th>Defense Bonus</th>
       <th>Reputation Bonus</th>
     </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>1st</td>
       <td>+0</td>
@@ -1946,16 +2011,6 @@ The Swashbuckler’s class skills are as follows: Balance (Dex), Climb (Str), Es
       <td>+2</td>
     </tr>
     <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-    </tr>
-    <tr>
       <td>10th</td>
       <td>+7</td>
       <td>+5</td>
@@ -1965,17 +2020,7 @@ The Swashbuckler’s class skills are as follows: Balance (Dex), Climb (Str), Es
       <td>+7</td>
       <td>+2</td>
     </tr>
-    <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  </tbody>
 </table>
 
 #### Class Features
@@ -2215,36 +2260,180 @@ The Techno Mage is limited to a certain number of spells of each spell level per
 
 In addition, the Techno Mage receives bonus spells based on his Intelligence score, as shown below.
 
-|                       |                                     |       |       |       |       |       |
-|-----------------------|-------------------------------------|-------|-------|-------|-------|-------|
-| **Int Score**         | **—Bonus Spells by Spell Level—**   |       |       |       |       |       |
-|                       |                                     |       |       |       |       |       |
-|                       | **1**                               | **2** | **3** | **4** | **5** |       |
-|                       |                                     |       |       |       |       |       |
-| 12–13                 | 1                                   | —     | —     | —     | —     |       |
-| 14–15                 | 1                                   | 1     | —     | —     | —     |       |
-| 16–17                 | 1                                   | 1     | 1     | —     | —     |       |
-| 18–19                 | 1                                   | 1     | 1     | 1     | —     |       |
-| 20–21                 | 2                                   | 1     | 1     | 1     | 1     |       |
-|                       |                                     |       |       |       |       |       |
-| 22–23                 | 2                                   | 2     | 1     | 1     | 1     |       |
-|                       |                                     |       |       |       |       |       |
-| **Techno Mage Level** | **—Spells per Day by Spell Level—** |       |       |       |       |       |
-|                       |                                     |       |       |       |       |       |
-|                       | **0**                               | **1** | **2** | **3** | **4** | **5** |
-|                       |                                     |       |       |       |       |       |
-| 1                     | 3                                   | 1     | —     | —     | —     | —     |
-| 2                     | 4                                   | 2     | —     | —     | —     | —     |
-| 3                     | 4                                   | 2     | 1     | —     | —     | —     |
-| 4                     | 4                                   | 3     | 2     | —     | —     | —     |
-| 5                     | 4                                   | 3     | 2     | 1     | —     | —     |
-| 6                     | 4                                   | 3     | 3     | 2     | —     | —     |
-| 7                     | 4                                   | 4     | 3     | 2     | 1     | —     |
-| 8                     | 4                                   | 4     | 3     | 3     | 2     | —     |
-| 9                     | 4                                   | 4     | 4     | 3     | 2     | 1     |
-|                       |                                     |       |       |       |       |       |
-| 10                    | 4                                   | 4     | 4     | 3     | 3     | 2     |
-|                       |                                     |       |       |       |       |       |
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Int Score</th>
+      <th colspan="5">—Bonus Spells by Spell Level—</th>
+    </tr>
+    <tr>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>12–13</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>14–15</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>16–17</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>18–19</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>20–21</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>22–23</td>
+      <td>2</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Techno Mage Level</th>
+      <th colspan="6">—Spells per Day by Spell Level—</th>
+    </tr>
+    <tr>
+      <th>0</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>4</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>4</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table>
 
 **Machine Empathy**
 
@@ -2330,23 +2519,123 @@ The Thrasher’s class skills are as follows: Balance (Dex), Climb (Str), Concen
 
 **Skill Points at Each Level:** 3 + Intelligence modifier.
 
-|                         |                       |               |              |               |                        |                   |                      |
-|-------------------------|-----------------------|---------------|--------------|---------------|------------------------|-------------------|----------------------|
-| **Table: The Thrasher** |                       |               |              |               |                        |                   |                      |
-|                         |                       |               |              |               |                        |                   |                      |
-| **Level**               | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**            | **Defense Bonus** | **Reputation Bonus** |
-| 1st                     | +0                    | +2            | +1           | +0            | Tough Defense          | +1                | +0                   |
-| 2nd                     | +1                    | +3            | +2           | +0            | Ability surge 1/day    | +1                | +0                   |
-| 3rd                     | +2                    | +3            | +2           | +1            | Bonus feat             | +2                | +0                   |
-| 4th                     | +3                    | +4            | +2           | +1            | Uncanny dodge X        | +2                | +0                   |
-| 5th                     | +3                    | +4            | +3           | +1            | Ability surge 2/day    | +3                | +1                   |
-| 6th                     | +4                    | +5            | +3           | +2            | Bonus feat             | +3                | +1                   |
-| 7th                     | +5                    | +5            | +3           | +2            | Damage reduction 5/+1  | +4                | +1                   |
-| 8th                     | +6                    | +6            | +4           | +2            | Ability surge 3/day    | +4                | +1                   |
-| 9th                     | +6                    | +6            | +4           | +3            | Bonus feat             | +5                | +2                   |
-|                         |                       |               |              |               |                        |                   |                      |
-| 10th                    | +7                    | +7            | +5           | +3            | Damage reduction 10/+1 | +5                | +2                   |
-|                         |                       |               |              |               |                        |                   |                      |
+<table>
+  <caption id="table-the-thrasher">Table: The Thrasher</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>Tough Defense</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Ability surge 1/day</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Uncanny dodge X</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Ability surge 2/day</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>Damage reduction 5/+1</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Ability surge 3/day</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>Damage reduction 10/+1</td>
+      <td>+5</td>
+      <td>+2</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
@@ -2414,21 +2703,123 @@ The Wildlord’s class skills are as follows: Climb (Str), Concentration (Con), 
 
 **Skill Points at Each Level:** 5 + Intelligence modifier.
 
-| **Table: The Wildlord** |
-
-| **Level**               | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**                     | **Defense Bonus** | **Reputation Bonus** |
-| 1st                     | +0                    | +2            | +0           | +2            | Animal empathy                  | +1                | +1                   |
-| 2nd                     | +1                    | +3            | +0           | +3            | Track, animal companion         | +1                | +1                   |
-| 3rd                     | +2                    | +3            | +1           | +3            | Bonus feat, fast climb          | +2                | +1                   |
-| 4th                     | +3                    | +4            | +1           | +4            | Resist venom, call companion    | +2                | +2                   |
-| 5th                     | +3                    | +4            | +1           | +4            | Skill mastery                   | +3                | +2                   |
-| 6th                     | +4                    | +5            | +2           | +5            | Bonus feat                      | +3                | +2                   |
-| 7th                     | +5                    | +5            | +2           | +5            | Expert in your field            | +4                | +3                   |
-| 8th                     | +6                    | +6            | +2           | +6            | Command/rebuke animals          | +4                | +3                   |
-| 9th                     | +6                    | +6            | +3           | +6            | Bonus feat, transform companion | +5                | +3                   |
-|                         |                       |               |              |               |                                 |                   |                      |
-| 10th                    | +7                    | +7            | +3           | +7            | Command/rebuke magical beasts   | +5                | +4                   |
-|                         |                       |               |              |               |                                 |                   |                      |
+<table>
+  <caption id="table-the-wildlord">Table: The Wildlord</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Animal empathy</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Track, animal companion</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Bonus feat, fast climb</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Resist venom, call companion</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Skill mastery</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Expert in your field</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Command/rebuke animals</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Bonus feat, transform companion</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Command/rebuke magical beasts</td>
+      <td>+5</td>
+      <td>+4</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
@@ -2500,15 +2891,15 @@ At 10th level, the Wildlord may spend an action point to turn, command, or rebuk
 
 As the Wildlord grows in power and ability, so too does the power of her animal companion.
 
-| **Class Level** | **Bonus HD** | **Natural Armor** | **Str/DexAdj.** | **Special**        |
-|-----------------|--------------|-------------------|-----------------|--------------------|
-| 2-3             | +0           | 0                 | +0              | Link, share spells |
-| 4–5             | +2           | 2                 | +1              | Evasion            |
-| 6               | +4           | 4                 | +2              | Devotion           |
-| 7               | +6           | 6                 | +3              | Multiattack        |
-| 8               | +8           | 8                 | +4              |                    |
-| 9               | +10          | 10                | +5              | Improved evasion   |
-| 10              | +12          | 12                | +6              |                    |
+| Class Level | Bonus HD | Natural Armor | Str/DexAdj. | Special            |
+| ----------- | -------- | ------------- | ----------- | ------------------ |
+| 2-3         | +0       | 0             | +0          | Link, share spells |
+| 4–5         | +2       | 2             | +1          | Evasion            |
+| 6           | +4       | 4             | +2          | Devotion           |
+| 7           | +6       | 6             | +3          | Multiattack        |
+| 8           | +8       | 8             | +4          |                    |
+| 9           | +10      | 10            | +5          | Improved evasion   |
+| 10          | +12      | 12            | +6          |                    |
 
 *Class Level:* The level of the Wildlord.
 
@@ -2562,16 +2953,73 @@ The Archmage’s class skills are as follows: Computer Use (Int), Concentration 
 
 **Skill Points at Each Level:** 7 + Intelligence modifier.
 
-| **Table: The Archmage** |
-
-| **Level**               | **Base Attack Bonus** | **Fort Save** | **Ref Save** | **Will Save** | **Special**          | **Defense Bonus** | **Reputation Bonus** |
-| 1st                     | +0                    | +0            | +0           | +2            | Total spellcasting   | +1                | +2                   |
-| 2nd                     | +1                    | +0            | +0           | +3            | Increased spells/day | +1                | +2                   |
-| 3rd                     | +1                    | +1            | +1           | +3            | Gifted incantations  | +2                | +2                   |
-| 4th                     | +2                    | +1            | +1           | +4            | Increased spells/day | +2                | +3                   |
-|                         |                       |               |              |               |                      |                   |                      |
-| 5th                     | +2                    | +1            | +1           | +4            | Granted incantations | +3                | +3                   |
-|                         |                       |               |              |               |                      |                   |                      |
+<table>
+  <caption id="table-the-archmage">Table: The Archmage</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Total spellcasting</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Increased spells/day</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Gifted incantations</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Increased spells/day</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Granted incantations</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
@@ -2697,7 +3145,7 @@ The following features pertain to the Artificer prestige class.
 
 At each level of Artificer, choose one of the following item creation talents. The Artificer must have ranks in the appropriate Craft skill to use the talent. Note that for talents that are available to other arcane advanced classes, the Artificer’s version is less expensive.
 
-*Craft Wand:*** **With this talent, the Artificer can create wands, which carry spells within themselves. The Artificer can create a wand of any spell of 4th level or lower that he knows. Crafting a wand takes 12 hours x the spell’s level. When the Artificer creates a wand, he sets the caster level. The caster level must be sufficient to cast the spell in question and no higher than the Artificer’s total class levels in all arcane spellcasting classes (Artificer, Mage, Techno Mage). The caster level has an effect on the purchase DC of the raw materials to craft the wand, the skill check to create the wand, the experience point cost to craft the wand, and the DC of a saving throw (if applicable) to resist the effect of the wand.
+*Craft Wand:* With this talent, the Artificer can create wands, which carry spells within themselves. The Artificer can create a wand of any spell of 4th level or lower that he knows. Crafting a wand takes 12 hours x the spell’s level. When the Artificer creates a wand, he sets the caster level. The caster level must be sufficient to cast the spell in question and no higher than the Artificer’s total class levels in all arcane spellcasting classes (Artificer, Mage, Techno Mage). The caster level has an effect on the purchase DC of the raw materials to craft the wand, the skill check to create the wand, the experience point cost to craft the wand, and the DC of a saving throw (if applicable) to resist the effect of the wand.
 
 The purchase DC for the raw material that the Artificer requires to craft a wand is 18 + the level of the spell stored in the wand + the wand’s caster level.
 
@@ -2849,22 +3297,17 @@ Count all character levels when determining the Ecclesiarch’s level for attemp
 
 When the Ecclesiarch gains 5th level, and every time he gains a character level above this, he may spend an action point to alter the creature type he can turn, rebuke, or command. One Ecclesiarch may choose to affect fey, while another may affect constructs, and a third may choose to affect dragons. The new creature type replaces that of the previous one, and all limitations to the previous power apply (if the character could not bolster the previous creature type, he cannot bolster the new creature type). Certain types of creatures have restrictions on how they may be affected. The types that may be affected are:
 
-|                                                                                                   |                       |
-|---------------------------------------------------------------------------------------------------|-----------------------|
-| Aberrations                                                                                       | Humans \*             |
-|                                                                                                   |                       |
-| Animals                                                                                           | Magical beasts\*\*    |
-| Constructs                                                                                        | Monstrous humanoids\* |
-| Dragons\*\*                                                                                       | Oozes                 |
-| Elementals                                                                                        | Outsiders\*\*         |
-| Fey\*                                                                                             | Plants                |
-| Giants\*                                                                                          | Undead                |
-| Humanoids \*                                                                                      | Vermin                |
-|                                                                                                   |                       |
-| \*This type of creature cannot be destroyed by turning, regardless of the success of the turning. |                       |
-|                                                                                                   |                       |
-| \*\*This type of creature cannot be destroyed by turning, and cannot be commanded.                |                       |
-|                                                                                                   |                       |
+| Aberrations | Humans\*              |
+| Animals     | Magical beasts\*\*    |
+| Constructs  | Monstrous humanoids\* |
+| Dragons\*\* | Oozes                 |
+| Elementals  | Outsiders\*\*         |
+| Fey\*       | Plants                |
+| Giants\*    | Undead                |
+| Humanoids\* | Vermin                |
+
+\*This type of creature cannot be destroyed by turning, regardless of the success of the turning.
+\*\*This type of creature cannot be destroyed by turning, and cannot be commanded.
 
 ### HOLY/UNHOLY KNIGHT
 

@@ -1,0 +1,42 @@
+Animate Dead: 
+  description: Creates undead skeletons and zombies.
+  permalink: /AnimateDead
+Arcane Eye: 
+  description: Invisible floating eye moves 30 ft./round.
+  permalink: /ArcaneEye
+Bestow Curse: 
+  description: –6 to an ability; –4 on attacks, saves, and checks; or 50% chance of taking no action.
+  permalink: /BestowCurse
+Confusion: 
+  description: Makes subject behave oddly for 1 round/Level.
+  permalink: /ConfusionSpell
+Dimension Door: 
+  description: Teleports you and up to 50 lb./level.
+  permalink: /DimensionDoor
+Energy Trap: 
+  description: Opened object deals 1d4 +1/level damage of given energy type.
+  permalink: /EnergyTrap
+Fear: 
+  description: Subjects within cone flee for 1 round/level.
+  permalink: /FearSpell
+Ice Storm: 
+  description: Hail deals 5d6 damage in cylinder 40 ft. across.
+  permalink: /IceStorm
+Minor Globe of Invulnerability: 
+  description: Stops 1st- through 3rd-level spell effects.
+  permalink: /MinorGlobeOfInvulnerability
+Remove Curse: 
+  description: Frees object or person from curse.
+  permalink: /RemoveCurse
+Shout: 
+  description: Deafens all within cone and deals 2d6 damage.
+  permalink: /ShoutSpell
+Stoneskin: 
+  description: Stops blows, cuts, stabs, and slashes.
+  permalink: /Stoneskin
+Wall of Fire: 
+  description: Deals 2d4 fire damage out to 10 ft. and 1d4 out to 20 ft. Passing through wall deals 2d6 +1/level.
+  permalink: /WallOfFire
+Wall of Ice: 
+  description: Ice plane creates wall with 15 hp +1/level, or hemisphere can trap creatures inside.
+  permalink: /WallOfIce

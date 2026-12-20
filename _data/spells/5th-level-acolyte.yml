@@ -1,0 +1,27 @@
+Break Enchantment:
+  description: Frees subjects from enchantments, alterations, curses, and petrification.
+  permalink: /BreakEnchantment
+Flaming Wrath:
+  description: Smites foes with fire (1d6/level).
+  permalink: /FlamingWrath
+Greater Command:
+  description: As command, but affects one subject/level.
+  permalink: /GreaterCommand
+Insect Plague:
+  description: Insect horde limits vision, inflicts damage, and weak creatures flee.
+  permalink: /InsectPlague
+Mass Cure Light Wounds:
+  description: Cures 1d8 +1/level damage for many creatures.
+  permalink: /MassCureLightWounds
+Mass Inflict Light Wounds:
+  description: Deals 1d8 +1/level damage to many creatures.
+  permalink: /MassInflictLightWounds
+Raise Dead:
+  description: Restores life to subject who died up to 1 day/level ago.
+  permalink: /RaiseDead
+True Seeing:
+  description: See all things as they really are.
+  permalink: /TrueSeeing
+Wall of Stone:
+  description: Creates a stone wall that can be shaped. Cures 4d8 +1/level damage (max +10).
+  permalink: /WallOfStone

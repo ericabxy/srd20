@@ -1,0 +1,42 @@
+Dispel Magic:
+  description: Cancels magical spells and effects.
+  permalink: /DispelMagic
+Displacement:
+  description: Attacks miss subject 50% of the time.
+  permalink: /Displacement
+Fireball:
+  description: 1d6 damage per level, 20-ft. radius.
+  permalink: /Fireball
+Flaming Projectiles:
+  description: Projectiles deal +1d6 fire damage.
+  permalink: /FlamingProjectiles
+Greater Magic Weapon:
+  description: +1/three levels (max +5).
+  permalink: /GreaterMagicWeapon
+Halt Undead:
+  description: Immobilizes undead for 1 round/level.
+  permalink: /HaltUndead
+Haste:
+  description: Extra attack action, additional move, and +2 Defense.
+  permalink: /HasteSpell
+Hold Person:
+  description: Holds one person helpless; 1 round/level.
+  permalink: /HoldPerson
+Invisibility Sphere:
+  description: Makes everyone within 10 ft. invisible.
+  permalink: /InvisibilitySphere
+Keen Edge:
+  description: Doubles normal weapon’s threat range.
+  permalink: /KeenEdge
+Lightning Bolt:
+  description: Electricity deals 1d6 damage/level.
+  permalink: /LightningBolt
+Slow:
+  description: One subject/level may only move or attack; –2 to Defense, –2 on melee attack and damage rolls, –2 on Reflex saves.
+  permalink: /SlowSpell
+Tongues:
+  description: Speak any language.
+  permalink: /Tongues
+Water Breathing:
+  description: Subjects can breathe underwater.
+  permalink: /WaterBreathing

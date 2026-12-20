@@ -1,0 +1,146 @@
+Bbn:
+  name:   Barbarian
+  hitdie: 12
+  attack: 1.0
+  fort:   true
+  skill:  4
+Brd:
+  name:   Bard
+  hitdie: 6
+  attack: 0.75
+  ref:    true
+  will:   true
+  skill:  6
+Clr:
+  name:   Cleric
+  hitdie: 8
+  attack: 0.75
+  fort:   true
+  will:   true
+  skill:  2
+Drd:
+  name:   Druid
+  hitdie: 8
+  attack: 0.75
+  fort:   true
+  will:   true
+  skill:  4
+Fav:
+  name:   Favored Soul
+  hitdie: 8
+  attack: 0.75
+  fort:   true
+  ref:    true
+  will:   true
+  skill:  2
+Ftr:
+  name:   Fighter
+  hitdie: 10
+  attack: 1.0
+  fort:   true
+  skill:  2
+Hex:
+  name:   Hexblade
+  hitdie: 10
+  attack: 1.0
+  will:   true
+  skill:  2
+Mnk:
+  name:   Monk
+  hitdie: 8
+  attack: 0.75
+  fort:   true
+  ref:    true
+  will:   true
+  skill:  4
+Nin:
+  name:   Ninja
+  hitdie: 6
+  attack: 0.75
+  ref:    true
+  skill:  6
+Pld:
+  name:   Paladin
+  hitdie: 10
+  attack: 1.0
+  fort:   true
+  skill:  2
+Rgr:
+  name:   Ranger
+  hitdie: 10
+  attack: 1.0
+  fort:   true
+  skill:  2
+Rog:
+  name:   Rogue
+  hitdie: 6
+  attack: 0.75
+  ref:    true
+  skill:  8
+Sam:
+  name:   Samurai
+  hitdie: 10
+  attack: 1.0
+  fort:   true
+  skill:  2
+Sco:
+  name:   Scout
+  hitdie: 8
+  attack: 0.75
+  ref:    true
+  skill:  8
+Sha:
+  name:   Spirit Shaman
+  hitdie: 8
+  attack: 0.75
+  fort:   true
+  will:   true
+  skill:  4
+Shu:
+  name:   Shugenja
+  hitdie: 6
+  attack: 0.50
+  will:   true
+  skill:  4
+Sor:
+  name:   Sorcerer
+  hitdie: 4
+  attack: 0.50
+  will:   true
+  skill:  2
+Spe:
+  name:   Spellthief
+  hitdie: 6
+  attack: 0.75
+  will:   true
+  skill:  6
+Swa:
+  name:   Swashbuckler
+  hitdie: 10
+  attack: 1.0
+  fort:   true
+  skill:  4
+Wiz:
+  name:   Wizard
+  hitdie: 4
+  attack: 0.50
+  will:   true
+  skill:  2
+Wlk:
+  name:   Warlock
+  hitdie: 6
+  attack: 0.75
+  will:   true
+  skill:  2
+Wmg:
+  name:   Warmage
+  hitdie: 6
+  attack: 0.50
+  will:   true
+  skill:  2
+Wuj:
+  name:   Wu Jen
+  hitdie: 4
+  attack: 0.50
+  will:   true
+  skill:  2

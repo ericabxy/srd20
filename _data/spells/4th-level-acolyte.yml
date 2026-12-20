@@ -1,0 +1,27 @@
+Cure Critical Wounds:
+  description: Cures 4d8 +1/level damage (max +10).
+  permalink: /CureCriticalWounds
+Discern Lies:
+  description: Reveals deliberate falsehoods.
+  permalink: /DiscernLies
+Faith’s Fury:
+  description: Damages and blinds creatures with a specific allegiance.
+  permalink: /FaithsFury
+Freedom of Movement:
+  description: Subject moves normally despite impediments.
+  permalink: /FreedomOfMovement
+Greater Magic Weapon:
+  description: +1 bonus/three levels (max +5).
+  permalink: /GreaterMagicWeapon
+Inflict Critical Wounds:
+  description: Touch attack, 4d8 +1/level damage (max +10).
+  permalink: /InflictCriticalWounds
+Neutralize Poison:
+  description: Detoxifies venom in or on subject.
+  permalink: /NeutralizePoison
+Restoration:
+  description: Restores level and ability score drains.
+  permalink: /Restoration
+Tongues:
+  description: Speak any language.
+  permalink: /Tongues

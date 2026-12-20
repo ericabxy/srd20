@@ -1,0 +1,24 @@
+Create Water:
+  description: Creates 2 gallons/level of pure water.
+  permalink: /CreatWater
+Cure Minor Wounds:
+  description: Cures 1 point of damage.
+  permalink: /CureMinorWounds
+Detect Magical Aura:
+  description: Detects spells, magic items within 60 ft.
+  permalink: /DetectMagicalAura
+Inflict Minor Wounds:
+  description: Touch attack, 1 point of damage.
+  permalink: /InflictMinorWounds
+Light:
+  description: Object shines like a torch.
+  permalink: /LightSpell
+Read Magic:
+  description: Read scrolls and magical writing.
+  permalink: /ReadMagic
+Resistance:
+  description: Subject gains +1 on saving throws.
+  permalink: /Resistance
+Virtue:
+  description: Subject gains 1 temporary hp.
+  permalink: /VirtueSpell
