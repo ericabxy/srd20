@@ -425,7 +425,7 @@ The Glamourist’s class skills are as follows: Bluff (Cha), Concentration (Con)
 **Skill Points at Each Level:** 5 + Intelligence modifier.
 
 <table>
-  <caption id="table-the-glamourist">Table:The Glamourist</caption>
+  <caption id="table-the-glamourist">Table: The Glamourist</caption>
   <thead>
     <tr>
       <th>Level</th>
@@ -578,7 +578,7 @@ At 8th level, the Glamourist is a master at convincing people. Whenever the Glam
 
 **Charm Person**
 
-At 10th level, the Glamourist gains the spell-like ability to *charm person *once per day. This ability functions identically to the *charm person *psionic ability.
+At 10th level, the Glamourist gains the spell-like ability to *charm person* once per day. This ability functions identically to the *charm person* psionic ability.
 
 ### MYSTIC
 

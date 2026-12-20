@@ -73,7 +73,7 @@ Every basic class offers a selection of bonus feats to choose from. A character 
 
 ## THE STRONG HERO
 
-**Ability:** [Strength](msrdabilityscores#strength)
+**Ability:** Strength
 
 **Hit Die:** 1d8
 
@@ -93,20 +93,123 @@ Also, the starting occupation selected can provide additional class skills to ch
 
 In addition to the two feats all characters get at 1st level, a Strong hero begins play with the Simple Weapons Proficiency feat.
 
-**Table: The Strong Hero**
-
-| Class Level | Base Attack Bonus | Fort Save | Ref Save | Will Save | Class Features | Defense Bonus | Reputation Bonus |
-| ----------- | :---------------: | :-------: | :------: | :-------: | -------------- | :-----------: | :--------------: |
-| 1st         | +1                | +1        | +0       | +0        | Talent         | +1            | +0               |
-| 2nd         | +2                | +2        | +0       | +0        | Bonus feat     | +2            | +0               |
-| 3rd         | +3                | +2        | +1       | +1        | Talent         | +2            | +0               |
-| 4th         | +4                | +2        | +1       | +1        | Bonus feat     | +3            | +0               |
-| 5th         | +5                | +3        | +1       | +1        | Talent         | +3            | +1               |
-| 6th         | +6/+1             | +3        | +2       | +2        | Bonus feat     | +3            | +1               |
-| 7th         | +7/+2             | +4        | +2       | +2        | Talent         | +4            | +1               |
-| 8th         | +8/+3             | +4        | +2       | +2        | Bonus feat     | +4            | +1               |
-| 9th         | +9/+4             | +4        | +3       | +3        | Talent         | +5            | +2               |
-| 10th        | +10/+5            | +5        | +3       | +3        | Bonus feat     | +5            | +2               |
+<table>
+  <caption id="table-the-strong-hero">Table: The Strong Hero</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Class Features</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Talent</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Talent</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Talent</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+6/+1</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+7/+2</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Talent</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+8/+3</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+9/+4</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Talent</td>
+      <td>+5</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+10/+5</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+2</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Class Features
 
@@ -162,20 +265,11 @@ The Strong hero has an innate talent that increases melee damage.
 
 At 2nd, 4th, 6th, 8th, and 10th level, the Strong hero gains a bonus feat. This feat must be selected from the following list, and the Strong hero must meet any prerequisites.
 
-[Animal Affinity](msrdfeats#animal-affinity),
-[Archaic Weapons Proficiency](msrdfeats#archaic-weapons-proficiency),
-[Athletic](msrdfeats#athletic), [Blind-Fight](msrdfeats#blind-fight),
-[Brawl](msrdfeats#brawl), [Cleave](msrdfeats#cleave),
-[Combat Martial Arts](msrdfeats#combat-martial-arts),
-[Combat Reflexes](msrdfeats#combat-reflexes),
-[Great Cleave](msrdfeats#great-cleave),
-[Improved Brawl](msrdfeats#improved-brawl),
-[Improved Combat Martial Arts](msrdfeats#improved-combat-martial-arts),
-[Power Attack](msrdfeats#power-attack), [Weapon Focus](msrdfeats#weapon-focus).
+Animal Affinity, Archaic Weapons Proficiency, Athletic, Blind-Fight, Brawl, Cleave, Combat Martial Arts, Combat Reflexes, Great Cleave, Improved Brawl, Improved Combat Martial Arts, Power Attack, Weapon Focus.
 
 ## THE FAST HERO
 
-**Ability:** [Dexterity](msrdabilityscores#dexterity)
+**Ability:** Dexterity
 
 **Hit Die:** 1d8
 
@@ -203,43 +297,109 @@ Also, the starting occupation the character selects can provide additional class
       <th>Reputation Bonus</th>
     </tr>
   </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>Talent</td>
+      <td>+3</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Bonus feat</td>
+      <td>+4</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Talent</td>
+      <td>+4</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Talent</td>
+      <td>+5</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+6</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Talent</td>
+      <td>+6</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6/+1</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+7</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6/+1</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>Talent</td>
+      <td>+7</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7/+2</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+8</td>
+      <td>+3</td>
+    </tr>
+  </tbody>
 </table>
-
-+-------+-------+-------+-------+-------+-------+-------+-------+
-| 1st   | +0    | +0    | +1    | +0    | T     | +3    | +0    |
-|       |       |       |       |       | alent |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
-| 2nd   | +1    | +0    | +2    | +0    | Bonus | +4    | +0    |
-|       |       |       |       |       | feat  |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
-| 3rd   | +2    | +1    | +2    | +1    | T     | +4    | +1    |
-|       |       |       |       |       | alent |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
-| 4th   | +3    | +1    | +2    | +1    | Bonus | +5    | +1    |
-|       |       |       |       |       | feat  |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
-| 5th   | +3    | +1    | +3    | +1    | T     | +5    | +1    |
-|       |       |       |       |       | alent |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
-| 6th   | +4    | +2    | +3    | +2    | Bonus | +6    | +2    |
-|       |       |       |       |       | feat  |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
-| 7th   | +5    | +2    | +4    | +2    | T     | +6    | +2    |
-|       |       |       |       |       | alent |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
-| 8th   | +6/+1 | +2    | +4    | +2    | Bonus | +7    | +2    |
-|       |       |       |       |       | feat  |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
-| 9th   | +6/+1 | +3    | +4    | +3    | T     | +7    | +3    |
-|       |       |       |       |       | alent |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
-|       |       |       |       |       |       |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
-| 10th  | +7/+2 | +3    | +5    | +3    | Bonus | +8    | +3    |
-|       |       |       |       |       | feat  |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
-|       |       |       |       |       |       |       |       |
-+-------+-------+-------+-------+-------+-------+-------+-------+
 
 ### Starting Feats
 
@@ -317,20 +477,123 @@ Also, the starting occupation the character selects can provide additional class
 
 **Skill Points at Each Additional Level:** 3 + Int modifier.
 
-**Table: The Tough Hero**
-                                                                                                                                              
-| Class Level | Base Attack Bonus | Fort Save | Ref Save | Will Save | Class Features | Defense Bonus | Reputation Bonus
-| ----------- | ----------------- | --------- | -------- | --------- | -------------- | ------------- | ----------------
-| 1st         | +0                | +1        | +0       | +0        | Talent         | +1            | +0
-| 2nd         | +1                | +2        | +0       | +0        | Bonus feat     | +2            | +0
-| 3rd         | +2                | +2        | +1       | +1        | Talent         | +2            | +1
-| 4th         | +3                | +2        | +1       | +1        | Bonus feat     | +3            | +1
-| 5th         | +3                | +3        | +1       | +1        | Talent         | +3            | +1
-| 6th         | +4                | +3        | +2       | +2        | Bonus feat     | +3            | +2
-| 7th         | +5                | +4        | +2       | +2        | Talent         | +4            | +2
-| 8th         | +6/+1             | +4        | +2       | +2        | Bonus feat     | +4            | +2
-| 9th         | +6/+1             | +4        | +3       | +3        | Talent         | +5            | +3
-| 10th        | +7/+2             | +5        | +3       | +3        | Bonus feat     | +5            | +3
+<table>
+  <caption id="table-the-tough-hero">Table: The Tough Hero</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Class Features</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>Talent</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+0 </td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Talent</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>Talent</td>
+      <td>+3</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Talent</td>
+      <td>+4    </td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6/+1</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+4    </td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6/+1</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Talent</td>
+      <td>+5    </td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7/+2</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+5    </td>
+      <td>+3</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Starting Feats
 
@@ -410,20 +673,123 @@ Also, the starting occupation the hero selects can provide additional class skil
 
 **Skill Points at Each Additional Level:** 9 + Int modifier.
 
-**Table: The Smart Hero**
-                                                                                                                                              
-| Class Level | Base Attack Bonus | Fort Save | Ref Save | Will Save | Class Features | Defense Bonus | Reputation Bonus
-| ----------- | ----------------- | --------- | -------- | --------- | -------------- | ------------- | ----------------
-| 1st         | +0                | +0        | +0       | +1        | Talent         | +0            | +1
-| 2nd         | +1                | +0        | +0       | +2        | Bonus feat     | +1            | +1
-| 3rd         | +1                | +1        | +1       | +2        | Talent         | +1            | +1
-| 4th         | +2                | +1        | +1       | +2        | Bonus feat     | +1            | +2
-| 5th         | +2                | +1        | +1       | +3        | Talent         | +2            | +2
-| 6th         | +3                | +2        | +2       | +3        | Bonus feat     | +2            | +2
-| 7th         | +3                | +2        | +2       | +4        | Talent         | +2            | +3
-| 8th         | +4                | +2        | +2       | +4        | Bonus feat     | +3            | +3
-| 9th         | +4                | +3        | +3       | +4        | Talent         | +3            | +3
-| 10th        | +5                | +3        | +3       | +5        | Bonus feat     | +3            | +4
+<table>
+  <caption id="table-the-smart-hero">Table: The Smart Hero</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Class Features</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st       </td>
+      <td>+0</td>
+      <td>+0 </td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>Talent</td>
+      <td>+0</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd       </td>
+      <td>+1</td>
+      <td>+0 </td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd       </td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>Talent</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Talent</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>Talent</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>Talent</td>
+      <td>+3</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+4</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Starting Feats
 
@@ -498,9 +864,7 @@ Builder, Cautious, Combat Expertise, Educated, Gearhead, Improved Disarm, Improv
 
 **Hit Die:** 1d6
 
-**Action Points:** Dedicated heroes gain a number of action points equal
-to 5 + one-half their character level, rounded down, at 1st level and
-every time they attain a new level in this class.
+**Action Points:** Dedicated heroes gain a number of action points equal to 5 + one-half their character level, rounded down, at 1st level and every time they attain a new level in this class.
 
 **Class Skills:** The Dedicated hero's class skills (and the key ability for each skill) are: Craft (pharmaceutical, visual art, writing) (Int), Gamble (Wis), Investigate (Int), Knowledge (arcane lore, art, behavioral sciences, business, civics, current events, earth and life sciences, history, physical sciences, popular culture, streetwise, tactics, technology, theology and philosophy) (Int), Listen (Wis), Profession (Wis), Read/Write Language (none), Sense Motive (Wis), Speak Language (none), Spot (Wis), Survival (Wis), and Treat Injury (Wis).
 
@@ -510,21 +874,123 @@ Also, the starting occupation the hero selects can provide additional class skil
 
 **Skill Points at Each Additional Level:** 5 + Int modifier.
 
-#### Table: The Dedicated Hero
-                                                                                                                                                  
-  **Class Level**                 **Base Attack Bonus**   **Fort Save**   **Ref Save**   **Will Save**   **Class Features**   **Defense Bonus**   **Reputation Bonus**
-                                                                                                                                                  
-  1st                             +0                      +1              +0             +1              Talent               +1                  +1
-  2nd                             +1                      +2              +0             +2              Bonus feat           +2                  +1
-  3rd                             +2                      +2              +1             +2              Talent               +2                  +1
-  4th                             +3                      +2              +1             +2              Bonus feat           +3                  +2
-  5th                             +3                      +3              +1             +3              Talent               +3                  +2
-  6th                             +4                      +3              +2             +3              Bonus feat           +3                  +2
-  7th                             +5                      +4              +2             +4              Talent               +4                  +3
-  8th                             +6/+1                   +4              +2             +4              Bonus feat           +4                  +3
-  9th                             +6/+1                   +4              +3             +4              Talent               +5                  +3
-                                                                                                                                                  
-  10th                            +7/+2                   +5              +3             +5              Bonus feat           +5                  +4
+<table>
+  <caption id="table-the-dedicated-hero">Table: The Dedicated Hero</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Class Features</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>Talent</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>Talent</td>
+      <td>+2</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Talent</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>Talent</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6/+1</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>Bonus feat</td>
+      <td>+4</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6/+1</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>Talent</td>
+      <td>+5</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7/+2</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>Bonus feat</td>
+      <td>+5</td>
+      <td>+4</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Starting Feats
 
@@ -606,22 +1072,123 @@ Also, the starting occupation the hero selects can provide additional class skil
 
 **Skill Points at Each Additional Level:** 7 + Int modifier.
 
-#### Table: The Charismatic Hero
-
-| Class Level | Base Attack Bonus | Fort Save | Ref Save | Will Save | Class Features | Defense Bonus | Reputation Bonus
-
-| CLvl | BAB | Fort | Ref | Will | Class Features | Defense Bonus | Reputation Bonus
-| ---- | --- | ---- | --- | ---- | -------------- | ------------- | ----------------
-| 1st  | +0  | +1   | +1  | +0   | Talent         |     +0        |         +2
-| 2nd  | +1  | +2   | +2  | +0   | Bonus feat     |     +1        |         +2
-| 3rd  | +1  | +2   | +2  | +1   | Talent         |     +1        |         +2
-| 4th  | +2  | +2   | +2  | +1   | Bonus feat     |     +1        |         +3
-| 5th  | +2  | +3   | +3  | +1   | Talent         |     +2        |         +3
-| 6th  | +3  | +3   | +3  | +2   | Bonus feat     |     +2        |         +3
-| 7th  | +3  | +4   | +4  | +2   | Talent         |     +2        |         +4
-| 8th  | +4  | +4   | +4  | +2   | Bonus feat     |     +3        |         +4
-| 9th  | +4  | +4   | +4  | +3   | Talent         |     +3        |         +4
-| 10th | +5  | +5   | +5  | +3   | Bonus feat     |     +3        |         +5
+<table>
+  <caption id="table-the-charismatic-hero">Table: The Charismatic Hero</caption>
+  <thead>
+    <tr>
+      <th>Class Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Class Features</th>
+      <th>Defense Bonus</th>
+      <th>Reputation Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>Talent</td>
+      <td>+0</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Bonus feat</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Talent</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>Bonus feat</td>
+      <td>+1</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Talent</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Talent</td>
+      <td>+2</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>Talent</td>
+      <td>+3</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>Bonus feat</td>
+      <td>+3</td>
+      <td>+5</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Starting Feats
 
@@ -813,12 +1380,38 @@ In general, a character can have levels in as many different classes as there ar
 
 As the character ages, his or her physical ability scores decrease and his or her mental ability scores increase, as detailed on Table: Aging Effects. The effects of each aging step are cumulative.
 
-| Table: Aging Effects
-| Age Category         | Ability Adjustments
-| -------------------- | -------------------
-| Child (1--11)        | --3 to Str and Con; --1 to Dex, Int, Wis, and Cha
-| Young adult (12--15) | Original scores
-| Adult (16--39)       | Original scores
-| Middle age (40--59)  | --1 to Str, Dex, and Con; +1 to Int, Wis, and Cha
-| Old (60--79)         | --1 to Str, Dex, and Con; +1 to Int, Wis, and Cha
-| Venerable (80+)      | --1 to Str, Dex, and Con; +1 to Int, Wis, and Cha
+<table>
+  <caption id="table-aging-effects">Table: Aging Effects</caption>
+  <thead>
+    <tr>
+      <th>Age Category</th>
+      <th>Ability Adjustments</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Child (1--11)</td>
+      <td>--3 to Str and Con; --1 to Dex, Int, Wis, and Cha</td>
+    </tr>
+    <tr>
+      <td>Young adult (12--15)</td>
+      <td>Original scores</td>
+    </tr>
+    <tr>
+      <td>Adult (16--39)</td>
+      <td>Original scores</td>
+    </tr>
+    <tr>
+      <td>Middle age (40--59)</td>
+      <td>--1 to Str, Dex, and Con; +1 to Int, Wis, and Cha</td>
+    </tr>
+    <tr>
+      <td>Old (60--79)</td>
+      <td>--1 to Str, Dex, and Con; +1 to Int, Wis, and Cha</td>
+    </tr>
+    <tr>
+      <td>Venerable (80+)</td>
+      <td>--1 to Str, Dex, and Con; +1 to Int, Wis, and Cha</td>
+    </tr>
+  </tbody>
+</table>
