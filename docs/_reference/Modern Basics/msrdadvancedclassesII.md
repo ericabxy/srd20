@@ -1386,7 +1386,7 @@ The Mage gains a number of action points equal to 6 + one-half his character lev
 
 The Mage’s class skills are as follows.
 
-Computer Use (Int), Concentration (Con), Craft (chemical) (Int), Craft (pharmaceutical) (Int), Craft (visual arts) (Int),Craft (writing) (Int), Decipher Script (Int), Investigate (Int), Knowledge (arcane lore, art, current events, earth and life sciences, physical sciences, popular culture, technology) (Int), Profession (Wis), Read/Write Language (none), Research (Int), Speak Language (none), Spellcraft (Int).
+Computer Use (Int), Concentration (Con), Craft (chemical) (Int), Craft (pharmaceutical) (Int), Craft (visual arts) (Int), Craft (writing) (Int), Decipher Script (Int), Investigate (Int), Knowledge (arcane lore, art, current events, earth and life sciences, physical sciences, popular culture, technology) (Int), Profession (Wis), Read/Write Language (none), Research (Int), Speak Language (none), Spellcraft (Int).
 
 **Skill Points at Each Level:** 7 + Int modifier.
 

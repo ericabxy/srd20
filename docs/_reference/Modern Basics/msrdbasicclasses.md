@@ -79,9 +79,7 @@ Every basic class offers a selection of bonus feats to choose from. A character 
 
 **Action Points:** Strong heroes gain a number of action points equal to 5 + one-half their character level, rounded down, at 1st level and every time they attain a new level in this class.
 
-**Class Skills:** The Strong hero's class skills (and the key ability for each skill) are:
-
-Climb (Str), Craft (structural) (Int), Handle Animal (Cha), Jump (Str), Knowledge (current events, popular culture, streetwise, tactics) (Int), Profession (Wis), Read/Write Language (none), Repair (Int), Speak Language (none), and Swim (Str).
+**Class Skills:** The Strong hero's class skills (and the key ability for each skill) are: Climb (Str), Craft (structural) (Int), Handle Animal (Cha), Jump (Str), Knowledge (current events, popular culture, streetwise, tactics) (Int), Profession (Wis), Read/Write Language (none), Repair (Int), Speak Language (none), and Swim (Str).
 
 Also, the starting occupation selected can provide additional class skills to choose from.
 
