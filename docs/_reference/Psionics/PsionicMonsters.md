@@ -3,11 +3,13 @@ author:     asmith
 category:   Psionics
 company:    Wizards of the Coast
 date:       2004-04-15 13:32:00 -0800
-source:     SRD
 title:      Psionic Monsters
+source:     SRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Psionics
 
 ## PSIONIC MONSTERS
 
@@ -51,7 +53,7 @@ Creatures with psionic powers generally emulate the manifesting ability of a par
 
 Creatures with psionic powers that take levels in a class other than the one they emulate combine their two power point reserves into a single reserve, but they manifest powers from each psionic class separately.
 
-### PSI-LIKE ABILITIES
+## PSI-LIKE ABILITIES
 
 Most psionic monsters have some number of psi-like abilities. These are very similar to spell-like abilities. Naturally, they are psionic and work just like powers or spells. A creature with psi-like abilities does not pay for these abilities with power points and does not pay any XP cost associated with manifesting the power the ability duplicates.
 
@@ -62,31 +64,31 @@ All creatures with psi-like abilities are assigned a manifester level, which ind
 
 The DC of a saving throw (if applicable) against a creature's psi-like ability is 10 + the level of the power or spell the ability duplicates + the creature's Cha modifier. Remember to check the power's Augment entry to see if the creature's manifester level (and thus the effective power point expenditure) increases the DC of the saving throw. Changes to the effect's save DC, damage, and so on are noted in the psi-like ability entry.
 
-# Psionic Focus
+#### Psionic Focus
 
 Some creatures have feats that can be used only when the creature is psionically focused, or that require the creature to expend its psionic focus. Assume that such a creature is psionically focused before entering combat.
 
-# Psi-Like Abilities and Feats
+#### Psi-Like Abilities and Feats
 
 Creatures with access to psi-like abilities can use the feats Empower Spell-Like Ability and Quicken Spell-Like Ability.
 
 These feats can be used only on psi-like abilities that do not have increased effects due to augmentation. Furthermore, the creature can empower only a psi-like ability with a level less than or equal to half its manifester level (round down) minus 2, and can quicken only a psi-like ability with a level less than or equal to half its manifester level (round down) minus 4.
 
-# Creatures with "Psionics" Entries
+#### Creatures with "Psionics" Entries
 
 Psionic monsters often possess spell-like abilities that are identified as "psionics," instead of "spell-like abilities." For all intents and purposes, creatures with spell-like abilities described as psionics are considered to possess psi-like abilities, and they manifest their powers as described above.
 
-# Psionic Spells
+#### Psionic Spells
 
-In some cases, a creature's psi-like abilities (or abilities listed under a creature's psionics entry) may include an effect that does not duplicate any listed power. For such abilities, simply use the existing spell description\*. \*Treat the creature's manifester level as the caster level for the spell. The ability is still psionic in origin, so spells and powers that specifically affect psionic powers can negate or reduce its effects as they would any other psionic power.
+In some cases, a creature's psi-like abilities (or abilities listed under a creature's psionics entry) may include an effect that does not duplicate any listed power. For such abilities, simply use the existing spell description. Treat the creature's manifester level as the caster level for the spell. The ability is still psionic in origin, so spells and powers that specifically affect psionic powers can negate or reduce its effects as they would any other psionic power.
 
-# Psionic Versions Of Creatures
+#### Psionic Versions Of Creatures
 
 Below are presented psionic versions of the following creatures*: *aboleth, couatl, and duergar,. These alternate versions are psionic equivalents of their standard counterparts.
 
 Only the portions of the monster entry that are specifically changed by the addition of psionics rules have been listed. All other elements of the creature remain the same.
 
-### READING PSIONIC CREATURE ENTRIES
+## READING PSIONIC CREATURE ENTRIES
 
 #### Creatures with Psi-Like Abilities
 

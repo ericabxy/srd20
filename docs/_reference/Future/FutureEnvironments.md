@@ -1,14 +1,14 @@
 ---
-author: asmith
-company: Wizards of the Coast
-date: 2004-09-16 14:48:00 -0800
-operator: Andy Smith
-title: Environments
+author:     asmith
+company:    Wizards of the Coast
+date:       2004-09-16 14:48:00 -0800
+operator:   Andy Smith
+title:      Environments
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-##### ENVIRONMENTS
+# ENVIRONMENTS
 
 ## RADIATION SICKNESS
 
@@ -19,265 +19,158 @@ When characters are exposed to radiation, they may be afflicted with radiation s
 Radiation exposure has five degrees: mild, low, moderate, high, and severe. To determine the degree of exposure, start with the type of exposure: either an irradiated area (such as the area near a nuclear explosion, after the fact, or a lab that has been flooded with radioactive gas), or a specific source of radiation (such as a lump of radioactive material). Then consult Table: Radiation Exposure to determine the degree of exposure based on the total time of exposure within a given 24-hour period (rounding up).
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3>Table: Radiation Exposure</h3></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><p><strong>————————— Time of Exposure (Minimum)
-————————</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Situation</strong></p></td>
-<td><p><strong>1 round</strong></p></td>
-<td><p><strong>1 minute</strong></p></td>
-<td><p><strong>10 minutes</strong></p></td>
-<td><p><strong>1 hour</strong></p></td>
-<td><p><strong>1 day</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Character in irradiated area:</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Lightly irradiated</p></td>
-<td><p>mild</p></td>
-<td><p>mild</p></td>
-<td><p>mild</p></td>
-<td><p>mild</p></td>
-<td><p>low</p></td>
-</tr>
-<tr class="even">
-<td><p>Moderately irradiated</p></td>
-<td><p>mild</p></td>
-<td><p>mild</p></td>
-<td><p>low</p></td>
-<td><p>low</p></td>
-<td><p>moderate</p></td>
-</tr>
-<tr class="odd">
-<td><p>Highly irradiated</p></td>
-<td><p>low</p></td>
-<td><p>low</p></td>
-<td><p>moderate</p></td>
-<td><p>moderate</p></td>
-<td><p>high</p></td>
-</tr>
-<tr class="even">
-<td><p>Severely irradiated</p></td>
-<td><p>moderate</p></td>
-<td><p>moderate</p></td>
-<td><p>high</p></td>
-<td><p>high</p></td>
-<td><p>severe</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p><strong>Character exposed to radiation source:</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>Lightly radioactive materials</p></td>
-<td><p>mild</p></td>
-<td><p>mild</p></td>
-<td><p>low</p></td>
-<td><p>low</p></td>
-<td><p>low</p></td>
-</tr>
-<tr class="odd">
-<td><p>Moderately radioactive materials</p></td>
-<td><p>low</p></td>
-<td><p>low</p></td>
-<td><p>moderate</p></td>
-<td><p>moderate</p></td>
-<td><p>moderate</p></td>
-</tr>
-<tr class="even">
-<td><p>Highly radioactive materials</p></td>
-<td><p>moderate</p></td>
-<td><p>moderate</p></td>
-<td><p>high</p></td>
-<td><p>high</p></td>
-<td><p>high</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>Severely radioactive materials</p></td>
-<td><p>high</p></td>
-<td><p>high</p></td>
-<td><p>severe</p></td>
-<td><p>severe</p></td>
-<td><p>severe</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-radiation-exposure">Table: Radiation Exposure</caption>
+  <thead>
+    <tr>
+      <th rowspan="2">Situation</th>
+      <th colspan="5">Time of Exposure (Minimum)</th>
+    </tr>
+    <tr>
+      <th>1 round</th>
+      <th>1 minute</th>
+      <th>10 minutes</th>
+      <th>1 hour</th>
+      <th>1 day</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th colspan="6">Character in irradiated area:</th>
+    </tr>
+    <tr>
+      <td>Lightly irradiated</td>
+      <td>mild</td>
+      <td>mild</td>
+      <td>mild</td>
+      <td>mild</td>
+      <td>low</td>
+    </tr>
+    <tr>
+      <td>Moderately irradiated</td>
+      <td>mild</td>
+      <td>mild</td>
+      <td>low</td>
+      <td>low</td>
+      <td>moderate</td>
+    </tr>
+    <tr>
+      <td>Highly irradiated</td>
+      <td>low</td>
+      <td>low</td>
+      <td>moderate</td>
+      <td>moderate</td>
+      <td>high</td>
+    </tr>
+    <tr>
+      <td>Severely irradiated</td>
+      <td>moderate</td>
+      <td>moderate</td>
+      <td>high</td>
+      <td>high</td>
+      <td>severe</td>
+    </tr>
+    <tr>
+      <th colspan="6">Character exposed to radiation source:</th>
+    </tr>
+    <tr>
+      <td>Lightly radioactive materials</td>
+      <td>mild</td>
+      <td>mild</td>
+      <td>low</td>
+      <td>low</td>
+      <td>low</td>
+    </tr>
+    <tr>
+      <td>Moderately radioactive materials</td>
+      <td>low</td>
+      <td>low</td>
+      <td>moderate</td>
+      <td>moderate</td>
+      <td>moderate</td>
+    </tr>
+    <tr>
+      <td>Highly radioactive materials</td>
+      <td>moderate</td>
+      <td>moderate</td>
+      <td>high</td>
+      <td>high</td>
+      <td>high</td>
+    </tr>
+    <tr>
+      <td>Severely radioactive materials</td>
+      <td>high</td>
+      <td>high</td>
+      <td>severe</td>
+      <td>severe</td>
+      <td>severe</td>
+    </tr>
+  </tbody>
 </table>
 
 The degree of the exposure determines the severity of the radiation sickness, as indicated on Table: Radiation Sickness. At low levels, radiation sickness is a slow disease. Often, a sick character suffers no severe short-term effects. This is reflected in the fact that even with a failed Fortitude save, the character might not suffer any Constitution loss.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3>Table: Radiation Sickness</h3></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><h3>Degree of Exposure</h3></td>
-<td><h3>Fortitude Save DC</h3></td>
-<td><h3>Incubation Period</h3></td>
-<td><h3>Initial and Secondary Damage</h3></td>
-</tr>
-<tr class="even">
-<td><p>Mild</p></td>
-<td><p>12</p></td>
-<td><p>1 day</p></td>
-<td><p>1d4–2 Con*</p></td>
-</tr>
-<tr class="odd">
-<td><p>Low</p></td>
-<td><p>15</p></td>
-<td><p>4d6 hours</p></td>
-<td><p>1d6–2 Con*</p></td>
-</tr>
-<tr class="even">
-<td><p>Moderate</p></td>
-<td><p>18</p></td>
-<td><p>3d6 hours</p></td>
-<td><p>1d6–1 Con*</p></td>
-</tr>
-<tr class="odd">
-<td><p>High</p></td>
-<td><p>21</p></td>
-<td><p>2d6 hours</p></td>
-<td><p>1d6 Con</p></td>
-</tr>
-<tr class="even">
-<td><p>Severe</p></td>
-<td><p>24</p></td>
-<td><p>1d6 hours</p></td>
-<td><p>2d6 Con</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>* Minimum damage 0 Con.</p></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-radiation-sickness">Table: Radiation Sickness</caption>
+  <thead>
+    <tr>
+      <th>Degree of Exposure</th>
+      <th>Fortitude Save DC</th>
+      <th>Incubation Period</th>
+      <th>Initial and Secondary Damage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mild</td>
+      <td>12</td>
+      <td>1 day</td>
+      <td>1d4–2 Con*</td>
+    </tr>
+    <tr>
+      <td>Low</td>
+      <td>15</td>
+      <td>4d6 hours</td>
+      <td>1d6–2 Con*</td>
+    </tr>
+    <tr>
+      <td>Moderate</td>
+      <td>18</td>
+      <td>3d6 hours</td>
+      <td>1d6–1 Con*</td>
+    </tr>
+    <tr>
+      <td>High</td>
+      <td>21</td>
+      <td>2d6 hours</td>
+      <td>1d6 Con</td>
+    </tr>
+    <tr>
+      <td>Severe</td>
+      <td>24</td>
+      <td>1d6 hours</td>
+      <td>2d6 Con</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="4">* Minimum damage 0 Con.</td>
+    </tr>
+  </tfoot>
 </table>
 
-######## TREATING RADIATION SICKNESS
+### TREATING RADIATION SICKNESS
 
 Radiation sickness is considered a treatable disease that can be cured using the “treat disease” aspect of the Treat Injury skill. Treating radiation sickness requires a medical kit. Advanced medicine (such as neutrad) and advanced technology (including nanites and cybernetic implants) can also eliminate radiation sickness or obviate its harmful effects.
 
 ## GRAVITY
 
-The force that gravity exerts on a person determines how they develop physically as well as their ability to perform certain actions. In addition, gravity affects the amount of damage a character takes from falling. Gravity conditions may vary considerably from one environment to the next. For ease of play these rules* *present four simplified gravity environments: normal gravity (1.0 g), low gravity (&lt;1.0 g), high gravity (&gt;1.0 g), and zero gravity (0 g). The following sections summarize the game effects for each type of environment.
+The force that gravity exerts on a person determines how they develop physically as well as their ability to perform certain actions. In addition, gravity affects the amount of damage a character takes from falling. Gravity conditions may vary considerably from one environment to the next. For ease of play these rules present four simplified gravity environments: normal gravity (1.0 g), low gravity (&lt;1.0 g), high gravity (&gt;1.0 g), and zero gravity (0 g). The following sections summarize the game effects for each type of environment.
 
-######## NORMAL GRAVITY
+### NORMAL GRAVITY
 
 “Normal gravity” equates to gravity on Earth. Environments with normal gravity impose no special modifiers on a character’s ability scores, attack rolls, or skill checks. Likewise, normal gravity does not modify a creature’s speed, carrying capacity, or the amount of damage it takes from a fall.
 
-######## LOW-GRAVITY ENVIRONMENTS
+### LOW-GRAVITY ENVIRONMENTS
 
 In a low-gravity environment, the pull of gravity is significantly less than what we experience living on Earth. Although an object’s mass doesn’t change, it becomes effectively lighter. This means that creatures bounce when they walk. It becomes easier to move and lift heavy objects as well as perform Strength-related tasks. In addition, creatures take less damage from falling.
 
@@ -293,7 +186,7 @@ In a low-gravity environment, the pull of gravity is significantly less than wha
 
 **Long-Term Effects:** Long-term exposure to low-gravity conditions can cause serious problems when returning to normal gravity. A creature that spends 120 hours or more in a low-gravity environment takes 1d6 points of temporary Strength damage upon returning to normal gravity.
 
-######## HIGH-GRAVITY ENVIRONMENTS
+### HIGH-GRAVITY ENVIRONMENTS
 
 In a high-gravity environment, the pull of gravity is significantly greater than that which we experience living on Earth. Although an object’s mass doesn’t change, it becomes effectively heavier. It becomes harder to move and carry heavy objects as well as perform Strength-related tasks. In addition, creatures take more damage from falling. Even the simple task of walking or lifting one’s arms feels more laborious.
 
@@ -309,7 +202,7 @@ In a high-gravity environment, the pull of gravity is significantly greater than
 
 **Long-Term Effects:** Long-term exposure to high-gravity conditions can cause serious problems when returning to normal gravity. A creature that spends 120 hours or more in a heavy-gravity environment takes 1d6 points of temporary Dexterity damage upon returning to normal gravity.
 
-######## ZERO-GRAVITY ENVIRONMENTS
+### ZERO-GRAVITY ENVIRONMENTS
 
 Creatures in a zero-gravity environment can move enormously heavy objects. As movement in zero gravity requires only the ability to grab onto or push away from larger objects, Climb and Jump checks no longer apply.
 
@@ -327,7 +220,7 @@ Most creatures find zero-gravity environments disorienting, taking penalties on 
 
 **Long-Term Effects:** Long-term exposure to zero-gravity conditions can cause serious problems when returning to normal gravity. A creature that spends 120 hours or more in a zero-gravity environment takes 2d6 points of temporary Strength damage upon returning to normal gravity.
 
-**Weight vs. Mass**
+#### Weight vs. Mass
 
 While an object in zero gravity loses weight, it does not lose mass or momentum. Thus, while a character could push a 10- ton piece of equipment around in space, albeit slowly, getting it to stop is a bit more difficult. If a character were to come between that piece of equipment and a solid object, that character would be crushed as if he were in full gravity—just more slowly.
 
@@ -339,25 +232,25 @@ As with variants in gravity, a change in atmospheric conditions can cause major 
 
 Various atmospheric conditions (and their effects) are presented below.
 
-######## CORROSIVE ATMOSPHERE
+### CORROSIVE ATMOSPHERE
 
 Some atmospheres (breathable or not) contain corrosive chemicals and gases. Corrosive atmospheres slowly eat away at foreign equipment and can cause significant equipment failure. The corrosion can be particularly troublesome in atmospheres that demand special survival gear, as any breach in a protective environmental suit renders it useless. Unprotected equipment exposed to a corrosive atmosphere takes 1d4 points of acid damage per hour of exposure. This damage ignores hardness and deals damage directly to the equipment, eating away at it slowly.
 
 Creatures not wearing protective gear in a corrosive atmosphere take 1d4 points of acid damage per round of exposure.
 
-######## THIN ATMOSPHERE
+### THIN ATMOSPHERE
 
 Planets with thin atmospheres have less oxygen per breath than the standard Earth atmosphere. Many thin atmospheres are the equivalent of being at a high elevation on Earth, such as on top of a mountain or in the upper atmosphere. A creature exposed to a thin atmosphere must succeed on a Fortitude save (DC 20) every hour. On the first failed save, the creature is fatigued. A fatigued creature that fails a subsequent save becomes exhausted for as long as it remains in the thin atmosphere. After 1 hour of complete, uninterrupted rest in a normal atmosphere, an exhausted creature becomes fatigued. After 8 hours of complete, uninterrupted rest, a fatigued creature is no longer fatigued.
 
-######## THICK ATMOSPHERE
+### THICK ATMOSPHERE
 
 Thick atmospheres are those that contain a more dense concentration of certain elements, like nitrogen, oxygen, or even carbon dioxide, than the standard Earth atmosphere. These dense atmospheres sometimes contain a different balance of elements, while others simply contain a higher number of gas particles in each breath. The effects of exposure to a thick atmosphere are similar to those of a thin atmosphere (see Thin Atmosphere, above), except the Fortitude save DC is 15 instead of 20
 
-######## TOXIC ATMOSPHERE
+### TOXIC ATMOSPHERE
 
 Some atmospheres (breathable or not) contain toxic gases that are debilitating or lethal to some or all forms of life. The atmosphere is treated as always containing a type of inhaled poison.
 
-######## VACUUM
+### VACUUM
 
 Despite some popular myths, moving into a vacuum does not cause the body to explosively decompress, nor does it cause instant freezing as heat bleeds away from the body. Rather, the primary hazards of surviving in the vacuum of space are the lack of air and exposure to unfiltered ionizing radiation.
 
@@ -367,7 +260,7 @@ The real danger of vacuum comes from suffocation, though holding one’s breath 
 
 Unfiltered radiation bombards any character trapped in the vacuum of space without protective gear. A creature exposed to this ionizing radiation suffers from severe sunburn as well as the effects of radiation exposure; the degree of exposure depends on the nearest star’s classification (see Star Systems below for more information).
 
-**DECOMPRESSION**
+### DECOMPRESSION
 
 The sudden decompression of a starship, vehicle, or other object can be dangerous to creatures inside. Whenever a sealed environment within a vacuum is breached, all of the air inside rushes out quickly to equalize the air pressure. Creatures within the decompressing environment must succeed on a Reflex save (DC 15) or be thrust toward the breach (and possibly beyond it) at a speed of 60 feet per round. Creatures that are three size categories larger than the breach’s size category are big enough not to get dragged toward the breach (no Reflex save required). For example, a Fine breach pulls only Fine, Diminutive, and Tiny creatures toward it; creatures of Small size or larger are unaffected.
 
@@ -378,64 +271,51 @@ The time it takes for all of the air to evacuate from a compartment depends on t
 Once the air has completely rushed out through the breach, the pressure equalizes and the interior environment becomes a vacuum.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3>Table: Decompression Times</h3></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Breach Size</strong></p></td>
-<td><p><strong>Decompression Time</strong></p></td>
-</tr>
-<tr class="even">
-<td><p>Fine (1-inch square)</p></td>
-<td><p>3 rounds per 10-foot cube of air</p></td>
-</tr>
-<tr class="odd">
-<td><p>Diminutive (3-inch square)</p></td>
-<td><p>3 rounds per 10-foot cube of air</p></td>
-</tr>
-<tr class="even">
-<td><p>Tiny (6-inch square)</p></td>
-<td><p>2 rounds per 10-foot cube of air</p></td>
-</tr>
-<tr class="odd">
-<td><p>Small (1-foot square)</p></td>
-<td><p>2 rounds per 10-foot cube of air</p></td>
-</tr>
-<tr class="even">
-<td><p>Medium (2 1/2-foot square)</p></td>
-<td><p>1 round per 10-foot cube of air</p></td>
-</tr>
-<tr class="odd">
-<td><p>Large (5-foot square)</p></td>
-<td><p>1 round per 10-foot cube of air</p></td>
-</tr>
-<tr class="even">
-<td><p>Huge (10-foot square)</p></td>
-<td><p>1 round per 20-foot cube of air</p></td>
-</tr>
-<tr class="odd">
-<td><p>Gargantuan (15-foot square)</p></td>
-<td><p>1 round per 30-foot cube of air</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Colossal (20-foot square)</p></td>
-<td><p>1 round per 40-foot cube of air</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-decompression-times">Table: Decompression Times</caption>
+  <thead>
+    <tr>
+      <th>Breach Size</th>
+      <th>Decompression Time</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fine (1-inch square)</td>
+      <td>3 rounds per 10-foot cube of air</td>
+    </tr>
+    <tr>
+      <td>Diminutive (3-inch square)</td>
+      <td>3 rounds per 10-foot cube of air</td>
+    </tr>
+    <tr>
+      <td>Tiny (6-inch square)</td>
+      <td>2 rounds per 10-foot cube of air</td>
+    </tr>
+    <tr>
+      <td>Small (1-foot square)</td>
+      <td>2 rounds per 10-foot cube of air</td>
+    </tr>
+    <tr>
+      <td>Medium (2 1/2-foot square)</td>
+      <td>1 round per 10-foot cube of air</td>
+    </tr>
+    <tr>
+      <td>Large (5-foot square)</td>
+      <td>1 round per 10-foot cube of air</td>
+    </tr>
+    <tr>
+      <td>Huge (10-foot square)</td>
+      <td>1 round per 20-foot cube of air</td>
+    </tr>
+    <tr>
+      <td>Gargantuan (15-foot square)</td>
+      <td>1 round per 30-foot cube of air</td>
+    </tr>
+    <tr>
+      <td>Colossal (20-foot square)</td>
+      <td>1 round per 40-foot cube of air</td>
+    </tr>
+  </tbody>
 </table>
 
 ## STAR SYSTEMS
@@ -452,147 +332,121 @@ In addition to the standard array of star types, several other types of stars (o
 
 **Number of Planets:** The number of planets in a given star system can be determined by rolling on Table: Star Systems. For systems with multiple stars, use the star with the fewest planets allowable to determine the number of planets in the system.
 
-**HOSPITABLE STARS**
+### HOSPITABLE STARS
 
 The chief classifications of hospitable stars are F, G, and K. These stars produce the right amounts of heat and the right types of radiation to allow human-compatible worlds to exist. Not every world around a Class F, G, or K star is hospitable; however, even inhospitable worlds within such systems could be made to support human life with artificial modifications to their ecosystems (a long a painstaking process called “terraforming”).
 
-**INHOSPITABLE STARS**
+### INHOSPITABLE STARS
 
 Class O, B, A, and M stars are the least likely to support planets capable of hosting human life. T he s tars toward the hotter end of the spectrum simply produce too much heat to allow living, breathing organisms to thrive. Class M stars do not give off enough heat to support life at the distance Earth orbits its sun, and these stars are also known to be violently unstable and prone to bursts of stellar activity.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3>Table: Star Systems</h3></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Star’s System’s Classification</strong></p></td>
-<td><p><strong>Degree of Ionizing
-Radiation<sup>1</sup></strong></p></td>
-<td><p><strong>Number of Planets</strong></p></td>
-</tr>
-<tr class="even">
-<td><p>Class O (blue-white)</p></td>
-<td><p>Highly irradiated</p></td>
-<td><p>1d4+1</p></td>
-</tr>
-<tr class="odd">
-<td><p>Class B (blue-white)</p></td>
-<td><p>Moderately irradiated</p></td>
-<td><p>1d4+2</p></td>
-</tr>
-<tr class="even">
-<td><p>Class A (blue)</p></td>
-<td><p>Moderately irradiated</p></td>
-<td><p>1d6+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>Class F (green)</p></td>
-<td><p>Lightly irradiated</p></td>
-<td><p>1d6+3</p></td>
-</tr>
-<tr class="even">
-<td><p>Class G (yellow)</p></td>
-<td><p>Lightly irradiated</p></td>
-<td><p>1d6+4</p></td>
-</tr>
-<tr class="odd">
-<td><p>Class K (orange)</p></td>
-<td><p>Moderately irradiated</p></td>
-<td><p>1d6+5</p></td>
-</tr>
-<tr class="even">
-<td><p>Class M (red)</p></td>
-<td><p>Highly irradiated</p></td>
-<td><p>1d8+2</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p><strong>Non-Main Sequence Star’s Classification</strong></p></td>
-<td><p><strong>System’s Degree of Ionizing
-Radiation<sup>1</sup></strong></p></td>
-<td><p><strong>Number of Planets</strong></p></td>
-</tr>
-<tr class="odd">
-<td><p>Black hole</p></td>
-<td><p>Highly irradiated</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>Neutron star</p></td>
-<td><p>Severely irradiated</p></td>
-<td><p>1d4–1</p></td>
-</tr>
-<tr class="odd">
-<td><p>White dwarf</p></td>
-<td><p>Moderately irradiated</p></td>
-<td><p>1d4+1</p></td>
-</tr>
-<tr class="even">
-<td><p>Black dwarf</p></td>
-<td><p>Lightly irradiated</p></td>
-<td><p>1d4+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>Brown dwarf</p></td>
-<td><p>Lightly irradiated</p></td>
-<td><p>1d4+1</p></td>
-</tr>
-<tr class="even">
-<td><p>Red supergiant</p></td>
-<td><p>Highly irradiated</p></td>
-<td><p>1d4–1</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>1 Refer to Table: Radiation Exposure for details.</p></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-star-systems">Table: Star Systems</caption>
+  <thead>
+    <tr>
+      <th>Star’s System’s Classification</th>
+      <th>Degree of Ionizing Radiation<sup>1</sup></th>
+      <th>Number of Planets</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Class O (blue-white)</td>
+      <td>Highly irradiated</td>
+      <td>1d4+1</td>
+    </tr>
+    <tr>
+      <td>Class B (blue-white)</td>
+      <td>Moderately irradiated</td>
+      <td>1d4+2</td>
+    </tr>
+    <tr>
+      <td>Class A (blue)</td>
+      <td>Moderately irradiated</td>
+      <td>1d6+2</td>
+    </tr>
+    <tr>
+      <td>Class F (green)</td>
+      <td>Lightly irradiated</td>
+      <td>1d6+3</td>
+    </tr>
+    <tr>
+      <td>Class G (yellow)</td>
+      <td>Lightly irradiated</td>
+      <td>1d6+4</td>
+    </tr>
+    <tr>
+      <td>Class K (orange)</td>
+      <td>Moderately irradiated</td>
+      <td>1d6+5</td>
+    </tr>
+    <tr>
+      <td>Class M (red)</td>
+      <td>Highly irradiated</td>
+      <td>1d8+2</td>
+    </tr>
+    <tr>
+      <th>Non-Main Sequence Star’s Classification</th>
+      <th>System’s Degree of Ionizing Radiation<sup>1</sup></th>
+      <th>Number of Planets</th>
+    </tr>
+    <tr>
+      <td>Black hole</td>
+      <td>Highly irradiated</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Neutron star</td>
+      <td>Severely irradiated</td>
+      <td>1d4–1</td>
+    </tr>
+    <tr>
+      <td>White dwarf</td>
+      <td>Moderately irradiated</td>
+      <td>1d4+1</td>
+    </tr>
+    <tr>
+      <td>Black dwarf</td>
+      <td>Lightly irradiated</td>
+      <td>1d4+2</td>
+    </tr>
+    <tr>
+      <td>Brown dwarf</td>
+      <td>Lightly irradiated</td>
+      <td>1d4+1</td>
+    </tr>
+    <tr>
+      <td>Red supergiant</td>
+      <td>Highly irradiated</td>
+      <td>1d4–1</td>
+    </tr>
+    <tr>
+      <td colspan="3">1 Refer to Table: Radiation Exposure for details.</td>
+    </tr>
+  </tbody>
 </table>
 
-**BLACK HOLES**
+### BLACK HOLES
 
 Black holes are stars that have expended their fuel sources and exploded in a massive supernova. Few, if any, planetary bodies survive the initial death of such a star. Once the star has exploded, its gravity is so great that it collapses in on itself and warps light, time, and space around it. Black holes drag all nearby matter into its center, collecting rings of cosmic debris called accretion discs that can be seen at great distances. Some planets and asteroids might survive being pulled into a black hole long enough for some adventuring, but they are incredibly dangerous places to explore.
 
-**NEUTRON STARS**
+### NEUTRON STARS
 
 A neutron star is a large star that has exhausted its fuel source but hasn’t collapsed in on itself. Instead, the entire star’s remaining matter compresses into a much smaller body mere kilometers in diameter. Within this tightly packed core, the star’s density crushes the atoms into an object composed entirely of subatomic particles known as neutrons. Planets orbiting a neutron star are typically cold, lifeless, and severely irradiated. Another type of neutron star is the pulsar, which emits severe levels of radiation at great distances.
 
-**WHITE DWARF STARS**
+### WHITE DWARF STARS
 
 A white dwarf star is so much smaller than a neutron star that it does not have the mass to collapse in on itself. Instead, white dwarfs are typically small and dense and surrounded by rings of wreckage that were once planetary bodies in its system. White dwarfs emit little light or energy, and the rings surrounding them are usually cold and dark. However, these rings are not bombarded by as high levels of radiation as in a neutron star and could potentially support life, assuming enough heat could be generated.
 
-**BLACK DWARF STARS**
+### BLACK DWARF STARS
 
 Black dwarf stars completely burn out after expending their fuel. Truly the most stable of dead stars, b lack dwarfs simply consume their fuel supply and then cool into a cinder that emits no light or heat. Any planetary systems that existed around a black dwarf will remain intact; however, they usually become barren and frozen once their heat and light source is gone.
 
-**BROWN DWARF STARS**
+### BROWN DWARF STARS
 
 In many ways, the brown dwarf is not even a star. Brown dwarf stars are stellar bodies that almost coalesced into true stars but never managed to form completely. Brown dwarfs are dim and small. They may have planets in their system, but rarely can these worlds support life due to the lack of heat or light.
 
-**RED SUPERGIANTS**
+### RED SUPERGIANTS
 
 Most red supergiants begin their lives as average-sized stars. However, they burn hot and expend their hydrogen fuel supplies quickly. When its hydrogen supply is depleted, a red supergiant begins burning other, heavier elements such as helium, causing the star to expand to enormous size. An expanding red supergiant consumes its innermost planets and then burns so hot and bright that it renders all other planets in its system incapable of supporting life naturally.
 
@@ -600,13 +454,13 @@ Most red supergiants begin their lives as average-sized stars. However, they bur
 
 Two types of stellar hazards can create higher-than-normal levels of ionizing radiation: solar flares and cosmic rays.
 
-**SOLAR FLARES**
+### SOLAR FLARES
 
 Solar flares release tremendous amounts of electromagnetic energy (including harmful ultraviolet rays and X-rays), as well as highly charged protons and electrons. The effects are comparable to a radioactive blast from one hundred million billion tons of TNT (compared to the 20,000-ton equivalent blasts that destroyed Hiroshima and Nagasaki). Fortunately, while solar flares aren’t rare, they are predictable.
 
 An unprotected creature exposed to radiation from a solar flare is treated as “severely irradiated” for the purposes of determining the radiation’s effects (see Table: Radiation Exposure).
 
-**COSMIC RAYS**
+### COSMIC RAYS
 
 Cosmic rays, unlike solar flares, cannot be predicted. Consisting of subatomic particles moving at relativistic speeds, these rays can penetrate miles of solid mass (though extremely few get through the Earth’s atmosphere without colliding with other atoms or molecules, effectively rendering them harmless). In space, these subatomic particles can cause severe cell damage, even genetic mutation.
 

@@ -75,8 +75,7 @@ A beam weapon has a maximum range of 10 increments. A projectile weapon has an u
 
 **Starship’s Size Modifier:** Starships are Huge, Gargantuan, or Colossal in size. Table: Starship Sizes notes the size modifiers for ships of different sizes.
 
-**Targeting System’s Equipment Bonus:** Most starships have computerized targeting systems to help gunners train weapons on targets. A standard targeting system provides an equipment bonus on the gunner’s attack roll depending on the ship’s size: Huge +1, Gargantuan +2, Colossal +3. Improved targeting systems (see Starship Sensors) grant higher bonuses. Table: Starship Sizes summarizes the targeting system equipment bonuses
-for ships of different sizes.
+**Targeting System’s Equipment Bonus:** Most starships have computerized targeting systems to help gunners train weapons on targets. A standard targeting system provides an equipment bonus on the gunner’s attack roll depending on the ship’s size: Huge +1, Gargantuan +2, Colossal +3. Improved targeting systems (see Starship Sensors) grant higher bonuses. Table: Starship Sizes summarizes the targeting system equipment bonuses for ships of different sizes.
 
 **Automatic Misses and Hits:** As in character combat, a natural 1 on the attack roll is always a miss. A natural 20 is always a hit. A natural 20 also always threatens a critical hit (see Critical Hits, below).
 
@@ -137,7 +136,7 @@ A starship’s Defense represents how difficult it is to hit in combat. It’s t
 
 A starship’s Defense is partly determined by the skill of the pilot or the quality of its automatic pilot system.
 
-**PILOTED SHIPS**
+#### PILOTED SHIPS
 
 A starship with a living pilot has a Defense equal to:
 
@@ -153,7 +152,7 @@ All starship pilots are assumed to have the appropriate Starship Operation feat.
 
 A pilot cannot apply her Dexterity bonus to a starship’s Defense if she or the starship is flat-footed.
 
-**AUTOPILOTED SHIPS**
+#### AUTOPILOTED SHIPS
 
 Every starship comes equipped with a basic autopilot system that enables it to dodge enemy fire without need for a pilot. A starship on autopilot has a Defense equal to:
 
@@ -178,57 +177,57 @@ The quality of the crew determines how well a starship performs in and out of co
 **Modifier to Starship’s Base Purchase DC:** The amount by which the crew increases the base purchase DC of the ship. (This modifier is already factored in to the base purchase DCs of the ships presented below.)
 
 <table>
-<tbody>
-<tr>
-<th colspan=6>Table: Crew Quality</th>
-</tr>
-<tr>
-<th>Crew Quality </th>
-<th>Skill Check Modifier<sup>1</sup> </th>
-<th>Pilot’s Class Bonus to Defense </th>
-<th>Pilot’s Dexterity Modifier </th>
-<th>Gunner’s Modifier to Attack Bonus </th>
-<th>Starship’s Base Purchase DC</th>
-</tr>
-<tr>
-<td>Untrained</td>
-<td>+0</td>
-<td>+1</td>
-<td>+0</td>
-<td>–4</td>
-<td>–4</td>
-</tr>
-<tr>
-<td>Trained</td>
-<td>+4</td>
-<td>+3</td>
-<td>+2</td>
-<td>+2</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Expert</td>
-<td>+8</td>
-<td>+5</td>
-<td>+4</td>
-<td>+4</td>
-<td>+4</td>
-</tr>
-<tr>
-<td>Ace</td>
-<td>+12</td>
-<td>+7</td>
-<td>+6</td>
-<td>+8/+3</td>
-<td>+8</td>
-</tr>
-<tr>
-<td colspan=6>1 This includes Pilot checks.</td>
-</tr>
-</tbody>
+  <caption id="table-crew-quality">Table: Crew Quality</caption>
+  <thead>
+    <tr>
+      <th>Crew Quality </th>
+      <th>Skill Check Modifier<sup>1</sup> </th>
+      <th>Pilot’s Class Bonus to Defense </th>
+      <th>Pilot’s Dexterity Modifier </th>
+      <th>Gunner’s Modifier to Attack Bonus </th>
+      <th>Starship’s Base Purchase DC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Untrained</td>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>–4</td>
+      <td>–4</td>
+    </tr>
+    <tr>
+      <td>Trained</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Expert</td>
+      <td>+8</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>Ace</td>
+      <td>+12</td>
+      <td>+7</td>
+      <td>+6</td>
+      <td>+8/+3</td>
+      <td>+8</td>
+    </tr>
+    <tr>
+      <td colspan=6>1 This includes Pilot checks.</td>
+    </tr>
+  </tbody>
 </table>
 
-**CREW IMPROVEMENT**
+#### CREW IMPROVEMENT
 
 To improve in quality, a starship’s crew of nonheroic characters must “put in the hours” and gain combat experience. Table: Crew Improvement shows the length of the crew’s tour of duty and the number of ship-to-ship battles the crew must survive to be considered of a particular quality. A crew cannot be elevated to a higher quality until it meets the minimum required time spent serving aboard the ship and the minimum amount of ship-to-ship combat experience.
 
@@ -269,7 +268,7 @@ To improve in quality, a starship’s crew of nonheroic characters must “put i
 
 When a starship hits with a weapon, it deals damage according to the type of weapon (see Table: Starship Weapons). Damage is deducted from the target’s current hit points. If a starship’s hit points are reduced to 0 or fewer, the ship is in bad shape (see Hit Points, below).
 
-**MULTIPLYING DAMAGE**
+#### MULTIPLYING DAMAGE
 
 Sometimes a starship weapon multiplies damage by some factor, such as when it scores a critical hit. Just as in character combat, you can either roll the damage (with all modifiers) multiple times and total the results, or roll the damage once and multiply the result by the given multiplier.
 
@@ -287,22 +286,63 @@ A critical hit with a starship weapon normally multiplies the weapon’s damage.
 
 <table>
   <caption id="table-optional-critical-hit-results">Table: Optional Critical Hit Results</caption>
+  <thead>
+    <tr>
+      <th>d% Roll</th>
+      <th>Effect(s)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>01–35</td>
+      <td>Normal critical hit</td>
+    </tr>
+    <tr>
+      <td>36–50</td>
+      <td>Normal critical hit, crew casualties</td>
+    </tr>
+    <tr>
+      <td>51–55</td>
+      <td>Severe critical hit, artificial gravity disabled</td>
+    </tr>
+    <tr>
+      <td>56–60</td>
+      <td>Severe critical hit, crew casualties</td>
+    </tr>
+    <tr>
+      <td>61–65</td>
+      <td>Damaged system: comm system</td>
+    </tr>
+    <tr>
+      <td>66–70</td>
+      <td>Damaged system: defense system</td>
+    </tr>
+    <tr>
+      <td>71–75</td>
+      <td>Damaged system: engines</td>
+    </tr>
+    <tr>
+      <td>76–80</td>
+      <td>Damaged system: sensors</td>
+    </tr>
+    <tr>
+      <td>81–85</td>
+      <td>Damaged system: targeting system</td>
+    </tr>
+    <tr>
+      <td>86–90</td>
+      <td>Damaged system: weapon</td>
+    </tr>
+    <tr>
+      <td>91–95</td>
+      <td>Destroyed defensive system</td>
+    </tr>
+    <tr>
+      <td>96–100</td>
+      <td>Destroyed weapon</td>
+    </tr>
+  </tbody>
 </table>
-
-| **d% Roll**                              | **Effect(s)**                                    |
-|------------------------------------------|--------------------------------------------------|
-| 01–35                                    | Normal critical hit                              |
-| 36–50                                    | Normal critical hit, crew casualties             |
-| 51–55                                    | Severe critical hit, artificial gravity disabled |
-| 56–60                                    | Severe critical hit, crew casualties             |
-| 61–65                                    | Damaged system: comm system                      |
-| 66–70                                    | Damaged system: defense system                   |
-| 71–75                                    | Damaged system: engines                          |
-| 76–80                                    | Damaged system: sensors                          |
-| 81–85                                    | Damaged system: targeting system                 |
-| 86–90                                    | Damaged system: weapon                           |
-| 91–95                                    | Destroyed defensive system                       |
-| 96–100                                   | Destroyed weapon                                 |
 
 **Normal Critical Hit:** Roll critical hit damage normally.
 
@@ -495,13 +535,13 @@ A number of adverse conditions can affect the way a starship or its crew operate
 
 Starships have two basic speeds: tactical speed and cruising speed.
 
-**TACTICAL SPEED**
+#### TACTICAL SPEED
 
 Tactical speed only comes into play when two or more starships engage in battle or otherwise interact with each other. A ship’s tactical speed is measured in 500-foot squares and tells how far a starship can move in a move action. A starship’s tactical speed depends on the type of ship and the type of engines (see Starship Engines). Certain types of armor can reduce a starship’s tactical speed (see Starship Armor).
 
 A starship normally moves as a move action, leaving an attack action to attack. It can, however, use its attack action as a second move action (see Starship Actions, below). This could let the ship move again, for a total movement of up to double its normal tactical speed. Another option is to surge forward (a full-round action). This lets the ship move up to four times its normal speed, but it can only surge forward in a straight line, and doing so affects its Defense (see Surge Forward).
 
-**CRUISING SPEED**
+#### CRUISING SPEED
 
 Cruising speed determines how quickly a ship moves across vast distances, such as between planets or star systems. A ship’s cruising speed depends on the type of ship and its engines (see Starship Engines).
 
@@ -527,17 +567,17 @@ If starships enter a battle after it has begun, they roll initiative at that tim
 
 At the start of combat, a starship is surprised if it was not aware of its enemies and they were aware of it. Likewise, a starship can surprise its enemies if it knows about them before they’re aware of it.
 
-**DETERMINING AWARENESS**
+#### DETERMINING AWARENESS
 
 The GM determines which starships are aware of which others at the start of any battle. The GM may call for Computer Use checks to operate shipboard sensors (see the expanded Computer Use skill description), Spot checks, or other checks to determine whether one ship detects another.
 
 A starship makes only one roll or check against surprise, regardless of its crew complement.
 
-**THE SURPRISE ROUND**
+#### THE SURPRISE ROUND
 
 If some but not all of the starships are aware of their enemies, a surprise round happens before regular rounds begin. Starships that are aware of their enemies can act in the surprise round, so they roll for initiative. In initiative order (highest to lowest), starships that started the battle aware of their opponents each take either an attack action or move action during the surprise round (see Action Types, below). If no starship or all starships are surprised, a surprise round does not occur.
 
-**UNAWARE STARSHIPS**
+#### UNAWARE STARSHIPS
 
 Starships that are unaware at the start of battle do not get to act in the surprise round. Unaware combatants are flat-footed because they have not acted yet. A flat-footed starship loses its pilot’s Dexterity bonus to Defense.
 
@@ -571,21 +611,21 @@ As in character combat, starships may make attack actions, full-round actions, m
 
 In some situations (such as in the surprise round), a starship may be limited to taking only a single attack or move action.
 
-**ATTACK ACTION**
+#### ATTACK ACTION
 
 An attack action allows a starship to make an attack or perform other similar actions.
 
-**MOVE ACTION**
+#### MOVE ACTION
 
 A move action allows a starship to move its tactical speed or perform some other action that takes a similar amount of time.
 
 If a starship moves no actual distance in a round, it can take one 500-foot shift before, during, or after the action. The ship cannot take a 500-foot shift if it used one or both of its move actions to move.
 
-**FULL-ROUND ACTION**
+#### FULL-ROUND ACTION
 
 A full-round action consumes all of a starship’s time during a round. The only movement it can take during a full-round action is a 500-foot shift before, during, or after the action. Some full-round actions do not allow you to take a 500-foot shift. A starship can also perform free actions (see below).
 
-**FREE ACTION**
+#### FREE ACTION
 
 Free actions consume a very small amount of time and effort, and over the span of the round, their impact is so minor that they are considered free. However, the GM puts reasonable limits on what a ship can really do for free.
 
@@ -724,7 +764,7 @@ Free actions consume a very small amount of time and effort, and over the span o
 
 Most common attack actions are described below.
 
-**ATTACK (RANGED)**
+#### ATTACK (RANGED)
 
 As a single attack action, a starship can fire one or more of its ranged weapons at any target or targets within range and within line of sight. A target is in line of sight if there are no solid obstructions between the attacking starship and the target. The maximum range for a beam weapon is 10 range increments. Weapons that fire projectiles have an unlimited range in space.
 
@@ -734,7 +774,7 @@ If a starship fires a ranged weapon at a target that occupies a square adjacent 
 
 **Attacks of Opportunity:** A starship can fire its ranged weapons without provoking attacks of opportunity from enemy ships.
 
-**ATTACK AN OBJECT**
+#### ATTACK AN OBJECT
 
 Attacking objects follows the same rules for starships as for characters. Table: Space Objects lists the Defense, hardness, and hit points of objects commonly encountered in space and on the cosmic battlefield. Colossal objects occupy four 500-foot squares (a 1,000-footby- 1,000-foot fighting space). All other objects occupy a single 500-foot square.
 
@@ -836,23 +876,23 @@ Attacking objects follows the same rules for starships as for characters. Table:
   </tbody>
 </table>
 
-**GRAPPLE ANOTHER SHIP**
+#### GRAPPLE ANOTHER SHIP
 
 For rules on using grapplers and tractor beams to hold and immobilize starships, see Grappling Systems.
 
-**ESCAPE A GRAPPLING SHIP**
+#### ESCAPE A GRAPPLING SHIP
 
 Grappler arms and tractor beams allow starships to hold and immobilize one other. See Grappling Systems for rules on escaping grapplers and tractor beams.
 
-**AID ANOTHER**
+#### AID ANOTHER
 
 A starship can help an ally attack or defend by distracting or interfering with an enemy in weapon range. The aiding starship makes an attack roll against Defense 10. If the attack roll succeeds, the starship doesn’t actually damage the enemy ship—but its ally gains either a +2 circumstance bonus on attack rolls against that opponent or a +2 circumstance bonus to Defense against that opponent (your choice) on its next turn.
 
-**FEINT**
+#### FEINT
 
 See the expanded Bluff skill description for details.
 
-**TOTAL DEFENSE**
+#### TOTAL DEFENSE
 
 Instead of attacking, a ship can use its attack action to defend itself by performing complex evasive maneuvers. This is called a total defense action. A ship that uses the total defense action doesn’t get to attack, but it gains a +4 dodge bonus to its Defense for 1 round. The ship’s Defense improves at the start of this action, so it helps against any attacks of opportunity the ship is subject to during its move action.
 
@@ -862,23 +902,23 @@ Instead of attacking, a ship can use its attack action to defend itself by perfo
 
 Unless otherwise noted, move actions don’t require a Pilot check to perform.
 
-**MOVE AT TACTICAL SPEED**
+#### MOVE AT TACTICAL SPEED
 
 A starship can move its tactical speed as a move action. If it takes this kind of move action during its turn, it cannot also take a 500-foot shift.
 
 **Attacks of Opportunity:** Moving through a threatened square provokes an attack of opportunity if the enemy ship has a point defense system (see Starship Defense Systems).
 
-**DAMAGE CONTROL**
+#### DAMAGE CONTROL
 
 A starship equipped with a damage control system can perform damage control as a move action (see Starship Defense Systems).
 
 Damage control cannot be performed if the ship has been reduced to negative hit points.
 
-**OPERATE SENSORS**
+#### OPERATE SENSORS
 
 See the expanded Computer Use skill description and Starship Sensors for details.
 
-**RAM**
+#### RAM
 
 Ramming is considered part of a move action. A pilot can use her starship to ram an object, including another starship. First, the pilot must enter the target’s square or fighting space and declare her attempt to ram the target. If the target has point-defense systems, it can make an attack of opportunity against the ramming starship. Second, the pilot must make a Pilot check (DC = 5 + the target’s Defense). If the Pilot check fails, the ship misses the target and may finish its move. If the check succeeds, the starship collides with the intended target, dealing damage both to itself and the target (reduced by hardness, if applicable).
 
@@ -923,11 +963,11 @@ Table: Collision Damage shows the amount of damage dealt to both colliding force
   </tfoot>
 </table>
 
-**SENDING/JAMMING A TRANSMISSION**
+#### SENDING/JAMMING A TRANSMISSION
 
 See the expanded Computer Use skill description for details.
 
-**START/COMPLETE FULL-ROUND ACTION**
+#### START/COMPLETE FULL-ROUND ACTION
 
 The “start/complete full-round action” move action lets a starship begin undertaking a full-round action (such as those listed on Table: Starship Actions) at the end of its turn, or complete a full-round action by using a move action at the beginning of its turn in the round following the round when it started the full-round action. If a starship starts a full-round action at the end of its turn, the next action it takes must be to complete the full-round action—it can’t take another type of action before finishing what it started.
 
@@ -935,7 +975,7 @@ The “start/complete full-round action” move action lets a starship begin und
 
 A full-round action requires an entire round to complete. If it doesn’t involve moving any distance, a starship can combine it with a 500-foot shift.
 
-**JUMP TO CRUISING SPEED**
+#### JUMP TO CRUISING SPEED
 
 As a full-round action, a starship can leave the battlefield by jumping to cruising speed. Doing so effectively takes the ship out of the fight, although enemy ships can pursue the fleeing ship if they wish.
 
@@ -943,7 +983,7 @@ A starship cannot jump to cruising speed if it has 0 or fewer hit points.
 
 **Attacks of Opportunity:** A starship that jumps to cruising speed provokes attacks of opportunity from threatening enemy ships armed with point-defense systems (see Starship Defense Systems).
 
-**SURGE FORWARD**
+#### SURGE FORWARD
 
 A starship can use its afterburners to surge forward as a full-round action. When a starship surges forward, it can move up to four times its tactical speed in a straight line. (It does not get a 500-foot shift.) It loses its pilot’s Dexterity bonus to Defense and any dodge bonuses to Defense since it can’t avoid attacks.
 
@@ -951,7 +991,7 @@ A starship can surge forward for as many rounds as the pilot likes.
 
 **Attacks of Opportunity:** A starship that surges forward provokes attacks of opportunity from threatening enemy ships armed with point-defense systems (see Starship Defense Systems).
 
-**WITHDRAW**
+#### WITHDRAW
 
 Withdrawing from combat is a full-round action. When a starship withdraws, it can move up to twice its tactical speed. (It doesn’t also get a 500-foot shift.) The square it starts from is not considered threatened for purposes of withdrawing, and therefore enemies with point-defense systems do not get attacks of opportunity against it when it moves from that square.
 
@@ -961,11 +1001,11 @@ If, during the process of withdrawing, the starship moves through another threat
 
 A starship can perform multiple free actions during its turn, subject to the GM’s approval. In general, if one or more free actions take longer than 6 seconds to complete, they are not free actions. Free actions include communicating via a comm system and turning.
 
-**COMMUNICATE VIA COMM SYSTEM**
+#### COMMUNICATE VIA COMM SYSTEM
 
 Starships (and their crews) can communicate and coordinate with each other as a free action. A GM may rule that a particularly long or complex message cannot be communicated as a free action.
 
-**TURN**
+#### TURN
 
 Starships—even immensely large ones—are highly maneuverable in space. As a free action, a ship can adjust its orientation on the battle grid by pivoting or turning. The direction a starship is facing has no bearing on combat, since its weapons can be trained to fire in any direction.
 
@@ -982,31 +1022,31 @@ Usually a starship acts as soon as it can in combat, but sometimes it may want t
 A hazard is any unmanned obstacle of Large size or bigger that a starship might hit, either because the starship has entered the hazard’s square or because the hazard has entered the starship’s fighting space. Sample hazards include asteroids, clouds of space debris, and electromagnetic storms (which deal electricity damage). When a starship enters a square occupied by a hazard, or vice versa, the pilot of the starship must make a Pilot check. (Making this check does not count as an action.) The DC of the check depends on the size of the obstacle, as shown in Table: Avoid Hazard DCs. If the Pilot check succeeds, the starship avoids the hazard. If the check fails, a collision occurs (use Table: Collision Damage to determine collision damage to both the starship and the hazard). A new check must be made each round the starship and the hazard occupy the same square.
 
 <table>
-<tbody>
-<tr>
-<th colspan=2>Table: Avoid Hazard DCs</th>
-</tr>
-<tr>
-<th>Hazard Size</th>
-<th>Pilot Check DC</th>
-</tr>
-<tr>
-<td>Colossal</td>
-<td>5</td>
-</tr>
-<tr>
-<td>Gargantuan</td>
-<td>20</td>
-</tr>
-<tr>
-<td>Huge</td>
-<td>15</td>
-</tr>
-<tr>
-<td>Large</td>
-<td>10</td>
-</tr>
-</tbody>
+  <caption id="table-avoid-hazard-dcs">Table: Avoid Hazard DCs</caption>
+  <thead>
+    <tr>
+      <th>Hazard Size</th>
+      <th>Pilot Check DC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Colossal</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>Gargantuan</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>Huge</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>Large</td>
+      <td>10</td>
+    </tr>
+  </tbody>
 </table>
 
 ## MOVING THROUGH OCCUPIED SQUARES
@@ -1109,7 +1149,7 @@ Each starship description includes the following statistics.
 
 **Standard Design Specs:** The ship’s engines, armor, defensive systems, sensors, communications, weapons, and grappling systems are listed here.
 
-**IMPROVING A STARSHIP’S STATISTICS**
+#### IMPROVING A STARSHIP’S STATISTICS
 
 The starship statistics presented below use standard design specs appropriate for the lowest Progress Level at which these ships can be played (PL 6 or PL 7 for most ships). Improving a starship’s statistics requires upgrades to its crew, armor, defensive systems, sensor systems, and/or weapons, as discussed throughout this chapter.
 
@@ -1141,7 +1181,7 @@ These weapons are often fire-linked. An ultralight ship cannot be armed with min
 
 Specific subtypes of ultralight starships are given here.
 
-**ORBITAL SHUTTLE (PL 5)**
+#### ORBITAL SHUTTLE (PL 5)
 
 An orbital shuttle can haul people and light equipment into orbit and return safely to the planet below, but it is not suitable for long-range space travel to other planets or star systems.
 
@@ -1177,7 +1217,7 @@ An orbital shuttle can haul people and light equipment into orbit and return saf
 
 **Grappling Systems:** Grapplers
 
-**COURIER (PL 6)**
+#### COURIER (PL 6)
 
 A courier is capable of extended operation away from its base (frequently a larger ship). Many low-end star yachts fall into the courier category.
 
@@ -1213,7 +1253,7 @@ A courier is capable of extended operation away from its base (frequently a larg
 
 **Grappling Systems:** Grapplers
 
-**ESCORT (PL 6)**
+#### ESCORT (PL 6)
 
 Escorts are a long-range patrol craft employed for various duties, including the protection of merchant ships and remote bases. Gunships or missile boats could qualify as escorts.
 
@@ -1251,7 +1291,7 @@ point-defense system, radiation shielding, sensor jammer
 
 **Grappling Systems:** Grapplers
 
-**FAST FREIGHTER (PL 6)**
+#### FAST FREIGHTER (PL 6)
 
 Fast freighters are commercial starships generally employed in frequent runs, such as delivering supplies to small outposts and bases, or occasional runs of high-bulk cargo, such as heavy machinery or vehicles. Fast freighters often carry some minor defensive armament.
 
@@ -1287,7 +1327,7 @@ Fast freighters are commercial starships generally employed in frequent runs, su
 
 **Grappling Systems:** Grapplers
 
-**FIGHTER (PL 6)**
+#### FIGHTER (PL 6)
 
 Designed for action against other small craft, fighters lack the punch to be effective against large targets unless they’ve been modified to carry warheads.
 
@@ -1323,7 +1363,7 @@ Designed for action against other small craft, fighters lack the punch to be eff
 
 **Grappling Systems:** None
 
-**LAUNCH (PL 6)**
+#### LAUNCH (PL 6)
 
 A launch is a shuttle designed simply to move small amounts of people from one point to another. Launches are rarely armed or armored. Evacuation pods and lunar landers fit into this category.
 
@@ -1359,7 +1399,7 @@ A launch is a shuttle designed simply to move small amounts of people from one p
 
 **Grappling Systems:** None
 
-**SCOUT (PL 6)**
+#### SCOUT (PL 6)
 
 Scouts are designed to cross great distances and locate enemies quickly without engaging in serious combat.
 
@@ -1395,7 +1435,7 @@ Scouts are designed to cross great distances and locate enemies quickly without 
 
 **Grappling Systems:** Grapplers
 
-**ASSAULT FIGHTER (PL 7)**
+#### ASSAULT FIGHTER (PL 7)
 
 The assault fighter is similar to the PL 6 fighter, but with superior engines, armaments, and defenses at the cost of less cargo capacity.
 
@@ -1510,7 +1550,7 @@ A light starship measures 251–500 feet long. It has a 500-footby-500-foot figh
 
 Specific subtypes of light starships are given here.
 
-**CORVETTE (PL 6)**
+#### CORVETTE (PL 6)
 
 Essentially a larger version of the escort ship, the corvette serves as both a gunship and fleet escort. Of the military vessels designed to operate independently in wartime, corvettes are the smallest.
 
@@ -1547,7 +1587,7 @@ Essentially a larger version of the escort ship, the corvette serves as both a g
 
 **Grappling Systems:** Grapplers
 
-**DESTROYER (PL 6)**
+#### DESTROYER (PL 6)
 
 Destroyers take their name from the torpedo-boat destroyers of the late 19th century. They are integral to the defense of a task force, screening it against small craft and attack ships. Destroyers are often armed with one or two bombs or missiles useful against much larger ships. A destroyer is usually about 450 to 600 feet long and masses about 8,000 tons. It carries a crew of 150 to 200.
 
@@ -1584,7 +1624,7 @@ Destroyers take their name from the torpedo-boat destroyers of the late 19th cen
 
 **Grappling Systems:** Grapplers
 
-**FRIGATE (PL 6)**
+#### FRIGATE (PL 6)
 
 A military vessel used for scouting and escort duties, the frigate is primarily intended to act as a screen for larger vessels against attacks by small craft.
 
@@ -1621,7 +1661,7 @@ A military vessel used for scouting and escort duties, the frigate is primarily 
 
 **Grappling Systems:** Grapplers
 
-**HAULER (PL 6)**
+#### HAULER (PL 6)
 
 The hauler is a space-going tug that drags heavy, nonpowered loads and modular cargo containers, though they have precious little cargo space of their own. Haulers are fitted with big power plants and huge engines, at the expense of crew quarters and armaments.
 
@@ -1684,7 +1724,7 @@ These weapons are often fire-linked or arrayed in batteries. A minelayer is cons
 
 Specific subtypes of mediumweight starships are given here.
 
-**BULK FREIGHTER (PL 6)**
+#### BULK FREIGHTER (PL 6)
 
 Bulk freighters usually carry cargo in bulk containers, and carry out regular runs between densely populated systems.
 
@@ -1720,7 +1760,7 @@ Bulk freighters usually carry cargo in bulk containers, and carry out regular ru
 
 **Grappling Systems:** Grapplers
 
-**CLIPPER (PL 6)**
+#### CLIPPER (PL 6)
 
 This small liner or personnel transport is intended for passenger use, as opposed to heavy cargo. Clippers are frequently fitted with top-of-the-line engines for the best possible speed.
 
@@ -1756,7 +1796,7 @@ This small liner or personnel transport is intended for passenger use, as oppose
 
 **Grappling Systems:** Grapplers
 
-**CRUISER (PL 6)**
+#### CRUISER (PL 6)
 
 The cruiser is a warship that serves several roles. It may be part of a task force, escorting capital ships or laying mines. It may operate independently as a scout and raider. Conversely, it may serve in diplomatic and scientific tasks. Light cruisers frequently have outstanding endurance and can operate with little or no resupply for months on end. A cruiser hull could serve equally well as an escort carrier or assault transport.
 
@@ -1793,7 +1833,7 @@ The cruiser is a warship that serves several roles. It may be part of a task for
 
 **Grappling Systems:** Grapplers
 
-**STRIKE CRUISER (PL 7)**
+#### STRIKE CRUISER (PL 7)
 
 These armored cruisers often serve as the centerpiece of raiding or patrolling task forces, especially if heavier warships are unavailable. Many strike cruisers are configured for task force command functions; the command cruiser is a common variant of this hull type. A strike cruiser hull could easily serve as a light carrier or assault carrier.
 
@@ -1856,7 +1896,7 @@ In addition, all heavy starships share the following design specs.
 
 Specific subtypes of heavy starships are given here.
 
-**BATTLESHIP (PL 6)**
+#### BATTLESHIP (PL 6)
 
 The mainstay of many spacefaring navies, the battleship is heavily armed and armored, although not very maneuverable. Battleships serve as the backbone of any battle fleet.
 
@@ -1893,7 +1933,7 @@ The mainstay of many spacefaring navies, the battleship is heavily armed and arm
 
 **Grappling Systems:** Grapplers
 
-**FLEET CARRIER (PL 6)**
+#### FLEET CARRIER (PL 6)
 
 The fleet carrier has the ability to launch devastating attacks from millions of miles away, in the form of large numbers of fighters or assault fighters. Most fleet carriers are lightly armed, as they rely on their escorting vessels and payload of fighters to defend them against attack.
 
@@ -1932,7 +1972,7 @@ In addition to its normal cargo capacity, a fleet carrier can hold 16 fighters o
 
 **Grappling Systems:** Grapplers
 
-**HEAVY TRANSPORT (PL 6)**
+#### HEAVY TRANSPORT (PL 6)
 
 The heavy transport is designed to move great amounts of specialized cargo such as bulk freight, containerized freight, or roll-on/rolloff vehicle storage.
 
@@ -1969,7 +2009,7 @@ The heavy transport is designed to move great amounts of specialized cargo such 
 
 **Grappling Systems:** Grapplers
 
-**TANKER (PL 6)**
+#### TANKER (PL 6)
 
 A tanker is a large starship intended for the transport of large quantities of gases or liquids. It can be adapted for other forms of cargo storage, but most ships of this size carry water, hydrogen, petrochemicals, or oxygen.
 
@@ -2006,7 +2046,7 @@ A tanker is a large starship intended for the transport of large quantities of g
 
 **Grappling Systems:** Grapplers
 
-**BATTLE CRUISER (PL 7)**
+#### BATTLE CRUISER (PL 7)
 
 The battle cruiser is a formidable warship that sacrifices weight of armor in exchange for speed. Its heavy weapons can make short work of any smaller vessel, and it can usually outrun anything big enough to stand up to it in a fair fight.
 
@@ -2043,7 +2083,7 @@ The battle cruiser is a formidable warship that sacrifices weight of armor in ex
 
 **Grappling Systems:** Tractor beam emitter
 
-**LINER (PL 7)**
+#### LINER (PL 7)
 
 This is a full-sized passenger ship. Although any vessel this size can’t avoid carrying some cargo, the liner specializes in moving a large number of passengers, usually in varying degrees of luxury.
 
@@ -2106,7 +2146,7 @@ In addition, all superheavy starships share the following design specs.
 
 Specific subtypes of superheavy starships are given here.
 
-**COLONY SHIP (PL 7)**
+#### COLONY SHIP (PL 7)
 
 This massive vessel is designed to haul everything a new colony needs to get started. Its cavernous storage decks can accommodate thousands of colonists with heavy machinery, prefabricated buildings, equipment, and supplies throughout the long trip to a new world.
 
@@ -2143,7 +2183,7 @@ This massive vessel is designed to haul everything a new colony needs to get sta
 
 **Grappling Systems:** Grapplers, tractor beam emitter
 
-**DREADNOUGHT (PL 7)**
+#### DREADNOUGHT (PL 7)
 
 The mightiest ships found in the battle lines of a stellar navy, dreadnoughts are titanic vessels armed with awesome firepower and virtually impregnable defenses. Its fighting space takes up 36 500-foot squares (a 6-square-by-6-square area).
 
@@ -2180,7 +2220,7 @@ The mightiest ships found in the battle lines of a stellar navy, dreadnoughts ar
 
 **Grappling Systems:** Tractor beam emitter
 
-**STAR CARRIER (PL 7)**
+#### STAR CARRIER (PL 7)
 
 A larger version of the fleet carrier, the star carrier serves as a mobile base for smaller craft. A star carrier’s fighting space takes up 36 500- foot squares (a 6-square-by-6-square area).
 
@@ -2219,7 +2259,7 @@ In addition to its normal cargo capacity, a star carrier can hold 72 fighters or
 
 **Grappling Systems:** Tractor beam emitter
 
-**STAR FREIGHTER (PL 7)**
+#### STAR FREIGHTER (PL 7)
 
 The largest of the starships built for routine commercial purposes, the star freighter can be modified to serve as a super-tanker or super-transport.
 
@@ -2262,7 +2302,7 @@ A starship class template allows the creation of modified or improved versions o
 
 A starship class template is nothing more than an alternative list of design specs that allow players and GMs to increase (or decrease) a ship’s Hit Dice and swap out some or all of a starship’s systems. The following starship class templates are presented as examples:
 
-*LIGHTNING*-CLASS TEMPLATE (PL 7)
+### *LIGHTNING*-CLASS TEMPLATE (PL 7)
 
 The *Lightning*-class template can be applied to any PL 6 light starship. The starship’s design specs should be adjusted as follows.
 
@@ -2280,7 +2320,7 @@ The *Lightning*-class template can be applied to any PL 6 light starship. The st
 
 **Grappling System Upgrade:** Tractor beam emitter (replaces grapplers).
 
-*KATANA*-CLASS TEMPLATE (PL 8)
+### *KATANA*-CLASS TEMPLATE (PL 8)
 
 The *Katana*-class template can be applied to any ultralight fighter or assault fighter. The starship’s design specs should be adjusted as follows.
 
@@ -2314,7 +2354,7 @@ The various types of engines are listed below.
 
 **Purchase DC:** The engine’s purchase DC.
 
-**THRUSTERS (PL 5)**
+### THRUSTERS (PL 5)
 
 Thrusters can propel a ship through a planetary atmosphere and land it safely on a planetary surface. Thrusters also serve as secondary engines when primary engines fail or shut down. Common types of thrusters include the scramjet, chemical rocket, repulsion thrust, or powered airfoil, although the exact form doesn’t matter.
 
@@ -2326,7 +2366,7 @@ A ship with thrusters as its primary source of propulsion must refuel after ever
 
 **Purchase DC:** 10 + one-half the base purchase DC of the starship.
 
-**FUSION TORCH (PL 6)**
+### FUSION TORCH (PL 6)
 
 This engine consists of a fusion reactor with one wall of the magnetic bottle missing, directing the thrust in the form of super-heated plasma. The fusion torch is intended for space-only applications; its exhaust stream would melt anything it landed on and incinerate everything within a few hundred yards of ground zero; it also expels a tremendous amount of radiation. Many ships fitted with fusion torch rockets use thrusters for atmospheric travel. Otherwise, they must remain permanently in space, relying on shuttlecraft to reach a planet’s surface. The fusion torch uses hydrogen for fuel.
 
@@ -2338,7 +2378,7 @@ A ship using a fusion torch as its primary source of propulsion must refuel afte
 
 **Purchase DC:** 10 + one-half the base purchase DC of the starship.
 
-**ION ENGINE (PL 6)**
+### ION ENGINE (PL 6)
 
 The ion engine generates power to break down molecules of a fuel material to create ions, and then expels them by means of a magnetic impeller. It doesn’t provide as effective a mass-thrust ratio as the fusion torch, but it’s more fuel efficient, and its exhaust is not nearly as dangerous. Ion engines don’t function in any kind of atmosphere, so most ships with this kind of power plant also come equipped with thrusters.
 
@@ -2350,7 +2390,7 @@ A ship using an ion engine as its primary source of propulsion must refuel after
 
 **Purchase DC:** 15 + one-half the base purchase DC of the starship.
 
-**PHOTON SAILS (PL 6)**
+### PHOTON SAILS (PL 6)
 
 Photon sails are immense but extremely fragile foil structures only a few molecules thick. Light pressure from a nearby star (or laser drive station, when available) provides motive force. The sails’ acceleration rates drop to half if the ship is beyond the edge of a star system and drop to one-quarter if the only available light is starlight. The sails can be wrecked by minor damage, but every ship equipped with photon sails carries at least three spare sets. Unfortunately, it takes 12 hours to replace damaged sails, though deployment or stowage of the sails takes only 1 minute.
 
@@ -2362,7 +2402,7 @@ In combat, any weapon hit against a sail-driven starship destroys the deployed p
 
 **Purchase DC:** 10 + one-quarter the base purchase DC of the starship (per set of photon sails).
 
-**INDUCTION ENGINE (PL 7)**
+### INDUCTION ENGINE (PL 7)
 
 Hands-down the best engine available at this or any previous Progress Level, the induction engine uses artificial gravity to provide incredible thrust and maneuverability. The induction engine requires no fuel and produces no exhaust; it’s ideal for atmospheric, orbital, or deep-space work.
 
@@ -2372,7 +2412,7 @@ Hands-down the best engine available at this or any previous Progress Level, the
 
 **Purchase DC:** 15 + one-half the base purchase DC of the starship.
 
-**PARTICLE IMPULSE ENGINE (PL 7)**
+### PARTICLE IMPULSE ENGINE (PL 7)
 
 The particle impulse engine is the next evolutionary step of the PL 6 ion engine. It uses magnetic fields to produce a constant stream of high-energy particles, as well as to provide vectored thrust. The major advancement of the particle impulse drive over the ion drive is that the particle impulse engine uses a negligible amount of fuel, which it also manufactures. The drive’s reaction is so efficient that the tiny amounts of matter present in interplanetary or interstellar space can be collected through weak magnetic fields and converted into a thrust medium. Better still, the particle impulse engine is capable of atmospheric entry. It causes some damage to any surface close to its exhaust ports, but nowhere near as much damage as PL 6 engines do.
 
@@ -2382,7 +2422,7 @@ The particle impulse engine is the next evolutionary step of the PL 6 ion engine
 
 **Purchase DC:** 10 + one-half the base purchase DC of the starship.
 
-**GRAVITIC REDIRECTOR (PL 8)**
+### GRAVITIC REDIRECTOR (PL 8)
 
 A refinement of the induction engine, the gravitic redirector creates a gravitic singularity—essentially, a sub-microscopic black hole—in the vicinity of the ship, producing a constant pull on the ship. By changing the location of the singularity relative to the ship, the pilot can change the direction of the ship’s travel. The gravitic redirector is more powerful and more efficient than the induction engine, and at the height of the technology’s heyday, virtually foolproof. A gravitic redirector does not operate within a planetary atmosphere, and most ships fitted with this kind of engine also have secondary thrusters or rely on shuttlecraft.
 
@@ -2392,7 +2432,7 @@ A refinement of the induction engine, the gravitic redirector creates a gravitic
 
 **Purchase DC:** 10 + one-half the base purchase DC of the starship.
 
-**INERTIAL FLUX ENGINE (PL 8)**
+### INERTIAL FLUX ENGINE (PL 8)
 
 By precisely controlling the quantum energy level of every atom on the ship simultaneously, the inertial flux engine assumes the inertial states necessary to produce motion in any direction. In effect, by operating the controls, the pilot chooses from instant to instant what vector the ship’s atoms will next possess, and the inertial flux engine alters them simultaneously—along with everything else aboard, including the crew and passengers. An inertial flux engine does not operate within a planetary atmosphere, and most ships fitted with this kind of engine also have secondary thrusters or rely on shuttlecraft.
 
@@ -2402,7 +2442,7 @@ By precisely controlling the quantum energy level of every atom on the ship simu
 
 **Purchase DC:** 15 + one-half the base purchase DC of the starship.
 
-**SPATIAL COMPRESSOR (PL 9)**
+### SPATIAL COMPRESSOR (PL 9)
 
 The most advanced engine available, the spatial compressor surrounds the ship in a field that “folds” or “wrinkles” the fabric of space in the direction the pilot wishes to travel. This results in a continuous series of micro-jumps in which the ship flickers into and out of reality, teleporting thousands of times every second.
 
@@ -2432,7 +2472,7 @@ Different types of starship armor are presented below.
 
 **Restriction:** The restriction rating of the armor.
 
-**ALLOY PLATING (PL 5)**
+### ALLOY PLATING (PL 5)
 
 Alloy plating is made of advanced metal alloys engineered for high resistance to attacks at relatively low weights.
 
@@ -2446,7 +2486,7 @@ Alloy plating is made of advanced metal alloys engineered for high resistance to
 
 **Restriction:** None.
 
-**POLYMERIC (PL 6)**
+### POLYMERIC (PL 6)
 
 Polymeric armor is made up of advanced polymers, such as carbon fiber and high-grade fiberglass. It is relatively cheap and light, but doesn’t offer tremendous protection.
 
@@ -2460,7 +2500,7 @@ Polymeric armor is made up of advanced polymers, such as carbon fiber and high-g
 
 **Restriction:** Licensed (+1).
 
-**VANADIUM (PL 6)**
+### VANADIUM (PL 6)
 
 Interlocking plates of light vanadium alloy absorb a respectable amount of damage and are easy to mold to a starship’s hull.
 
@@ -2474,7 +2514,7 @@ Interlocking plates of light vanadium alloy absorb a respectable amount of damag
 
 **Restriction:** Military (+3).
 
-**CERAMETAL (PL 7)**
+### CERAMETAL (PL 7)
 
 Combining the heat-resistant qualities of tough ceramics with the ductile strength of metal, cerametal armor offers a good compromise between protection and economy.
 
@@ -2488,7 +2528,7 @@ Combining the heat-resistant qualities of tough ceramics with the ductile streng
 
 **Restriction:** Licensed (+1).
 
-**DEFLECTIVE (PL 7)**
+### DEFLECTIVE (PL 7)
 
 Deflective armor is composed of a shiny, light, flexible polymer especially good at neutralizing energy damage but less effective against ballistic attacks.
 
@@ -2502,7 +2542,7 @@ Deflective armor is composed of a shiny, light, flexible polymer especially good
 
 **Restriction:** Military (+3).
 
-**NEUTRONITE (PL 7)**
+### NEUTRONITE (PL 7)
 
 Neutronite is a tough steel alloy into which a “weave” of free neutrons
 has been pressed. It is extremely resilient but also incredibly massive,
@@ -2518,7 +2558,7 @@ weighing about five times more than a similar volume of lead.
 
 **Restriction:** Military (+3).
 
-**ABLATIVE (PL 8)**
+### ABLATIVE (PL 8)
 
 This silvery, reflective armor is amazingly thin, yet has tremendous tensile strength and the ability to absorb damage better than most kinds of armor plating.
 
@@ -2532,7 +2572,7 @@ This silvery, reflective armor is amazingly thin, yet has tremendous tensile str
 
 **Restriction:** Military (+3).
 
-**NANOFLUIDIC (PL 8)**
+### NANOFLUIDIC (PL 8)
 
 Consisting of a thick layer of gel-like fluid sandwiched in a neutronite structure, nanofluidic armor is “smart” armor—it concentrates at the point of impact to blunt physical blows and circulates around heat sources to dissipate energy.
 
@@ -2560,7 +2600,7 @@ Different types of defensive systems are detailed below.
 
 **Restriction:** The level of license required to purchase the system legally.
 
-**AUTOPILOT SYSTEM (PL 5)**
+#### AUTOPILOT SYSTEM (PL 5)
 
 An autopilot system “kicks in” whenever the pilot is unable to fly the starship. An autopilot system isn’t as good at avoiding attacks as a living pilot, but it’s better than nothing. Larger vessels have more adaptive autopilot systems than smaller ships (although this increased sophistication doesn’t outweigh the penalties associated with the ships’ larger sizes).
 
@@ -2570,7 +2610,7 @@ An autopilot system provides an equipment bonus to the starship’s Defense depe
 
 **Restriction:** None.
 
-**DAMAGE CONTROL SYSTEM (PL 5)**
+#### DAMAGE CONTROL SYSTEM (PL 5)
 
 A starship equipped with a damage control system can perform damage control as a move action. With a successful Repair check (DC 15), the ship regains a number of hit points depending on its type, as shown on Table: Damage Control Systems. Damage control cannot be performed if the ship has been reduced to negative hit points.
 
@@ -2633,7 +2673,7 @@ A starship equipped with a damage control system can perform damage control as a
 </tbody>
 </table>
 
-**SENSOR JAMMER (PL 5)**
+#### SENSOR JAMMER (PL 5)
 
 A sensor jammer interferes with radar and enemy sensor scans. It also confounds missile guidance systems.
 
@@ -2645,7 +2685,7 @@ Any ship with a Class III sensor system (or better) is not subject to the effect
 
 **Restriction:** Military (+3).
 
-**AUTOPILOT SYSTEM, IMPROVED (PL 6)**
+#### AUTOPILOT SYSTEM, IMPROVED (PL 6)
 
 An improved autopilot system provides an equipment bonus to the starship’s Defense depending on the ship’s size: Huge +3, Gargantuan +4, Colossal +5. This bonus applies only when the autopilot system is engaged. An improved autopilot system replaces the PL 5 autopilot system.
 
@@ -3099,19 +3139,19 @@ The following section describes various ship-to-ship comm. systems.
 
 **Purchase DC:** The cost of the comm system.
 
-## Internal Comm Systems
+#### Internal Comm Systems
 
 Internal comm systems, though as vital as ship-to-ship communications, are not covered in depth here. Obviously, the larger a ship’s crew complement, the greater its need for internal communications. The crew must stay in contact to do their jobs properly. Smaller ships can often get by with headsets jacked into the ship’s network, or short-range two-way radios, or even just shouting to each other from nearby crew stations. Larger ships require a more sophisticated system.
 
 A standard internal communication system allows twoway audio communication from any comm station to any other comm station on the same ship. An internal comm system has a purchase DC based on the ship’s type: ultralight 13, light 16, mediumweight 19, heavy 22, superheavy 25. Increase the purchase DC by +2 if the comm stations include video screen displays as well.
 
-**RADIO TRANSCEIVER (PL 5)**
+##### RADIO TRANSCEIVER (PL 5)
 
 The radio transceiver can transmit on multiple frequencies in either LOS (line of sight) or omnidirectional mode, sending messages at the speed of light. A radio transceiver can handle up to ten simultaneous two-way conversations.
 
 **Purchase DC:** 21.
 
-**LASER TRANSCEIVER (PL 6)**
+##### LASER TRANSCEIVER (PL 6)
 
 This system uses a beam of coherent light to transmit messages. The laser is unidirectional; the signal cannot be intercepted or jammed unless it’s beamed directly at a hostile ship or station. However, if the comm officer doesn’t know exactly where the receiving station is, the laser transceiver is a waste of effort. This has some hidden drawbacks; a character cannot use the laser transceiver for a general distress call to all stations in the area, for example. A ship can’t receive laser communications unless it is equipped with the transceiver.
 
@@ -3119,7 +3159,7 @@ Lasers are limited to the speed of light (8 AU/hour), meaning it can take hours 
 
 **Purchase DC:** 23.
 
-**DRIVESAT COMM ARRAY (PL 7)**
+##### DRIVESAT COMM ARRAY (PL 7)
 
 This massive comm array provides rapid interstellar communications. The array consists of a constellation of dozens of small transmitters that transmit and receive messages through space at faster-thanlight speeds, enabling communications with a range of 50 light-years.
 
@@ -3129,25 +3169,25 @@ Only mediumweight, heavy, and superheavy ships can be equipped with a drivesat c
 
 **Purchase DC:** 53.
 
-**MASS TRANSCEIVER (PL 7)**
+##### MASS TRANSCEIVER (PL 7)
 
 This device can transmit instantaneously to any point in the same star system, with no “lag” due to FTL limitations. However, its range is limited to about 1,000 AU, so the signal can’t cross interstellar space.
 
 **Purchase DC:** 25.
 
-**DRIVE TRANSCEIVER (PL 8)**
+##### DRIVE TRANSCEIVER (PL 8)
 
 The drive transceiver is the first interstellar comm system that’s truly practical for small ships or second-rate colonies. It operates like the much larger PL 7 drivesat comm array, sending a signal up to 50 lightyears distant. The signal travels at a rate of 5 light-years per hour. The target station must also be equipped with a drive transceiver.
 
 **Purchase DC:** 28.
 
-**ANSIBLE (PL 9)**
+##### ANSIBLE (PL 9)
 
 The ansible is a device that induces precise changes in the energy states of atomic nuclei, without regard to distance or time. In effect, it permits instantaneous interstellar communications—voice, video, or data transfer—to any other ship or station equipped with an ansible. Much like a radio, the receiving station has to be attentive to a particular “frequency,” so two ansible-equipped stations must have some prearranged communications protocols; an ansible cannot pick up any transmissions not intended for that specific frequency.
 
 **Purchase DC:** 33.
 
-## STARSHIP WEAPONS
+### STARSHIP WEAPONS
 
 Starship weapons fall into one of four categories: beam weapons, projectile weapons, missiles, and mines. Each category of weapon is described in greater detail below.
 
@@ -3159,11 +3199,11 @@ Installing a weapon system requires a successful Craft (mechanical) check (DC 30
 
 **Modifying Weapons:** Certain beam and projectile weapons—as noted in Table: Starship Weapons—can be modified for different rates of fire. With 1 hour of work and a successful Repair check (DC 30), these weapons can be reconfigured for semiautomatic or automatic fire mode. (Resetting a weapon to its original configuration requires another check and 1 hour.) Weapons can be purchased in their modified versions, but the purchase DC of a modified weapon increases by +3.
 
-## Average Weapon Damage
+#### Average Weapon Damage
 
 Some starship weapons (particularly fire-linked weapons) deal incredible damage. To speed up play, you can decide to deal average damage with weapon attacks instead of rolling handfuls of dice and adding them up. Table: Starship Weapons lists average damage in parentheses in the Damage column.
 
-### BEAM WEAPONS
+##### BEAM WEAPONS
 
 Beam weapons deal energy damage, usually of a nonspecific type. They range from weapons as simple as a high-powered laser to monstrous devices capable of harnessing the fundamental forces of the universe.
 
@@ -3171,7 +3211,7 @@ Beam weapons draw power from a starship’s power plant and are considered to ha
 
 **Beam Weapon Mounts:** Beam weapons are mounted on turrets or in banks that, coupled with the starship’s ability to adjust its orientation, allow the weapons to fire in any direction. The cost of a turret mount or bank is included in the purchase DC of the weapon.
 
-### PROJECTILE WEAPONS
+##### PROJECTILE WEAPONS
 
 Projectiles are generally solid slugs delivered to the target, where the velocity and density of the slug hopefully punch through the target’s defenses. The most basic projectile weapons launch a small hunk of metal at roughly the speed of sound; the most advanced can push around mountains or molecules at greater than the speed of light.
 
@@ -3256,10 +3296,8 @@ Apply a penalty on the check based on the size of the pilot’s ship: Huge –2,
 Some starship weapons—such as the needle driver—only have autofire settings and can’t normally fire single shots.
 
 <table>
+  <caption id="table-starship-weapons">Table: Starship Weapons</caption>
   <thead>
-    <tr>
-      <th colspan=9>Table: Starship Weapons</th>
-    </tr>
     <tr>
       <td></td>
       <th>Weapon Damage</th>
@@ -3731,165 +3769,165 @@ Some starship weapons—such as the needle driver—only have autofire settings 
   </tfoot>
 </table>
 
-**FUSION BEAM (PL 6)**
+### FUSION BEAM (PL 6)
 
 The fusion beam initiates a fusion reaction and then directs the blast at the target.
 
-**GAUSS GUN (PL 6)**
+### GAUSS GUN (PL 6)
 
 The gauss gun is an electromagnetic accelerator that fires tiny ball bearings at an extremely high velocity.
 
-**LASER (PL 6)**
+### LASER (PL 6)
 
 The simplest beam weapon, the laser is used generally for small craft. It consists of a focused beam of white-hot light.
 
-**LASER, HEAVY (PL 6)**
+### LASER, HEAVY (PL 6)
 
 The heavy laser is simply an oversized laser that pours more energy on the target. It’s too big to install on light spacecraft, but is common on destroyers and larger warships.
 
-**MINE, FUSION (PL 6)**
+### MINE, FUSION (PL 6)
 
 A fusion mine initiates a fusion reaction that deals damage to all starships in its square and all adjacent squares.
 
-**MISSILE, CHE (PL 6)**
+### MISSILE, CHE (PL 6)
 
 A CHE (conventional high-explosive) warhead can destroy a small vessel, but it’s less effective against larger warships unless launched in numbers. Heavy vessels, such as battleships, can usually ignore the weapon despite its payload of hundreds of kilos of advanced chemical explosives.
 
-**MISSILE, KE SUBMUNITION (PL 6)**
+### MISSILE, KE SUBMUNITION (PL 6)
 
 This warhead consists of a bundle of dozens or even hundreds of tungsten steel darts, each mounted on small rocket motors. As the weapon approaches its target, the warhead splits open, unleashing a lethal hail of high-velocity metal arrows. The impact alone can vaporize several square yards of heavy armor.
 
-**MISSILE, NUCLEAR (PL 6)**
+### MISSILE, NUCLEAR (PL 6)
 
 This 1-megaton warhead is essentially a fusion bomb rigged to a guided rocket.
 
-**NEEDLE DRIVER (PL 6)**
+### NEEDLE DRIVER (PL 6)
 
 The needle driver is a larger, heavier version of the rail cannon (see below), with an extremely high rate of fire. It fires small metal flechettes at the rate of thousands of rounds per minute.
 
-**NEUTRON GUN (PL 6)**
+### NEUTRON GUN (PL 6)
 
 This device directs an intense blast of neutron radiation at the target.
 
-**NEUTRON GUN, HEAVY (PL 6)**
+### NEUTRON GUN, HEAVY (PL 6)
 
 This weapon is simply a larger version of the neutron gun.
 
-**RAIL CANNON (PL 6)**
+### RAIL CANNON (PL 6)
 
 Rail cannons use a series of electromagnets to propel projectiles down a magnetic track. The projectiles are kinetic-energy weapons with no explosive charge, but at close ranges, they can still be quite devastating.
 
-**ANTIMATTER GUN (PL 7)**
+### ANTIMATTER GUN (PL 7)
 
 Using the same basic technology as the PL 6 rail cannon, the antimatter gun throws a piece of antimatter at the target. The impact alone is extremely destructive. Following the initial impact damage, the “splatter” of antimatter from the disintegrating warhead creates a cluster-bomb effect around the point of impact, increasing the chance of a critical hit.
 
-**MASS CANNON (PL 7)**
+### MASS CANNON (PL 7)
 
 The mass cannon uses gravitic technology to “charge” a small bit of matter with incredible gravitational energy, then hurls it at the target, where its increased gravitational pull causes it to slam into the target like a wrecking ball.
 
-**MASS CANNON, HEAVY (PL 7)**
+### MASS CANNON, HEAVY (PL 7)
 
 The heavy mass cannon is a larger and more powerful version of the mass cannon.
 
-**MINE, GRAVITIC (PL 7)**
+### MINE, GRAVITIC (PL 7)
 
 When a gravitic mine detonates, it creates a brief artificial gravity well that pulls on ships in its square and in all adjacent squares, tearing their hulls.
 
-**MISSILE, MASS REACTION (PL 7)**
+### MISSILE, MASS REACTION (PL 7)
 
 This warhead uses a dark matter reaction to unleash a powerful wave of energy. The effect is more concentrated than a nuclear blast, but it’s less likely to cause unwanted collateral damage.
 
-**MISSILE, PLASMA (PL 7)**
+### MISSILE, PLASMA (PL 7)
 
 The plasma warhead improves on the PL 6 chemical explosive. It creates a burst of white-hot plasma that can blast a small ship out of space with one shot.
 
-**PARTICLE BEAM (PL 7)**
+### PARTICLE BEAM (PL 7)
 
 The next phase of the PL 6 neutron gun, the particle beam projects a stream of protons, neutrons, or alpha particles at the target—each particle accelerated to near light-speed.
 
-**PARTICLE BEAM, HEAVY (PL 7)**
+### PARTICLE BEAM, HEAVY (PL 7)
 
 This weapon is simply a larger version of the particle beam.
 
-**PLASMA CANNON (PL 7)**
+### PLASMA CANNON (PL 7)
 
 Using a powerful electrical charge to convert a mix of chemicals into white-hot plasma, this weapon then accelerates the plasma mass toward the target with a simple rail gun. The result is a bolt of incandescent plasma that can explosively vaporize objects in its path.
 
-**PLASMA CANNON, HEAVY (PL 7)**
+### PLASMA CANNON, HEAVY (PL 7)
 
 This weapon is simply a larger version of the plasma cannon.
 
-**QUANTUM CANNON (PL 7)**
+### QUANTUM CANNON (PL 7)
 
 The quantum cannon fires a stream of highly charged subatomic particles, destabilizing the atoms of the target and creating localized fission reactions.
 
-**AUTOMASER (PL 8)**
+### AUTOMASER (PL 8)
 
 The automaser uses multiple firing arrays to channel high-energy maser compressions into shorter pulse widths. This weapon fires only in automatic mode.
 
-**EMP CANNON (PL 8)**
+### EMP CANNON (PL 8)
 
 The EMP cannon induces an electromagnetic pulse effect similar to that of a nuclear explosion. This makes the EMP cannon especially effective against electronic equipment. In addition to taking damage, the starship is dazed for 1 round. Neither crew nor passengers are dazed, however.
 
-**KINETIC LANCE (PL 8)**
+### KINETIC LANCE (PL 8)
 
 The kinetic lance creates a high-velocity stream of virtual particles simulating solid matter. The impact of these particles is quite destructive—rather like a collision with a solid object.
 
-**MASER CANNON (PL 8)**
+### MASER CANNON (PL 8)
 
 Maser cannons channel an enormous amount of power through a linear antenna array, creating a broad-spectrum blast of energy that devastates the target with heat, light, and intense radiation.
 
-**MASER CANNON, HEAVY (PL 8)**
+### MASER CANNON, HEAVY (PL 8)
 
 The heavy maser cannon is a larger version of the maser cannon. With 1 hour of work and a successful Repair check (DC 30), a heavy maser can be reconfigured for semiautomatic or automatic fire mode. (Resetting the weapon to its original configuration requires another check and another hour of labor.) Increase the purchase DC of the modified pulse maser by +5.
 
-**MINE, ZERO POINT (PL 8)**
+### MINE, ZERO POINT (PL 8)
 
 This mine creates a spontaneous quantum fluctuation of energy—the same energy as the Big Bang, though obviously on a smaller scale.
 
-**MISSILE, NOVA BURST (PL 8)**
+### MISSILE, NOVA BURST (PL 8)
 
 The nova burst warhead generates an incredible gravitational force that compresses normal matter into an incredibly dense mass, which then explodes in a colossal detonation.
 
-**MISSILE, STARLOAD (PL 8)**
+### MISSILE, STARLOAD (PL 8)
 
 The starload warhead is essentially an improved version of the PL 7 mass reaction missile.
 
-**NEUTRONIUM DRIVER (PL 8)**
+### NEUTRONIUM DRIVER (PL 8)
 
 This version of the rail gun is configured to fire a projectile of false neutronium—a slug the size of a baseball, but with a temporary mass of thousands of tons. Because neutronium is electrically neutral, the driver mechanism actually encapsulates the projectile in a sleeve or sabot of ordinary matter to fire the slug.
 
-**SLIVER GUN (PL 8)**
+### SLIVER GUN (PL 8)
 
 An efficient mass driver loaded with flechettes of tungsten steel, the sliver gun is the PL 8 version of a heavy machine gun. It cycles at a rate of fire of almost 4,000 rounds per minute, and each sliver can tear through a yard or more of heavy armor.
 
-**ZERO BORE (PL 8)**
+### ZERO BORE (PL 8)
 
 The zero bore creates a stream of energy that encourages extraordinary amounts of quantum energy fluctuation—the so-called “zero point” energy. Anything in its path is wrecked by the spontaneous destruction of space itself.
 
-**BLACKLASER (PL 9)**
+### BLACKLASER (PL 9)
 
 Using the fluorescent gaseous form of dark matter, a blacklaser fires a beam of coherent light. To human eyes, it appears to be a beam of purplish light bordering on ultraviolet, but it is composed of radiation much more energetic and dangerous than ordinary photons.
 
-**MINE, NULL (PL 9)**
+### MINE, NULL (PL 9)
 
 This weapon is horrifyingly simple in design. It harnesses nuclear strong force to generate a field in which all atomic bonds cease to exist. Matter in the mine’s square and all adjacent squares is pulverized into subatomic dust.
 
 A null mine ignores a ship’s hardness.
 
-**SINGULARITY CANNON (PL 9)**
+### SINGULARITY CANNON (PL 9)
 
 The singularity cannon creates a quantum black hole and fires it at the enemy. A quantum black hole is no bigger than a single molecule, but it masses hundreds of millions of tons and can rip even the toughest armor to shreds.
 
-**STRING PROJECTOR (PL 9)**
+### STRING PROJECTOR (PL 9)
 
 The string projector creates a super-dense cosmic string that passes through the target. A cosmic string is a short-lived chain of extraordinary mass; the effect on the target is similar to being pierced by the mass of a mountain, but concentrated into a space the size of a strand of hair.
 
-**TACHYON GUN (PL 9)**
+### TACHYON GUN (PL 9)
 
 The tachyon gun fires a blast of high-energy, faster-than-light particles at the target.
 
-GRAPPLING SYSTEMS
+## GRAPPLING SYSTEMS
 
 The following devices are commonly found on starships but don’t fit under the headings of armor, engines, sensors, defensive systems, or weapons.
 
@@ -3899,7 +3937,7 @@ Installing one of these systems requires a successful Craft (mechanical) check (
 
 **Restriction:** The level of license required to purchase the system legally.
 
-**GRAPPLERS (PL 5)**
+### GRAPPLERS (PL 5)
 
 Grapplers consist of two or more robotic arms fitted with magnetic grips or pads capable of latching onto a single target, usually another ship. Grapplers can also be used to grab Small or larger objects adrift in space.
 
@@ -3951,7 +3989,7 @@ A starship using grapplers to latch onto another ship can release the hold and r
   </tbody>
 </table>
 
-**TRACTOR BEAM EMITTER (PL 7)**
+### TRACTOR BEAM EMITTER (PL 7)
 
 A tractor beam emitter projects a short-range gravitational “tether” that latches onto or immobilizes a single target, usually a ship or unattended object. The target must be in the same square or in an adjacent square.
 
