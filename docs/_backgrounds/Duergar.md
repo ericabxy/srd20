@@ -31,6 +31,10 @@ Duergar characters possess the following background traits.
 * Stability: Duergar are exceptionally stable on their feet. A duergar receives a +4 bonus on ability checks made to resist being bull rushed or tripped when standing on the ground (but not when climbing, flying, riding or otherwise not standing firmly on the ground).
 * Structural Sense: This ability grants a duergar a +2 cultural bonus on Search checks to notice unstable terrain, weakened structures, stress fractures, and faulty reinforcements. A duergar who merely comes within 10 feet of unstable terrain or weakened structures can make a Search check as if he were actively searching.
 
+### Bonus Spells or Powers
+
+Duergar spellcasters gain bonus spells as if the governing ability score were 3 points higher. This benefit does not grant them the ability to cast spells unless they gain that ability through levels in a spellcaster class.
+
 ## References
 
 - [Monsters Duergar](MonstersDr-Dw#duergar)

@@ -33,57 +33,397 @@ Just as a high Intelligence score grants bonus spells to a wizard and a high Wis
   <caption id="table-ability-modifiers-and-bonus-power-points-by-class-level">Table: Ability Modifiers and Bonus Power Points (by Class Level)</caption>
   <thead>
     <tr>
-      <th>Ability Score | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th | 11th | 12th | 13th | 14th | 15th | 16th | 17th | 18th | 19th | 20th</th>
+      <th>Ability Score</th>
+      <th>1st</th>
+      <th>2nd</th>
+      <th>3rd</th>
+      <th>4th</th>
+      <th>5th</th>
+      <th>6th</th>
+      <th>7th</th>
+      <th>8th</th>
+      <th>9th</th>
+      <th>10th</th>
+      <th>11th</th>
+      <th>12th</th>
+      <th>13th</th>
+      <th>14th</th>
+      <th>15th</th>
+      <th>16th</th>
+      <th>17th</th>
+      <th>18th</th>
+      <th>19th</th>
+      <th>20th</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>10--11        | 0   | 0   |  0  |  0  |  0  |  0  |  0  |  0  |  0  |  0   |  0   |   0  |   0  |   0  |   0  |   0  |   0  |   0  |   0  | 0</td>
+      <td>10--11</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
     </tr>
     <tr>
-      <td>12--13        | 0   | 1   |  1  |  2  |  2  |  3  |  3  |  4  |  4  |  5   |  5   |   6  |   6  |   7  |   7  |   8  |   8  |   9  |   9  | 10</td>
+      <td>12--13</td>
+      <td>0</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2</td>
+      <td>2</td>
+      <td>3</td>
+      <td>3</td>
+      <td>4</td>
+      <td>4</td>
+      <td>5</td>
+      <td>5</td>
+      <td>6</td>
+      <td>6</td>
+      <td>7</td>
+      <td>7</td>
+      <td>8</td>
+      <td>8</td>
+      <td>9</td>
+      <td>9</td>
+      <td>10</td>
     </tr>
     <tr>
-      <td>14--15        | 1   | 2   |  3  |  4  |  5  |  6  |  7  |  8  |  9  |  10  |  11  |  12  |  13  |  14  |  15  |  16  |  17  |  18  |  19  | 20</td>
+      <td>14--15</td>
+      <td>1</td>
+      <td>2</td>
+      <td>3</td>
+      <td>4</td>
+      <td>5</td>
+      <td>6</td>
+      <td>7</td>
+      <td>8</td>
+      <td>9</td>
+      <td>10</td>
+      <td>11</td>
+      <td>12</td>
+      <td>13</td>
+      <td>14</td>
+      <td>15</td>
+      <td>16</td>
+      <td>17</td>
+      <td>18</td>
+      <td>19</td>
+      <td>20</td>
     </tr>
     <tr>
-      <td>16--17        | 1   | 3   |  4  |  6  |  7  |  9  | 10  | 12  | 13  |  15  |  16  |  18  |  19  |  21  |  22  |  24  |  25  |  27  |  28  | 30</td>
+      <td>16--17</td>
+      <td>1</td>
+      <td>3</td>
+      <td>4</td>
+      <td>6</td>
+      <td>7</td>
+      <td>9</td>
+      <td>10</td>
+      <td>12</td>
+      <td>13</td>
+      <td>15</td>
+      <td>16</td>
+      <td>18</td>
+      <td>19</td>
+      <td>21</td>
+      <td>22</td>
+      <td>24</td>
+      <td>25</td>
+      <td>27</td>
+      <td>28</td>
+      <td>30</td>
     </tr>
     <tr>
-      <td>18--19        | 2   | 4   |  6  |  8  | 10  | 12  | 14  | 16  | 18  |  20  |  22  |  24  |  26  |  28  |  30  |  32  |  34  |  36  |  38  | 40</td>
+      <td>18--19</td>
+      <td>2</td>
+      <td>4</td>
+      <td>6</td>
+      <td>8</td>
+      <td>10</td>
+      <td>12</td>
+      <td>14</td>
+      <td>16</td>
+      <td>18</td>
+      <td>20</td>
+      <td>22</td>
+      <td>24</td>
+      <td>26</td>
+      <td>28</td>
+      <td>30</td>
+      <td>32</td>
+      <td>34</td>
+      <td>36</td>
+      <td>38</td>
+      <td>40</td>
     </tr>
     <tr>
-      <td>20--21        | 2   | 5   |  7  | 10  | 12  | 15  | 17  | 20  | 22  |  25  |  27  |  30  |  32  |  35  |  37  |  40  |  42  |  45  |  47  | 50</td>
+      <td>20--21</td>
+      <td>2</td>
+      <td>5</td>
+      <td>7</td>
+      <td>10</td>
+      <td>12</td>
+      <td>15</td>
+      <td>17</td>
+      <td>20</td>
+      <td>22</td>
+      <td>25</td>
+      <td>27</td>
+      <td>30</td>
+      <td>32</td>
+      <td>35</td>
+      <td>37</td>
+      <td>40</td>
+      <td>42</td>
+      <td>45</td>
+      <td>47</td>
+      <td>50</td>
     </tr>
     <tr>
-      <td>22--23        | 3   | 6   |  9  | 12  | 15  | 18  | 21  | 24  | 27  |  30  |  33  |  36  |  39  |  42  |  45  |  48  |  51  |  54  |  57  | 60</td>
+      <td>22--23</td>
+      <td>3</td>
+      <td>6</td>
+      <td>9</td>
+      <td>12</td>
+      <td>15</td>
+      <td>18</td>
+      <td>21</td>
+      <td>24</td>
+      <td>27</td>
+      <td>30</td>
+      <td>33</td>
+      <td>36</td>
+      <td>39</td>
+      <td>42</td>
+      <td>45</td>
+      <td>48</td>
+      <td>51</td>
+      <td>54</td>
+      <td>57</td>
+      <td>60</td>
     </tr>
     <tr>
-      <td>24--25        | 3   | 7   | 10  | 14  | 17  | 21  | 24  | 28  | 31  |  35  |  38  |  42  |  45  |  49  |  52  |  56  |  59  |  63  |  66  | 70</td>
+      <td>24--25</td>
+      <td>3</td>
+      <td>7</td>
+      <td>10</td>
+      <td>14</td>
+      <td>17</td>
+      <td>21</td>
+      <td>24</td>
+      <td>28</td>
+      <td>31</td>
+      <td>35</td>
+      <td>38</td>
+      <td>42</td>
+      <td>45</td>
+      <td>49</td>
+      <td>52</td>
+      <td>56</td>
+      <td>59</td>
+      <td>63</td>
+      <td>66</td>
+      <td>70</td>
     </tr>
     <tr>
-      <td>26--27        | 4   | 8   | 12  | 16  | 20  | 24  | 28  | 32  | 36  |  40  |  44  |  48  |  52  |  56  |  60  |  64  |  68  |  72  |  76  | 80</td>
+      <td>26--27</td>
+      <td>4</td>
+      <td>8</td>
+      <td>12</td>
+      <td>16</td>
+      <td>20</td>
+      <td>24</td>
+      <td>28</td>
+      <td>32</td>
+      <td>36</td>
+      <td>40</td>
+      <td>44</td>
+      <td>48</td>
+      <td>52</td>
+      <td>56</td>
+      <td>60</td>
+      <td>64</td>
+      <td>68</td>
+      <td>72</td>
+      <td>76</td>
+      <td>80</td>
     </tr>
     <tr>
-      <td>28--29        | 4   | 9   | 13  | 18  | 22  | 27  | 31  | 36  | 40  |  45  |  49  |  54  |  58  |  63  |  67  |  72  |  76  |  81  |  85  | 90</td>
+      <td>28--29</td>
+      <td>4</td>
+      <td>9</td>
+      <td>13</td>
+      <td>18</td>
+      <td>22</td>
+      <td>27</td>
+      <td>31</td>
+      <td>36</td>
+      <td>40</td>
+      <td>45</td>
+      <td>49</td>
+      <td>54</td>
+      <td>58</td>
+      <td>63</td>
+      <td>67</td>
+      <td>72</td>
+      <td>76</td>
+      <td>81</td>
+      <td>85</td>
+      <td>90</td>
     </tr>
     <tr>
-      <td>30--31        | 5   | 10  | 15  | 20  | 25  | 30  | 35  | 40  | 45  |  50  |  55  |  60  |  65  |  70  |  75  |  80  |  85  |  90  |  95  | 100</td>
+      <td>30--31</td>
+      <td>5</td>
+      <td>10</td>
+      <td>15</td>
+      <td>20</td>
+      <td>25</td>
+      <td>30</td>
+      <td>35</td>
+      <td>40</td>
+      <td>45</td>
+      <td>50</td>
+      <td>55</td>
+      <td>60</td>
+      <td>65</td>
+      <td>70</td>
+      <td>75</td>
+      <td>80</td>
+      <td>85</td>
+      <td>90</td>
+      <td>95</td>
+      <td>100</td>
     </tr>
     <tr>
-      <td>32--33        | 5   | 11  | 16  | 22  | 27  | 33  | 38  | 44  | 49  |  55  |  60  |  66  |  71  |  77  |  82  |  88  |  93  |  99  | 104  | 110</td>
+      <td>32--33</td>
+      <td>5</td>
+      <td>11</td>
+      <td>16</td>
+      <td>22</td>
+      <td>27</td>
+      <td>33</td>
+      <td>38</td>
+      <td>44</td>
+      <td>49</td>
+      <td>55</td>
+      <td>60</td>
+      <td>66</td>
+      <td>71</td>
+      <td>77</td>
+      <td>82</td>
+      <td>88</td>
+      <td>93</td>
+      <td>99</td>
+      <td>104</td>
+      <td>110</td>
     </tr>
     <tr>
-      <td>34--35        | 6   | 12  | 18  | 24  | 30  | 36  | 42  | 48  | 54  |  60  |  66  |  72  |  78  |  84  |  90  |  96  | 102  | 108  | 114  | 120</td>
+      <td>34--35</td>
+      <td>6</td>
+      <td>12</td>
+      <td>18</td>
+      <td>24</td>
+      <td>30</td>
+      <td>36</td>
+      <td>42</td>
+      <td>48</td>
+      <td>54</td>
+      <td>60</td>
+      <td>66</td>
+      <td>72</td>
+      <td>78</td>
+      <td>84</td>
+      <td>90</td>
+      <td>96</td>
+      <td>102</td>
+      <td>108</td>
+      <td>114</td>
+      <td>120</td>
     </tr>
     <tr>
-      <td>36--37        | 6   | 13  | 19  | 26  | 32  | 39  | 45  | 52  | 58  |  65  |  71  |  78  |  84  |  91  |  97  | 104  | 110  | 117  | 123  | 130</td>
+      <td>36--37</td>
+      <td>6</td>
+      <td>13</td>
+      <td>19</td>
+      <td>26</td>
+      <td>32</td>
+      <td>39</td>
+      <td>45</td>
+      <td>52</td>
+      <td>58</td>
+      <td>65</td>
+      <td>71</td>
+      <td>78</td>
+      <td>84</td>
+      <td>91</td>
+      <td>97</td>
+      <td>104</td>
+      <td>110</td>
+      <td>117</td>
+      <td>123</td>
+      <td>130</td>
     </tr>
     <tr>
-      <td>38--39        | 7   | 14  | 21  | 28  | 35  | 42  | 49  | 56  | 63  |  70  |  77  |  84  |  91  |  98  | 105  | 112  | 119  | 126  | 133  | 140</td>
+      <td>38--39</td>
+      <td>7</td>
+      <td>14</td>
+      <td>21</td>
+      <td>28</td>
+      <td>35</td>
+      <td>42</td>
+      <td>49</td>
+      <td>56</td>
+      <td>63</td>
+      <td>70</td>
+      <td>77</td>
+      <td>84</td>
+      <td>91</td>
+      <td>98</td>
+      <td>105</td>
+      <td>112</td>
+      <td>119</td>
+      <td>126</td>
+      <td>133</td>
+      <td>140</td>
     </tr>
     <tr>
-      <td>40--41        | 7   | 15  | 22  | 30  | 37  | 45  | 52  | 60  | 67  |  75  |  82  |  90  |  97  | 105  | 112  | 120  | 127  | 135  | 142  | 150</td>
+      <td>40--41</td>
+      <td>7</td>
+      <td>15</td>
+      <td>22</td>
+      <td>30</td>
+      <td>37</td>
+      <td>45</td>
+      <td>52</td>
+      <td>60</td>
+      <td>67</td>
+      <td>75</td>
+      <td>82</td>
+      <td>90</td>
+      <td>97</td>
+      <td>105</td>
+      <td>112</td>
+      <td>120</td>
+      <td>127</td>
+      <td>135</td>
+      <td>142</td>
+      <td>150</td>
     </tr>
   </tbody>
 </table>
@@ -1520,155 +1860,101 @@ The cerebremancer's class skills (and the key ability for each skill) are Concen
 
 **Skill Points at Each Level:** 2 + Int modifier.
 
-+----------|----------|----------|----------|----------|----------+
-| **Table: |          |          |          |          |          |
-| The      |          |          |          |          |          |
-| Cerebre  |          |          |          |          |          |
-| mancer** |          |          |          |          |          |
-+----------|----------|----------|----------|----------|----------+
-|          |          |          |          |          |          |
-+----------|----------|----------|----------|----------|----------+
-| # Level  | # B      | # F      | #        | # W      | # Spe    |
-|          | ase Atta | ort Save | Ref Save | ill Save | lls per  |
-|          | ck Bonus |          |          |          | Day/Powe |
-|          |          |          |          |          | rs Known |
-+----------|----------|----------|----------|----------|----------+
-|          |          |          |          |          |          |
-+----------|----------|----------|----------|----------|----------+
-| 1st      | +0       | +0       | +0       | +2       | +1 level |
-|          |          |          |          |          | of       |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | arcane   |
-|          |          |          |          |          | spel     |
-|          |          |          |          |          | lcasting |
-|          |          |          |          |          | class/+1 |
-|          |          |          |          |          | level of |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | man      |
-|          |          |          |          |          | ifesting |
-|          |          |          |          |          | class    |
-+----------|----------|----------|----------|----------|----------+
-| 2nd      | +1       | +0       | +0       | +3       | +1 level |
-|          |          |          |          |          | of       |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | arcane   |
-|          |          |          |          |          | spel     |
-|          |          |          |          |          | lcasting |
-|          |          |          |          |          | class/+1 |
-|          |          |          |          |          | level of |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | man      |
-|          |          |          |          |          | ifesting |
-|          |          |          |          |          | class    |
-+----------|----------|----------|----------|----------|----------+
-| 3rd      | +1       | +1       | +1       | +3       | +1 level |
-|          |          |          |          |          | of       |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | arcane   |
-|          |          |          |          |          | spel     |
-|          |          |          |          |          | lcasting |
-|          |          |          |          |          | class/+1 |
-|          |          |          |          |          | level of |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | man      |
-|          |          |          |          |          | ifesting |
-|          |          |          |          |          | class    |
-+----------|----------|----------|----------|----------|----------+
-| 4th      | +2       | +1       | +1       | +4       | +1 level |
-|          |          |          |          |          | of       |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | arcane   |
-|          |          |          |          |          | spel     |
-|          |          |          |          |          | lcasting |
-|          |          |          |          |          | class/+1 |
-|          |          |          |          |          | level of |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | man      |
-|          |          |          |          |          | ifesting |
-|          |          |          |          |          | class    |
-+----------|----------|----------|----------|----------|----------+
-| 5th      | +2       | +1       | +1       | +4       | +1 level |
-|          |          |          |          |          | of       |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | arcane   |
-|          |          |          |          |          | spel     |
-|          |          |          |          |          | lcasting |
-|          |          |          |          |          | class/+1 |
-|          |          |          |          |          | level of |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | man      |
-|          |          |          |          |          | ifesting |
-|          |          |          |          |          | class    |
-+----------|----------|----------|----------|----------|----------+
-| 6th      | +3       | +2       | +2       | +5       | +1 level |
-|          |          |          |          |          | of       |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | arcane   |
-|          |          |          |          |          | spel     |
-|          |          |          |          |          | lcasting |
-|          |          |          |          |          | class/+1 |
-|          |          |          |          |          | level of |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | man      |
-|          |          |          |          |          | ifesting |
-|          |          |          |          |          | class    |
-+----------|----------|----------|----------|----------|----------+
-| 7th      | +3       | +2       | +2       | +5       | +1 level |
-|          |          |          |          |          | of       |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | arcane   |
-|          |          |          |          |          | spel     |
-|          |          |          |          |          | lcasting |
-|          |          |          |          |          | class/+1 |
-|          |          |          |          |          | level of |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | man      |
-|          |          |          |          |          | ifesting |
-|          |          |          |          |          | class    |
-+----------|----------|----------|----------|----------|----------+
-| 8th      | +4       | +2       | +2       | +6       | +1 level |
-|          |          |          |          |          | of       |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | arcane   |
-|          |          |          |          |          | spel     |
-|          |          |          |          |          | lcasting |
-|          |          |          |          |          | class/+1 |
-|          |          |          |          |          | level of |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | man      |
-|          |          |          |          |          | ifesting |
-|          |          |          |          |          | class    |
-+----------|----------|----------|----------|----------|----------+
-| 9th      | +4       | +3       | +3       | +6       | +1 level |
-|          |          |          |          |          | of       |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | arcane   |
-|          |          |          |          |          | spel     |
-|          |          |          |          |          | lcasting |
-|          |          |          |          |          | class/+1 |
-|          |          |          |          |          | level of |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | man      |
-|          |          |          |          |          | ifesting |
-|          |          |          |          |          | class    |
-+----------|----------|----------|----------|----------|----------+
-|          |          |          |          |          |          |
-+----------|----------|----------|----------|----------|----------+
-| 10th     | +5       | +3       | +3       | +7       | +1 level |
-|          |          |          |          |          | of       |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | arcane   |
-|          |          |          |          |          | spel     |
-|          |          |          |          |          | lcasting |
-|          |          |          |          |          | class/+1 |
-|          |          |          |          |          | level of |
-|          |          |          |          |          | existing |
-|          |          |          |          |          | man      |
-|          |          |          |          |          | ifesting |
-|          |          |          |          |          | class    |
-+----------|----------|----------|----------|----------|----------+
-|          |          |          |          |          |          |
-+----------|----------|----------|----------|----------|----------+
+<table>
+  <caption id="table-the-cerebremancer">Table: The Cerebremancer</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Spells per Day/Powers Known</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+1 level of existing arcane spellcasting class/+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>+1 level of existing arcane spellcasting class/+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+1 level of existing arcane spellcasting class/+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1 level of existing arcane spellcasting class/+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+1 level of existing arcane spellcasting class/+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+1 level of existing arcane spellcasting class/+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+1 level of existing arcane spellcasting class/+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>+1 level of existing arcane spellcasting class/+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>+1 level of existing arcane spellcasting class/+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>+1 level of existing arcane spellcasting class/+1 level of existing manifesting class</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
@@ -1702,101 +1988,112 @@ The elocater's class skills (and the key ability for each skill) are Autohypnosi
 
 **Skill Points at Each Level:** 6 + Int modifier.
 
-+---------|---------|---------|---------|---------|---------|---------+
-| # Table |         |         |         |         |         |         |
-| : The E |         |         |         |         |         |         |
-| locater |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| **      | **Base  | **Fort  | **Ref   | **Will  | **Sp    | *       |
-| Level** | Attack  | Save**  | Save**  | Save**  | ecial** | *Powers |
-|         | Bonus** |         |         |         |         | Known** |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 1st     | +0      | +0      | +2      | +2      | Scorn   | +1      |
-|         |         |         |         |         | earth,  | level   |
-|         |         |         |         |         | S       | of      |
-|         |         |         |         |         | idestep | e       |
-|         |         |         |         |         | Charge  | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 2nd     | +1      | +0      | +3      | +3      | Opport  | ---     |
-|         |         |         |         |         | unistic |         |
-|         |         |         |         |         | strike  |         |
-|         |         |         |         |         | +2      |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 3rd     | +2      | +1      | +3      | +3      | Di      | +1      |
-|         |         |         |         |         | mension | level   |
-|         |         |         |         |         | step    | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 4th     | +3      | +1      | +4      | +4      | Flanker | +1      |
-|         |         |         |         |         |         | level   |
-|         |         |         |         |         |         | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 5th     | +3      | +1      | +4      | +4      | Opport  | ---     |
-|         |         |         |         |         | unistic |         |
-|         |         |         |         |         | strike  |         |
-|         |         |         |         |         | +4      |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 6th     | +4      | +2      | +5      | +5      | Tran    | +1      |
-|         |         |         |         |         | sporter | level   |
-|         |         |         |         |         |         | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 7th     | +5      | +2      | +5      | +5      | Cap     | +1      |
-|         |         |         |         |         | ricious | level   |
-|         |         |         |         |         | step    | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 8th     | +6      | +2      | +6      | +6      | Opport  | ---     |
-|         |         |         |         |         | unistic |         |
-|         |         |         |         |         | strike  |         |
-|         |         |         |         |         | +6      |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 9th     | +6      | +3      | +6      | +6      | Di      | +1      |
-|         |         |         |         |         | mension | level   |
-|         |         |         |         |         | spring  | of      |
-|         |         |         |         |         | attack  | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 10th    | +7      | +3      | +7      | +7      | Acce    | +1      |
-|         |         |         |         |         | lerated | level   |
-|         |         |         |         |         | action  | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
+<table>
+  <caption id="table-the-elocater">Table: The Elocater</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Powers Known</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Scorn earth, Sidestep Charge</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Opportunistic strike +2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Dimension step</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Flanker</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Opportunistic strike +4</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>Transporter</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>Capricious step</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>Opportunistic strike +6</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>Dimension spring attack</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>Accelerated action</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
@@ -1854,56 +2151,134 @@ The Psionic Fist's class skills (and the key ability for each skill) are Autohyp
 
 **Skill Points at Each Level:** 4 + Int modifier.
 
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| # Tab |       |       |       |       |       |       |       |       |
-| le: T |       |       |       |       |       |       |       |       |
-| he Ps |       |       |       |       |       |       |       |       |
-| ionic |       |       |       |       |       |       |       |       |
-|  Fist |       |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-|       |       |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| **Le  | *     | *     | **Ref | *     | # Sp  | **Po  | **P   | **    |
-| vel** | *Base | *Fort | S     | *Will | ecial | ints/ | owers | Level |
-|       | A     | S     | ave** | S     |       | Day** | Kn    | Kn    |
-|       | ttack | ave** |       | ave** |       |       | own** | own** |
-|       | Bo    |       |       |       |       |       |       |       |
-|       | nus** |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-|       |       |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| 1st   | +0    | +0    | +2    | +2    | Monk  | 1     | 1     | 1st   |
-|       |       |       |       |       | abil  |       |       |       |
-|       |       |       |       |       | ities |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| 2nd   | +1    | +0    | +3    | +3    | ---   | 3     | 2     | 1st   |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| 3rd   | +2    | +1    | +3    | +3    | ---   | 6     | 3     | 2nd   |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| 4th   | +3    | +1    | +4    | +4    | ---   | 10    | 4     | 2nd   |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| 5th   | +3    | +1    | +4    | +4    | Bonus | 15    | 5     | 3rd   |
-|       |       |       |       |       | ps    |       |       |       |
-|       |       |       |       |       | ionic |       |       |       |
-|       |       |       |       |       | feat  |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| 6th   | +4    | +2    | +5    | +5    | ---   | 23    | 6     | 3rd   |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| 7th   | +5    | +2    | +5    | +5    | ---   | 31    | 7     | 4th   |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| 8th   | +6    | +2    | +6    | +6    | ---   | 43    | 8     | 4th   |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| 9th   | +6    | +3    | +6    | +6    | ---   | 55    | 9     | 5th   |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-|       |       |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-| 10th  | +7    | +3    | +7    | +7    | Bonus | 71    | 10    | 5th   |
-|       |       |       |       |       | ps    |       |       |       |
-|       |       |       |       |       | ionic |       |       |       |
-|       |       |       |       |       | feat  |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
-|       |       |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------|-------+
+<table>
+  <caption id="table-the-psionic-fist">Table: The Psionic Fist</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Points/Day</th>
+      <th>Powers Known</th>
+      <th>Level Known</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Monk abilities</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1st</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>—</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1st</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>—</td>
+      <td>6</td>
+      <td>3</td>
+      <td>2nd</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>—</td>
+      <td>10</td>
+      <td>4</td>
+      <td>2nd</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Bonus psionic feat</td>
+      <td>15</td>
+      <td>5</td>
+      <td>3rd</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>—</td>
+      <td>23</td>
+      <td>6</td>
+      <td>3rd</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>—</td>
+      <td>31</td>
+      <td>7</td>
+      <td>4th</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>—</td>
+      <td>43</td>
+      <td>8</td>
+      <td>4th</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>—</td>
+      <td>55</td>
+      <td>9</td>
+      <td>5th</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>Bonus psionic feat</td>
+      <td>71</td>
+      <td>10</td>
+      <td>5th</td>
+    </tr>
+  </tbody>
+</table>
 
 **Class Features**
 
@@ -1951,113 +2326,112 @@ The slayer's class skills (and the key ability for each skill) are Bluff (Cha), 
 
 **Skill Points at Each Level:** 4 + Int modifier.
 
-+---------|---------|---------|---------|---------|---------|---------+
-| *       |         |         |         |         |         |         |
-| *Table: |         |         |         |         |         |         |
-| The     |         |         |         |         |         |         |
-| S       |         |         |         |         |         |         |
-| layer** |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| ######  | ####    | ###     | ##      | ###     | #       | ######  |
-| # Level | ### Bas | #### Fo | ##### R | #### Wi | ######  | # Power |
-|         | e Attac | rt Save | ef Save | ll Save | Special | s Known |
-|         | k Bonus |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 1st     | +1      | +0      | +0      | +2      | Favored | ---     |
-|         |         |         |         |         | enemy   |         |
-|         |         |         |         |         | +2,     |         |
-|         |         |         |         |         | enemy   |         |
-|         |         |         |         |         | sense   |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 2nd     | +2      | +0      | +0      | +3      | Brain   | +1      |
-|         |         |         |         |         | nausea  | level   |
-|         |         |         |         |         |         | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 3rd     | +3      | +1      | +1      | +3      | Lucid   | +1      |
-|         |         |         |         |         | buffer  | level   |
-|         |         |         |         |         |         | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 4th     | +4      | +1      | +1      | +4      | Favored | +1      |
-|         |         |         |         |         | enemy   | level   |
-|         |         |         |         |         | +4      | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 5th     | +5      | +1      | +1      | +4      | ---     | +1      |
-|         |         |         |         |         |         | level   |
-|         |         |         |         |         |         | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 6th     | +6      | +2      | +2      | +5      | C       | +1      |
-|         |         |         |         |         | erebral | level   |
-|         |         |         |         |         | blind   | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 7th     | +7      | +2      | +2      | +5      | Favored | +1      |
-|         |         |         |         |         | enemy   | level   |
-|         |         |         |         |         | +6      | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 8th     | +8      | +2      | +2      | +6      | Breach  | +1      |
-|         |         |         |         |         | power   | level   |
-|         |         |         |         |         | res     | of      |
-|         |         |         |         |         | istance | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 9th     | +9      | +3      | +3      | +6      | C       | +1      |
-|         |         |         |         |         | erebral | level   |
-|         |         |         |         |         | i       | of      |
-|         |         |         |         |         | mmunity | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 10th    | +10     | +3      | +3      | +7      | Blast   | +1      |
-|         |         |         |         |         | fe      | level   |
-|         |         |         |         |         | edback, | of      |
-|         |         |         |         |         | favored | e       |
-|         |         |         |         |         | enemy   | xisting |
-|         |         |         |         |         | +8      | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
+<table>
+  <caption id="table-the-slayer">Table: The Slayer</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref  Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Powers Known</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Favored enemy +2, enemy sense</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Brain nausea</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Lucid buffer</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Favored enemy +4</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+5</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>—</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Cerebral blind</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+7</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Favored enemy +6</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+8</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Breach power resistance</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+9</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Cerebral immunity</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+10</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Blast feedback, favored enemy +8</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
@@ -2111,98 +2485,112 @@ The metamind's class skills are Autohypnosis (Wis), Concentration\* (Con), Craft
 
 **Skill Points at Each Level:** 2 + Int modifier.
 
-+---------|---------|---------|---------|---------|---------|---------+
-| # Table |         |         |         |         |         |         |
-| : The M |         |         |         |         |         |         |
-| etamind |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| **      | **Base  | **Fort  | **Ref   | **Will  | **Sp    | *       |
-| Level** | Attack  | Save**  | Save**  | Save**  | ecial** | *Powers |
-|         | Bonus** |         |         |         |         | Known** |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 1st     | +0      | +0      | +0      | +2      | Free    | ---     |
-|         |         |         |         |         | mani    |         |
-|         |         |         |         |         | festing |         |
-|         |         |         |         |         | 1st,    |         |
-|         |         |         |         |         | 3/day   |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 2nd     | +1      | +0      | +0      | +3      | Cog     | +1      |
-|         |         |         |         |         | nizance | level   |
-|         |         |         |         |         | psi     | of      |
-|         |         |         |         |         | crystal | e       |
-|         |         |         |         |         | 5       | xisting |
-|         |         |         |         |         | points  | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 3rd     | +1      | +1      | +1      | +3      | Free    | ---     |
-|         |         |         |         |         | mani    |         |
-|         |         |         |         |         | festing |         |
-|         |         |         |         |         | 2nd,    |         |
-|         |         |         |         |         | 3/day   |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 4th     | +2      | +1      | +1      | +4      | Cog     | +1      |
-|         |         |         |         |         | nizance | level   |
-|         |         |         |         |         | psi     | of      |
-|         |         |         |         |         | crystal | e       |
-|         |         |         |         |         | 7       | xisting |
-|         |         |         |         |         | points  | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 5th     | +2      | +1      | +1      | +4      | Free    | ---     |
-|         |         |         |         |         | mani    |         |
-|         |         |         |         |         | festing |         |
-|         |         |         |         |         | 3rd,    |         |
-|         |         |         |         |         | 1/day   |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 6th     | +3      | +2      | +2      | +5      | Cog     | +1      |
-|         |         |         |         |         | nizance | level   |
-|         |         |         |         |         | psi     | of      |
-|         |         |         |         |         | crystal | e       |
-|         |         |         |         |         | 9       | xisting |
-|         |         |         |         |         | points  | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 7th     | +3      | +2      | +2      | +5      | Free    | ---     |
-|         |         |         |         |         | mani    |         |
-|         |         |         |         |         | festing |         |
-|         |         |         |         |         | 4th,    |         |
-|         |         |         |         |         | 1/day   |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 8th     | +4      | +2      | +2      | +6      | Cog     | +1      |
-|         |         |         |         |         | nizance | level   |
-|         |         |         |         |         | psi     | of      |
-|         |         |         |         |         | crystal | e       |
-|         |         |         |         |         | 11      | xisting |
-|         |         |         |         |         | points  | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 9th     | +4      | +3      | +3      | +6      | Free    | ---     |
-|         |         |         |         |         | mani    |         |
-|         |         |         |         |         | festing |         |
-|         |         |         |         |         | 5th,    |         |
-|         |         |         |         |         | 1/day   |         |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 10th    | +5      | +3      | +3      | +7      | Font of | +1      |
-|         |         |         |         |         | power   | level   |
-|         |         |         |         |         |         | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
+<table>
+  <caption id="table-the-metamind">Table: The Metamind</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Powers Known</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Free manifesting 1st, 3/day</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Cognizance psicrystal 5 points</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Free manifesting 2nd, 3/day</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Cognizance psicrystal 7 points</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Free manifesting 3rd, 1/day</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Cognizance psicrystal 9 points</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Free manifesting 4th, 1/day</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Cognizance psicrystal 11 points</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Free manifesting 5th, 1/day</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Font of power</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
@@ -2248,30 +2636,116 @@ The psion uncarnate's class skills are Autohypnosis (Wis), Bluff (Cha), Concentr
 
 **Skill Points at Each Level:** 2 + Int modifier.
 
-  -------------------------------- ----------------------- --------------- -------------- --------------- ---------------------------------------- ----------------------------------------
-  **Table: The Psion Uncarnate**                                                                                                                   
-                                                                                                                                                   
-  **Level**                        **Base Attack Bonus**   **Fort Save**   **Ref Save**   **Will Save**   **Special**                              **Powers Known**
-                                                                                                                                                   
-  1st                              +0                      +0              +0             +2              Incorporeal touch 1d6, uncarnate armor   ---
-                                                                                                                                                   
-  2nd                              +1                      +0              +0             +3              Shed body 1/day                          +1 level of existing manifesting class
-  3rd                              +1                      +1              +1             +3              Assume equipment                         +1 level of existing manifesting class
-  4th                              +2                      +1              +1             +4              Assume likeness                          ---
-  5th                              +2                      +1              +1             +4              Incorporeal touch 2d6                    +1 level of existing manifesting class
-  6th                              +3                      +2              +2             +5              Shed body 2/day                          +1 level of existing manifesting class
-  7th                              +3                      +2              +2             +5              Telekinetic force                        ---
-  8th                              +4                      +2              +2             +6              Uncarnate bridge                         +1 level of existing manifesting class
-  9th                              +4                      +3              +3             +6              Incorporeal touch 3d6                    +1 level of existing manifesting class
-                                                                                                                                                   
-  10th                             +5                      +3              +3             +7              Uncarnate                                ---
-                                                                                                                                                   
-  -------------------------------- ----------------------- --------------- -------------- --------------- ---------------------------------------- ----------------------------------------
+<table>
+  <caption id="table-the-psion-uncarnate">Table: The Psion Uncarnate</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Powers Known</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Incorporeal touch 1d6, uncarnate armor</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Shed body 1/day</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Assume equipment</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Assume likeness</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Incorporeal touch 2d6</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Shed body 2/day</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Telekinetic force</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Uncarnate bridge</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Incorporeal touch 3d6</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Uncarnate</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
-All the following are class features of the psion uncarnate prestige
-class.
+All the following are class features of the psion uncarnate prestige class.
 
 **Weapon and Armor Proficiency:** Psion uncarnates gain no proficiency with any weapon or armor.
 
@@ -2313,7 +2787,7 @@ When using his assume likeness ability, a psion uncarnate has an additional +10 
 
 Even while corporeal, a psion uncarnate can use this ability, but only three times per day (uses while he is uncarnate do not count against this use limit).
 
-**Uncarnate Bridge (Su): **At 8th level, as a creature of almost pure mind, a psion uncarnate becomes more closely attuned to the minds of other creatures. He gains the ability to transport himself via the minds of living creatures. Once per day as a standard action while incorporeal, he can seamlessly enter any living creature with an Intelligence score and pass to another living creature with an Intelligence score that is within line of sight of the first creature.
+**Uncarnate Bridge (Su):** At 8th level, as a creature of almost pure mind, a psion uncarnate becomes more closely attuned to the minds of other creatures. He gains the ability to transport himself via the minds of living creatures. Once per day as a standard action while incorporeal, he can seamlessly enter any living creature with an Intelligence score and pass to another living creature with an Intelligence score that is within line of sight of the first creature.
 
 The psion uncarnate must be in a space adjacent to the entry creature before transporting, and he appears in a space adjacent to the destination creature after transporting. The entry and destination creatures need not be familiar to the character. A psion uncarnate cannot use himself as the entry or destination creature. Neither creature need be a willing participant.
 
@@ -2345,56 +2819,101 @@ The pyrokineticist's class skills (and the key ability for each skill) are Climb
 
 **Skill Points at Each Level:** 2 + Int modifier.
 
-+----------|----------|----------|----------|----------|----------+
-| **Table: |          |          |          |          |          |
-| The      |          |          |          |          |          |
-| Pyrokine |          |          |          |          |          |
-| ticist** |          |          |          |          |          |
-+----------|----------|----------|----------|----------|----------+
-|          |          |          |          |          |          |
-+----------|----------|----------|----------|----------|----------+
-| # Level  | **Base   | **Fort   | **Ref    | **Will   | #        |
-|          | Attack   | Save**   | Save**   | Save**   |  Special |
-|          | Bonus**  |          |          |          |          |
-+----------|----------|----------|----------|----------|----------+
-|          |          |          |          |          |          |
-+----------|----------|----------|----------|----------|----------+
-| 1st      | +0       | +2       | +2       | +0       | *Fire    |
-|          |          |          |          |          | lash*    |
-+----------|----------|----------|----------|----------|----------+
-| 2nd      | +1       | +3       | +3       | +0       | Fire     |
-|          |          |          |          |          | ada      |
-|          |          |          |          |          | ptation, |
-|          |          |          |          |          | *hand    |
-|          |          |          |          |          | afire*   |
-+----------|----------|----------|----------|----------|----------+
-| 3rd      | +2       | +3       | +3       | +1       | *Bolt of |
-|          |          |          |          |          | fire*    |
-+----------|----------|----------|----------|----------|----------+
-| 4th      | +3       | +4       | +4       | +1       | *Weapon  |
-|          |          |          |          |          | afire*   |
-+----------|----------|----------|----------|----------|----------+
-| 5th      | +3       | +4       | +4       | +1       | *Nimbus* |
-+----------|----------|----------|----------|----------|----------+
-| 6th      | +4       | +5       | +5       | +2       | Firewalk |
-+----------|----------|----------|----------|----------|----------+
-| 7th      | +5       | +5       | +5       | +2       | Fear no  |
-|          |          |          |          |          | fire     |
-+----------|----------|----------|----------|----------|----------+
-| 8th      | +6       | +6       | +6       | +2       | *Greater |
-|          |          |          |          |          | weapon   |
-|          |          |          |          |          | afire*   |
-+----------|----------|----------|----------|----------|----------+
-| 9th      | +6       | +6       | +6       | +3       | *Heat    |
-|          |          |          |          |          | death*   |
-+----------|----------|----------|----------|----------|----------+
-|          |          |          |          |          |          |
-+----------|----------|----------|----------|----------|----------+
-| 10th     | +7       | +7       | +7       | +3       | *Confla  |
-|          |          |          |          |          | gration* |
-+----------|----------|----------|----------|----------|----------+
-|          |          |          |          |          |          |
-+----------|----------|----------|----------|----------|----------+
+<table>
+  <caption id="table-the-pyrokineticist">Table: The Pyrokineticist</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Fire lash</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>Fire adaptation, hand afire</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Bolt of fire</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Weapon afire</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Nimbus</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Firewalk</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Fear no fire</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>Greater weapon afire</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>Heat death</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>Conflagration</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 
@@ -2403,7 +2922,7 @@ class.
 
 **Weapon and Armor Proficiency:** Pyrokineticists gain no proficiency with any weapon or armor.
 
-***Fire Lash *(Ps):** A pyrokineticist gains the ability to fashion a 15-foot-long whip of fire from unstable ectoplasm as a move-equivalent action. She takes no damage from a fire lash she creates, and if she releases her hold, it immediately dissipates. The lash deals 1d8 points of fire damage to a target within 15 feet on a successful ranged touch attack. A pyro can take Weapon Focus and Weapon Specialization (if she otherwise meets the prerequisites) in conjunction with the fire lash, as well as any feats that apply to the use of a standard whip. The whip remains in existence as long as the pyrokineticist holds it.
+***Fire Lash* (Ps):** A pyrokineticist gains the ability to fashion a 15-foot-long whip of fire from unstable ectoplasm as a move-equivalent action. She takes no damage from a fire lash she creates, and if she releases her hold, it immediately dissipates. The lash deals 1d8 points of fire damage to a target within 15 feet on a successful ranged touch attack. A pyro can take Weapon Focus and Weapon Specialization (if she otherwise meets the prerequisites) in conjunction with the fire lash, as well as any feats that apply to the use of a standard whip. The whip remains in existence as long as the pyrokineticist holds it.
 
 **Fire Adaptation (Ex):** At 2nd level, a pyrokineticist becomes resistant to fire, gaining a +4 bonus on all saving throws against fire and heat spells and effects. In addition, she gains resistance to fire 10.
 
@@ -2445,104 +2964,114 @@ The thrallherd's class skills are Autohypnosis (Wis), Bluff (Cha), Concentration
 
 **Skill Points at Each Level:** 2 + Int modifier.
 
-+---------|---------|---------|---------|---------|---------|---------+
-| #       |         |         |         |         |         |         |
-| Table:  |         |         |         |         |         |         |
-| The Thr |         |         |         |         |         |         |
-| allherd |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| **      | **Base  | **Fort  | **Ref   | **Will  | **Sp    | *       |
-| Level** | Attack  | Save**  | Save**  | Save**  | ecial** | *Powers |
-|         | Bonus** |         |         |         |         | Known** |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 1st     | +0      | +0      | +0      | +2      | Thr     | ---     |
-|         |         |         |         |         | allherd |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 2nd     | +1      | +0      | +0      | +3      | ---     | +1      |
-|         |         |         |         |         |         | level   |
-|         |         |         |         |         |         | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 3rd     | +1      | +1      | +1      | +3      | Psionic | +1      |
-|         |         |         |         |         | charm   | level   |
-|         |         |         |         |         |         | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 4th     | +2      | +1      | +1      | +4      | ---     | +1      |
-|         |         |         |         |         |         | level   |
-|         |         |         |         |         |         | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 5th     | +2      | +1      | +1      | +4      | Psionic | +1      |
-|         |         |         |         |         | d       | level   |
-|         |         |         |         |         | ominate | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 6th     | +3      | +2      | +2      | +5      | ---     | +1      |
-|         |         |         |         |         |         | level   |
-|         |         |         |         |         |         | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 7th     | +3      | +2      | +2      | +5      | Greater | +1      |
-|         |         |         |         |         | d       | level   |
-|         |         |         |         |         | ominate | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 8th     | +4      | +2      | +2      | +6      | ---     | +1      |
-|         |         |         |         |         |         | level   |
-|         |         |         |         |         |         | of      |
-|         |         |         |         |         |         | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-| 9th     | +4      | +3      | +3      | +6      | S       | +1      |
-|         |         |         |         |         | uperior | level   |
-|         |         |         |         |         | d       | of      |
-|         |         |         |         |         | ominate | e       |
-|         |         |         |         |         |         | xisting |
-|         |         |         |         |         |         | mani    |
-|         |         |         |         |         |         | festing |
-|         |         |         |         |         |         | class   |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
-| 10th    | +5      | +3      | +3      | +7      | Twofold | ---     |
-|         |         |         |         |         | master  |         |
-+---------|---------|---------|---------|---------|---------|---------+
-|         |         |         |         |         |         |         |
-+---------|---------|---------|---------|---------|---------|---------+
+<table>
+  <caption id="table-the-thrallherd">Table: The Thrallherd</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Powers Known</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Thrallherd</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+0</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>—</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Psionic charm</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>—</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Psionic dominate</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>—</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+3</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Greater dominate</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>—</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Superior dominate</td>
+      <td>+1 level of existing manifesting class</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Twofold master</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
-# Class Features
+#### Class Features
 
 All the following are class features of the thrallherd prestige class.
 
@@ -2564,80 +3093,271 @@ A thrallherd cannot take the Leadership feat; if the character already has it, t
 
 Use the following table instead of the one with the Leadership feat to determine the level of a thrallherd's thrall and the number of believers of various levels a thrallherd can attract.
 
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| **    | **T   | # -   |       |       |       |       |       |
-| Leade | hrall | -- Nu |       |       |       |       |       |
-| rship | Le    | mber  |       |       |       |       |       |
-| Score | vel** | of Be |       |       |       |       |       |
-| **    |       | lieve |       |       |       |       |       |
-|       |       | rs by |       |       |       |       |       |
-|       |       |  Leve |       |       |       |       |       |
-|       |       | l --- |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-|       |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-|       |       | **    | **    | **    | **    | **    | **    |
-|       |       | 1st** | 2nd** | 3rd** | 4th** | 5th** | 6th** |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-|       |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 1 or  | ---   | ---   | ---   | ---   | ---   | ---   | ---   |
-| lower |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 2     | 1st   | ---   | ---   | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 3     | 2nd   | ---   | ---   | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 4     | 3rd   | ---   | ---   | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 5     | 3rd   | ---   | ---   | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 6     | 4th   | ---   | ---   | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 7     | 5th   | ---   | ---   | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 8     | 5th   | ---   | ---   | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 9     | 6th   | ---   | ---   | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 10    | 7th   | 5     | ---   | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 11    | 7th   | 6     | ---   | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 12    | 8th   | 8     | ---   | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 13    | 9th   | 10    | 1     | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 14    | 10th  | 15    | 1     | ---   | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 15    | 10th  | 20    | 2     | 1     | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 16    | 11th  | 25    | 2     | 1     | ---   | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 17    | 12th  | 30    | 3     | 1     | 1     | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 18    | 12th  | 35    | 3     | 1     | 1     | ---   | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 19    | 13th  | 40    | 4     | 2     | 1     | 1     | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 20    | 14th  | 50    | 5     | 3     | 2     | 1     | ---   |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 21    | 15th  | 60    | 6     | 3     | 2     | 1     | 1     |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 22    | 15th  | 75    | 7     | 4     | 2     | 2     | 1     |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 23    | 16th  | 90    | 9     | 5     | 3     | 2     | 1     |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 24    | 17th  | 110   | 11    | 6     | 3     | 2     | 1     |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-|       |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-| 25 or | 17th  | 135   | 13    | 7     | 4     | 2     | 2     |
-| h     |       |       |       |       |       |       |       |
-| igher |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------+
-|       |       |       |       |       |       |       |       |
-+-------|-------|-------|-------|-------|-------|-------|-------+
+<table>
+    <tr>
+      <th rowspan="2">Leadership Score</th> 
+      <th rowspan="2">Thrall Level</th>
+      <th colspan="6">— Number of Believers by Level —</th>
+    </tr>
+    <tr>
+      <th>1st</th>
+      <th>2nd</th>
+      <th>3rd</th>
+      <th>4th</th>
+      <th>5th</th>
+      <th>6th</th>
+    </tr>
+    <tr>
+      <td>1 or lower</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>1st</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>2nd</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>3rd</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>3rd</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>4th</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>5th</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>5th</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>6th</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>7th</td>
+      <td>5</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>7th</td>
+      <td>6</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>8th</td>
+      <td>8</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>9th</td>
+      <td>10</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>10th</td>
+      <td>15</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>10th</td>
+      <td>20</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>11th</td>
+      <td>25</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>12th</td>
+      <td>30</td>
+      <td>3</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>12th</td>
+      <td>35</td>
+      <td>3</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>13th</td>
+      <td>40</td>
+      <td>4</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>14th</td>
+      <td>50</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>15th</td>
+      <td>60</td>
+      <td>6</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>15th</td>
+      <td>75</td>
+      <td>7</td>
+      <td>4</td>
+      <td>2</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>23</td>
+      <td>16th</td>
+      <td>90</td>
+      <td>9</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>24</td>
+      <td>17th</td>
+      <td>110</td>
+      <td>11</td>
+      <td>6</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>25 or higher</td>
+      <td>17th</td>
+      <td>135</td>
+      <td>13</td>
+      <td>7</td>
+      <td>4</td>
+      <td>2</td>
+      <td>2</td>
+    </tr>
+</table>
 
 **Psionic Charm (Ex):** At 3rd level, a thrallherd adds *psionic charm* to her powers known (if she doesn't already know it). Once per day, she can manifest *psionic charm* at a reduced power point cost. The cost of *psionic charm* is reduced by the thrallherd's level, to a minimum of 1 power point. The effect of this power is still restricted by the thrallherd's manifester level.
 
@@ -2673,24 +3393,134 @@ The war mind's class skills (and the key ability for each skill) are Auto hypnos
 
 **Skill Points at Each Level:** 2 + Int modifier.
 
-  ------------------------- ----------------------- --------------- -------------- --------------- ---------------------------------- ---------------------- ------------------ -------------------------------
-  **Table: The War Mind**                                                                                                                                                       
-                                                                                                                                                                                
-  **Level**                 **Base Attack Bonus**   **Fort Save**   **Ref Save**   **Will Save**   **Special**                        **Power Points/Day**   **Powers Known**   **Maximum Power Level Known**
-                                                                                                                                                                                
-  1st                       +1                      +2              +2             +0              Chain of personal superiority +2   2                      1                  1st
-  2nd                       +2                      +3              +3             +0              Chain of defensive posture +2      5                      2                  1st
-  3rd                       +3                      +3              +3             +1              Enduring body (DR 1/---)           9                      2                  1st
-  4th                       +4                      +4              +4             +1              ---                                14                     3                  2nd
-  5th                       +5                      +4              +4             +1              Sweeping strike                    20                     3                  2nd
-  6th                       +6                      +5              +5             +2              Enduring body (DR 2/---)           28                     4                  3rd
-  7th                       +7                      +5              +5             +2              Chain of personal superiority +4   37                     4                  3rd
-  8th                       +8                      +6              +6             +2              Chain of defensive posture +4      47                     5                  4th
-  9th                       +9                      +6              +6             +3              Enduring body (DR 3/---)           58                     5                  4th
-                                                                                                                                                                                
-  10th                      +10                     +7              +7             +3              Chain of overwhelming force        70                     6                  5th
-                                                                                                                                                                                
-  ------------------------- ----------------------- --------------- -------------- --------------- ---------------------------------- ---------------------- ------------------ -------------------------------
+<table>
+  <caption id="table-the-war-mind">Table: The War Mind</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Power Points/Day</th>
+      <th>Powers Known</th>
+      <th>Maximum Power Level Known</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>Chain of personal superiority +2</td>
+      <td>2</td>
+      <td>1</td>
+      <td>1st</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>Chain of defensive posture +2</td>
+      <td>5</td>
+      <td>2</td>
+      <td>1st</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>Enduring body (DR 1/—)</td>
+      <td>9</td>
+      <td>2</td>
+      <td>1st</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>—</td>
+      <td>14</td>
+      <td>3</td>
+      <td>2nd</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+5</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>Sweeping strike</td>
+      <td>20</td>
+      <td>3</td>
+      <td>2nd</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+6</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Enduring body (DR 2/—)</td>
+      <td>28</td>
+      <td>4</td>
+      <td>3rd</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+7</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>Chain of personal superiority +4</td>
+      <td>37</td>
+      <td>4</td>
+      <td>3rd</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+8</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>Chain of defensive posture +4</td>
+      <td>47</td>
+      <td>5</td>
+      <td>4th</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+9</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>Enduring body (DR 3/—)</td>
+      <td>58</td>
+      <td>5</td>
+      <td>4th</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+10</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>Chain of overwhelming force</td>
+      <td>70</td>
+      <td>6</td>
+      <td>5th</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Class Features
 

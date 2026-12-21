@@ -32,6 +32,10 @@ Dromite characters possess the following background traits.
 * __Psionic Abilities:__ A dromite with a Charisma score of at least 10 also has the following spell-like abilities: 1/day—_dancing lights, ghost sound, prestidigitation._ Caster level 1st; save DC 10 + dromite’s Cha modifier + spell level.
 * __Low-light Vision:__ Dromites can see twice as far as normal in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.
 
+### Bonus Spells or Powers
+
+Dromite spellcasters gain bonus spells as if the governing ability score were 1 point higher. This benefit does not grant them the ability to cast spells unless they gain that ability through levels in a spellcaster class.
+
 ---
 
 Common names: Vrissa, Thennik, Qilara, Shynth.

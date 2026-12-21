@@ -1,6 +1,6 @@
 ---
 title:                Blue
-size_and_type:        Small humanoid
+size_and_type:        Small humanoid (goblinoid)
 abilities:            [−2 Strength, +2 Dexterity, −2 Charisma]
 original_abilities:   [−2 Strength, +2 Intelligence, −2 Charisma]
 naturally_psionic:    1
@@ -15,7 +15,7 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Blue
 
-> Blues stand just about 3 feet tall and weigh about 40 pounds. Blues have noticeably blue-tinged skin, and their eyes are less dull than those of a common goblin. Otherwise, they resemble their kin. They generally dress in short leather robes, dyed black.
+Blues stand just about 3 feet tall and weigh about 40 pounds.
 
 Blues are small primates with bat-like faces and fine coats of fur. While they used to be primarily gray and silver, blue coats now come in a variety of colors. Blues are excellent climbers and their buildings and craft reflect this aptitude by featuring high hides, handholds, ladders, and ropes.
 
@@ -29,6 +29,10 @@ Blue characters possess the following background traits.
 * A blue has a climb speed of 20 feet. It also has a +8 racial bonus on all Climb checks. It must make a Climb check to climb any wall or slope with a DC of more than 0, but it always can choose to take 10, even if rushed or threatened while climbing. If it chooses an accelerated climb, it moves at double its climb speed and makes a single Climb check at a -5 penalty. It cannot run while climbing. It retains its Dexterity bonus to Armor Class (if any) while climbing, and opponents get no special bonus on their attacks against a climbing blue. Also, blues add their Dexterity modifier to Climb checks instead of their Strength modifier.
 * __Low-light vision:__ Blues can see twice as far as normal in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.
 * +4 genetic bonus on Jump checks: Blues are accomplished leapers.
+
+### Bonus Spells or Powers
+
+Blue spellcasters gain bonus spells as if the governing ability score were 1 point higher. This benefit does not grant them the ability to cast spells unless they gain that ability through levels in a spellcaster class.
 
 ## References
 

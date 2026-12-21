@@ -17,21 +17,67 @@ Gnolls are furred humanoids with heads and faces resembling canids, such as dogs
 
 ## Gnoll Traits
 
+Gnoll characters possess the following background traits.
+
 * Gnolls gain a +2 racial bonus to Constitution and a –2 racial penalty to Intelligence.
-* Medium: As Medium creatures, gnolls have no special bonuses or penalties due to their size.
+* __Medium:__ As Medium creatures, gnolls have no special bonuses or penalties due to their size.
 * Gnoll base speed is 30 feet.
-* Low-light Vision: Gnolls can see twice as far as normal in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.
-* +2 racial bonus on Gather Information, Handle Animal, Innuendo, and Move Silently checks.
+* __Low-Light Vision.__ Gnolls can see twice as far as normal in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.
+* +2 racial bonus on [Gather Information](/GatherInformation), [Handle Animal](/HandleAnimal), [Innuendo](/Innuendo), and [Sneak](/Sneak) checks.
 
-### Powerful Jaws (Experimental)
+### Gnoll Levels
 
-__Prerequisite:__ Base attack bonus +1.
+Gnolls can take up to three levels in “gnoll” at any time. Not all gnolls, however, take racial levels (or all three of them).
 
-You may gain [bite](/Bite) in place of the standard feat gained at 1st, 3rd, 6th, 9th, 12th, 15th, or 18th level.
+__Hit Die:__ 1d8
 
-### Keen Nose (Experimental)
+__Skill Points at 1st Character Level:__ (2 + Intelligence bonus) × 4
 
-You may gain [scent](/Scent) in place of the standard feat gained at 3rd, 6th, 9th, 12th, 15th, or 18th level.
+__Skill Points at Higher Levels:__ 2 + Intelligence bonus
+
+__“Class” Skills:__ Climb (Str), Craft (Int), Gather Information (Cha), Handle Animal (Cha), Innuendo (Wis), Intuit Direction (Wis), Listen (Wis), Sneak (Dex), Spot (Wis), and Swim (Str). For more information on these skills, see Chapter Four.
+
+__Weapon and Armor Proficiency:__ Gnoll with levels only in gnoll (no actual class levels) are proficient in the use of all simple weapons and Light armors and shields.
+
+<table>
+  <caption id="table-the-gnoll">The Gnoll</caption>
+  <thead>
+    <tr>
+      <th>Gnoll Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fortitude Save</th>
+      <th>Reflex Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>+1</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+1 Constitution, <a href="Bite">Bite</a> feat for free</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+1 Dexterity, <a href="Scent">Scent</a></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+1 Strength, +1 Dexterity</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Images
 

@@ -19,15 +19,17 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 ## Maenad Traits
 
-__Sonic Ray (Sp)__. Once per day a maenad can deal sonic damage as the spell [_energy ray_](PsionicPowersD-F#energy-ray). Manifester level is equal to 1/2 Hit Dice (minimum 1st). The save DC is Charisma-based.
+Maenad characters possess the following background traits.
 
-__Outburst (Ex):__ Once per day for up to 4 rounds a maenad can subjugate his mentality. He takes a --2 penalty to Intelligence and Wisdom but gains a +2 bonus to Strength.
+* No ability score adjustments.
+* Medium-size: No special bonuses or penalties due to size.
+* Base land speed is 30 feet.
+* 1 extra skill in addition to skills gained from a class and from an Intelligence bonus.
+* __Outburst (Ex):__ Once per day for up to 4 rounds a maenad can subjugate his mentality. He takes a --2 penalty to Intelligence and Wisdom but gains a +2 bonus to Strength.
 
---- Medium-size: No special bonuses or penalties due to size.
+### Bonus Spells or Powers
 
---- Base land speed is 30 feet.
-
---- Naturally Magic: Maenad spellcasters gain bonus spells as if the governing ability score were 2 points higher. This benefit does not grant them the ability to cast spells unless they gain that ability through levels in a spellcaster class.
+Maenad spellcasters gain bonus spells as if the governing ability score were 2 points higher. This benefit does not grant them the ability to cast spells unless they gain that ability through levels in a spellcaster class.
 
 ## References
 

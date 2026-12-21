@@ -20,7 +20,7 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 Elans are a variety of medium-size humanoid possessing ethereal beauty and psionic abilities. Collectively they are thought to descent from a more standard humanoid species modified over the millennia by exposure to astral energies. Their smooth skin comes in a range of colours including pale blues, green, and violets as well as less common hues and shades.
 
-### Elan Traits
+## Elan Traits
 
 Elan characters possess the following background traits.
 
@@ -49,6 +49,10 @@ Elan characters possess the following background traits.
 | 7th         | 13
 | 8th         | 15
 | 9th         | 17
+
+### Bonus Spells or Powers
+
+Elan spellcasters gain bonus spells as if the governing ability score were 2 points higher. This benefit does not grant them the ability to cast spells unless they gain that ability through levels in a spellcaster class.
 
 ## References
 
