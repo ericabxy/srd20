@@ -3,7 +3,10 @@ title:    Astral Psion
 hitdie:   4
 will:     good
 skills:   2
+wealth:   3d4
 ---
+
+{% include work-in-progress.html %}
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 

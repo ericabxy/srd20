@@ -4,7 +4,10 @@ hitdie:   6
 skills:   4
 attack:   average
 will:     good
+wealth:   4d6
 ---
+
+{% include work-in-progress.html %}
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 

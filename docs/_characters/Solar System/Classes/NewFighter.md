@@ -3,8 +3,10 @@ title:    Fighter
 hitdie:   10
 attack:   Good
 fort:     Good
-wealth:   2d4 + 6
+wealth:   6d4
 ---
+
+{% include work-in-progress.html %}
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
@@ -55,11 +57,7 @@ beyond a fighter can use weapons one size category larger than themselves as one
 
 __Weapon Mastery (Ex):__ At 20th-level the fighter gains a +4 damage bonus with a single weapon of their choice. The weapon chosen need not be the same weapon the character uses with Weapon Specialization, but the fighter still must have Weapon Focus with the chosen weapon.
 
-## Starting Equipment and Wealth
-
-The fighter starts with a Wealth bonus of 2d4 + 6, plus any bonus from taking the [Windfall](/msrdfeats#windfall) feat, plus 1 if they know the [Profession](/Profession) skill.
-
-Starting combat gear is purchased from the list of [weapons](/SolarEquipmentII#weapons-table) and [armor](/SolarEquipmentII#armor-table) by performing a [wealth check](/msrdwealth#the-wealth-check).
+{% include starting-equipment-and-wealth-solar-system.html %}
 
 ## References
 
