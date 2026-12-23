@@ -70,927 +70,643 @@ Reloading a firearm with an already filled box magazine or speed loader is a mov
 Loading a belt of linked ammunition is a full-round action. Linking two belts together is a move action.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3>Table: Ranged Weapons</h3></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><h3>Weapon</h3></td>
-<td><p><strong>Damage</strong></p></td>
-<td><p><strong>Critical</strong></p></td>
-<td><p><strong>Damage Type</strong></p></td>
-<td><p><strong>Range Increment</strong></p></td>
-<td><p><strong>Rate of Fire</strong></p></td>
-<td><p><strong>Magazine</strong></p></td>
-<td><p><strong>Size</strong></p></td>
-<td><p><strong>Weight</strong></p></td>
-<td><p><strong>Purchase DC</strong></p></td>
-<td><p><strong>Restriction</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Handguns (require the Personal Firearms Proficiency
-feat)</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Beretta 92F (9mm autoloader)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>40 ft.</p></td>
-<td><p>S</p></td>
-<td><p>15 box</p></td>
-<td><p>Small</p></td>
-<td><p>3 lb.</p></td>
-<td><p>16</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Beretta 93R (9mm machine pistol)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>30 ft.</p></td>
-<td><p>S,A</p></td>
-<td><p>20 box</p></td>
-<td><p>Med</p></td>
-<td><p>3 lb.</p></td>
-<td><p>18</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Colt Double Eagle (10mm autoloader)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>30 ft.</p></td>
-<td><p>S</p></td>
-<td><p>9 box</p></td>
-<td><p>Small</p></td>
-<td><p>3 lb.</p></td>
-<td><p>16</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Colt M1911 (.45 autoloader)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>30 ft.</p></td>
-<td><p>S</p></td>
-<td><p>7 box</p></td>
-<td><p>Small</p></td>
-<td><p>3 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Colt Python<strong><sup>1 </sup></strong>(.357 revolver)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>40 ft.</p></td>
-<td><p>S</p></td>
-<td><p>6 cyl.</p></td>
-<td><p>Med</p></td>
-<td><p>3 lb.</p></td>
-<td><p>5</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Derringer (.45)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>10 ft.</p></td>
-<td><p>Single</p></td>
-<td><p>2 int.</p></td>
-<td><p>Tiny</p></td>
-<td><p>1 lb.</p></td>
-<td><p>14</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Desert Eagle (.50AE autoloader)</p></td>
-<td><p>2d8</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>40 ft.</p></td>
-<td><p>S</p></td>
-<td><p>8 box</p></td>
-<td><p>Med</p></td>
-<td><p>4 lb.</p></td>
-<td><p>18</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Glock 17<strong><sup>1</sup></strong> (9mm autoloader)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>30 ft.</p></td>
-<td><p>S</p></td>
-<td><p>17 box</p></td>
-<td><p>Small</p></td>
-<td><p>2 lb.</p></td>
-<td><p>18</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Glock 20<strong><sup>1 </sup></strong>(10mm autoloader)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>40 ft.</p></td>
-<td><p>S</p></td>
-<td><p>15 box</p></td>
-<td><p>Small</p></td>
-<td><p>3 lb.</p></td>
-<td><p>18</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>MAC Ingram M10 (.45 machine pistol)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>40 ft.</p></td>
-<td><p>S, A</p></td>
-<td><p>30 box</p></td>
-<td><p>Med</p></td>
-<td><p>6 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Pathfinder (.22 revolver)</p></td>
-<td><p>2d4</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>20 ft.</p></td>
-<td><p>S</p></td>
-<td><p>6 cyl.</p></td>
-<td><p>Tiny</p></td>
-<td><p>1 lb.</p></td>
-<td><p>14</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Ruger Service-Six (.38S revolver)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>30 ft.</p></td>
-<td><p>S</p></td>
-<td><p>6 cyl.</p></td>
-<td><p>Small</p></td>
-<td><p>2 lb.</p></td>
-<td><p>14</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td><p>S&amp;W M29 (.44 magnum revolver)</p></td>
-<td><p>2d8</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>30 ft.</p></td>
-<td><p>S</p></td>
-<td><p>6 cyl.</p></td>
-<td><p>Med</p></td>
-<td><p>3 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>SITES M9 (9mm autoloader)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>30 ft.</p></td>
-<td><p>S</p></td>
-<td><p>8 box</p></td>
-<td><p>Tiny</p></td>
-<td><p>2 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Skorpion (.32 machine pistol)</p></td>
-<td><p>2d4</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>40 ft.</p></td>
-<td><p>S, A</p></td>
-<td><p>20 box</p></td>
-<td><p>Med</p></td>
-<td><p>4 lb.</p></td>
-<td><p>17</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="even">
-<td><p>TEC-9 (9mm machine pistol)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>40 ft.</p></td>
-<td><p>S or A</p></td>
-<td><p>32 box</p></td>
-<td><p>Med</p></td>
-<td><p>4 lb.</p></td>
-<td><p>14</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Walther PPK (.32 autoloader)</p></td>
-<td><p>2d4</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>30 ft.</p></td>
-<td><p>S</p></td>
-<td><p>7 box</p></td>
-<td><p>Small</p></td>
-<td><p>1 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p><strong>Longarms (require the Personal Firearms Proficiency
-feat)</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>AKM/AK-47 (7.62mmR assault rifle)</p></td>
-<td><p>2d8</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>70 ft.</p></td>
-<td><p>S, A</p></td>
-<td><p>30 box</p></td>
-<td><p>Large</p></td>
-<td><p>10 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Barrett Light Fifty (.50 sniper rifle)</p></td>
-<td><p>2d12</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>120 ft.</p></td>
-<td><p>S</p></td>
-<td><p>11 box</p></td>
-<td><p>Huge</p></td>
-<td><p>35 lb.</p></td>
-<td><p>22</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Benelli 121 M1 (12-gague shotgun)</p></td>
-<td><p>2d8</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>40 ft.</p></td>
-<td><p>S</p></td>
-<td><p>7 int</p></td>
-<td><p>Large</p></td>
-<td><p>8 lb.</p></td>
-<td><p>17</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Beretta M3P (12-gauge shotgun)</p></td>
-<td><p>2d8</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>30 ft.</p></td>
-<td><p>S</p></td>
-<td><p>5 box</p></td>
-<td><p>Large</p></td>
-<td><p>9 lb.</p></td>
-<td><p>16</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Browning BPS (10-gauge shotgun)</p></td>
-<td><p>2d10</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>30 ft.</p></td>
-<td><p>Single</p></td>
-<td><p>5 int.</p></td>
-<td><p>Large</p></td>
-<td><p>11 lb.</p></td>
-<td><p>16</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td><p>HK G3 (7.62mm assault rifle)</p></td>
-<td><p>2d10</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>90 ft.</p></td>
-<td><p>S, A</p></td>
-<td><p>20 box</p></td>
-<td><p>Large</p></td>
-<td><p>11 lb.</p></td>
-<td><p>19</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="even">
-<td><p>HK MP5<strong><sup>1</sup></strong><sup> </sup>(9mm submachine
-gun)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>50 ft.</p></td>
-<td><p>S, A</p></td>
-<td><p>30 box</p></td>
-<td><p>Large</p></td>
-<td><p>7 lb.</p></td>
-<td><p>20</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="odd">
-<td><p>HK MP5K (9mm submachine gun)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>40 ft.</p></td>
-<td><p>S, A</p></td>
-<td><p>15 box</p></td>
-<td><p>Med</p></td>
-<td><p>5 lb.</p></td>
-<td><p>19</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="even">
-<td><p>HK PSG1<strong><sup>1 </sup></strong>(7.62mm sniper
-rifle)</p></td>
-<td><p>2d10</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>90 ft.</p></td>
-<td><p>S</p></td>
-<td><p>5 box</p></td>
-<td><p>Large</p></td>
-<td><p>16 lb.</p></td>
-<td><p>22</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td><p>M16A2 (5.56mm assault rifle)</p></td>
-<td><p>2d8</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>80 ft.</p></td>
-<td><p>S, A</p></td>
-<td><p>30 box</p></td>
-<td><p>Large</p></td>
-<td><p>8 lb.</p></td>
-<td><p>16</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="even">
-<td><p>M4 Carbine (5.56mm assault rifle)</p></td>
-<td><p>2d8</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>60 ft.</p></td>
-<td><p>S, A</p></td>
-<td><p>30 box</p></td>
-<td><p>Large</p></td>
-<td><p>7 lb.</p></td>
-<td><p>16</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="odd">
-<td><p>M-60 (medium machine gun)</p></td>
-<td><p>2d10</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>100 ft.</p></td>
-<td><p>A</p></td>
-<td><p>Linked</p></td>
-<td><p>Huge</p></td>
-<td><p>22 lb.</p></td>
-<td><p>21</p></td>
-<td><p>Mil (+3)</p></td>
-</tr>
-<tr class="even">
-<td><p>Mossberg (12-gauge shotgun)</p></td>
-<td><p>2d8</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>30 ft.</p></td>
-<td><p>Single</p></td>
-<td><p>6 int.</p></td>
-<td><p>Large</p></td>
-<td><p>7 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Remington 700 (7.62mm hunting rifle)</p></td>
-<td><p>2d10</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>80 ft.</p></td>
-<td><p>Single</p></td>
-<td><p>5 int.</p></td>
-<td><p>Large</p></td>
-<td><p>8 lb.</p></td>
-<td><p>17</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Sawed-off shotgun (12-ga shotgun)</p></td>
-<td><p>2d8</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>10 ft.</p></td>
-<td><p>S</p></td>
-<td><p>2 int.</p></td>
-<td><p>Med</p></td>
-<td><p>4 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Illegal (+4)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Steyr AUG (5.56mm assault rifle)</p></td>
-<td><p>2d8</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>80 ft.</p></td>
-<td><p>S, A</p></td>
-<td><p>30 box</p></td>
-<td><p>Large</p></td>
-<td><p>9 lb.</p></td>
-<td><p>19</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="even">
-<td><p>Uzi (9mm submachine gun)</p></td>
-<td><p>2d6</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>40 ft.</p></td>
-<td><p>S, A</p></td>
-<td><p>20 box</p></td>
-<td><p>Large</p></td>
-<td><p>8 lb.</p></td>
-<td><p>18</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Winchester 94 (.444 hunting rifle)</p></td>
-<td><p>2d10</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>90 ft.</p></td>
-<td><p>S</p></td>
-<td><p>6 int.</p></td>
-<td><p>Large</p></td>
-<td><p>7 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p><strong>Heavy Weapons (each requires a specific Exotic Firearms
-Proficiency feat)</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>M2HB (heavy machine gun)</p></td>
-<td><p>2d12</p></td>
-<td><p>20</p></td>
-<td><p>Ballistic</p></td>
-<td><p>110 ft.</p></td>
-<td><p>A</p></td>
-<td><p>Linked</p></td>
-<td><p>Huge</p></td>
-<td><p>75 lb.</p></td>
-<td><p>22</p></td>
-<td><p>Mil (+3)</p></td>
-</tr>
-<tr class="odd">
-<td><p>M72A3 LAW (rocket launcher)</p></td>
-<td><p>10d6<strong><sup>2</sup></strong></p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>150 ft.</p></td>
-<td><p>1</p></td>
-<td><p>1 int.</p></td>
-<td><p>Large</p></td>
-<td><p>5 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Mil (+3)</p></td>
-</tr>
-<tr class="even">
-<td><p>M79 (grenade launcher)</p></td>
-<td><p>Varies<strong><sup>2</sup></strong></p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>70 ft.</p></td>
-<td><p>1</p></td>
-<td><p>1 int.</p></td>
-<td><p>Large</p></td>
-<td><p>7 lb.</p></td>
-<td><p>14</p></td>
-<td><p>Mil (+3)</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Other Ranged Weapons (Weapons Proficiency feat needed
-given in parentheses)</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Compound bow (Archaic)<strong><sup>2</sup></strong></p></td>
-<td><p>1d8</p></td>
-<td><p>20</p></td>
-<td><p>Piercing</p></td>
-<td><p>40 ft.</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>Large</p></td>
-<td><p>3 lb.</p></td>
-<td><p>10</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>Crossbow (Simple)</p></td>
-<td><p>1d10</p></td>
-<td><p>19–20</p></td>
-<td><p>Piercing</p></td>
-<td><p>40 ft.</p></td>
-<td><p>1</p></td>
-<td><p>1 int.</p></td>
-<td><p>Med</p></td>
-<td><p>7 lb.</p></td>
-<td><p>9</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>Flamethrower (no feat
-needed)<strong><sup>3</sup></strong></p></td>
-<td><p>3d6</p></td>
-<td><p>—</p></td>
-<td><p>Fire</p></td>
-<td><p>—</p></td>
-<td><p>1</p></td>
-<td><p>10 int.</p></td>
-<td><p>Large</p></td>
-<td><p>50 lb.</p></td>
-<td><p>17</p></td>
-<td><p>Mil (+3)</p></td>
-</tr>
-<tr class="even">
-<td><p>Javelin (Simple)</p></td>
-<td><p>1d6</p></td>
-<td><p>20</p></td>
-<td><p>Piercing</p></td>
-<td><p>30 ft.</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>Med</p></td>
-<td><p>2 lb.</p></td>
-<td><p>4</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>Pepper spray (Simple)</p></td>
-<td><p>Special<strong><sup>2</sup></strong></p></td>
-<td><p>—</p></td>
-<td><p>Special<strong><sup>2</sup></strong></p></td>
-<td><p>5 ft.</p></td>
-<td><p>1</p></td>
-<td><p>1 int.</p></td>
-<td><p>Tiny</p></td>
-<td><p>0.5 lb.</p></td>
-<td><p>5</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>Shuriken (Archaic)</p></td>
-<td><p>1</p></td>
-<td><p>20</p></td>
-<td><p>Piercing</p></td>
-<td><p>10 ft.</p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>Tiny</p></td>
-<td><p>0.5 lb.</p></td>
-<td><p>3</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>Taser (Simple)</p></td>
-<td><p>1d4<strong><sup>2</sup></strong></p></td>
-<td><p>—</p></td>
-<td><p>Electricity</p></td>
-<td><p>5 ft.</p></td>
-<td><p>1</p></td>
-<td><p>1 int.</p></td>
-<td><p>Small</p></td>
-<td><p>2 lb.</p></td>
-<td><p>7</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>Whip (Simple)</p></td>
-<td><p>1d2</p></td>
-<td><p>20</p></td>
-<td><p>Slashing</p></td>
-<td><p>15 ft.<sup>3</sup></p></td>
-<td><p>1</p></td>
-<td><p>—</p></td>
-<td><p>Small</p></td>
-<td><p>2 lb.</p></td>
-<td><p>4</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>1<sup> </sup>This mastercraft weapon grants a +1 bonus on attack
-rolls.</p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>2 This weapon does special damage. See the weapon
-description.</p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>3 See the description of this weapon for special rules.</p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-ranged-weapons">Table: Ranged Weapons</caption>
+  <thead>
+    <tr>
+      <th>Weapon</th>
+      <th>Damage</th>
+      <th>Critical</th>
+      <th>Damage Type</th>
+      <th>Range Increment</th>
+      <th>Rate of Fire</th>
+      <th>Magazine</th>
+      <th>Size</th>
+      <th>Weight</th>
+      <th>Purchase DC</th>
+      <th>Restriction</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th colspan="11">Handguns (require the Personal Firearms Proficiency feat)</th>
+    </tr>
+    <tr>
+      <td>Beretta 92F (9mm autoloader)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>40 ft.</td>
+      <td>S</td>
+      <td>15 box</td>
+      <td>Small</td>
+      <td>3 lb.</td>
+      <td>16</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Beretta 93R (9mm machine pistol)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>30 ft.</td>
+      <td>S,A</td>
+      <td>20 box</td>
+      <td>Med</td>
+      <td>3 lb.</td>
+      <td>18</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>Colt Double Eagle (10mm autoloader)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>30 ft.</td>
+      <td>S</td>
+      <td>9 box</td>
+      <td>Small</td>
+      <td>3 lb.</td>
+      <td>16</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Colt M1911 (.45 autoloader)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>30 ft.</td>
+      <td>S</td>
+      <td>7 box</td>
+      <td>Small</td>
+      <td>3 lb.</td>
+      <td>15</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Colt Python<sup>1</sup> (.357 revolver)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>40 ft.</td>
+      <td>S</td>
+      <td>6 cyl.</td>
+      <td>Med</td>
+      <td>3 lb.</td>
+      <td>5</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Derringer (.45)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>10 ft.</td>
+      <td>Single</td>
+      <td>2 int.</td>
+      <td>Tiny</td>
+      <td>1 lb.</td>
+      <td>14</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Desert Eagle (.50AE autoloader)</td>
+      <td>2d8</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>40 ft.</td>
+      <td>S</td>
+      <td>8 box</td>
+      <td>Med</td>
+      <td>4 lb.</td>
+      <td>18</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Glock 17<sup>1</sup> (9mm autoloader)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>30 ft.</td>
+      <td>S</td>
+      <td>17 box</td>
+      <td>Small</td>
+      <td>2 lb.</td>
+      <td>18</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Glock 20<sup>1</sup> (10mm autoloader)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>40 ft.</td>
+      <td>S</td>
+      <td>15 box</td>
+      <td>Small</td>
+      <td>3 lb.</td>
+      <td>18</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>MAC Ingram M10 (.45 machine pistol)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>40 ft.</td>
+      <td>S, A</td>
+      <td>30 box</td>
+      <td>Med</td>
+      <td>6 lb.</td>
+      <td>15</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>Pathfinder (.22 revolver)</td>
+      <td>2d4</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>20 ft.</td>
+      <td>S</td>
+      <td>6 cyl.</td>
+      <td>Tiny</td>
+      <td>1 lb.</td>
+      <td>14</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Ruger Service-Six (.38S revolver)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>30 ft.</td>
+      <td>S</td>
+      <td>6 cyl.</td>
+      <td>Small</td>
+      <td>2 lb.</td>
+      <td>14</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>S&amp;W M29 (.44 magnum revolver)</td>
+      <td>2d8</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>30 ft.</td>
+      <td>S</td>
+      <td>6 cyl.</td>
+      <td>Med</td>
+      <td>3 lb.</td>
+      <td>15</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>SITES M9 (9mm autoloader)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>30 ft.</td>
+      <td>S</td>
+      <td>8 box</td>
+      <td>Tiny</td>
+      <td>2 lb.</td>
+      <td>15</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Skorpion (.32 machine pistol)</td>
+      <td>2d4</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>40 ft.</td>
+      <td>S, A</td>
+      <td>20 box</td>
+      <td>Med</td>
+      <td>4 lb.</td>
+      <td>17</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>TEC-9 (9mm machine pistol)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>40 ft.</td>
+      <td>S or A</td>
+      <td>32 box</td>
+      <td>Med</td>
+      <td>4 lb.</td>
+      <td>14</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>Walther PPK (.32 autoloader)</td>
+      <td>2d4</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>30 ft.</td>
+      <td>S</td>
+      <td>7 box</td>
+      <td>Small</td>
+      <td>1 lb.</td>
+      <td>15</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <th colspan="11">Longarms (require the Personal Firearms Proficiency feat)</th>
+    </tr>
+    <tr>
+      <td>AKM/AK-47 (7.62mmR assault rifle)</td>
+      <td>2d8</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>70 ft.</td>
+      <td>S, A</td>
+      <td>30 box</td>
+      <td>Large</td>
+      <td>10 lb.</td>
+      <td>15</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>Barrett Light Fifty (.50 sniper rifle)</td>
+      <td>2d12</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>120 ft.</td>
+      <td>S</td>
+      <td>11 box</td>
+      <td>Huge</td>
+      <td>35 lb.</td>
+      <td>22</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Benelli 121 M1 (12-gague shotgun)</td>
+      <td>2d8</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>40 ft.</td>
+      <td>S</td>
+      <td>7 int</td>
+      <td>Large</td>
+      <td>8 lb.</td>
+      <td>17</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Beretta M3P (12-gauge shotgun)</td>
+      <td>2d8</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>30 ft.</td>
+      <td>S</td>
+      <td>5 box</td>
+      <td>Large</td>
+      <td>9 lb.</td>
+      <td>16</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Browning BPS (10-gauge shotgun)</td>
+      <td>2d10</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>30 ft.</td>
+      <td>Single</td>
+      <td>5 int.</td>
+      <td>Large</td>
+      <td>11 lb.</td>
+      <td>16</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>HK G3 (7.62mm assault rifle)</td>
+      <td>2d10</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>90 ft.</td>
+      <td>S, A</td>
+      <td>20 box</td>
+      <td>Large</td>
+      <td>11 lb.</td>
+      <td>19</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>HK MP5<sup>1</sup> (9mm submachine gun)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>50 ft.</td>
+      <td>S, A</td>
+      <td>30 box</td>
+      <td>Large</td>
+      <td>7 lb.</td>
+      <td>20</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>HK MP5K (9mm submachine gun)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>40 ft.</td>
+      <td>S, A</td>
+      <td>15 box</td>
+      <td>Med</td>
+      <td>5 lb.</td>
+      <td>19</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>HK PSG1<sup>1</sup> (7.62mm sniper rifle)</td>
+      <td>2d10</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>90 ft.</td>
+      <td>S</td>
+      <td>5 box</td>
+      <td>Large</td>
+      <td>16 lb.</td>
+      <td>22</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>M16A2 (5.56mm assault rifle)</td>
+      <td>2d8</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>80 ft.</td>
+      <td>S, A</td>
+      <td>30 box</td>
+      <td>Large</td>
+      <td>8 lb.</td>
+      <td>16</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>M4 Carbine (5.56mm assault rifle)</td>
+      <td>2d8</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>60 ft.</td>
+      <td>S, A</td>
+      <td>30 box</td>
+      <td>Large</td>
+      <td>7 lb.</td>
+      <td>16</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>M-60 (medium machine gun)</td>
+      <td>2d10</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>100 ft.</td>
+      <td>A</td>
+      <td>Linked</td>
+      <td>Huge</td>
+      <td>22 lb.</td>
+      <td>21</td>
+      <td>Mil (+3)</td>
+    </tr>
+    <tr>
+      <td>Mossberg (12-gauge shotgun)</td>
+      <td>2d8</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>30 ft.</td>
+      <td>Single</td>
+      <td>6 int.</td>
+      <td>Large</td>
+      <td>7 lb.</td>
+      <td>15</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Remington 700 (7.62mm hunting rifle)</td>
+      <td>2d10</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>80 ft.</td>
+      <td>Single</td>
+      <td>5 int.</td>
+      <td>Large</td>
+      <td>8 lb.</td>
+      <td>17</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Sawed-off shotgun (12-ga shotgun)</td>
+      <td>2d8</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>10 ft.</td>
+      <td>S</td>
+      <td>2 int.</td>
+      <td>Med</td>
+      <td>4 lb.</td>
+      <td>15</td>
+      <td>Illegal (+4)</td>
+    </tr>
+    <tr>
+      <td>Steyr AUG (5.56mm assault rifle)</td>
+      <td>2d8</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>80 ft.</td>
+      <td>S, A</td>
+      <td>30 box</td>
+      <td>Large</td>
+      <td>9 lb.</td>
+      <td>19</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>Uzi (9mm submachine gun)</td>
+      <td>2d6</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>40 ft.</td>
+      <td>S, A</td>
+      <td>20 box</td>
+      <td>Large</td>
+      <td>8 lb.</td>
+      <td>18</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>Winchester 94 (.444 hunting rifle)</td>
+      <td>2d10</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>90 ft.</td>
+      <td>S</td>
+      <td>6 int.</td>
+      <td>Large</td>
+      <td>7 lb.</td>
+      <td>15</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <th colspan="11">Heavy Weapons (each requires a specific Exotic Firearms Proficiency feat)</th>
+    </tr>
+    <tr>
+      <td>M2HB (heavy machine gun)</td>
+      <td>2d12</td>
+      <td>20</td>
+      <td>Ballistic</td>
+      <td>110 ft.</td>
+      <td>A</td>
+      <td>Linked</td>
+      <td>Huge</td>
+      <td>75 lb.</td>
+      <td>22</td>
+      <td>Mil (+3)</td>
+    </tr>
+    <tr>
+      <td>M72A3 LAW (rocket launcher)</td>
+      <td>10d6<sup>2</sup></td>
+      <td>—</td>
+      <td>—</td>
+      <td>150 ft.</td>
+      <td>1</td>
+      <td>1 int.</td>
+      <td>Large</td>
+      <td>5 lb.</td>
+      <td>15</td>
+      <td>Mil (+3)</td>
+    </tr>
+    <tr>
+      <td>M79 (grenade launcher)</td>
+      <td>Varies<sup>2</sup></td>
+      <td>—</td>
+      <td>—</td>
+      <td>70 ft.</td>
+      <td>1</td>
+      <td>1 int.</td>
+      <td>Large</td>
+      <td>7 lb.</td>
+      <td>14</td>
+      <td>Mil (+3)</td>
+    </tr>
+    <tr>
+      <th colspan="11">Other Ranged Weapons (Weapons Proficiency feat needed given in parentheses)</th>
+    </tr>
+    <tr>
+      <td>Compound bow (Archaic)<sup>2</sup></td>
+      <td>1d8</td>
+      <td>20</td>
+      <td>Piercing</td>
+      <td>40 ft.</td>
+      <td>1</td>
+      <td>—</td>
+      <td>Large</td>
+      <td>3 lb.</td>
+      <td>10</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Crossbow (Simple)</td>
+      <td>1d10</td>
+      <td>19–20</td>
+      <td>Piercing</td>
+      <td>40 ft.</td>
+      <td>1</td>
+      <td>1 int.</td>
+      <td>Med</td>
+      <td>7 lb.</td>
+      <td>9</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Flamethrower (no feat needed)<sup>3</sup></td>
+      <td>3d6</td>
+      <td>—</td>
+      <td>Fire</td>
+      <td>—</td>
+      <td>1</td>
+      <td>10 int.</td>
+      <td>Large</td>
+      <td>50 lb.</td>
+      <td>17</td>
+      <td>Mil (+3)</td>
+    </tr>
+    <tr>
+      <td>Javelin (Simple)</td>
+      <td>1d6</td>
+      <td>20</td>
+      <td>Piercing</td>
+      <td>30 ft.</td>
+      <td>1</td>
+      <td>—</td>
+      <td>Med</td>
+      <td>2 lb.</td>
+      <td>4</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Pepper spray (Simple)</td>
+      <td>Special<sup>2</sup></td>
+      <td>—</td>
+      <td>Special<sup>2</sup></td>
+      <td>5 ft.</td>
+      <td>1</td>
+      <td>1 int.</td>
+      <td>Tiny</td>
+      <td>0.5 lb.</td>
+      <td>5</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Shuriken (Archaic)</td>
+      <td>1</td>
+      <td>20</td>
+      <td>Piercing</td>
+      <td>10 ft.</td>
+      <td>1</td>
+      <td>—</td>
+      <td>Tiny</td>
+      <td>0.5 lb.</td>
+      <td>3</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Taser (Simple)</td>
+      <td>1d4<sup>2</sup></td>
+      <td>—</td>
+      <td>Electricity</td>
+      <td>5 ft.</td>
+      <td>1</td>
+      <td>1 int.</td>
+      <td>Small</td>
+      <td>2 lb.</td>
+      <td>7</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Whip (Simple)</td>
+      <td>1d2</td>
+      <td>20</td>
+      <td>Slashing</td>
+      <td>15 ft.<sup>3</sup></td>
+      <td>1</td>
+      <td>—</td>
+      <td>Small</td>
+      <td>2 lb.</td>
+      <td>4</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td colspan="11">1 This mastercraft weapon grants a +1 bonus on attack rolls.</td>
+    </tr>
+    <tr>
+      <td colspan="11">2 This weapon does special damage. See the weapon description.</td>
+    </tr>
+    <tr>
+      <td colspan="11">3 See the description of this weapon for special rules.</td>
+    </tr>
+  </tbody>
 </table>
 
 ## Handguns
@@ -1261,27 +977,89 @@ When using a whip, a character gets a +2 bonus on your opposed attack roll when 
 
 Ammunition for firearms and other ranged weapons is covered on Table: Ammunition.
 
-| **Table: Ammunition**          |                 |
-|--------------------------------|-----------------|
-| **Ammunition Type (Quantity)** | **Purchase DC** |
-| 5.56mm (20)                    | 4               |
-| 7.62mm (20)                    | 4               |
-| 7.62mmR (20)                   | 4               |
-| .444 caliber (20)              | 6               |
-| .50 caliber (20)               | 6               |
-| 9mm (50)                       | 5               |
-| 10mm (50)                      | 5               |
-| .22 caliber (50)               | 4               |
-| .32 caliber (50)               | 5               |
-| .38 special (50)               | 5               |
-| .357 caliber (50)              | 5               |
-| .44 caliber (50)               | 5               |
-| .45 caliber (50)               | 5               |
-| .50AE caliber (50)             | 6               |
-| 10-gauge buckshot (10)         | 5               |
-| 12-gauge buckshot (10)         | 4               |
-| Arrow (12)                     | 8               |
-| Crossbow bolt (12)             | 7               |
+<table>
+  <caption id="table-ammunition">Table: Ammunition</caption>
+  <thead>
+    <tr>
+      <th>Ammunition Type (Quantity)</th>
+      <th>Purchase DC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>5.56mm (20)</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>7.62mm (20)</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>7.62mmR (20)</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>.444 caliber (20)</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>.50 caliber (20)</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>9mm (50)</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>10mm (50)</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>.22 caliber (50)</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>.32 caliber (50)</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>.38 special (50)</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>.357 caliber (50)</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>.44 caliber (50)</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>.45 caliber (50)</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>.50AE caliber (50)</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>10-gauge buckshot (10)</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>12-gauge buckshot (10)</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>Arrow (12)</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>Crossbow bolt (12)</td>
+      <td>7</td>
+    </tr>
+  </tbody>
+</table>
 
 ### 5.56mm, 7.62mm, 7.62mmR, .444, .50
 
@@ -1361,375 +1139,190 @@ A Small or smaller weapon is considered a light weapon. It can be used one-hande
 **Restriction:** The restriction rating for the weapon, if any, and the appropriate black market purchase DC modifier. Remember to apply this modifier to the purchase DC when making a Wealth check to acquire the weapon on the black market.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h3>Table: Explosives and Splash Weapons</h3></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><h2>Grenades and Explosives</h2></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Weapon</strong></p></td>
-<td><p><strong>Damage</strong></p></td>
-<td><p><strong>Critical</strong></p></td>
-<td><p><strong>Damage Type</strong></p></td>
-<td><p><strong>Burst Radius</strong></p></td>
-<td><p><strong>Reflex DC</strong></p></td>
-<td><p><strong>Range Increment</strong></p></td>
-<td><p><strong>Size</strong></p></td>
-<td><p><strong>Weight</strong></p></td>
-<td><p><strong>Purchase DC</strong></p></td>
-<td><p><strong>Restriction</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>40mm fragmentation grenade</p></td>
-<td><p>3d6</p></td>
-<td><p>—</p></td>
-<td><p>Slashing</p></td>
-<td><p>10 ft.</p></td>
-<td><p>15</p></td>
-<td><p>—</p></td>
-<td><p>Tiny</p></td>
-<td><p>1 lb.</p></td>
-<td><p>16</p></td>
-<td><p>Mil (+3)</p></td>
-</tr>
-<tr class="even">
-<td><p>C4/Semtex</p></td>
-<td><p>4d6</p></td>
-<td><p>—</p></td>
-<td><p>Concussion</p></td>
-<td><p>10 ft.</p></td>
-<td><p>18</p></td>
-<td><p>—</p></td>
-<td><p>Small</p></td>
-<td><p>1 lb.</p></td>
-<td><p>12</p></td>
-<td><p>Mil (+3)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Det cord</p></td>
-<td><p>2d6</p></td>
-<td><p>—</p></td>
-<td><p>Fire</p></td>
-<td><p>See text</p></td>
-<td><p>12</p></td>
-<td><p>—</p></td>
-<td><p>Med</p></td>
-<td><p>2 lb.</p></td>
-<td><p>8</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="even">
-<td><p>Dynamite</p></td>
-<td><p>2d6</p></td>
-<td><p>—</p></td>
-<td><p>Concussion</p></td>
-<td><p>5 ft.</p></td>
-<td><p>15</p></td>
-<td><p>10 ft.</p></td>
-<td><p>Tiny</p></td>
-<td><p>1 lb.</p></td>
-<td><p>12</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Fragmentation grenade</p></td>
-<td><p>4d6</p></td>
-<td><p>—</p></td>
-<td><p>Slashing</p></td>
-<td><p>20 ft.</p></td>
-<td><p>15</p></td>
-<td><p>10 ft.</p></td>
-<td><p>Tiny</p></td>
-<td><p>1 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Mil (+3)</p></td>
-</tr>
-<tr class="even">
-<td><p>Smoke grenade</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>See text</p></td>
-<td><p>—</p></td>
-<td><p>10 ft.</p></td>
-<td><p>Small</p></td>
-<td><p>2 lb.</p></td>
-<td><p>10</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>Tear gas grenade</p></td>
-<td><p>See text</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>See text</p></td>
-<td><p>—</p></td>
-<td><p>10 ft.</p></td>
-<td><p>Small</p></td>
-<td><p>2 lb.</p></td>
-<td><p>12</p></td>
-<td><p>Res (+2)</p></td>
-</tr>
-<tr class="even">
-<td><p>Thermite grenade</p></td>
-<td><p>6d6</p></td>
-<td><p>—</p></td>
-<td><p>Fire</p></td>
-<td><p>5 ft.</p></td>
-<td><p>12</p></td>
-<td><p>10 ft.</p></td>
-<td><p>Small</p></td>
-<td><p>2 lb.</p></td>
-<td><p>17</p></td>
-<td><p>Mil (+3)</p></td>
-</tr>
-<tr class="odd">
-<td><p>White phosphorus grenade</p></td>
-<td><p>2d6</p></td>
-<td><p>—</p></td>
-<td><p>Fire</p></td>
-<td><p>20 ft.</p></td>
-<td><p>12</p></td>
-<td><p>10 ft.</p></td>
-<td><p>Small</p></td>
-<td><p>2 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Mil (+3)</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><h3>Splash Weapons</h3></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p><strong>Weapon</strong></p></td>
-<td><p><strong>Direct Hit Damage</strong></p></td>
-<td><p><strong>Splash Damage</strong></p></td>
-<td><p><strong>Critical<sup>2</sup></strong></p></td>
-<td><p><strong>Damage Type</strong></p></td>
-<td><p><strong>Reflex DC</strong></p></td>
-<td><p><strong>Range Increment</strong></p></td>
-<td><p><strong>Size</strong></p></td>
-<td><p><strong>Weight</strong></p></td>
-<td><p><strong>Purchase DC</strong></p></td>
-<td><h5>Restriction</h5></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>Acid, mild</p></td>
-<td><p>1d6</p></td>
-<td><p>1</p></td>
-<td><p>20</p></td>
-<td><p>Acid</p></td>
-<td><p>—</p></td>
-<td><p>10 ft.</p></td>
-<td><p>Tiny</p></td>
-<td><p>1 lb.</p></td>
-<td><p>6</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>Molotov cocktail<strong><sup>1</sup></strong><sup>
-</sup>1d6</p></td>
-<td><p>1</p></td>
-<td><p>20</p></td>
-<td><p>Fire</p></td>
-<td><p>—</p></td>
-<td><p>10 ft.</p></td>
-<td><p>Small</p></td>
-<td><p>1 lb.</p></td>
-<td><p>3</p></td>
-<td><p>—</p></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>1 This weapon cannot be purchased as an item; the purchase DC
-given is for the weapon’s components.</p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>2 Threat range applies to direct hits only; splash damage does
-not threaten a critical hit.</p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-explosives-and-splash-weapons">Table: Explosives and Splash Weapons</caption>
+  <tbody>
+    <tr>
+      <th colspan="11">Grenades and Explosives</th>
+    </tr>
+    <tr>
+      <th>Weapon</th>
+      <th>Damage</th>
+      <th>Critical</th>
+      <th>Damage Type</th>
+      <th>Burst Radius</th>
+      <th>Reflex DC</th>
+      <th>Range Increment</th>
+      <th>Size</th>
+      <th>Weight</th>
+      <th>Purchase DC</th>
+      <th>Restriction</th>
+    </tr>
+    <tr>
+      <td>40mm fragmentation grenade</td>
+      <td>3d6</td>
+      <td>—</td>
+      <td>Slashing</td>
+      <td>10 ft.</td>
+      <td>15</td>
+      <td>—</td>
+      <td>Tiny</td>
+      <td>1 lb.</td>
+      <td>16</td>
+      <td>Mil (+3)</td>
+    </tr>
+    <tr>
+      <td>C4/Semtex</td>
+      <td>4d6</td>
+      <td>—</td>
+      <td>Concussion</td>
+      <td>10 ft.</td>
+      <td>18</td>
+      <td>—</td>
+      <td>Small</td>
+      <td>1 lb.</td>
+      <td>12</td>
+      <td>Mil (+3)</td>
+    </tr>
+    <tr>
+      <td>Det cord</td>
+      <td>2d6</td>
+      <td>—</td>
+      <td>Fire</td>
+      <td>See text</td>
+      <td>12</td>
+      <td>—</td>
+      <td>Med</td>
+      <td>2 lb.</td>
+      <td>8</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>Dynamite</td>
+      <td>2d6</td>
+      <td>—</td>
+      <td>Concussion</td>
+      <td>5 ft.</td>
+      <td>15</td>
+      <td>10 ft.</td>
+      <td>Tiny</td>
+      <td>1 lb.</td>
+      <td>12</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Fragmentation grenade</td>
+      <td>4d6</td>
+      <td>—</td>
+      <td>Slashing</td>
+      <td>20 ft.</td>
+      <td>15</td>
+      <td>10 ft.</td>
+      <td>Tiny</td>
+      <td>1 lb.</td>
+      <td>15</td>
+      <td>Mil (+3)</td>
+    </tr>
+    <tr>
+      <td>Smoke grenade</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>See text</td>
+      <td>—</td>
+      <td>10 ft.</td>
+      <td>Small</td>
+      <td>2 lb.</td>
+      <td>10</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Tear gas grenade</td>
+      <td>See text</td>
+      <td>—</td>
+      <td>—</td>
+      <td>See text</td>
+      <td>—</td>
+      <td>10 ft.</td>
+      <td>Small</td>
+      <td>2 lb.</td>
+      <td>12</td>
+      <td>Res (+2)</td>
+    </tr>
+    <tr>
+      <td>Thermite grenade</td>
+      <td>6d6</td>
+      <td>—</td>
+      <td>Fire</td>
+      <td>5 ft.</td>
+      <td>12</td>
+      <td>10 ft.</td>
+      <td>Small</td>
+      <td>2 lb.</td>
+      <td>17</td>
+      <td>Mil (+3)</td>
+    </tr>
+    <tr>
+      <td>White phosphorus grenade</td>
+      <td>2d6</td>
+      <td>—</td>
+      <td>Fire</td>
+      <td>20 ft.</td>
+      <td>12</td>
+      <td>10 ft.</td>
+      <td>Small</td>
+      <td>2 lb.</td>
+      <td>15</td>
+      <td>Mil (+3)</td>
+    </tr>
+    <tr>
+      <th>Splash Weapons</th>
+    </tr>
+    <tr>
+      <th>Weapon</th>
+      <th>Direct Hit Damage</th>
+      <th>Splash Damage</th>
+      <th>Critical<sup>2</sup></th>
+      <th>Damage Type</th>
+      <th>Reflex DC</th>
+      <th>Range Increment</th>
+      <th>Size</th>
+      <th>Weight</th>
+      <th>Purchase DC</th>
+      <th>Restriction</th>
+    </tr>
+    <tr>
+      <td>Acid, mild</td>
+      <td>1d6</td>
+      <td>1</td>
+      <td>20</td>
+      <td>Acid</td>
+      <td>—</td>
+      <td>10 ft.</td>
+      <td>Tiny</td>
+      <td>1 lb.</td>
+      <td>6</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Molotov cocktail<sup>1</sup> 1d6</td>
+      <td>1</td>
+      <td>20</td>
+      <td>Fire</td>
+      <td>—</td>
+      <td>10 ft.</td>
+      <td>Small</td>
+      <td>1 lb.</td>
+      <td>3</td>
+      <td>—</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>1 This weapon cannot be purchased as an item; the purchase DC given is for the weapon’s components.</td>
+    </tr>
+    <tr>
+      <td>2 Threat range applies to direct hits only; splash damage does not threaten a critical hit.</td>
+    </tr>
+  </tbody>
 </table>
 
 ## Grenades and Explosives
@@ -1867,7 +1460,7 @@ A Small or smaller weapon is considered a light weapon. It can be used one-hande
   </thead>
   <tbody>
     <tr>
-      <th colspan=9>Simple Weapons (require the Simple Weapons Proficiency feat)</th>
+      <th colspan="9">Simple Weapons (require the Simple Weapons Proficiency feat)</th>
     </tr>
     <tr>
       <td>Brass knuckles</td>
@@ -1958,7 +1551,7 @@ A Small or smaller weapon is considered a light weapon. It can be used one-hande
       <td>—</td>
     </tr>
     <tr>
-      <td>Stun gun**<sup>1</sup>**</td>
+      <td>Stun gun<sup>1</sup></td>
       <td>1d3</td>
       <td>20</td>
       <td>Electricity</td>
@@ -1969,7 +1562,7 @@ A Small or smaller weapon is considered a light weapon. It can be used one-hande
       <td>—</td>
     </tr>
     <tr>
-      <td>Tonfa**<sup>1</sup>**</td>
+      <td>Tonfa<sup>1</sup></td>
       <td>1d4</td>
       <td>20</td>
       <td>Bludgeoning</td>
@@ -1978,11 +1571,12 @@ A Small or smaller weapon is considered a light weapon. It can be used one-hande
       <td>2 lb.</td>
       <td>6</td>
       <td>—</td>
-    <tr>
-      <th colspan=9>Archaic Weapons (require the Archaic Weapons Proficiency feat)</th>
     </tr>
     <tr>
-      <td>Bayonet (fixed)**<sup>1</sup>**</td>
+      <th colspan="9">Archaic Weapons (require the Archaic Weapons Proficiency feat)</th>
+    </tr>
+    <tr>
+      <td>Bayonet (fixed)<sup>1</sup></td>
       <td>1d4/1d6</td>
       <td>20</td>
       <td>Piercing</td>
@@ -2059,7 +1653,7 @@ A Small or smaller weapon is considered a light weapon. It can be used one-hande
       <td>—</td>
     </tr>
     <tr>
-      <td>Sword cane**<sup>1</sup>**</td>
+      <td>Sword cane<sup>1</sup></td>
       <td>1d6</td>
       <td>18–20</td>
       <td>Piercing</td>
@@ -2068,11 +1662,12 @@ A Small or smaller weapon is considered a light weapon. It can be used one-hande
       <td>3 lb.</td>
       <td>9</td>
       <td>—</td>
-    <tr>
-      <th colspan=9>Exotic Melee Weapons (each requires a specific Exotic Melee Weapon Proficiency feat)</th>
     </tr>
     <tr>
-      <td>Chain**<sup>1</sup></td>
+      <th colspan="9">Exotic Melee Weapons (each requires a specific Exotic Melee Weapon Proficiency feat)</th>
+    </tr>
+    <tr>
+      <td>Chain<sup>1</sup></td>
       <td>1d6/1d6</td>
       <td>20</td>
       <td>Bludgeoning</td>
@@ -2138,7 +1733,7 @@ A Small or smaller weapon is considered a light weapon. It can be used one-hande
       <td>—</td>
     </tr>
     <tr>
-      <td>Three-section staff**<sup>1</sup>**<sup>\ </sup></td>
+      <td>Three-section staff<sup>1</sup></td>
       <td>1d10/1d10</td>
       <td>20</td>
       <td>Bludgeoning</td>
@@ -2148,9 +1743,10 @@ A Small or smaller weapon is considered a light weapon. It can be used one-hande
       <td>4</td>
       <td>—</td>
     </tr>
+  </tbody>
   <tfoot>
     <tr>
-      <td colspan=9>1<sup>\ </sup>See the description of this weapon for special rules.<td>
+      <td colspan="9">1 See the description of this weapon for special rules.</td>
     </tr>
   </tfoot>
 </table>
@@ -2290,78 +1886,56 @@ Any portable object can be used as a weapon in a pinch. In most cases, an object
 A character takes a –4 penalty on his or her attack roll when wielding or throwing an improvised weapon. An improvised weapon is not considered simple, archaic, or exotic, so weapon proficiency feats cannot offset the –4 penalty.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Table: Improvised Weapon Damage by Size</strong></p></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Object Size</strong></p></td>
-<td><p><strong>Examples</strong></p></td>
-<td><h6>Damage</h6></td>
-</tr>
-<tr class="even">
-<td><p>Diminutive</p></td>
-<td><p>Ashtray, CD disk case, crystal paperweight</p></td>
-<td><p>1</p></td>
-</tr>
-<tr class="odd">
-<td><p>Tiny</p></td>
-<td><p>Fist-sized rock, mug, screwdriver, softball, flashlight,
-wrench</p></td>
-<td><p>1d2</p></td>
-</tr>
-<tr class="even">
-<td><p>Small</p></td>
-<td><p>Bottle, drill, fire extinguisher, flower pot, helmet, metal
-hubcap, vase</p></td>
-<td><p>1d3</p></td>
-</tr>
-<tr class="odd">
-<td><p>Medium-size</p></td>
-<td><p>Bar stool, brick, briefcase, bowling ball, garbage can lid,
-hockey stick, nail gun</p></td>
-<td><p>1d4</p></td>
-</tr>
-<tr class="even">
-<td><p>Large</p></td>
-<td><p>Empty garbage can, guitar, computer monitor, office chair, tire
-iron</p></td>
-<td><p>1d6</p></td>
-</tr>
-<tr class="odd">
-<td><p>Huge</p></td>
-<td><p>10-foot ladder, mailbox, oil barrel, park bench,
-sawhorse</p></td>
-<td><p>1d8</p></td>
-</tr>
-<tr class="even">
-<td><p>Gargantuan</p></td>
-<td><p>Desk, dumpster, file cabinet, large sofa, soda machine</p></td>
-<td><p>2d6</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>Colossal</p></td>
-<td><p>Junked vehicle, stoplight, telephone pole</p></td>
-<td><p>2d8</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-improvised-weapon-damage-by-size">Table: Improvised Weapon Damage by Size</caption>
+  <thead>
+    <tr>
+      <th>Object Size</th>
+      <th>Examples</th>
+      <th>Damage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Diminutive</td>
+      <td>Ashtray, CD disk case, crystal paperweight</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Tiny</td>
+      <td>Fist-sized rock, mug, screwdriver, softball, flashlight, wrench</td>
+      <td>1d2</td>
+    </tr>
+    <tr>
+      <td>Small</td>
+      <td>Bottle, drill, fire extinguisher, flower pot, helmet, metal hubcap, vase</td>
+      <td>1d3</td>
+    </tr>
+    <tr>
+      <td>Medium-size</td>
+      <td>Bar stool, brick, briefcase, bowling ball, garbage can lid, hockey stick, nail gun</td>
+      <td>1d4</td>
+    </tr>
+    <tr>
+      <td>Large</td>
+      <td>Empty garbage can, guitar, computer monitor, office chair, tire iron</td>
+      <td>1d6</td>
+    </tr>
+    <tr>
+      <td>Huge</td>
+      <td>10-foot ladder, mailbox, oil barrel, park bench, sawhorse</td>
+      <td>1d8</td>
+    </tr>
+    <tr>
+      <td>Gargantuan</td>
+      <td>Desk, dumpster, file cabinet, large sofa, soda machine</td>
+      <td>2d6</td>
+    </tr>
+    <tr>
+      <td>Colossal</td>
+      <td>Junked vehicle, stoplight, telephone pole</td>
+      <td>2d8</td>
+    </tr>
+  </tbody>
 </table>
 
 A character can effectively wield or throw an object of his or her size category or smaller using one hand. A character can effectively wield or throw an object one size category larger than him or herself using two hands. An improvised thrown weapon has a range increment of 10 feet. Increase the range increment for creatures of Large size or larger as follows: Large 15 feet, Huge 30 feet, Gargantuan 60 feet, Colossal 120 feet.
@@ -2376,7 +1950,7 @@ Body armor comes in a variety of shapes and sizes, providing varying degrees of 
 
 Three feats cover proficiency in the use of armor: Armor Proficiency (light), Armor Proficiency (medium), and Armor Proficiency (heavy).
 
-## Armor Table
+### Armor Table
 
 Armor is described by a number of statistics, as shown on Table: Armor.
 
@@ -2409,342 +1983,234 @@ Even if A character’s Dexterity bonus drops to +0 because of armor, the charac
 **Restriction:** The restriction rating for the armor, if any, and the appropriate black market purchase DC modifier. Remember to apply this modifier to the purchase DC when making a Wealth check to acquire the armor on the black market.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Table: Armor</strong></p></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><h3>Armor</h3></td>
-<td><h3>Type</h3></td>
-<td><h3>Equipment Bonus</h3></td>
-<td><h3>Nonprof. Bonus</h3></td>
-<td><h3>Maximum Dex Bonus</h3></td>
-<td><h3>Armor Penalty</h3></td>
-<td><h3>Speed (30 ft.)</h3></td>
-<td><h3>Weight</h3></td>
-<td><h3>Purchase DC</h3></td>
-<td><h3>Restriction</h3></td>
-</tr>
-<tr class="even">
-<td><h2>Light Armor</h2></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Leather jacket</p></td>
-<td><p>Impromptu</p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-<td><p>+8</p></td>
-<td><p>–0</p></td>
-<td><p>30</p></td>
-<td><p>4 lb.</p></td>
-<td><p>10</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Leather armor</p></td>
-<td><p>Archaic</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+6</p></td>
-<td><p>–0</p></td>
-<td><p>30</p></td>
-<td><p>15 lb.</p></td>
-<td><p>12</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td><p>Light undercover shirt</p></td>
-<td><p>Concealable</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+7</p></td>
-<td><p>–0</p></td>
-<td><p>30</p></td>
-<td><p>2 lb.</p></td>
-<td><p>13</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td><p>Pull-up pouch vest</p></td>
-<td><p>Concealable</p></td>
-<td><p>+2</p></td>
-<td><p>+1</p></td>
-<td><p>+6</p></td>
-<td><p>–1</p></td>
-<td><p>30</p></td>
-<td><p>2 lb.</p></td>
-<td><p>13</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Undercover vest</p></td>
-<td><p>Concealable</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>+5</p></td>
-<td><p>–2</p></td>
-<td><p>30</p></td>
-<td><p>3 lb.</p></td>
-<td><p>14</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><h2>Medium Armor</h2></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Concealable vest</p></td>
-<td><p>Concealable</p></td>
-<td><p>+4</p></td>
-<td><p>+2</p></td>
-<td><p>+4</p></td>
-<td><p>–3</p></td>
-<td><p>25</p></td>
-<td><p>4 lb.</p></td>
-<td><p>15</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Chainmail shirt</p></td>
-<td><p>Archaic</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>–5</p></td>
-<td><p>20</p></td>
-<td><p>40 lb.</p></td>
-<td><p>18</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td><p>Light-duty vest</p></td>
-<td><p>Tactical</p></td>
-<td><p>+5</p></td>
-<td><p>+2</p></td>
-<td><p>+3</p></td>
-<td><p>–4</p></td>
-<td><p>25</p></td>
-<td><p>8 lb.</p></td>
-<td><p>16</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Tactical vest</p></td>
-<td><p>Tactical</p></td>
-<td><p>+6</p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-<td><p>–5</p></td>
-<td><p>25</p></td>
-<td><p>10 lb.</p></td>
-<td><p>17</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><h2>Heavy Armor</h2></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Special response vest</p></td>
-<td><p>Tactical</p></td>
-<td><p>+7</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>–6</p></td>
-<td><p>20</p></td>
-<td><p>15 lb.</p></td>
-<td><p>18</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="even">
-<td><p>Plate mail</p></td>
-<td><p>Archaic</p></td>
-<td><p>+8</p></td>
-<td><p>+3</p></td>
-<td><p>+1</p></td>
-<td><p>–6</p></td>
-<td><p>20</p></td>
-<td><p>50 lb.</p></td>
-<td><p>23</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>Forced entry unit</p></td>
-<td><p>Tactical</p></td>
-<td><p>+9</p></td>
-<td><p>+3</p></td>
-<td><p>+0</p></td>
-<td><p>–8</p></td>
-<td><p>20</p></td>
-<td><p>20 lb.</p></td>
-<td><p>19</p></td>
-<td><p>Lic (+1)</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="table-armor">Table: Armor</caption>
+  <thead>
+    <tr>
+      <th>Armor</th>
+      <th>Type</th>
+      <th>Equipment Bonus</th>
+      <th>Nonprof. Bonus</th>
+      <th>Maximum Dex Bonus</th>
+      <th>Armor Penalty</th>
+      <th>Speed (30 ft.)</th>
+      <th>Weight</th>
+      <th>Purchase DC</th>
+      <th>Restriction</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th colspan="10">Light Armor</th>
+    </tr>
+    <tr>
+      <td>Leather jacket</td>
+      <td>Impromptu</td>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+8</td>
+      <td>–0</td>
+      <td>30</td>
+      <td>4 lb.</td>
+      <td>10</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Leather armor</td>
+      <td>Archaic</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+6</td>
+      <td>–0</td>
+      <td>30</td>
+      <td>15 lb.</td>
+      <td>12</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Light undercover shirt</td>
+      <td>Concealable</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+7</td>
+      <td>–0</td>
+      <td>30</td>
+      <td>2 lb.</td>
+      <td>13</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Pull-up pouch vest</td>
+      <td>Concealable</td>
+      <td>+2</td>
+      <td>+1</td>
+      <td>+6</td>
+      <td>–1</td>
+      <td>30</td>
+      <td>2 lb.</td>
+      <td>13</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Undercover vest</td>
+      <td>Concealable</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+5</td>
+      <td>–2</td>
+      <td>30</td>
+      <td>3 lb.</td>
+      <td>14</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <th colspan="10">Medium Armor</th>
+    </tr>
+    <tr>
+      <td>Concealable vest</td>
+      <td>Concealable</td>
+      <td>+4</td>
+      <td>+2</td>
+      <td>+4</td>
+      <td>–3</td>
+      <td>25</td>
+      <td>4 lb.</td>
+      <td>15</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Chainmail shirt</td>
+      <td>Archaic</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>–5</td>
+      <td>20</td>
+      <td>40 lb.</td>
+      <td>18</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Light-duty vest</td>
+      <td>Tactical</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>–4</td>
+      <td>25</td>
+      <td>8 lb.</td>
+      <td>16</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Tactical vest</td>
+      <td>Tactical</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>–5</td>
+      <td>25</td>
+      <td>10 lb.</td>
+      <td>17</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <th colspan="10">Heavy Armor</th>
+    </tr>
+    <tr>
+      <td>Special response vest</td>
+      <td>Tactical</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>–6</td>
+      <td>20</td>
+      <td>15 lb.</td>
+      <td>18</td>
+      <td>Lic (+1)</td>
+    </tr>
+    <tr>
+      <td>Plate mail</td>
+      <td>Archaic</td>
+      <td>+8</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>–6</td>
+      <td>20</td>
+      <td>50 lb.</td>
+      <td>23</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Forced entry unit</td>
+      <td>Tactical</td>
+      <td>+9</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>–8</td>
+      <td>20</td>
+      <td>20 lb.</td>
+      <td>19</td>
+      <td>Lic (+1)</td>
+    </tr>
+  </tbody>
 </table>
 
-## Light Armor
+### Light Armor
 
 For the character who doesn’t want to be bogged down by more cumbersome armor types, a leather garment or some sort of concealable armor is just the ticket.
 
-### Leather Jacket
+#### Leather Jacket
 
 This armor is represented by a heavy leather biker’s jacket. A number of other impromptu armors, such as a football pads and a baseball catcher’s pads, offer similar protection and game statistics.
 
-### Leather Armor
+#### Leather Armor
 
 This archaic armor consists of a breastplate made of thick, lacquered leather, along with softer leather coverings for other parts of the body.
 
-### Light Undercover Shirt
+#### Light Undercover Shirt
 
 Designed for deep undercover work in which it’s critical that the wearer not appear to be armed or armored, this garment consists of a T-shirt with a band of light protective material sewn in around the lower torso.
 
-### Pull-Up Pouch Vest
+#### Pull-Up Pouch Vest
 
 This garment, consisting of a torso apron of light protective material held up by a loop around the neck, can be stored in an innocuous fanny pack. Deploying the apron is a move action. This garment provides no equipment bonus (and has no armor penalty or maximum Dexterity bonus) when undeployed.
 
-### Undercover Vest
+#### Undercover Vest
 
 Covering a larger area of the torso, this vest provides better protection than the light undercover shirt—but it’s also more easily noticed. It’s best used when the armor should remain unseen but the wearer doesn’t expect to face much scrutiny, granting a +2 bonus on Spot checks to notice the armor.
 
-## Medium Armor
+### Medium Armor
 
 Most medium armor (except for the archaic chainmail shirt) is not terribly heavy, but nonetheless provides a significant amount of protection—at the expense of some speed.
 
-### Concealable Vest
+#### Concealable Vest
 
 Standard issue in many police forces, this vest provides maximum protection in a garment that can be worn all day long under regular clothing. While it may go unnoticed by a quick glance, it is usually visible to anyone looking closely for it, granting a +4 bonus on Spot checks to notice the armor.
 
-### Chainmail Shirt
+#### Chainmail Shirt
 
 This medieval-era armor is a long shirt made of interlocking metal rings, with a layer of padding underneath. It’s heavy, making it uncomfortable to wear for long periods of time.
 
-### Light-Duty Vest
+#### Light-Duty Vest
 
 A lightweight tactical vest designed for extended use by riot police and forces on alert for potential attack, this armor sacrifices a degree of protection for a modicum of comfort—at least compared to other tactical body armors.
 
-### Tactical Vest
+#### Tactical Vest
 
 The standard body armor for police tactical units, this vest provides full-torso protection in the toughest flexible protective materials available.
 
-## Heavy Armor
+### Heavy Armor
 
 For the best protection money can buy, go with heavy armor, but watch out for the armor penalty.
 
-### Plate Mail
+#### Plate Mail
 
 This medieval-era armor consists of metal plates that cover the entire body. It’s heavy and cumbersome com­pared to most modern armor, but it does provide a great deal of protection.
 
-### Special Response Vest
+#### Special Response Vest
 
 Built like the tactical vest, but incorporating groin and neck protection as well as a ceramic plate over the chest, this armor provides additional protection in battles against heavily armed opponents.
 
-### Forced Entry Unit
+#### Forced Entry Unit
 
 The most powerful protection available is built into this suit, which consists of a heavy torso jacket with ceramic plates over the chest and back, neck and groin guards, arm protection, and a helmet. Heavy and cumbersome, this armor is generally only donned by tactical officers heading into a dangerous assault.

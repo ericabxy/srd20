@@ -1,0 +1,1 @@
+<span>{% for feat in site.data.fighter-bonus-feats %}{% if forloop.last %} or {% endif %}<a href="{{ feat[1] }}">{{ feat[0] }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
