@@ -3,8 +3,8 @@ author:     asmith
 category:   Psionics
 company:    Wizards of the Coast
 date:       2004-04-07 11:07:00 -0800
-source:     SRD
 title:      Psionic Skills
+source:     SRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
@@ -15,15 +15,37 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 The skills below relate to the use of psionics. In addition to three new skills (Autohypnosis, Psicraft, and Use Psionic Device), a new category is provided for the Knowledge skill, and new uses are given for Concentration.
 
-#### Table: Skill Synergies
-
-|   5 or more ranks in. . .    |   Gives a +2 bonus on. . .
-| ---------------------------- | -----------------------------
-| Autohypnosis                 | Knowledge (psionics) checks
-| Concentration                | Autohypnosis checks
-| Knowledge (psionics)         | Psicraft
-| Psicraft                     | Use Psionic Device checks involving power stones
-| Use Psionic Device           | Psicraft checks to address power stones
+<table>
+  <caption id="table-skill-synergies">Table: Skill Synergies</caption>
+  <thead>
+    <tr>
+      <th>5 or more ranks in. . .</th>
+      <th>Gives a +2 bonus on. . .</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Autohypnosis</td>
+      <td>Knowledge (psionics) checks</td>
+    </tr>
+    <tr>
+      <td>Concentration</td>
+      <td>Autohypnosis checks</td>
+    </tr>
+    <tr>
+      <td>Knowledge (psionics)</td>
+      <td>Psicraft</td>
+    </tr>
+    <tr>
+      <td>Psicraft</td>
+      <td>Use Psionic Device checks involving power stones</td>
+    </tr>
+    <tr>
+      <td>Use Psionic Device</td>
+      <td>Psicraft checks to address power stones</td>
+    </tr>
+  </tbody>
+</table>
 
 ### AUTOHYPNOSIS (WIS; TRAINED ONLY)
 
@@ -187,8 +209,8 @@ Use this skill to identify powers as they are manifest or powers already in plac
 
 **Check:** You can identify powers and psionic effects. The DCs for Psicraft checks relating to various tasks are summarized on the table below.
 
-|   Psicraft DC    |   Task
-|------------------|-----------------------------------------------------------
+| Psicraft DC      |   Task
+| ---------------- | ----------------------------------------------------------
 | 15 + power level | Identify a power being manifested. (You must sense the power’s display, or see some visible effect, to identify a power.) No action required. No retry.
 | 15 + power level | When manifesting detect psionics, determine the discipline involved in the aura of a single item or creature you can see. (If the aura is not a power effect, the DC is 15 + 1/2 manifester level.) No action required.
 | 15 + power level | Address a power stone to figure out what power or powers it contains.

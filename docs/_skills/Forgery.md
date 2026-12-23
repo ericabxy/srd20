@@ -1,10 +1,15 @@
 ---
 title:        Forgery
 keyability:   Intelligence
-notice:       This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 ---
 
-**Check:** Forgery requires ma­terials appropriate to the document being forged, and some time. To forge a document the character needs to have seen a similar document before. The complexity of the document, the character's degree of familiarity with it, and whether the character needs to reproduce the signature or handwriting of a specific individual, provide modifiers to the Forgery check, as shown below.
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Forgery
+
+{% include skill-stats.html %}
+
+__Check:__ Forgery requires ma­terials appropriate to the document being forged, and some time. To forge a document the character needs to have seen a similar document before. The complexity of the document, the character's degree of familiarity with it, and whether the character needs to reproduce the signature or handwriting of a specific individual, provide modifiers to the Forgery check, as shown below.
 
 <table>
   <thead>
@@ -106,14 +111,16 @@ The Forgery skill is also used to detect someone else's forgery. The result of t
 
 A document that contradicts procedure, orders, or previous knowledge, or one that requires the examiner to relinquish a possession or a piece of information, can increase the examiner's suspicion (and thus create favorable circumstances for the examiner's opposed Forgery check).
 
-**Try Again?:** No, since the forger isn't sure of the quality of the original forgery.
+__Try Again?:__ No, since the forger isn't sure of the quality of the original forgery.
 
-**Special:** To forge documents and detect for­geries, one must be able to read and write the ­language in question. (The skill is language-­dependent.)
+__Special:__ To forge documents and detect for­geries, one must be able to read and write the ­language in question. (The skill is language-­dependent.)
 
 A character can take 10 when making a Forgery check, but can't take 20.
 
-A character with the Meticulous feat gets a +2 bonus on all Forgery checks.
+A character with the [Meticulous](/msrdfeats#meticulous-general) feat gets a +2 bonus on all Forgery checks.
 
 A character without a forgery kit takes a --4 penalty on Forgery checks.
 
-**Time:** Forging a short, simple document takes about 1 minute. Longer or more complex documents take 1d4 minutes per page or longer.
+__Time:__ Forging a short, simple document takes about 1 minute. Longer or more complex documents take 1d4 minutes per page or longer.
+
+{% include copying-msrd.html %}

@@ -1,0 +1,69 @@
+<table>
+  <thead>
+    <tr>
+      <th colspan="2">Skills</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Strength</th>
+      <td>
+        {% assign docs = site.skills | where: "keyability", "Strength" %}
+        {% for doc in docs %}
+          <a href='{{ doc.url }}'>{{ doc.title }}</a>
+          {% unless forloop.last %}&bull;{% endunless %}
+        {% endfor %}
+      </td>
+    </tr>
+    <tr>
+      <th>Dexterity</th>
+      <td>
+        {% assign docs = site.skills | where: "keyability", "Dexterity" %}
+        {% for doc in docs %}
+          <a href='{{ doc.url }}'>{{ doc.title }}</a>
+          {% unless forloop.last %}&bull;{% endunless %}
+        {% endfor %}
+      </td>
+    </tr>
+    <tr>
+      <th>Constitution</th>
+      <td>
+        {% assign docs = site.skills | where: "keyability", "Constitution" %}
+        {% for doc in docs %}
+          <a href='{{ doc.url }}'>{{ doc.title }}</a>
+          {% unless forloop.last %}&bull;{% endunless %}
+        {% endfor %}
+      </td>
+    </tr>
+    <tr>
+      <th>Intelligence</th>
+      <td>
+        {% assign docs = site.skills | where: "keyability", "Intelligence" %}
+        {% for doc in docs %}
+          <a href='{{ doc.url }}'>{{ doc.title }}</a>
+          {% unless forloop.last %}&bull;{% endunless %}
+        {% endfor %}
+      </td>
+    </tr>
+    <tr>
+      <th>Wisdom</th>
+      <td>
+        {% assign docs = site.skills | where: "keyability", "Wisdom" %}
+        {% for doc in docs %}
+          <a href='{{ doc.url }}'>{{ doc.title }}</a>
+          {% unless forloop.last %}&bull;{% endunless %}
+        {% endfor %}
+      </td>
+    </tr>
+    <tr>
+      <th>Charisma</th>
+      <td>
+        {% assign docs = site.skills | where: "keyability", "Charisma" %}
+        {% for doc in docs %}
+          <a href='{{ doc.url }}'>{{ doc.title }}</a>
+          {% unless forloop.last %}&bull;{% endunless %}
+        {% endfor %}
+      </td>
+    </tr>
+  </tbody>
+</table>

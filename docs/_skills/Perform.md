@@ -1,32 +1,37 @@
 ---
 title:        Perform
 keyability:   Charisma
-notice:       This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 ---
+
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Perform
+
+{% include skill-stats.html %}
 
 This skill encompasses several categories, each of them treated as a separate skill. These categories are identified and defined below.
 
 The number of Perform categories is kept purposely finite. When trying to determine what Perform skill a particular type of performance falls under, use a broad interpretation of the existing categories. Do not arbitrarily make up new categories.
 
-**Check:** The character is accomplished in some type of artistic expression and knows how to put on a performance. The character can impress audiences with his or her talent and skill. The quality of the character's performance depends on his or her check result.
+__Check:__ The character is accomplished in some type of artistic expression and knows how to put on a performance. The character can impress audiences with his or her talent and skill. The quality of the character's performance depends on his or her check result.
 
 The eight Perform categories, and the qualities each one encompasses, are as follows.
 
-**Act:** The character is a gifted actor, capable of performing drama, comedy, or action-oriented roles with some level of skill.
+__Act:__ The character is a gifted actor, capable of performing drama, comedy, or action-oriented roles with some level of skill.
 
-**Dance:** The character is a gifted dancer, capable of performing rhythmic and patterned bodily movements to music.
+__Dance:__ The character is a gifted dancer, capable of performing rhythmic and patterned bodily movements to music.
 
-**Keyboards:** The character is a musician gifted with a talent for playing keyboard musical instruments, such as piano, organ, and synthesizer.
+__Keyboards:__ The character is a musician gifted with a talent for playing keyboard musical instruments, such as piano, organ, and synthesizer.
 
-**Percussion Instruments:** The character is a musician gifted with a talent for playing percussion musical instruments, such as drums, cymbals, triangle, xylophone, and tambourine.
+__Percussion Instruments:__ The character is a musician gifted with a talent for playing percussion musical instruments, such as drums, cymbals, triangle, xylophone, and tambourine.
 
-**Sing:** The character is a musician gifted with a talent for producing musical tones with your voice.
+__Sing:__ The character is a musician gifted with a talent for producing musical tones with your voice.
 
-**Stand-Up:** The character is a gifted comedian, capable of performing a stand-up routine before an audience.
+__Stand-Up:__ The character is a gifted comedian, capable of performing a stand-up routine before an audience.
 
-**Stringed Instruments:** The character is a musician gifted with a talent for playing stringed musical instruments, such as banjo, guitar, harp, lute, sitar, and violin.
+__Stringed Instruments:__ The character is a musician gifted with a talent for playing stringed musical instruments, such as banjo, guitar, harp, lute, sitar, and violin.
 
-**Wind Instruments:** The character is a musician gifted with a talent for playing wind musical instruments, such as flute, bugle, trumpet, tuba, bagpipes, and trombone.
+__Wind Instruments:__ The character is a musician gifted with a talent for playing wind musical instruments, such as flute, bugle, trumpet, tuba, bagpipes, and trombone.
 
 | Result | Performance
 | ------ | -----------
@@ -36,18 +41,16 @@ The eight Perform categories, and the qualities each one encompasses, are as fol
 | 25     | Memorable performance. Audience enthusiastic.
 | 30     | Masterful performance. Audience awed.
 
-**Try Again?:** Not for the same performance and audience.
+__Try Again?:__ Not for the same performance and audience.
 
-**Special:** A character can take 10 when making a Perform check, but can't take 20.
+__Special:__ A character can take 10 when making a Perform check, but can't take 20.
 
 A character without an appropriate instrument automatically fails any Perform (keyboard), Perform (percussion), Perform (stringed), or Perform (wind) check he or she attempts. At the GM's discretion, impromptu instruments may be employed, but the performer must take a --4 penalty on the check because his or her equipment, although usable, is inappropriate for the skill.
 
 Every time a character takes the Creative feat, he or she gets a +2 bonus on checks involving two Perform skills the character designates. See the feat description for more information.
 
-**Time:** A Perform check usually requires at least several minutes to an hour or more.
+__Time:__ A Perform check usually requires at least several minutes to an hour or more.
 
 ## Copyright Notice
 
-Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc. 
-
-Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker,  based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.
+{% include copying-msrd.html %}

@@ -1,10 +1,15 @@
 ---
 title:        Gather Information
 keyability:   Charisma
-notice:       This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 ---
 
-**Check:** By succeeding at a skill check (DC 10) and spending 1d4+1 hours passing out money and buying drinks, a character can get a feel for the major news items in a neighborhood. This result assumes that no obvious reasons exist why information would be withheld. The higher the check result, the better the information.
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Gather Information
+
+{% include skill-stats.html %}
+
+__Check:__ By succeeding at a skill check (DC 10) and spending 1d4+1 hours passing out money and buying drinks, a character can get a feel for the major news items in a neighborhood. This result assumes that no obvious reasons exist why information would be withheld. The higher the check result, the better the information.
 
 If the situation doesn't require the expenditure of money, no Wealth check is necessary.
 
@@ -21,16 +26,12 @@ General information concerns local happenings, rumors, gossip, and the like. Spe
 
 The character can increase the amount of money used to gather information, gaining a circumstance bonus by effectively offering a bribe (though the process might entail buying more expensive drinks, not necessarily offering a character extra money). Increase the Wealth check DC by 2 for each +1 circumstance bonus the character wants to add to his or her skill check.
 
-**Try Again?:** Yes, but it takes 1d4+1 hours for each check, and characters may draw attention to themselves if they repeatedly pursue a certain type of information.
+__Try Again?:__ Yes, but it takes 1d4+1 hours for each check, and characters may draw attention to themselves if they repeatedly pursue a certain type of information.
 
-**Special:** A character can take 10 when making a Gather Information check, but cannot take 20.
+__Special:__ A character can take 10 when making a Gather Information check, but cannot take 20.
 
-A character with the [Trustworthy](/Trustworthy) feat gets a +2 bonus on all Gather Information checks.
+A character with the [Trustworthy](/msrdfeats#trustworthy-general) feat gets a +2 bonus on all Gather Information checks.
 
-**Time:** A Gather Information check takes 1d4+1 hours.
+__Time:__ A Gather Information check takes 1d4+1 hours.
 
-## Copyright Notice
-
-Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc. 
-
-Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker,  based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.
+{% include copying-msrd.html %}

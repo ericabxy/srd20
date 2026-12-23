@@ -2,10 +2,15 @@
 title:        Climb
 keyability:   Strength
 armorpenalty: yes
-notice: This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 ---
 
-**Check:** With each successful Climb check, the character can advance up, down, or across a slope or a wall or other steep incline (or even a ceiling with handholds).
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Climb
+
+{% include skill-stats.html %}
+
+__Check:__ With each successful Climb check, the character can advance up, down, or across a slope or a wall or other steep incline (or even a ceiling with handholds).
 
 A slope is considered to be any incline of less than 60 degrees; a wall is any incline of 60 degrees or steeper.
 
@@ -23,7 +28,7 @@ Making Handholds and Footholds: A character can make handholds and footholds by 
 
 Catching Yourself When Falling: It's practically impossible for a character to catch him or herself on a wall while falling. Make a Climb check (DC equal to wall's DC + 20) to do so. A slope is relatively easier to catch on (DC equal to slope's DC + 10).
 
-**Special:** Someone using a rope can haul a character upward (or lower the character) by means of sheer strength. Use two times a character's maximum load to determine how much weight he or she can lift.
+__Special:__ Someone using a rope can haul a character upward (or lower the character) by means of sheer strength. Use two times a character's maximum load to determine how much weight he or she can lift.
 
 A character can take 10 while climbing, but can't take 20.
 
@@ -47,6 +52,8 @@ A character with the [Athletic](Athletic) feat gets a +2 bonus on all Climb chec
 
 | \*These modifiers are cumulative; use any that apply.
 
-**Time:** Climbing at one-half your speed is a full-round action. Moving half that far (one-fourth the character's speed) is a move action.
+__Time:__ Climbing at one-half your speed is a full-round action. Moving half that far (one-fourth the character's speed) is a move action.
 
 Accelerated climbing, allowing the character to climb at his or her full speed, is a full-round action. A character can move half that far (one-half his or her speed) as a move action.
+
+{% include copying-msrd.html %}

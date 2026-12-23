@@ -173,42 +173,218 @@ penalties due to their size.
 
 ## AGE, HEIGHT, AND WEIGHT
 
+<table>
+  <caption id="table-random-starting-ages">Table: Random Starting Ages</caption>
+  <thead>
+    <tr>
+      <th>Race</th>
+      <th>Adulthood</th>
+      <th>Barbarian Rogue Sorcerer Soulknife Wilder</th>
+      <th>Bard Fighter Paladin Ranger Psychic Warrior</th>
+      <th>Cleric Druid Monk Psion Wizard</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Dromite</td>
+      <td>13 years</td>
+      <td>+1d4</td>
+      <td>+1d6</td>
+      <td>+2d6</td>
+    </tr>
+    <tr>
+      <td>Duergar</td>
+      <td>40 years</td>
+      <td>+3d6</td>
+      <td>+5d6</td>
+      <td>+7d6</td>
+    </tr>
+    <tr>
+      <td>Elan</td>
+      <td>20 years</td>
+      <td>+2d4</td>
+      <td>+2d6</td>
+      <td>+3d6</td>
+    </tr>
+    <tr>
+      <td>Half-giant</td>
+      <td>30 years</td>
+      <td>+3d6</td>
+      <td>+2d6</td>
+      <td>+4d6</td>
+    </tr>
+    <tr>
+      <td>Maenad</td>
+      <td>40 years</td>
+      <td>+1d6</td>
+      <td>+4d6</td>
+      <td>+6d6</td>
+    </tr>
+    <tr>
+      <td>Xeph</td>
+      <td>18 years</td>
+      <td>+1d4</td>
+      <td>+2d4</td>
+      <td>+2d6</td>
+    </tr>
+  </tbody>
+</table>
 
-| Table: Random Starting Ages
-| Race       | Adulthood | Barbarian Rogue Sorcerer Soulknife Wilder | Bard Fighter Paladin Ranger Psychic Warrior | Cleric Druid Monk Psion Wizard
-| ---------- | --------- | ---- | ---- | ----
-| Dromite    | 13 years  | +1d4 | +1d6 | +2d6
-| Duergar    | 40 years  | +3d6 | +5d6 | +7d6
-| Elan       | 20 years  | +2d4 | +2d6 | +3d6
-| Half-giant | 30 years  | +3d6 | +2d6 | +4d6
-| Maenad     | 40 years  | +1d6 | +4d6 | +6d6
-| Xeph       | 18 years  | +1d4 | +2d4 | +2d6
+<table>
+  <caption id="table-aging-effects">Table: Aging Effects</caption>
+  <thead>
+    <tr>
+      <th>Race</th>
+      <th>Middle Age¹</th>
+      <th>Old²</th>
+      <th>Venerable³</th>
+      <th>Maximum Age</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Dromite</td>
+      <td>30 years</td>
+      <td>55 years</td>
+      <td>75 years</td>
+      <td>+2d20 years</td>
+    </tr>
+    <tr>
+      <td>Duergar</td>
+      <td>125 years</td>
+      <td>188 years</td>
+      <td>250 years</td>
+      <td>+2d% years</td>
+    </tr>
+    <tr>
+      <td>Elan</td>
+      <td>200 years</td>
+      <td>400 years</td>
+      <td>1,000 years</td>
+      <td>+10d% years</td>
+    </tr>
+    <tr>
+      <td>Half-giant</td>
+      <td>60 years</td>
+      <td>80 years</td>
+      <td>120 years</td>
+      <td>+4d% years</td>
+    </tr>
+    <tr>
+      <td>Maenad</td>
+      <td>90 years</td>
+      <td>150 years</td>
+      <td>220 years</td>
+      <td>+2d% years</td>
+    </tr>
+    <tr>
+      <td>Xeph</td>
+      <td>45 years</td>
+      <td>85 years</td>
+      <td>120 years</td>
+      <td>+2d20 years</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="5">1 –1 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</td>
+    </tr>
+    <tr>
+      <td colspan="5">2 –2 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</td>
+    </tr>
+    <tr>
+      <td colspan="5">3 –3 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</td>
+    </tr>
+  </tfoot>
+</table>
 
-| Table: Aging Effects
-| Race       | Middle Age¹ | Old²      | Venerable³  | Maximum Age
-| ---------- | ----------- | --------- | ----------- | ---
-| Dromite    | 30 years    | 55 years  | 75 years    | +2d20 years
-| Duergar    | 125 years   | 188 years | 250 years   | +2d% years
-| Elan       | 200 years   | 400 years | 1,000 years | +10d% years
-| Half-giant | 60 years    | 80 years  | 120 years   | +4d% years
-| Maenad     | 90 years    | 150 years | 220 years   | +2d% years
-| Xeph       | 45 years    | 85 years  | 120 years   | +2d20 years
-
-1. –1 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
-2. –2 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
-3. –3 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
-
-| Table: Random Height and Weight
-| Race               | Base Height | Height Modifier | Base Weight | Weight Modifier
-| ------------------ | ----------- | --------------- | ----------- | ---
-| Dromite            | 2′8″        | 2d4             | 30 lb.      | x1 lb.
-| Duergar, male      | 3′9″        | 2d4             | 110 lb.     | x(2d4) lb.
-| Duergar, female    | 3′7″        | 2d4             | 80 lb.      | x(2d4) lb.
-| Elan, male         | 4′10″       | 2d10            | 120 lb.     | x(2d4) lb.
-| Elan, female       | 4′5″        | 2d10            | 85 lb.      | x(2d4) lb.
-| Half-giant, male   | 6′4″        | 2d12            | 220 lb.     | x(2d6) lb.
-| Half-giant, female | 6′1″        | 2d12            | 180 lb.     | x(2d6) lb.
-| Maenad, male       | 5′4″        | 2d10            | 150 lb.     | x(2d4) lb.
-| Maenad, female     | 5′3″        | 2d10            | 120 lb.     | x(2d4) lb.
-| Xeph, male         | 4′8″        | 2d10            | 100 lb.     | x(2d4) lb.
-| Xeph, female       | 4′4″        | 2d10            | 75 lb.      | x(2d4) lb.
+<table>
+  <caption id="table-random-height-and-weight">Table: Random Height and Weight</caption>
+  <thead>
+    <tr>
+      <th>Race</th>
+      <th>Base Height</th>
+      <th>Height Modifier</th>
+      <th>Base Weight</th>
+      <th>Weight Modifier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Dromite</td>
+      <td>2′8″</td>
+      <td>2d4</td>
+      <td>30 lb.</td>
+      <td>x1 lb.</td>
+    </tr>
+    <tr>
+      <td>Duergar, male</td>
+      <td>3′9″</td>
+      <td>2d4</td>
+      <td>110 lb.</td>
+      <td>x(2d4) lb.</td>
+    </tr>
+    <tr>
+      <td>Duergar, female</td>
+      <td>3′7″</td>
+      <td>2d4</td>
+      <td>80 lb.</td>
+      <td>x(2d4) lb.</td>
+    </tr>
+    <tr>
+      <td>Elan, male</td>
+      <td>4′10″</td>
+      <td>2d10</td>
+      <td>120 lb.</td>
+      <td>x(2d4) lb.</td>
+    </tr>
+    <tr>
+      <td>Elan, female</td>
+      <td>4′5″</td>
+      <td>2d10</td>
+      <td>85 lb.</td>
+      <td>x(2d4) lb.</td>
+    </tr>
+    <tr>
+      <td>Half-giant, male</td>
+      <td>6′4″</td>
+      <td>2d12</td>
+      <td>220 lb.</td>
+      <td>x(2d6) lb.</td>
+    </tr>
+    <tr>
+      <td>Half-giant, female</td>
+      <td>6′1″</td>
+      <td>2d12</td>
+      <td>180 lb.</td>
+      <td>x(2d6) lb.</td>
+    </tr>
+    <tr>
+      <td>Maenad, male</td>
+      <td>5′4″</td>
+      <td>2d10</td>
+      <td>150 lb.</td>
+      <td>x(2d4) lb.</td>
+    </tr>
+    <tr>
+      <td>Maenad, female</td>
+      <td>5′3″</td>
+      <td>2d10</td>
+      <td>120 lb.</td>
+      <td>x(2d4) lb.</td>
+    </tr>
+    <tr>
+      <td>Xeph, male</td>
+      <td>4′8″</td>
+      <td>2d10</td>
+      <td>100 lb.</td>
+      <td>x(2d4) lb.</td>
+    </tr>
+    <tr>
+      <td>Xeph, female</td>
+      <td>4′4″</td>
+      <td>2d10</td>
+      <td>75 lb.</td>
+      <td>x(2d4) lb.</td>
+  </tbody>
+</table>

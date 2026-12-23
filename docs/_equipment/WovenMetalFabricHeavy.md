@@ -8,7 +8,7 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 __Light Armor__
 
-Covering a larger area of the torso, this vest provides better protection than the [light ferroweave](/WovenMetalFabricLight) shirt—but it’s also more easily noticed. It’s best used when the armor should remain unseen but the wearer doesn’t expect to face much scrutiny, granting a +2 bonus on Spot checks to notice the armor.
+Covering a larger area of the torso, this vest provides better protection than the [light ferroweave shirt](/WovenMetalFabricLight)—but it’s also more easily noticed. It’s best used when the armor should remain unseen but the wearer doesn’t expect to face much scrutiny, granting a +2 bonus on [Spot](/Spot) checks to notice the armor.
 
 __Type:__ Concealable.
 

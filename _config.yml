@@ -41,12 +41,6 @@ collections:
   skills:
     output: true
     permalink: /:title
-  special_abilities:
-    output: true
-    permalink: /:title
-  training:
-    output: true
-    permalink: /:title
 # End of collections
 
 # Defaults

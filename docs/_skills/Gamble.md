@@ -1,10 +1,15 @@
 ---
 title:        Gamble
 keyability:   Wisdom
-notice:       This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 ---
 
-**Check:** To join or start a game, a character must first pay a stake. The character sets the purchase DC of the stake if he or she starts the game, or the GM sets it if the character joins a game. Stakes run from penny-ante (purchase DC 4) to astronomical (purchase DC 24). A character cannot take 20 when purchasing a stake.
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Gamble
+
+{% include skill-stats.html %}
+
+__Check:__ To join or start a game, a character must first pay a stake. The character sets the purchase DC of the stake if he or she starts the game, or the GM sets it if the character joins a game. Stakes run from penny-ante (purchase DC 4) to astronomical (purchase DC 24). A character cannot take 20 when purchasing a stake.
 
 If the stake is within the character's means (it is equal to or less than his or her Wealth bonus), the character stands no chance of winning any significant amount. The character might come out ahead, but the amount is not enough to affect his or her Wealth bonus. Since paying the stake didn't cost any points of Wealth bonus, the character doesn't lose anything either.
 
@@ -22,10 +27,12 @@ If the character beats all other participants, he or she wins and gains an incre
 | 30­--39                  | +4
 | 40 or more              | +5
 
-**Try Again?:** No, unless the character wants to put up another stake.
+__Try Again?:__ No, unless the character wants to put up another stake.
 
-**Special:** A character can't take 10 or take 20 when making a Gamble check.
+__Special:__ A character can't take 10 or take 20 when making a Gamble check.
 
-A character with the Confident feat gets a +2 bonus on all Gamble checks.
+A character with the [Confident](/msrdfeats#confident-general) feat gets a +2 bonus on all Gamble checks.
 
-**Time:** A Gamble check requires 1 hour.
+__Time:__ A Gamble check requires 1 hour.
+
+{% include copying-msrd.html %}

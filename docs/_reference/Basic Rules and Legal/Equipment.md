@@ -923,73 +923,301 @@ heavy armor or when carrying a medium or heavy load.
 wearer. Armor fitted for Small characters weighs half as much, and armor
 for Large characters weighs twice as much.
 
-**Table: Armor and Shields**
-
-| Armor                | Cost     | Armor/Shield Bonus | Maximum Dex Bonus | Armor Check Penalty | Arcane Spell Failure Chance | (30 ft.) | (20 ft.)     | Weight¹
-| -------------------- | -------- | ------------------ | ----------------- | ------------------- | --------------------------- | -------- | ------------ | -----
-| Light armor
-| Padded               | 5 gp     | +1                 | +8                | 0                   | 5%                          | 30 ft.   | 20 ft.       | 10 lb.
-| Leather              | 10 gp    | +2                 | +6                | 0                   | 10%                         | 30 ft.   | 20 ft.       | 15 lb.
-| Studded leather      | 25 gp    | +3                 | +5                | –1                  | 15%                         | 30 ft.   | 20 ft.       | 20 lb.
-| Chain shirt          | 100 gp   | +4                 | +4                | –2                  | 20%                         | 30 ft.   | 20 ft.       | 25 lb.
-| Medium armor
-| Hide                 | 15 gp    | +3                 | +4                | –3                  | 20%                         | 20 ft.   | 15 ft.       | 25 lb.
-| Scale mail           | 50 gp    | +4                 | +3                | –4                  | 25%                         | 20 ft.   | 15 ft.       | 30 lb.
-| Chainmail            | 150 gp   | +5                 | +2                | –5                  | 30%                         | 20 ft.   | 15 ft.       | 40 lb.
-| Breastplate          | 200 gp   | +5                 | +3                | –4                  | 25%                         | 20 ft.   | 15 ft.       | 30 lb.
-| Heavy armor
-| Splint mail          | 200 gp   | +6                 | +0                | –7                  | 40%                         | 20 ft.2  | 15 ft.2      | 45 lb.
-| Banded mail          | 250 gp   | +6                 | +1                | –6                  | 35%                         | 20 ft.2  | 15 ft.2      | 35 lb.
-| Half-plate           | 600 gp   | +7                 | +0                | –7                  | 40%                         | 20 ft.2  | 15 ft.2      | 50 lb.
-| Full plate           | 1,500 gp | +8                 | +1                | –6                  | 35%                         | 20 ft.2  | 15 ft.2      | 50 lb.
-| Shields
-| Buckler              | 15 gp    | +1                 | —                 | –1                  | 5%                          | —        | —            | 5 lb.
-| Shield, light wooden | 3 gp     | +1                 | —                 | –1                  | 5%                          | —        | —            | 5 lb.
-| Shield, light steel  | 9 gp     | +1                 | —                 | –1                  | 5%                          | —        | —            | 6 lb.
-| Shield, heavy wooden | 7 gp     | +2                 | —                 | –2                  | 15%                         | —        | —            | 10 lb.
-| Shield, heavy steel  | 20 gp    | +2                 | —                 | –2                  | 15%                         | —        | —            | 15 lb.
-| Shield, tower        | 30 gp    | +43                | +2                | –10                 | 50%                         | —        | —            | 45 lb.
-| Extras
-| Armor spikes         | +50 gp   | —                  | —                 | —                   | —                           | —        | —            | +10 lb.
-| Gauntlet, locked     | 8 gp     | —                  | —                 | Special             | 4                           | —        | —            | +5 lb.
-| Shield spikes        | +10 gp   | —                  | —                 | —                   | —                           | —        | —            | +5 lb.
-
-1. Weight figures are for armor sized to fit Medium characters. Armor fitted for Small characters weighs half as much, and armor fitted for Large characters weighs twice as much.
-2. When running in heavy armor, you move only triple your speed, not quadruple.
-3. A tower shield can instead grant you cover. See the description.
-4. Hand not free to cast spells.
+<table>
+  <caption id="table-armor-and-shields">Table: Armor and Shields</caption>
+  <thead>
+    <tr>
+      <th rowspan="2">Armor</th>
+      <th rowspan="2">Cost</th>
+      <th rowspan="2">Armor/Shield Bonus</th>
+      <th rowspan="2">Maximum Dex Bonus</th>
+      <th rowspan="2">Armor Check Penalty</th>
+      <th rowspan="2">Arcane Spell Failure Chance</th>
+      <th colspan="2">Speed</th>
+      <th rowspan="2">Weight¹</th>
+    </tr>
+    <tr>
+      <th>(30 ft.)</th>
+      <th>(20 ft.)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th colspan="9">Light armor</th>
+    </tr>
+    <tr>
+      <td>&emsp;Padded</td>
+      <td>5 gp</td>
+      <td>+1</td>
+      <td>+8</td>
+      <td>0</td>
+      <td>5%</td>
+      <td>30 ft.</td>
+      <td>20 ft.</td>
+      <td>10 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Leather</td>
+      <td>10 gp</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>0</td>
+      <td>10%</td>
+      <td>30 ft.</td>
+      <td>20 ft.</td>
+      <td>15 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Studded leather</td>
+      <td>25 gp</td>
+      <td>+3</td>
+      <td>+5</td>
+      <td>–1</td>
+      <td>15%</td>
+      <td>30 ft.</td>
+      <td>20 ft.</td>
+      <td>20 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Chain shirt</td>
+      <td>100 gp</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>–2</td>
+      <td>20%</td>
+      <td>30 ft.</td>
+      <td>20 ft.</td>
+      <td>25 lb.</td>
+    </tr>
+    <tr>
+      <th colspan="9">Medium armor</th>
+    </tr>
+    <tr>
+      <td>&emsp;Hide</td>
+      <td>15 gp</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>–3</td>
+      <td>20%</td>
+      <td>20 ft.</td>
+      <td>15 ft.</td>
+      <td>25 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Scale mail</td>
+      <td>50 gp</td>
+      <td>+4</td>
+      <td>+3</td>
+      <td>–4</td>
+      <td>25%</td>
+      <td>20 ft.</td>
+      <td>15 ft.</td>
+      <td>30 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Chainmail</td>
+      <td>150 gp</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>–5</td>
+      <td>30% </td>
+      <td>20 ft.</td>
+      <td>15 ft.</td>
+      <td>40 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Breastplate</td>
+      <td>200 gp</td>
+      <td>+5</td>
+      <td>+3</td>
+      <td>–4</td>
+      <td>25%</td>
+      <td>20 ft.</td>
+      <td>15 ft.</td>
+      <td>30 lb.</td>
+    </tr>
+    <tr>
+      <th colspan="9">Heavy armor</th>
+    </tr>
+    <tr>
+      <td>&emsp;Splint mail</td>
+      <td>200 gp</td>
+      <td>+6</td>
+      <td>+0</td>
+      <td>–7</td>
+      <td>40%</td>
+      <td>20 ft.2</td>
+      <td>15 ft.2</td>
+      <td>45 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Banded mail</td>
+      <td>250 gp</td>
+      <td>+6</td>
+      <td>+1</td>
+      <td>–6</td>
+      <td>35%</td>
+      <td>20 ft.2</td>
+      <td>15 ft.2</td>
+      <td>35 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Half-plate</td>
+      <td>600 gp</td>
+      <td>+7</td>
+      <td>+0</td>
+      <td>–7</td>
+      <td>40%</td>
+      <td>20 ft.2</td>
+      <td>15 ft.2</td>
+      <td>50 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Full plate</td>
+      <td>1,500 gp</td>
+      <td>+8</td>
+      <td>+1</td>
+      <td>–6</td>
+      <td>35%</td>
+      <td>20 ft.2</td>
+      <td>15 ft.2</td>
+      <td>50 lb.</td>
+    </tr>
+    <tr>
+      <th colspan="9">Shields</th>
+    </tr>
+    <tr>
+      <td>&emsp;Buckler</td>
+      <td>15 gp</td>
+      <td>+1</td>
+      <td>—</td>
+      <td>–1</td>
+      <td>5%</td>
+      <td>—</td>
+      <td>—</td>
+      <td>5 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Shield, light wooden</td>
+      <td>3 gp</td>
+      <td>+1</td>
+      <td>—</td>
+      <td>–1</td>
+      <td>5%</td>
+      <td>—</td>
+      <td>—</td>
+      <td>5 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Shield, light steel</td>
+      <td>9 gp</td>
+      <td>+1</td>
+      <td>—</td>
+      <td>–1</td>
+      <td>5%</td>
+      <td>—</td>
+      <td>—</td>
+      <td>6 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Shield, heavy wooden</td>
+      <td>7 gp</td>
+      <td>+2</td>
+      <td>—</td>
+      <td>–2</td>
+      <td>15%</td>
+      <td>—</td>
+      <td>—</td>
+      <td>10 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Shield, heavy steel</td>
+      <td>20 gp</td>
+      <td>+2</td>
+      <td>—</td>
+      <td>–2</td>
+      <td>15%</td>
+      <td>—</td>
+      <td>—</td>
+      <td>15 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Shield, tower</td>
+      <td>30 gp</td>
+      <td>+43</td>
+      <td>+2</td>
+      <td>–10</td>
+      <td>50%</td>
+      <td>—</td>
+      <td>—</td>
+      <td>45 lb.</td>
+    </tr>
+    <tr>
+      <th colspan="9">Extras</th>
+    </tr>
+    <tr>
+      <td>&emsp;Armor spikes</td>
+      <td>+50 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>+10 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Gauntlet, locked</td>
+      <td>8 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>Special</td>
+      <td>4</td>
+      <td>—</td>
+      <td>—</td>
+      <td>+5 lb.</td>
+    </tr>
+    <tr>
+      <td>&emsp;Shield spikes</td>
+      <td>+10 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>+5 lb.</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="9">1 Weight figures are for armor sized to fit Medium characters. Armor fitted for Small characters weighs half as much, and armor fitted for Large characters weighs twice as much.</td>
+    </tr>
+    <tr>
+      <td colspan="9">2 When running in heavy armor, you move only triple your speed, not quadruple.</td>
+    </tr>
+    <tr>
+      <td colspan="9">3 A tower shield can instead grant you cover. See the description.</td>
+    </tr>
+    <tr>
+      <td colspan="9">4 Hand not free to cast spells.</td>
+    </tr>
+  </tfoot>
+</table>
 
 ### ARMOR DESCRIPTIONS
 
-Any special benefits or accessories to the types of armor found on
-Table: Armor and Shields are described below.
+Any special benefits or accessories to the types of armor found on Table: Armor and Shields are described below.
 
-**Armor Spikes:** You can have spikes added to your armor, which allow
-you to deal extra piercing damage (see Table: Weapons) on a successful
-grapple attack. The spikes count as a martial weapon. If you are not
-proficient with them, you take a --4 penalty on grapple checks when you
-try to use them. You can also make a regular melee attack (or off-hand
-attack) with the spikes, and they count as a light weapon in this case.
-(You can't also make an attack with armor spikes if you have already
-made an attack with another off-hand weapon, and vice versa.)
+**Armor Spikes:** You can have spikes added to your armor, which allow you to deal extra piercing damage (see Table: Weapons) on a successful grapple attack. The spikes count as a martial weapon. If you are not proficient with them, you take a --4 penalty on grapple checks when you try to use them. You can also make a regular melee attack (or off-hand attack) with the spikes, and they count as a light weapon in this case. (You can't also make an attack with armor spikes if you have already made an attack with another off-hand weapon, and vice versa.)
 
-An enhancement bonus to a suit of armor does not improve the spikes'
-effectiveness, but the spikes can be made into magic weapons in their
-own right.
+An enhancement bonus to a suit of armor does not improve the spikes' effectiveness, but the spikes can be made into magic weapons in their own right.
 
 **Banded Mail:** The suit includes gauntlets.
 
 **Breastplate:** It comes with a helmet and greaves.
 
-**Buckler:** This small metal shield is worn strapped to your forearm.
-You can use a bow or crossbow without penalty while carrying it. You can
-also use your shield arm to wield a weapon (whether you are using an
-off-hand weapon or using your off hand to help wield a two-handed
-weapon), but you take a --1 penalty on attack rolls while doing so. This
-penalty stacks with those that may apply for fighting with your off hand
-and for fighting with two weapons. In any case, if you use a weapon in
-your off hand, you don't get the buckler's AC bonus for the rest of the
-round.
+**Buckler:** This small metal shield is worn strapped to your forearm. You can use a bow or crossbow without penalty while carrying it. You can also use your shield arm to wield a weapon (whether you are using an off-hand weapon or using your off hand to help wield a two-handed weapon), but you take a --1 penalty on attack rolls while doing so. This penalty stacks with those that may apply for fighting with your off hand and for fighting with two weapons. In any case, if you use a weapon in your off hand, you don't get the buckler's AC bonus for the rest of the round.
 
 You can't bash someone with a buckler.
 

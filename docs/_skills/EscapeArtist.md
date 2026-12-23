@@ -2,10 +2,15 @@
 title:        Escape Artist
 keyability:   Dexterity
 armorpenalty: yes
-notice:       This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 ---
 
-**Check:** Make a check to escape from restraints or to squeeze through a tight space.
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Escape Artist
+
+{% include skill-stats.html %}
+
+__Check:__ Make a check to escape from restraints or to squeeze through a tight space.
 
 | Restraint   | DC
 | ----------- | ---
@@ -21,10 +26,12 @@ For a tight space, a check is only called for if the character's head fits but h
 
 A character can make an Escape Artist check opposed by his or her opponent's grapple check to get out of a grapple or out of a pinned condition (so that the character is just being grappled). Doing so is an attack action, so if the character escapes the grapple he or she can move in the same round.
 
-**Try Again?:** A character can make another check after a failed check if the character is squeezing through a tight space, making multiple checks. If the situation permits, the character can make additional checks as long as he or she is not being actively opposed.
+__Try Again?:__ A character can make another check after a failed check if the character is squeezing through a tight space, making multiple checks. If the situation permits, the character can make additional checks as long as he or she is not being actively opposed.
 
-**Special:** A character can take 10 on an Escape Artist check. A character can take 20 if he or she is not being actively opposed (a character can take 20 if he or she is tied up, even though it's an opposed check, because the opponent isn't actively opposing the character).
+__Special:__ A character can take 10 on an Escape Artist check. A character can take 20 if he or she is not being actively opposed (a character can take 20 if he or she is tied up, even though it's an opposed check, because the opponent isn't actively opposing the character).
 
-A character with the Nimble feat gets a +2 bonus on all Escape Artist checks.
+A character with the [Nimble](/msrdfeats#nimble-general) feat gets a +2 bonus on all Escape Artist checks.
 
-**Time:** Making a check to escape from being bound by ropes, handcuffs, or other restraints (except a grappler) requires 1 minute. Escaping a net is a full-round action. Squeezing through a tight space takes at least 1 minute, maybe longer, depending on the distance that must be crossed.
+__Time:__ Making a check to escape from being bound by ropes, handcuffs, or other restraints (except a grappler) requires 1 minute. Escaping a net is a full-round action. Squeezing through a tight space takes at least 1 minute, maybe longer, depending on the distance that must be crossed.
+
+{% include copying-msrd.html %}

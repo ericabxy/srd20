@@ -1,8 +1,13 @@
 ---
 title:        Diplomacy
 keyability:   Charisma
-notice:       This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 ---
+
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Diplomacy
+
+{% include skill-stats.html %}
 
 **Check:** A character can change others' attitudes with a successful check (see the table below. In negotiations, participants roll opposed Diplomacy checks to see who gains the advantage. Opposed checks also resolve cases where two advocates or diplomats plead opposing cases before a third party.
 
@@ -88,3 +93,5 @@ To bribe a character, make a Wealth check. Typical DCs are shown on below, but t
 | Bureaucrat     | 10
 | Informant      | 7
 | Police officer | 10
+
+{% include copying-msrd.html %}

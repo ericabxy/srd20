@@ -1,10 +1,15 @@
 ---
 title:        Disguise
 keyability:   Charisma
-notice: This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 ---
 
-**Check:** A character's Disguise check result determines how good the disguise is. It is opposed by others' Spot check results. Make one Disguise check even if several people make [Spot](Spot) checks. The GM makes the character's Disguise check secretly so that the character is not sure how well his or her disguise holds up to scrutiny.
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Disguise
+
+{% include skill-stats.html %}
+
+__Check:__ A character's Disguise check result determines how good the disguise is. It is opposed by others' Spot check results. Make one Disguise check even if several people make [Spot](/Spot) checks. The GM makes the character's Disguise check secretly so that the character is not sure how well his or her disguise holds up to scrutiny.
 
 If the character doesn't draw any attention to him or herself, however, others don't get to make Spot checks. If the character comes to the attention of people who are suspicious, the suspicious person gets to make a Spot check. (The GM can assume that such observers take 10 on their Spot checks.)
 
@@ -28,16 +33,18 @@ If the character is impersonating a particular individual, those who know what t
 | Close friend        | +8
 | Intimate            | +10
 
-Usually, an individual makes a [Spot](Spot) check to detect a disguise immediately upon meeting the character and each hour thereafter. If the character casually meets many different people, each for a short time, the GM checks once per day or hour, using an average Spot modifier for the group (assuming they take 10).
+Usually, an individual makes a [Spot](/Spot) check to detect a disguise immediately upon meeting the character and each hour thereafter. If the character casually meets many different people, each for a short time, the GM checks once per day or hour, using an average Spot modifier for the group (assuming they take 10).
 
-**Try Again?:** No, though the character can assume the same disguise again at a later time. If others saw through the previous disguise, they are automatically treated as suspicious if the character assumes the same disguise again.
+__Try Again?:__ No, though the character can assume the same disguise again at a later time. If others saw through the previous disguise, they are automatically treated as suspicious if the character assumes the same disguise again.
 
-**Special:** A character can take 10 or take 20 when establishing a disguise.
+__Special:__ A character can take 10 or take 20 when establishing a disguise.
 
 A character without a disguise kit takes a --4 penalty on Disguise checks.
 
-A character with the Deceptive feat gets a +2 bonus on all Disguise checks.
+A character with the [Deceptive](/msrdfeats#deceptive-general) feat gets a +2 bonus on all Disguise checks.
 
 A character can help someone else create a disguise for him or her, treating it as an aid another attempt.
 
-**Time:** A Disguise check requires 1d4 &times;10 minutes of preparation. The GM makes [Spot](Spot) checks for those who encounter the character immediately upon meeting the character and again each hour or day thereafter, depending on circumstances.
+__Time:__ A Disguise check requires 1d4 &times;10 minutes of preparation. The GM makes [Spot](/Spot) checks for those who encounter the character immediately upon meeting the character and again each hour or day thereafter, depending on circumstances.
+
+{% include copying-msrd.html %}

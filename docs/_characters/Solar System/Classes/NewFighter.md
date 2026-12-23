@@ -24,7 +24,7 @@ __Reflex Save Bonus:__ Class level &times; &frac13;.
 
 ### Class Skills
 
-The fighter’s class skills (and the key ability for each skill) are [Climb (Str)]({{ site.data.skills.Climb }}), [Craft (Int)]({{ site.date.skills.Craft }}), [Handle Animal (Cha)]({{ site.data.skills.HandleAnimal }}), [Intimidate (Cha)]({{ site.date.skills.Intimidate }}), [Jump (Str)]({{ site.date.skills.Jump }}), [Ride (Dex)]({{ site.date.skills.Ride }}), and [Swim (Str)]({{ site.data.skills.Swim }}).
+The fighter’s class skills (and the key ability for each skill) are [Climb (Str)](/Climb), [Craft (Int)](/Craft), [Handle Animal (Cha)](/HandleAnimal), [Intimidate (Cha)](/Intimidate), [Jump (Str)](/Jump), [Ride (Dex)](/Ride), and [Swim (Str)](/Swim).
 
 __Skills Known:__ 2 + Int modifier.
 
@@ -58,6 +58,8 @@ __Weapon Mastery (Ex):__ At 20th-level the fighter gains a +4 damage bonus with 
 ## Starting Equipment and Wealth
 
 The fighter starts with a Wealth bonus of 2d4 + 6, plus any bonus from taking the [Windfall](/msrdfeats#windfall) feat, plus 1 if they know the [Profession](/Profession) skill.
+
+Starting combat gear is purchased from the list of [weapons](/SolarEquipmentII#weapons-table) and [armor](/SolarEquipmentII#armor-table) by performing a [wealth check](/msrdwealth#the-wealth-check).
 
 ## References
 

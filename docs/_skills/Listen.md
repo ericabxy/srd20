@@ -1,10 +1,15 @@
 ---
 title:        Listen
 keyability:   Wisdom
-notice: This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 ---
 
-**Check:** Make a Listen check against a DC that reflects how quiet the noise is that a character might hear or against an opposed Move Silently check.
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Listen
+
+{% include skill-stats.html %}
+
+__Check:__ Make a Listen check against a DC that reflects how quiet the noise is that a character might hear or against an opposed Move Silently check.
 
 The GM may call for a Listen check by a character who is in a position to hear something. A character can also make a Listen check voluntarily if he or she wants to try to hear something in the character's vicinity.
 
@@ -25,21 +30,23 @@ A successful Listen check when there isn't anything to hear results in the chara
 |  +5  | Through a door
 |  +15 | Through a solid wall
 
-1. This is actually an opposed check; the DC given is a typical [Move Silently](MoveSilently) check result for such a character or creature.
+1. This is actually an opposed check; the DC given is a typical [Move Silently](/MoveSilently) check result for such a character or creature.
 
 | Condition               | Check Penalty
 | ----------------------- | -------------
 | Per 10 feet of distance | --1
 | Listener distracted     | --5
 
-**Try Again?:** A character can make a Listen check every time he or she has the opportunity to hear something in a reactive manner. As a move action, the character may attempt to hear something that he or she failed (or believes he or she failed) to hear previously.
+__Try Again?:__ A character can make a Listen check every time he or she has the opportunity to hear something in a reactive manner. As a move action, the character may attempt to hear something that he or she failed (or believes he or she failed) to hear previously.
 
-**Special:** When several characters are listening to the same thing, the GM can make a single 1d20 roll and use it for all the listeners' skill checks.
+__Special:__ When several characters are listening to the same thing, the GM can make a single 1d20 roll and use it for all the listeners' skill checks.
 
 A character can take 10 or take 20 when making a Listen check. Taking 20 means the character spends 1 minute attempting to hear something that may or may not be there to hear.
 
-A character with the Alertness feat gets a +2 bonus on all Listen checks.
+A character with the [Alertness](/msrdfeats#alertness-general) feat gets a +2 bonus on all Listen checks.
 
 A sleeping character can make Listen checks, but takes a --10 penalty on the checks.
 
-**Time:** A Listen check is either a reaction (if called for by the GM) or a move action (if a character actively takes the time to try to hear something).
+__Time:__ A Listen check is either a reaction (if called for by the GM) or a move action (if a character actively takes the time to try to hear something).
+
+{% include copying-msrd.html %}
