@@ -1,3 +1,0 @@
----
-title: Half-Orc Paragon
----
