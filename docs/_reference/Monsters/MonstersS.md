@@ -140,34 +140,145 @@ If a community of aquatic elves is located within 100 miles of a sahuagin commun
 
 ## SALAMANDER
 
-|                                 |                                                                                           |                                                                                                                                                               |                                                                                                                             |
-|---------------------------------|-------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-|                                 | **Flamebrother Salamander**                                                        | **Average Salamander**                                                                                                                                 | **Noble Salamander**                                                                                                 |
-|                                 |                                                                                           |                                                                                                                                                               |                                                                                                                             |
-|                                 | Small Outsider (Extraplanar, Fire)                                                 | Medium Outsider (Extraplanar, Fire)                                                                                                                    | Large Outsider (Extraplanar, Fire)                                                                                   |
-| **Hit Dice:**            | 4d8+8 (26 hp)                                                                      | 9d8+18 (58 hp)                                                                                                                                         | 15d8+45 (112 hp)                                                                                                     |
-| **Initiative:**          | +1                                                                                 | +1                                                                                                                                                     | +1                                                                                                                   |
-| **Speed:**               | 20 ft. (4 squares)                                                                 | 20 ft. (4 squares)                                                                                                                                     | 20 ft. (4 squares)                                                                                                   |
-| **Armor Class:**         | 19 (+1 size, +1 Dex, +7 natural), touch 12, flat-footed 18                         | 18 (+1 Dex, +7 natural), touch 11, flat-footed 17                                                                                                      | 18 (–1 size, +1 Dex, +8 natural), touch 10, flat-footed 17                                                           |
-| **Base Attack/Grapple:** | +4/+1                                                                              | +9/+11                                                                                                                                                 | +15/+25                                                                                                              |
-| **Attack:**              | Spear +6 melee (1d6+1/x3 plus 1d6 fire)                                            | Spear +11 melee (1d8+3/x3 plus 1d6 fire)                                                                                                               | *+3 longspear *+23 melee (1d8+9/x3 plus 1d8 fire)                                                             |
-| **Full Attack:**         | Spear +6 melee (1d6+1/x3 plus 1d6 fire) and tail slap +4 melee (1d4 plus 1d6 fire) | Spear +11/+6 melee (1d8+3/x3 plus 1d6 fire) and tail slap +9 melee (2d6+1 plus 1d6 fire)                                                               | *+3 longspear *+23/+18/+13 melee (1d8+9/x3 plus 1d8 fire) and tail slap +18 melee (2d8+3 plus 1d8 fire)       |
-| **Space/Reach:**         | 5 ft./5 ft.                                                                        | 5 ft./5 ft. (10 ft. with tail)                                                                                                                         | 10 ft./10 ft. (20 ft. with tail or longspear)                                                                        |
-| **Special Attacks:**     | Constrict 1d4 plus 1d6 fire, heat, improved grab                                   | Constrict 2d6+1 plus 1d6 fire, heat, improved grab                                                                                                     | Constrict 2d8+3 plus 1d8 fire, heat, improved grab, spell-like abilities                                             |
-| **Special Qualities:**   | Darkvision 60 ft., immunity to fire, vulnerability to cold                         | Damage reduction 10/magic, darkvision 60 ft., immunity to fire, vulnerability to cold                                                                  | Damage reduction 15/magic, darkvision 60 ft., immunity to fire, vulnerability to cold                                |
-| **Saves:**               | Fort +6, Ref +5, Will +6                                                           | Fort +8, Ref +7, Will +8                                                                                                                               | Fort +12, Ref +10, Will +11                                                                                          |
-| **Abilities:**           | Str 12, Dex 13, Con 14, Int 14, Wis 15, Cha 13                                     | Str 14, Dex 13, Con 14, Int 14, Wis 15, Cha 13                                                                                                         | Str 22, Dex 13, Con 16, Int 16, Wis 15, Cha 15                                                                       |
-| **Skills:**              | Craft (blacksmithing) +8, Hide +12, Listen +11, Move Silently +6, Spot +11         | Bluff +11, Craft (blacksmithing) +19, Diplomacy +3, Disguise +1 (+3 acting), Hide +11, Intimidate +3, Listen +8, Move Silently +11,Search +12, Spot +8 | Bluff +19, Craft (blacksmithing) +25, Diplomacy +4, Hide +15, Intimidate +4, Listen +13, Move Silently +17, Spot +13 |
-| **Feats:**               | Alertness, Multiattack                                                             | Alertness, Multiattack, Power Attack                                                                                                                   | Alertness, Cleave, Great Cleave, Multiattack, Power Attack, Skill Focus (Craft \[blacksmithing\])                    |
-| **Environment:**         | Elemental Plane of Fire                                                            | Elemental Plane of Fire                                                                                                                                | Elemental Plane of Fire                                                                                              |
-| **Organization:**        | Solitary, pair, or cluster (3–5)                                                   | Solitary, pair, or cluster (3–5)                                                                                                                       | Solitary, pair, or noble party (9–14)                                                                                |
-| **Challenge Rating:**    | 3                                                                                  | 6                                                                                                                                                      | 10                                                                                                                   |
-| **Treasure:**            | Standard (nonflammables only)                                                      | Standard (nonflammables only)                                                                                                                          | Double standard (nonflammables only) and *+3 longspear*                                                       |
-| **Alignment:**           | Usually evil (any)                                                                 | Usually evil (any)                                                                                                                                     | Usually evil (any)                                                                                                   |
-| **Advancement:**         | 4–6 HD (Small)                                                                     | 8–14 HD (Medium)                                                                                                                                       | 16–21 HD (Large); 22–45 HD (Huge)                                                                                    |
-|                                 |                                                                                           |                                                                                                                                                               |                                                                                                                             |
-| **Level Adjustment:**    | +4                                                                                 | +5                                                                                                                                                     | —                                                                                                                    |
-|                                 |                                                                                           |                                                                                                                                                               |                                                                                                                             |
+<table>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Flamebrother Salamander</th>
+      <th>Average Salamander</th>
+      <th>Noble Salamander</th>
+    </tr>
+    <tr>
+      <td>Small Outsider (Extraplanar, Fire)</td>
+      <td>Medium Outsider (Extraplanar, Fire)</td>
+      <td>Large Outsider (Extraplanar, Fire)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>4d8+8 (26 hp)</td>
+      <td>9d8+18 (58 hp)</td>
+      <td>15d8+45 (112 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+1</td>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>20 ft. (4 squares)</td>
+      <td>20 ft. (4 squares)</td>
+      <td>20 ft. (4 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>19 (+1 size, +1 Dex, +7 natural), touch 12, flat-footed 18</td>
+      <td>18 (+1 Dex, +7 natural), touch 11, flat-footed 17</td>
+      <td>18 (–1 size, +1 Dex, +8 natural), touch 10, flat-footed 17</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+4/+1</td>
+      <td>+9/+11</td>
+      <td>+15/+25</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Spear +6 melee (1d6+1/x3 plus 1d6 fire)</td>
+      <td>Spear +11 melee (1d8+3/x3 plus 1d6 fire)</td>
+      <td><em>+3 longspear</em> +23 melee (1d8+9/x3 plus 1d8 fire)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Spear +6 melee (1d6+1/x3 plus 1d6 fire) and tail slap +4 melee (1d4 plus 1d6 fire)</td>
+      <td>Spear +11/+6 melee (1d8+3/x3 plus 1d6 fire) and tail slap +9 melee (2d6+1 plus 1d6 fire)</td>
+      <td><em>+3 longspear</em> +23/+18/+13 melee (1d8+9/x3 plus 1d8 fire) and tail slap +18 melee (2d8+3 plus 1d8 fire)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+      <td>5 ft./5 ft. (10 ft. with tail)</td>
+      <td>10 ft./10 ft. (20 ft. with tail or longspear)</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Constrict 1d4 plus 1d6 fire, heat, improved grab</td>
+      <td>Constrict 2d6+1 plus 1d6 fire, heat, improved grab</td>
+      <td>Constrict 2d8+3 plus 1d8 fire, heat, improved grab, spell-like abilities</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Darkvision 60 ft., immunity to fire, vulnerability to cold</td>
+      <td>Damage reduction 10/magic, darkvision 60 ft., immunity to fire, vulnerability to cold</td>
+      <td>Damage reduction 15/magic, darkvision 60 ft., immunity to fire, vulnerability to cold</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +6, Ref +5, Will +6</td>
+      <td>Fort +8, Ref +7, Will +8</td>
+      <td>Fort +12, Ref +10, Will +11</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 12, Dex 13, Con 14, Int 14, Wis 15, Cha 13</td>
+      <td>Str 14, Dex 13, Con 14, Int 14, Wis 15, Cha 13</td>
+      <td>Str 22, Dex 13, Con 16, Int 16, Wis 15, Cha 15</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Craft (blacksmithing) +8, Hide +12, Listen +11, Move Silently +6, Spot +11</td>
+      <td>Bluff +11, Craft (blacksmithing) +19, Diplomacy +3, Disguise +1 (+3 acting), Hide +11, Intimidate +3, Listen +8, Move Silently +11,Search +12, Spot +8</td>
+      <td>Bluff +19, Craft (blacksmithing) +25, Diplomacy +4, Hide +15, Intimidate +4, Listen +13, Move Silently +17, Spot +13</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Alertness, Multiattack</td>
+      <td>Alertness, Multiattack, Power Attack</td>
+      <td>Alertness, Cleave, Great Cleave, Multiattack, Power Attack, Skill Focus (Craft \[blacksmithing\])</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Elemental Plane of Fire</td>
+      <td>Elemental Plane of Fire</td>
+      <td>Elemental Plane of Fire</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary, pair, or cluster (3–5)</td>
+      <td>Solitary, pair, or cluster (3–5)</td>
+      <td>Solitary, pair, or noble party (9–14)</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>3</td>
+      <td>6</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>Standard (nonflammables only)</td>
+      <td>Standard (nonflammables only)</td>
+      <td>Double standard (nonflammables only) and *+3 longspear*</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually evil (any)</td>
+      <td>Usually evil (any)</td>
+      <td>Usually evil (any)</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>4–6 HD (Small)</td>
+      <td>8–14 HD (Medium)</td>
+      <td>16–21 HD (Large); 22–45 HD (Huge)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>+4</td>
+      <td>+5</td>
+      <td>—</td>
+    </tr>
+</table>
 
 Salamanders speak Ignan. Some average salamanders and all nobles also speak Common.
 
@@ -189,33 +300,28 @@ If a salamander has damage reduction, its natural weapons are treated as magic w
 
 ## SATYR
 
-|                                 |                                                                                                                                                                                                              |
-|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | Medium Fey                                                                                                                                                                                            |
-|                                 |                                                                                                                                                                                                              |
-| **Hit Dice:**            | 5d6+5 (22 hp)                                                                                                                                                                                         |
-| **Initiative:**          | +1                                                                                                                                                                                                    |
-| **Speed:**               | 40 ft. (8 squares)                                                                                                                                                                                    |
-| **Armor Class:**         | 15 (+1 Dex, +4 natural), touch 11, flat-footed 14                                                                                                                                                     |
-| **Base Attack/Grapple:** | +2/+2                                                                                                                                                                                                 |
-| **Attack:**              | Head butt +2 melee (1d6) or shortbow +3 ranged (1d6/x3)                                                                                                                                               |
-| **Full Attack:**         | Head butt +2 melee (1d6) and dagger –3 melee (1d4/19–20); or shortbow +3 ranged (1d6/x3)                                                                                                              |
-| **Space/Reach:**         | 5 ft./5 ft.                                                                                                                                                                                           |
-| **Special Attacks:**     | Pipes                                                                                                                                                                                                 |
-| **Special Qualities:**   | Damage reduction 5/cold iron, low-light vision                                                                                                                                                        |
-| **Saves:**               | Fort +2, Ref +5, Will +5                                                                                                                                                                              |
-| **Abilities:**           | Str 10, Dex 13, Con 12, Int 12, Wis 13, Cha 13                                                                                                                                                        |
-| **Skills:**              | Bluff +9, Diplomacy +3, Disguise +1 (+3 acting), Hide +13, Intimidate +3, Knowledge (nature) +9, Listen +15, Move Silently +13, Perform (wind instruments) +9, Spot +15, Survival +1 (+3 aboveground) |
-| **Feats:**               | Alertness<sup>B</sup>, Dodge, Mobility                                                                                                                                                  |
-| **Environment:**         | Temperate forests                                                                                                                                                                                     |
-| **Organization:**        | Solitary, pair, band (3–5), or troop (6–11)                                                                                                                                                           |
-| **Challenge Rating:**    | 2 (without pipes) or 4 (with pipes)                                                                                                                                                                   |
-| **Treasure:**            | Standard                                                                                                                                                                                              |
-| **Alignment:**           | Usually chaotic neutral                                                                                                                                                                               |
-| **Advancement:**         | 6–10 HD (Medium)                                                                                                                                                                                      |
-|                                 |                                                                                                                                                                                                              |
-| **Level Adjustment:**    | +2                                                                                                                                                                                                    |
-|                                 |                                                                                                                                                                                                              |
+|                          | Medium Fey
+| **Hit Dice:**            | 5d6+5 (22 hp)
+| **Initiative:**          | +1
+| **Speed:**               | 40 ft. (8 squares)
+| **Armor Class:**         | 15 (+1 Dex, +4 natural), touch 11, flat-footed 14
+| **Base Attack/Grapple:** | +2/+2
+| **Attack:**              | Head butt +2 melee (1d6) or shortbow +3 ranged (1d6/x3)
+| **Full Attack:**         | Head butt +2 melee (1d6) and dagger –3 melee (1d4/19–20); or shortbow +3 ranged (1d6/x3)
+| **Space/Reach:**         | 5 ft./5 ft.
+| **Special Attacks:**     | Pipes
+| **Special Qualities:**   | Damage reduction 5/cold iron, low-light vision
+| **Saves:**               | Fort +2, Ref +5, Will +5
+| **Abilities:**           | Str 10, Dex 13, Con 12, Int 12, Wis 13, Cha 13
+| **Skills:**              | Bluff +9, Diplomacy +3, Disguise +1 (+3 acting), Hide +13, Intimidate +3, Knowledge (nature) +9, Listen +15, Move Silently +13, Perform (wind instruments) +9, Spot +15, Survival +1 (+3 aboveground)
+| **Feats:**               | Alertness<sup>B</sup>, Dodge, Mobility
+| **Environment:**         | Temperate forests
+| **Organization:**        | Solitary, pair, band (3–5), or troop (6–11)
+| **Challenge Rating:**    | 2 (without pipes) or 4 (with pipes)
+| **Treasure:**            | Standard
+| **Alignment:**           | Usually chaotic neutral
+| **Advancement:**         | 6–10 HD (Medium)
+| **Level Adjustment:**    | +2
 
 A satyr’s hair is red or chestnut brown, while its hooves and horns are jet black. A satyr is about as tall and heavy as a half-elf.
 
@@ -265,10 +371,7 @@ Satyr characters possess the following racial traits.
 
 ## SEA CAT
 
-|                                 |                                                                   |
-|---------------------------------|-------------------------------------------------------------------|
 |                                 | Large Magical Beast                                        |
-|                                 |                                                                   |
 | **Hit Dice:**            | 6d10+18 (51 hp)                                            |
 | **Initiative:**          | +1                                                         |
 | **Speed:**               | 10 ft. (2 squares), swim 40 ft.                            |
@@ -289,9 +392,7 @@ Satyr characters possess the following racial traits.
 | **Treasure:**            | None                                                       |
 | **Alignment:**           | Always neutral                                             |
 | **Advancement:**         | 7–9 HD (Large); 10–18 HD (Huge)                            |
-|                                 |                                                                   |
 | **Level Adjustment:**    | —                                                          |
-|                                 |                                                                   |
 
 A typical sea cat is 12 feet long and weighs 800 pounds.
 
@@ -308,147 +409,122 @@ Sea cats attack on sight, either for food or to defend their territory, and use 
 ## SHADOW
 
 <table>
-<tbody>
-<tr class="odd">
-<td></td>
-<td><p class="heading">Shadow</p></td>
-<td><h2>Greater Shadow</h2></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><p>Medium Undead (Incorporeal)</p></td>
-<td><p>Medium Undead (Incorporeal)</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Hit Dice:</strong></p></td>
-<td><p>3d12 (19 hp)</p></td>
-<td><p>9d12 (58 hp)</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Initiative:</strong></p></td>
-<td><p>+2</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Speed:</strong></p></td>
-<td><p>Fly 40 ft. (good) (8 squares)</p></td>
-<td><p>Fly 40 ft. (good) (8 squares)</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Armor Class:</strong></p></td>
-<td><p>13 (+2 Dex, +1 deflection), touch 13, flat-footed
-11</p></td>
-<td><p>14 (+2 Dex, +2 deflection), touch 14, flat-footed 12
-</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Base Attack/Grapple:</strong></p></td>
-<td><p>+1/—</p></td>
-<td><p>+4/—</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Attack:</strong></p></td>
-<td><p>Incorporeal touch +3 melee (1d6 Str)</p></td>
-<td><p>Incorporeal touch +6 melee (1d8 Str)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Full Attack:</strong></p></td>
-<td><p>Incorporeal touch +3 melee (1d6 Str)</p></td>
-<td><p>Incorporeal touch +6 melee (1d8 Str)</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Space/Reach:</strong></p></td>
-<td><p>5 ft./5 ft. </p></td>
-<td><p>5 ft./5 ft.</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Special Attacks:</strong></p></td>
-<td><p>Create spawn, strength damage </p></td>
-<td><p>Create spawn, strength damage</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Special Qualities:</strong></p></td>
-<td><p>Darkvision 60 ft., incorporeal traits, +2 turn resistance,
-undead traits </p></td>
-<td><p>Darkvision 60 ft., incorporeal traits, +2 turn resistance,
-undead traits</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Saves:</strong></p></td>
-<td><p>Fort +1, Ref +3, Will +4 </p></td>
-<td><p>Fort +3, Ref +5, Will +7</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Abilities:</strong></p></td>
-<td><p>Str —, Dex 14, Con —,Int 6, Wis 12, Cha 13 </p></td>
-<td><p>Str —, Dex 15, Con —, Int 6, Wis 12, Cha 14</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Skills:</strong></p></td>
-<td><p>Hide +8*, Listen +7, Search +4, Spot +7 </p></td>
-<td><p>Hide +14*, Listen +9, Search +6, Spot +9</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Feats:</strong></p></td>
-<td><p>Alertness, Dodge </p></td>
-<td><p>Alertness, Dodge, Mobility, Spring Attack</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Environment:</strong></p></td>
-<td><p>Any </p></td>
-<td><p>Any</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Organization:</strong></p></td>
-<td><p>Solitary, gang (2–5), or swarm (6–11) </p></td>
-<td><p>Solitary</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Challenge Rating:</strong></p></td>
-<td><p>3</p></td>
-<td><p>8</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Treasure:</strong></p></td>
-<td><p>None </p></td>
-<td><p>None</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Alignment:</strong></p></td>
-<td><p>Always chaotic evil </p></td>
-<td><p>Always chaotic evil</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Advancement:</strong></p></td>
-<td><p>4–9 HD (Medium)</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p><strong>Level Adjustment:</strong></p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Shadow</th>
+      <th>Greater Shadow</th>
+    </tr>
+    <tr>
+      <td>Medium Undead (Incorporeal)</td>
+      <td>Medium Undead (Incorporeal)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>3d12 (19 hp)</td>
+      <td>9d12 (58 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>Fly 40 ft. (good) (8 squares)</td>
+      <td>Fly 40 ft. (good) (8 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>13 (+2 Dex, +1 deflection), touch 13, flat-footed 11</td>
+      <td>14 (+2 Dex, +2 deflection), touch 14, flat-footed 12</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+1/—</td>
+      <td>+4/—</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Incorporeal touch +3 melee (1d6 Str)</td>
+      <td>Incorporeal touch +6 melee (1d8 Str)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Incorporeal touch +3 melee (1d6 Str)</td>
+      <td>Incorporeal touch +6 melee (1d8 Str)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft. </td>
+      <td>5 ft./5 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Create spawn, strength damage </td>
+      <td>Create spawn, strength damage</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Darkvision 60 ft., incorporeal traits, +2 turn resistance, undead traits </td>
+      <td>Darkvision 60 ft., incorporeal traits, +2 turn resistance, undead traits</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +1, Ref +3, Will +4 </td>
+      <td>Fort +3, Ref +5, Will +7</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str —, Dex 14, Con —,Int 6, Wis 12, Cha 13 </td>
+      <td>Str —, Dex 15, Con —, Int 6, Wis 12, Cha 14</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Hide +8*, Listen +7, Search +4, Spot +7 </td>
+      <td>Hide +14*, Listen +9, Search +6, Spot +9</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Alertness, Dodge </td>
+      <td>Alertness, Dodge, Mobility, Spring Attack</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Any </td>
+      <td>Any</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary, gang (2–5), or swarm (6–11)</td>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>3</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None </td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Always chaotic evil </td>
+      <td>Always chaotic evil</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>4–9 HD (Medium)</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
 </table>
 
 A shadow can be difficult to see in dark or gloomy areas but stands out starkly in brightly illuminated places.
@@ -520,33 +596,28 @@ If a magical light source negates the shadows around them, shadow mastiffs are c
 
 ## SHAMBLING MOUND
 
-|                                 |                                                                                                          |
-|---------------------------------|----------------------------------------------------------------------------------------------------------|
-|                                 | Large Plant                                                                                       |
-|                                 |                                                                                                          |
-| **Hit Dice:**            | 8d8+24 (60 hp)                                                                                    |
-| **Initiative:**          | +0                                                                                                |
-| **Speed:**               | 20 ft. (4 squares), swim 20 ft.                                                                   |
-| **Armor Class:**         | 20 (–1 size, +11 natural), touch 9, flat-footed 20                                                |
-| **Base Attack/Grapple:** | +6/+15                                                                                            |
-| **Attack:**              | Slam +11 melee (2d6+5)                                                                            |
-| **Full Attack:**         | 2 slams +11 melee (2d6+5)                                                                         |
-| **Space/Reach:**         | 10 ft./10 ft.                                                                                     |
-| **Special Attacks:**     | Improved grab, constrict 2d6+7                                                                    |
-| **Special Qualities:**   | Darkvision 60 ft., immunity to electricity, low-light vision, plant traits, resistance to fire 10 |
-| **Saves:**               | Fort +9, Ref +2, Will +4                                                                          |
-| **Abilities:**           | Str 21, Dex 10, Con 17, Int 7, Wis 10, Cha 9                                                      |
-| **Skills:**              | Hide +3\*, Listen +8, Move Silently +8                                                            |
-| **Feats:**               | Iron Will, Power Attack, Weapon Focus (slam)                                                      |
-| **Environment:**         | Temperate marshes                                                                                 |
-| **Organization:**        | Solitary                                                                                          |
-| **Challenge Rating:**    | 6                                                                                                 |
-| **Treasure:**            | 1/10th coins; 50% goods; 50% items                                                                |
-| **Alignment:**           | Usually neutral                                                                                   |
-| **Advancement:**         | 9–12 HD (Large); 13–24 HD (Huge)                                                                  |
-|                                 |                                                                                                          |
-| **Level Adjustment:**    | +6                                                                                                |
-|                                 |                                                                                                          |
+|                          | Large Plant
+| **Hit Dice:**            | 8d8+24 (60 hp)
+| **Initiative:**          | +0
+| **Speed:**               | 20 ft. (4 squares), swim 20 ft.
+| **Armor Class:**         | 20 (–1 size, +11 natural), touch 9, flat-footed 20
+| **Base Attack/Grapple:** | +6/+15
+| **Attack:**              | Slam +11 melee (2d6+5)
+| **Full Attack:**         | 2 slams +11 melee (2d6+5)
+| **Space/Reach:**         | 10 ft./10 ft.
+| **Special Attacks:**     | Improved grab, constrict 2d6+7
+| **Special Qualities:**   | Darkvision 60 ft., immunity to electricity, low-light vision, plant traits, resistance to fire 10
+| **Saves:**               | Fort +9, Ref +2, Will +4
+| **Abilities:**           | Str 21, Dex 10, Con 17, Int 7, Wis 10, Cha 9
+| **Skills:**              | Hide +3\*, Listen +8, Move Silently +8
+| **Feats:**               | Iron Will, Power Attack, Weapon Focus (slam)
+| **Environment:**         | Temperate marshes
+| **Organization:**        | Solitary
+| **Challenge Rating:**    | 6
+| **Treasure:**            | 1/10th coins; 50% goods; 50% items
+| **Alignment:**           | Usually neutral
+| **Advancement:**         | 9–12 HD (Large); 13–24 HD (Huge)
+| **Level Adjustment:**    | +6
 
 Shambling mounds, also called shamblers, appear to be heaps of rotting vegetation. They are actually intelligent, carnivorous plants.
 
@@ -568,31 +639,26 @@ Skills: Shamblers have a +4 racial bonus on Hide, Listen, and Move Silently chec
 
 ## SHIELD GUARDIAN
 
-|                                 |                                                                                                                                        |
-|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | Large Construct                                                                                                                 |
-|                                 |                                                                                                                                        |
-| **Hit Dice:**            | 15d10+30 (112 hp)                                                                                                               |
-| **Initiative:**          | +0                                                                                                                              |
-| **Speed:**               | 30 ft. (6 squares)                                                                                                              |
-| **Armor Class:**         | 24 (–1 size, +15 natural), touch 9, flat-footed 24                                                                              |
-| **Base Attack/Grapple:** | +11/+21                                                                                                                         |
-| **Attack:**              | Slam +16 melee (1d8+6)                                                                                                          |
-| **Full Attack:**         | 2 slams +16 melee (1d8+6)                                                                                                       |
-| **Space/Reach:**         | 10 ft./10 ft.                                                                                                                   |
-| **Special Attacks:**     | —                                                                                                                               |
-| **Special Qualities:**   | Construct traits, darkvision 60 ft., fast healing 5, find master, guard, low-light vision, *shield other, spell storing* |
-| **Saves:**               | Fort +5, Ref +5, Will +5                                                                                                        |
-| **Abilities:**           | Str 22, Dex 10, Con —, Int —, Wis 10, Cha 1                                                                                     |
-| **Environment:**         | Any                                                                                                                             |
-| **Organization:**        | Solitary                                                                                                                        |
-| **Challenge Rating:**    | 8                                                                                                                               |
-| **Treasure:**            | None                                                                                                                            |
-| **Alignment:**           | Always neutral                                                                                                                  |
-| **Advancement:**         | 16–24 HD (Large); 25–45 HD (Huge)                                                                                               |
-|                                 |                                                                                                                                        |
-| **Level Adjustment:**    | —                                                                                                                               |
-|                                 |                                                                                                                                        |
+|                          | Large Construct
+| **Hit Dice:**            | 15d10+30 (112 hp)
+| **Initiative:**          | +0
+| **Speed:**               | 30 ft. (6 squares)
+| **Armor Class:**         | 24 (–1 size, +15 natural), touch 9, flat-footed 24
+| **Base Attack/Grapple:** | +11/+21
+| **Attack:**              | Slam +16 melee (1d8+6)
+| **Full Attack:**         | 2 slams +16 melee (1d8+6)
+| **Space/Reach:**         | 10 ft./10 ft.
+| **Special Attacks:**     | —
+| **Special Qualities:**   | Construct traits, darkvision 60 ft., fast healing 5, find master, guard, low-light vision, *shield other, spell storing*
+| **Saves:**               | Fort +5, Ref +5, Will +5
+| **Abilities:**           | Str 22, Dex 10, Con —, Int —, Wis 10, Cha 1
+| **Environment:**         | Any
+| **Organization:**        | Solitary
+| **Challenge Rating:**    | 8
+| **Treasure:**            | None
+| **Alignment:**           | Always neutral
+| **Advancement:**         | 16–24 HD (Large); 25–45 HD (Huge)
+| **Level Adjustment:**    | —
 
 Created by spellcasters to be bodyguards, shield guardians are constructs that protect their masters with spells and stamina. When it is fashioned, a shield guardian is keyed to a particular magical amulet. Henceforth, it regards the wearer of that amulet to be its master, protecting and following that individual everywhere (unless specifically commanded not to do so).
 
@@ -628,28 +694,28 @@ If a shield guardian’s amulet is destroyed, the guardian ceases to function un
 
 ## SHOCKER LIZARD
 
-|                          | Small Magical Beast                                                             |
-| **Hit Dice:**            | 2d10+2 (13 hp)                                                                  |
-| **Initiative:**          | +6                                                                              |
-| **Speed:**               | 40 ft. (8 squares), climb 20 ft., swim 20 ft.                                   |
-| **Armor Class:**         | 16 (+1 size, +2 Dex, +3 natural), touch 13, flat-footed 14                      |
-| **Base Attack/Grapple:** | +2/–2                                                                           |
-| **Attack:**              | Bite +3 melee (1d4)                                                             |
-| **Full Attack:**         | Bite +3 melee (1d4)                                                             |
-| **Space/Reach:**         | 5 ft./5 ft.                                                                     |
-| **Special Attacks:**     | Stunning shock, lethal shock                                                    |
-| **Special Qualities:**   | Darkvision 60 ft., electricity sense, immunity to electricity, low-light vision |
-| **Saves:**               | Fort +4, Ref +5, Will +1                                                        |
-| **Abilities:**           | Str 10, Dex 15, Con 13, Int 2, Wis 12, Cha 6                                    |
-| **Skills:**              | Climb +11, Hide +11, Jump +7, Listen +4, Spot +4, Swim +10                      |
-| **Feats:**               | Improved Initiative                                                             |
-| **Environment:**         | Warm marshes                                                                    |
-| **Organization:**        | Solitary, pair, clutch (3–5), or colony (6–11)                                  |
-| **Challenge Rating:**    | 2                                                                               |
-| **Treasure:**            | 1/10 coins; 50% goods; 50% items                                                |
-| **Alignment:**           | Always neutral                                                                  |
-| **Advancement:**         | 3–4 HD (Small); 5–6 HD (Medium)                                                 |
-| **Level Adjustment:**    | —                                                                               |
+|                          | Small Magical Beast
+| **Hit Dice:**            | 2d10+2 (13 hp)
+| **Initiative:**          | +6
+| **Speed:**               | 40 ft. (8 squares), climb 20 ft., swim 20 ft.
+| **Armor Class:**         | 16 (+1 size, +2 Dex, +3 natural), touch 13, flat-footed 14
+| **Base Attack/Grapple:** | +2/–2
+| **Attack:**              | Bite +3 melee (1d4)
+| **Full Attack:**         | Bite +3 melee (1d4)
+| **Space/Reach:**         | 5 ft./5 ft.
+| **Special Attacks:**     | Stunning shock, lethal shock
+| **Special Qualities:**   | Darkvision 60 ft., electricity sense, immunity to electricity, low-light vision
+| **Saves:**               | Fort +4, Ref +5, Will +1
+| **Abilities:**           | Str 10, Dex 15, Con 13, Int 2, Wis 12, Cha 6
+| **Skills:**              | Climb +11, Hide +11, Jump +7, Listen +4, Spot +4, Swim +10
+| **Feats:**               | Improved Initiative
+| **Environment:**         | Warm marshes
+| **Organization:**        | Solitary, pair, clutch (3–5), or colony (6–11)
+| **Challenge Rating:**    | 2
+| **Treasure:**            | 1/10 coins; 50% goods; 50% items
+| **Alignment:**           | Always neutral
+| **Advancement:**         | 3–4 HD (Small); 5–6 HD (Medium)
+| **Level Adjustment:**    | —
 
 A shocker lizard has a pale gray or blue underside, shading to a darker hue on its back. It has blue-black markings along its back and tail. A shocker lizard is about 1 foot tall at the shoulder and weighs about 25 pounds.
 
@@ -734,7 +800,7 @@ A skeleton is seldom garbed in anything more than the rotting remnants of any cl
 **Challenge Rating:** Depends on Hit Dice, as follows:
 
 |   Hit Dice   |   Challenge Rating   |
-|--------------|----------------------|
+| ------------ | -------------------- |
 | 1/2          | 1/6                  |
 | 1            | 1/3                  |
 | 2–3          | 1                    |
@@ -888,9 +954,7 @@ A skeleton is seldom garbed in anything more than the rotting remnants of any cl
   </tr>
 </table>
 
-|                                                                                               |                                                                                           |                                                                                                               |                                                                                                                             |
 |                                                                                               | **Troll Skeleton**                                                                 | **Chimera Skeleton**                                                                                   | **Ettin Skeleton**                                                                                                   |
-|                                                                                               |                                                                                           |                                                                                                               |                                                                                                                             |
 |                                                                                               | Large Undead                                                                       | Large Undead                                                                                           | Large Undead                                                                                                         |
 | **Hit Dice:**                                                                          | 6d12 (39 hp)                                                                       | 9d12 (58 hp)                                                                                           | 10d12 (65 hp)                                                                                                        |
 | **Initiative:**                                                                        | +7                                                                                 | +6                                                                                                     | +4                                                                                                                   |
@@ -1304,28 +1368,28 @@ Sprites fight their opponents with spell-like abilities and pintsized weaponry. 
 
 ### GRIG
 
-|                          | Tiny Fey                                                                                                                                    |
-| **Hit Dice:**            | 1/2 d6+1 (2 hp)                                                                                                                             |
-| **Initiative:**          | +4                                                                                                                                          |
-| **Speed:**               | 20 ft. (4 squares), fly 40 ft. (poor)                                                                                                       |
-| **Armor Class:**         | 18 (+2 size, +4 Dex, +2 natural), touch 16, flat-footed 16                                                                                  |
-| **Base Attack/Grapple:** | +0/–11                                                                                                                                      |
-| **Attack:**              | Short sword +6 melee (1d3–3/19–20) or longbow +6 ranged (1d4–3/&times;3)                                                                          |
-| **Full Attack:**         | Short sword +6 melee (1d3–3/19–20) or longbow +6 ranged (1d4–3/&times;3)                                                                          |
-| **Space/Reach:**         | 2-1/2 ft./0 ft.                                                                                                                             |
-| **Special Attacks:**     | Spell-like abilities, fiddle                                                                                                                |
-| **Special Qualities:**   | Damage reduction 5/cold iron, low-light vision, spell resistance 17                                                                         |
-| **Saves:**               | Fort +1, Ref +6, Will +3                                                                                                                    |
-| **Abilities:**           | Str 5, Dex 18, Con 13, Int 10, Wis 13, Cha 14                                                                                               |
-| **Skills:**              | Craft (any one) +4, Escape Artist +8, Hide +16, Jump +3, Listen +3, Move Silently +8\*, Perform (string instruments) +6, Search +2, Spot +3 |
+|                          | Tiny Fey
+| **Hit Dice:**            | 1/2 d6+1 (2 hp)
+| **Initiative:**          | +4
+| **Speed:**               | 20 ft. (4 squares), fly 40 ft. (poor)
+| **Armor Class:**         | 18 (+2 size, +4 Dex, +2 natural), touch 16, flat-footed 16
+| **Base Attack/Grapple:** | +0/–11
+| **Attack:**              | Short sword +6 melee (1d3–3/19–20) or longbow +6 ranged (1d4–3/&times;3)
+| **Full Attack:**         | Short sword +6 melee (1d3–3/19–20) or longbow +6 ranged (1d4–3/&times;3)
+| **Space/Reach:**         | 2-1/2 ft./0 ft.
+| **Special Attacks:**     | Spell-like abilities, fiddle
+| **Special Qualities:**   | Damage reduction 5/cold iron, low-light vision, spell resistance 17
+| **Saves:**               | Fort +1, Ref +6, Will +3
+| **Abilities:**           | Str 5, Dex 18, Con 13, Int 10, Wis 13, Cha 14
+| **Skills:**              | Craft (any one) +4, Escape Artist +8, Hide +16, Jump +3, Listen +3, Move Silently +8\*, Perform (string instruments) +6, Search +2, Spot +3
 | **Feats:**               | Dodge<sup>B</sup>, Weapon Finesse
-| **Environment:**         | Temperate forests                                                                                                                           |
-| **Organization:**        | Gang (2–4), band (6–11), or tribe (20–80)                                                                                                   |
-| **Challenge Rating:**    | 1                                                                                                                                           |
-| **Treasure:**            | No coins; 50% goods; 50% items                                                                                                              |
-| **Alignment:**           | Always neutral good                                                                                                                         |
-| **Advancement:**         | 1–3 HD (Tiny)                                                                                                                               |
-| **Level Adjustment:**    | +3                                                                                                                                          |
+| **Environment:**         | Temperate forests
+| **Organization:**        | Gang (2–4), band (6–11), or tribe (20–80)
+| **Challenge Rating:**    | 1
+| **Treasure:**            | No coins; 50% goods; 50% items
+| **Alignment:**           | Always neutral good
+| **Advancement:**         | 1–3 HD (Tiny)
+| **Level Adjustment:**    | +3
 
 Grigs can leap great distances. They have light blue skin, forest-green hair, and brown hairy legs, and usually wear tunics or brightly colored vests with buttons made from tiny gems. A grig stands 1-1/2 feet tall and weighs about 1 pound. 
 
@@ -1343,28 +1407,28 @@ Grigs are fierce by sprite standards, attacking opponents fearlessly with bow an
 
 ### NIXIE
 
-|                          | Small Fey (Aquatic)                                                                                                                                     |
-| **Hit Dice:**            | 1d6 (3 hp)                                                                                                                                              |
-| **Initiative:**          | +3                                                                                                                                                      |
-| **Speed:**               | 20 ft. (4 squares), swim 30 ft.                                                                                                                         |
-| **Armor Class:**         | 14 (+1 size, +3 Dex), touch 14, flat-footed 11                                                                                                          |
-| **Base Attack/Grapple:** | +0/–6                                                                                                                                                   |
-| **Attack:**              | Short sword +4 melee (1d4–2/19–20) or light crossbow +4 ranged (1d6/19–20)                                                                              |
-| **Full Attack:**         | Short sword +4 melee (1d4–2/19–20) or light crossbow +4 ranged (1d6/19–20)                                                                              |
-| **Space/Reach:**         | 5 ft./5 ft.                                                                                                                                             |
-| **Special Attacks:**     | *Charm person*                                                                                                                                          |
-| **Special Qualities:**   | Amphibious, damage reduction 5/cold iron, low-light vision, spell resistance 16, *water breathing, *wild empathy                          |
-| **Saves:**               | Fort +0, Ref +5, Will +3                                                                                                                                |
-| **Abilities:**           | Str 7, Dex 16, Con 11, Int 12, Wis 13, Cha 18                                                                                                           |
-| **Skills:**              | Bluff +8, Craft (any one) +5, Escape Artist +6, Handle Animal +8, Hide +7\*, Listen +6, Perform (sing) +7, Search +3, Sense Motive +5, Spot +6, Swim +6 |
-| **Feats:**               | Dodge<sup>B</sup>, Weapon Finesse                                                                                                         |
-| **Environment:**         | Temperate aquatic                                                                                                                                       |
-| **Organization:**        | Gang (2–4), band (6–11), or tribe (20–80)                                                                                                               |
-| **Challenge Rating:**    | 1                                                                                                                                                       |
-| **Treasure:**            | No coins; 50% goods (metal or stone only); 50% items (no scrolls)                                                                                       |
-| **Alignment:**           | Always neutral                                                                                                                                          |
-| **Advancement:**         | 2–3 HD (Small)                                                                                                                                          |
-| **Level Adjustment:**    | +3                                                                                                                                                      |
+|                          | Small Fey (Aquatic)
+| **Hit Dice:**            | 1d6 (3 hp)
+| **Initiative:**          | +3
+| **Speed:**               | 20 ft. (4 squares), swim 30 ft.
+| **Armor Class:**         | 14 (+1 size, +3 Dex), touch 14, flat-footed 11
+| **Base Attack/Grapple:** | +0/–6
+| **Attack:**              | Short sword +4 melee (1d4–2/19–20) or light crossbow +4 ranged (1d6/19–20)
+| **Full Attack:**         | Short sword +4 melee (1d4–2/19–20) or light crossbow +4 ranged (1d6/19–20)
+| **Space/Reach:**         | 5 ft./5 ft.
+| **Special Attacks:**     | *Charm person*
+| **Special Qualities:**   | Amphibious, damage reduction 5/cold iron, low-light vision, spell resistance 16, *water breathing,* wild empathy
+| **Saves:**               | Fort +0, Ref +5, Will +3
+| **Abilities:**           | Str 7, Dex 16, Con 11, Int 12, Wis 13, Cha 18
+| **Skills:**              | Bluff +8, Craft (any one) +5, Escape Artist +6, Handle Animal +8, Hide +7\*, Listen +6, Perform (sing) +7, Search +3, Sense Motive +5, Spot +6, Swim +6
+| **Feats:**               | Dodge<sup>B</sup>, Weapon Finesse
+| **Environment:**         | Temperate aquatic
+| **Organization:**        | Gang (2–4), band (6–11), or tribe (20–80)
+| **Challenge Rating:**    | 1
+| **Treasure:**            | No coins; 50% goods (metal or stone only); 50% items (no scrolls)
+| **Alignment:**           | Always neutral
+| **Advancement:**         | 2–3 HD (Small)
+| **Level Adjustment:**    | +3
 
 Most nixies are slim and comely, with lightly scaled, pale green skin and dark green hair. Females often twine shells and pearl strings in their hair and dress in wraps woven from colorful seaweed. Males wear loincloths of the same materials. Nixies prefer not to leave their lakes.
 
@@ -1388,28 +1452,28 @@ Nixies rely on their *charm person* ability to deter enemies, entering combat on
 
 ### PIXIE
 
-|                          | Small Fey                                                                                                                        |
-| **Hit Dice:**            | 1d6 (3 hp)                                                                                                                       |
-| **Initiative:**          | +4                                                                                                                               |
-| **Speed:**               | 20 ft. (4 squares), fly 60 ft. (good)                                                                                            |
-| **Armor Class:**         | 16 (+1 size, +4 Dex, +1 natural), touch 15, flat-footed 12                                                                       |
-| **Base Attack/Grapple:** | +0/–6                                                                                                                            |
-| **Attack:**              | Short sword +5 melee (1d4–2/19–20) or longbow +5 ranged (1d6–2/3)                                                               |
-| **Full Attack:**         | Short sword +5 melee (1d4–2/19–20) or longbow +5 ranged (1d6–2)/x3                                                               |
-| **Space/Reach:**         | 5 ft./5 ft.                                                                                                                      |
-| **Special Attacks:**     | Spell-like abilities, special arrows                                                                                             |
-| **Special Qualities:**   | Damage reduction 10/cold iron, greater invisibility, low-light vision, spell resistance 15                                       |
-| **Saves:**               | Fort +0, Ref +6, Will +4                                                                                                         |
-| **Abilities:**           | Str 7, Dex 18, Con 11, Int 16, Wis 15, Cha 16                                                                                    |
-| **Skills:**              | Bluff +7, Concentration +4, Escape Artist +8, Hide +8, Listen +8, Move Silently +8, Ride +8, Search +9, Sense Motive +6, Spot +8 |
-| **Feats:**               | Dodge<sup>B</sup>, Weapon Finesse                                                                                  |
-| **Environment:**         | Temperate forests                                                                                                                |
-| **Organization:**        | Gang (2–4), band (6–11), or tribe (20–80)                                                                                        |
-| **Challenge Rating:**    | 4 (5 with *irresistible dance*)                                                                                    |
-| **Treasure:**            | No coins; 50% goods; 50% items                                                                                                   |
-| **Alignment:**           | Always neutral good                                                                                                              |
-| **Advancement:**         | 2–3 HD (Small)                                                                                                                   |
-| **Level Adjustment:**    | +4 (+6 with *irresistible dance*)                                                                                  |
+|                          | Small Fey
+| **Hit Dice:**            | 1d6 (3 hp)
+| **Initiative:**          | +4
+| **Speed:**               | 20 ft. (4 squares), fly 60 ft. (good)
+| **Armor Class:**         | 16 (+1 size, +4 Dex, +1 natural), touch 15, flat-footed 12
+| **Base Attack/Grapple:** | +0/–6
+| **Attack:**              | Short sword +5 melee (1d4–2/19–20) or longbow +5 ranged (1d6–2/3)
+| **Full Attack:**         | Short sword +5 melee (1d4–2/19–20) or longbow +5 ranged (1d6–2)/x3
+| **Space/Reach:**         | 5 ft./5 ft.
+| **Special Attacks:**     | Spell-like abilities, special arrows
+| **Special Qualities:**   | Damage reduction 10/cold iron, greater invisibility, low-light vision, spell resistance 15
+| **Saves:**               | Fort +0, Ref +6, Will +4
+| **Abilities:**           | Str 7, Dex 18, Con 11, Int 16, Wis 15, Cha 16
+| **Skills:**              | Bluff +7, Concentration +4, Escape Artist +8, Hide +8, Listen +8, Move Silently +8, Ride +8, Search +9, Sense Motive +6, Spot +8
+| **Feats:**               | Dodge<sup>B</sup>, Weapon Finesse
+| **Environment:**         | Temperate forests
+| **Organization:**        | Gang (2–4), band (6–11), or tribe (20–80)
+| **Challenge Rating:**    | 4 (5 with *irresistible dance*)
+| **Treasure:**            | No coins; 50% goods; 50% items
+| **Alignment:**           | Always neutral good
+| **Advancement:**         | 2–3 HD (Small)
+| **Level Adjustment:**    | +4 (+6 with *irresistible dance*)
 
 Pixies wear bright clothing, often including a cap and shoes with curled and pointed toes.
 
@@ -1528,33 +1592,28 @@ A lit lantern can be used as a thrown weapon, dealing 1d4 points of fire damage 
 
 ### BAT SWARM
 
-|                                 |                                                                                                  |
-|---------------------------------|--------------------------------------------------------------------------------------------------|
-|                                 | Diminutive Animal (Swarm)                                                                 |
-|                                 |                                                                                                  |
-| **Hit Dice:**            | 3d8 (13 hp)                                                                               |
-| **Initiative:**          | +2                                                                                        |
-| **Speed:**               | 5 ft. (1 square), fly 40 ft. (good)                                                       |
-| **Armor Class:**         | 16 (+4 size, +2 Dex), touch 14, flat-footed 12                                            |
-| **Base Attack/Grapple:** | +2/—                                                                                      |
-| **Attack:**              | Swarm (1d6)                                                                               |
-| **Full Attack:**         | Swarm (1d6)                                                                               |
-| **Space/Reach:**         | 10 ft./0 ft.                                                                              |
-| **Special Attacks:**     | Distraction, wounding                                                                     |
-| **Special Qualities:**   | Blindsense 20 ft., half damage from slashing and piercing, low-light vision, swarm traits |
-| **Saves:**               | Fort +3, Ref +7, Will +3                                                                  |
-| **Abilities:**           | Str 3, Dex 15, Con 10, Int 2, Wis 14, Cha 4                                               |
-| **Skills:**              | Listen +11, Spot +11                                                                      |
-| **Feats:**               | Alertness, Lightning Reflexes                                                             |
-| **Environment:**         | Temperate deserts                                                                         |
-| **Organization:**        | Solitary, flight (2–4 swarms), or colony (11–20 swarms)                                   |
-| **Challenge Rating:**    | 2                                                                                         |
-| **Treasure:**            | None                                                                                      |
-| **Alignment:**           | Always neutral                                                                            |
-| **Advancement:**         | None                                                                                      |
-|                                 |                                                                                                  |
-| **Level Adjustment:**    | —                                                                                         |
-|                                 |                                                                                                  |
+|                          | Diminutive Animal (Swarm)
+| **Hit Dice:**            | 3d8 (13 hp)
+| **Initiative:**          | +2
+| **Speed:**               | 5 ft. (1 square), fly 40 ft. (good)
+| **Armor Class:**         | 16 (+4 size, +2 Dex), touch 14, flat-footed 12
+| **Base Attack/Grapple:** | +2/—
+| **Attack:**              | Swarm (1d6)
+| **Full Attack:**         | Swarm (1d6)
+| **Space/Reach:**         | 10 ft./0 ft.
+| **Special Attacks:**     | Distraction, wounding
+| **Special Qualities:**   | Blindsense 20 ft., half damage from slashing and piercing, low-light vision, swarm traits
+| **Saves:**               | Fort +3, Ref +7, Will +3
+| **Abilities:**           | Str 3, Dex 15, Con 10, Int 2, Wis 14, Cha 4
+| **Skills:**              | Listen +11, Spot +11
+| **Feats:**               | Alertness, Lightning Reflexes
+| **Environment:**         | Temperate deserts
+| **Organization:**        | Solitary, flight (2–4 swarms), or colony (11–20 swarms)
+| **Challenge Rating:**    | 2
+| **Treasure:**            | None
+| **Alignment:**           | Always neutral
+| **Advancement:**         | None
+| **Level Adjustment:**    | —
 
 A bat swarm is nocturnal, and is never found aboveground in daylight.
 
@@ -1572,33 +1631,28 @@ A bat swarm seeks to surround and attack any warm-blooded prey it encounters. Th
 
 ### CENTIPEDE SWARM
 
-|                                 |                                                                                                    |
-|---------------------------------|----------------------------------------------------------------------------------------------------|
-|                                 | Diminutive Vermin (Swarm)                                                                   |
-|                                 |                                                                                                    |
-| **Hit Dice:**            | 9d8–9 (31 hp)                                                                               |
-| **Initiative:**          | +4                                                                                          |
-| **Speed:**               | 20 ft. (4 squares), climb 20 ft.                                                            |
-| **Armor Class:**         | 18 (+4 size, +4 Dex), touch 18, flat-footed 14                                              |
-| **Base Attack/Grapple:** | +6/—                                                                                        |
-| **Attack:**              | Swarm (2d6 plus poison)                                                                     |
-| **Full Attack:**         | Swarm (2d6 plus poison)                                                                     |
-| **Space/Reach:**         | 10 ft./0 ft.                                                                                |
-| **Special Attacks:**     | Distraction, poison                                                                         |
-| **Special Qualities:**   | Darkvision 60 ft., immune to weapon damage, swarm traits, tremorsense 30 ft., vermin traits |
-| **Saves:**               | Fort +5, Ref +7, Will +3                                                                    |
-| **Abilities:**           | Str 1, Dex 19, Con 8, Int —, Wis 10, Cha 2                                                  |
-| **Skills:**              | Climb +12, Spot +4                                                                          |
-| **Feats:**               | Weapon Finesse<sup>B</sup>                                                           |
-| **Environment:**         | Underground                                                                                 |
-| **Organization:**        | Solitary, tangle (2–4 swarms), or colony (7–12 swarms)                                      |
-| **Challenge Rating:**    | 4                                                                                           |
-| **Treasure:**            | None                                                                                        |
-| **Alignment:**           | Always neutral                                                                              |
-| **Advancement:**         | None                                                                                        |
-|                                 |                                                                                                    |
-| **Level Adjustment:**    | —                                                                                           |
-|                                 |                                                                                                    |
+|                          | Diminutive Vermin (Swarm)
+| **Hit Dice:**            | 9d8–9 (31 hp)
+| **Initiative:**          | +4
+| **Speed:**               | 20 ft. (4 squares), climb 20 ft.
+| **Armor Class:**         | 18 (+4 size, +4 Dex), touch 18, flat-footed 14
+| **Base Attack/Grapple:** | +6/—
+| **Attack:**              | Swarm (2d6 plus poison)
+| **Full Attack:**         | Swarm (2d6 plus poison)
+| **Space/Reach:**         | 10 ft./0 ft.
+| **Special Attacks:**     | Distraction, poison
+| **Special Qualities:**   | Darkvision 60 ft., immune to weapon damage, swarm traits, tremorsense 30 ft., vermin traits
+| **Saves:**               | Fort +5, Ref +7, Will +3
+| **Abilities:**           | Str 1, Dex 19, Con 8, Int —, Wis 10, Cha 2
+| **Skills:**              | Climb +12, Spot +4
+| **Feats:**               | Weapon Finesse<sup>B</sup>
+| **Environment:**         | Underground
+| **Organization:**        | Solitary, tangle (2–4 swarms), or colony (7–12 swarms)
+| **Challenge Rating:**    | 4
+| **Treasure:**            | None
+| **Alignment:**           | Always neutral
+| **Advancement:**         | None
+| **Level Adjustment:**    | —
 
 #### Combat
 
@@ -1612,33 +1666,28 @@ A centipede swarm seeks to surround and attack any living prey it encounters. A 
 
 ### HELLWASP SWARM
 
-|                                 |                                                                                                                                                |
-|---------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | Diminutive Magical Beast (Extraplanar, Evil, Swarm)                                                                                     |
-|                                 |                                                                                                                                                |
-| **Hit Dice:**            | 12d10+27 (93 hp)                                                                                                                        |
-| **Initiative:**          | +10                                                                                                                                     |
-| **Speed:**               | 5 ft. (1 square), fly 40 ft.                                                                                                            |
-| **Armor Class:**         | 20 (+4 size, +6 Dex), touch 20, flat-footed 14                                                                                          |
-| **Base Attack/Grapple:** | +12/—                                                                                                                                   |
-| **Attack:**              | Swarm (3d6 plus poison)                                                                                                                 |
-| **Full Attack:**         | Swarm (3d6 plus poison)                                                                                                                 |
-| **Space/Reach:**         | 10 ft./0 ft.                                                                                                                            |
-| **Special Attacks:**     | Distraction, inhabit, poison                                                                                                            |
-| **Special Qualities:**   | Damage reduction 10/magic, darkvision 60 ft., hive mind, immune to weapon damage, resistance to fire 10, low-light vision, swarm traits |
-| **Saves:**               | Fort +10, Ref +14, Will +7                                                                                                              |
-| **Abilities:**           | Str 1, Dex 22, Con 14, Int 6, Wis 13, Cha 9                                                                                             |
-| **Skills:**              | Hide +19, Listen +10, Spot +10                                                                                                          |
-| **Feats:**               | Ability Focus (poison), Alertness, Improved Initiative, Iron Will, Toughness                                                            |
-| **Environment:**         | A evil-aligned plane                                                                                                                    |
-| **Organization:**        | Solitary, fright (2–4 swarms), or terror (5–8 swarms)                                                                                   |
-| **Challenge Rating:**    | 8                                                                                                                                       |
-| **Treasure:**            | None                                                                                                                                    |
-| **Alignment:**           | Always lawful evil                                                                                                                      |
-| **Advancement:**         | None                                                                                                                                    |
-|                                 |                                                                                                                                                |
-| **Level Adjustment:**    | —                                                                                                                                       |
-|                                 |                                                                                                                                                |
+|                          | Diminutive Magical Beast (Extraplanar, Evil, Swarm)
+| **Hit Dice:**            | 12d10+27 (93 hp)
+| **Initiative:**          | +10
+| **Speed:**               | 5 ft. (1 square), fly 40 ft.
+| **Armor Class:**         | 20 (+4 size, +6 Dex), touch 20, flat-footed 14
+| **Base Attack/Grapple:** | +12/—
+| **Attack:**              | Swarm (3d6 plus poison)
+| **Full Attack:**         | Swarm (3d6 plus poison)
+| **Space/Reach:**         | 10 ft./0 ft.
+| **Special Attacks:**     | Distraction, inhabit, poison
+| **Special Qualities:**   | Damage reduction 10/magic, darkvision 60 ft., hive mind, immune to weapon damage, resistance to fire 10, low-light vision, swarm traits
+| **Saves:**               | Fort +10, Ref +14, Will +7
+| **Abilities:**           | Str 1, Dex 22, Con 14, Int 6, Wis 13, Cha 9
+| **Skills:**              | Hide +19, Listen +10, Spot +10
+| **Feats:**               | Ability Focus (poison), Alertness, Improved Initiative, Iron Will, Toughness
+| **Environment:**         | A evil-aligned plane
+| **Organization:**        | Solitary, fright (2–4 swarms), or terror (5–8 swarms)
+| **Challenge Rating:**    | 8
+| **Treasure:**            | None
+| **Alignment:**           | Always lawful evil
+| **Advancement:**         | None
+| **Level Adjustment:**    | —
 
 A single hellwasp resembles a thumb-sized normal wasp, except its carapace is gleaming black with ruby-red stripes, and its compound eyes are an iridescent green. In swarms, hellwasps form a collective hive mind intelligence with infernal cunning and bloodlust.
 
@@ -1664,33 +1713,28 @@ A *remove disease* or *heal* spell cast on an inhabited victim forces the hellwa
 
 ### LOCUST SWARM
 
-|                                 |                                                                                |
-|---------------------------------|--------------------------------------------------------------------------------|
-|                                 | Diminutive Vermin (Swarm)                                               |
-|                                 |                                                                                |
-| **Hit Dice:**            | 6d8–6 (21 hp)                                                           |
-| **Initiative:**          | +4                                                                      |
-| **Speed:**               | 10 ft. (2 squares), fly 30 ft. (poor)                                   |
-| **Armor Class:**         | 18 (+4 size, +4 Dex), touch 18, flat-footed 14                          |
-| **Base Attack/Grapple:** | +4/—                                                                    |
-| **Attack:**              | Swarm (2d6)                                                             |
-| **Full Attack:**         | Swarm (2d6)                                                             |
-| **Space/Reach:**         | 10 ft./0 ft.                                                            |
-| **Special Attacks:**     | Distraction                                                             |
-| **Special Qualities:**   | Darkvision 60 ft., immune to weapon damage, swarm traits, vermin traits |
-| **Saves:**               | Fort +4, Ref +6, Will +2                                                |
-| **Abilities:**           | Str 1, Dex 19, Con 8, Int —, Wis 10, Cha 2                              |
-| **Skills:**              | Listen +4, Spot +4                                                      |
-| **Feats:**               | —                                                                       |
-| **Environment:**         | Temperate plains                                                        |
-| **Organization:**        | Solitary, cloud (2–7 swarms), or plague (11–20 swarms)                  |
-| **Challenge Rating:**    | 3                                                                       |
-| **Treasure:**            | None                                                                    |
-| **Alignment:**           | Always neutral                                                          |
-| **Advancement:**         | None                                                                    |
-|                                 |                                                                                |
-| **Level Adjustment:**    | —                                                                       |
-|                                 |                                                                                |
+|                          | Diminutive Vermin (Swarm)
+| **Hit Dice:**            | 6d8–6 (21 hp)
+| **Initiative:**          | +4
+| **Speed:**               | 10 ft. (2 squares), fly 30 ft. (poor)
+| **Armor Class:**         | 18 (+4 size, +4 Dex), touch 18, flat-footed 14
+| **Base Attack/Grapple:** | +4/—
+| **Attack:**              | Swarm (2d6)
+| **Full Attack:**         | Swarm (2d6)
+| **Space/Reach:**         | 10 ft./0 ft.
+| **Special Attacks:**     | Distraction
+| **Special Qualities:**   | Darkvision 60 ft., immune to weapon damage, swarm traits, vermin traits
+| **Saves:**               | Fort +4, Ref +6, Will +2
+| **Abilities:**           | Str 1, Dex 19, Con 8, Int —, Wis 10, Cha 2
+| **Skills:**              | Listen +4, Spot +4
+| **Feats:**               | —
+| **Environment:**         | Temperate plains
+| **Organization:**        | Solitary, cloud (2–7 swarms), or plague (11–20 swarms)
+| **Challenge Rating:**    | 3
+| **Treasure:**            | None
+| **Alignment:**           | Always neutral
+| **Advancement:**         | None
+| **Level Adjustment:**    | —
 
 A locust swarm is a cloud of thousands of winged vermin that devours any organic material in its path.
 
@@ -1704,33 +1748,28 @@ A locust swarm surrounds and attacks any living prey it encounters. A swarm deal
 
 ### RAT SWARM
 
-|                                 |                                                                                      |
-|---------------------------------|--------------------------------------------------------------------------------------|
-|                                 | Tiny Animal (Swarm)                                                           |
-|                                 |                                                                                      |
-| **Hit Dice:**            | 4d8 (13 hp)                                                                   |
-| **Initiative:**          | +2                                                                            |
-| **Speed:**               | 15 ft. (3 squares), climb 15 ft.                                              |
-| **Armor Class:**         | 14 (+2 size, +2 Dex), touch 14, flat-footed 12                                |
-| **Base Attack/Grapple:** | +3/—                                                                          |
-| **Attack:**              | Swarm (1d6 plus disease)                                                      |
-| **Full Attack:**         | Swarm (1d6 plus disease)                                                      |
-| **Space/Reach:**         | 10 ft./0 ft.                                                                  |
-| **Special Attacks:**     | Disease, distraction                                                          |
-| **Special Qualities:**   | Half damage from slashing and piercing, low-light vision, scent, swarm traits |
-| **Saves:**               | Fort +4, Ref +6, Will +2                                                      |
-| **Abilities:**           | Str 2, Dex 15, Con 10, Int 2, Wis 12, Cha 2                                   |
-| **Skills:**              | Balance +10, Climb +10, Hide +14, Listen +6, Spot +7, Swim +10                |
-| **Feats:**               | Alertness, Weapon Finesse                                                     |
-| **Environment:**         | Any                                                                           |
-| **Organization:**        | Solitary, pack (2–4 swarms), or infestation (7–12 swarms)                     |
-| **Challenge Rating:**    | 2                                                                             |
-| **Treasure:**            | None                                                                          |
-| **Alignment:**           | Always neutral                                                                |
-| **Advancement:**         | None                                                                          |
-|                                 |                                                                                      |
-| **Level Adjustment:**    | —                                                                             |
-|                                 |                                                                                      |
+|                          | Tiny Animal (Swarm)
+| **Hit Dice:**            | 4d8 (13 hp)
+| **Initiative:**          | +2
+| **Speed:**               | 15 ft. (3 squares), climb 15 ft.
+| **Armor Class:**         | 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+| **Base Attack/Grapple:** | +3/—
+| **Attack:**              | Swarm (1d6 plus disease)
+| **Full Attack:**         | Swarm (1d6 plus disease)
+| **Space/Reach:**         | 10 ft./0 ft.
+| **Special Attacks:**     | Disease, distraction
+| **Special Qualities:**   | Half damage from slashing and piercing, low-light vision, scent, swarm traits
+| **Saves:**               | Fort +4, Ref +6, Will +2
+| **Abilities:**           | Str 2, Dex 15, Con 10, Int 2, Wis 12, Cha 2
+| **Skills:**              | Balance +10, Climb +10, Hide +14, Listen +6, Spot +7, Swim +10
+| **Feats:**               | Alertness, Weapon Finesse
+| **Environment:**         | Any
+| **Organization:**        | Solitary, pack (2–4 swarms), or infestation (7–12 swarms)
+| **Challenge Rating:**    | 2
+| **Treasure:**            | None
+| **Alignment:**           | Always neutral
+| **Advancement:**         | None
+| **Level Adjustment:**    | —
 
 #### Combat
 
@@ -1744,30 +1783,27 @@ A rat swarm seeks to surround and attack any warm-blooded prey it encounters. A 
 
 ### SPIDER SWARM
 
-|                                 |                                                                           |
-|---------------------------------|---------------------------------------------------------------------------|
-|                                 | Diminutive Vermin (Swarm)                                          |
-|                                 |                                                                           |
-| **Hit Dice:**            | 2d8 (9 hp)                                                         |
-| **Initiative:**          | +3                                                                 |
-| **Speed:**               | 20 ft. (4 squares), climb 20 ft.                                   |
-| **Armor Class:**         | 17 (+4 size, +3 Dex), touch 17, flat-footed 14                     |
-| **Base Attack/Grapple:** | +1/—                                                               |
-| **Attack:**              | Swarm (1d6 plus poison)                                            |
-| **Full Attack:**         | Swarm (1d6 plus poison)                                            |
-| **Space/Reach:**         | 10 ft./0 ft.                                                       |
-| **Special Attacks:**     | Distraction, poison                                                |
+|                          | Diminutive Vermin (Swarm)
+| **Hit Dice:**            | 2d8 (9 hp)
+| **Initiative:**          | +3
+| **Speed:**               | 20 ft. (4 squares), climb 20 ft.
+| **Armor Class:**         | 17 (+4 size, +3 Dex), touch 17, flat-footed 14
+| **Base Attack/Grapple:** | +1/—
+| **Attack:**              | Swarm (1d6 plus poison)
+| **Full Attack:**         | Swarm (1d6 plus poison)
+| **Space/Reach:**         | 10 ft./0 ft.
+| **Special Attacks:**     | Distraction, poison
 | **Special Qualities:**   | Darkvision 60 ft., swarm traits, tremorsense 30 ft., vermin traits |
-| **Saves:**               | Fort +3, Ref +3, Will +0                                           |
-| **Abilities:**           | Str 1, Dex 17, Con 10, Int —, Wis 10, Cha 2                        |
-| **Skills:**              | Climb +11, Listen +4, Spot +4                                      |
-| **Environment:**         | Warm forests                                                       |
-| **Organization:**        | Solitary, tangle (2–4 swarms), or colony (7–12 swarms)             |
-| **Challenge Rating:**    | 1                                                                  |
-| **Treasure:**            | None                                                               |
-| **Alignment:**           | Always neutral                                                     |
-| **Advancement:**         | None                                                               |
-| **Level Adjustment:**    | —                                                                  |
+| **Saves:**               | Fort +3, Ref +3, Will +0
+| **Abilities:**           | Str 1, Dex 17, Con 10, Int —, Wis 10, Cha 2
+| **Skills:**              | Climb +11, Listen +4, Spot +4
+| **Environment:**         | Warm forests
+| **Organization:**        | Solitary, tangle (2–4 swarms), or colony (7–12 swarms)
+| **Challenge Rating:**    | 1
+| **Treasure:**            | None
+| **Alignment:**           | Always neutral
+| **Advancement:**         | None
+| **Level Adjustment:**    | —
 
 #### Combat
 

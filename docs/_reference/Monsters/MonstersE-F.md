@@ -8,28 +8,98 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 ## EAGLE, GIANT
 
-|                          | Large Magical Beast
-| **Hit Dice:**            | 4d10+4 (26 hp)
-| **Initiative:**          | +3
-| **Speed:**               | 10 ft. (2 squares), fly 80 ft. (average)
-| **Armor Class:**         | 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12
-| **Base Attack/Grapple:** | +4/+12
-| **Attack:**              | Claw +7 melee (1d6+4)
-| **Full Attack:**         | 2 claws +7 melee (1d6+4) and bite +2 melee (1d8+2)
-| **Space/Reach:**         | 10 ft./5 ft.
-| **Special Attacks:**     | —
-| **Special Qualities:**   | Low-light vision, evasion
-| **Saves:**               | Fort +5, Ref +7, Will +3
-| **Abilities:**           | Str 18, Dex 17, Con 12, Int 10, Wis 14, Cha 10
-| **Skills:**              | Knowledge (nature) +2, Listen +6, Sense Motive +4, Spot +15, Survival +3
-| **Feats:**               | Alertness, Flyby Attack
-| **Environment:**         | Temperate mountains
-| **Organization:**        | Solitary, pair, or eyrie (5–12)
-| **Challenge Rating:**    | 3
-| **Treasure:**            | None
-| **Alignment:**           | Usually neutral good
-| **Advancement:**         | 5–8 HD (Large); 9–12 HD (Huge)
-| **Level Adjustment:**    | +2 (cohort)
+<table>
+  <tbody>
+    <tr>
+      <td></td>
+      <td>Large Magical Beast</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>4d10+4 (26 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>10 ft. (2 squares), fly 80 ft. (average)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+4/+12</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Claw +7 melee (1d6+4)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>2 claws +7 melee (1d6+4) and bite +2 melee (1d8+2)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>10 ft./5 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Low-light vision, evasion</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +5, Ref +7, Will +3</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 18, Dex 17, Con 12, Int 10, Wis 14, Cha 10</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Knowledge (nature) +2, Listen +6, Sense Motive +4, Spot +15, Survival +3</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Alertness, Flyby Attack</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Temperate mountains</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td> Solitary, pair, or eyrie (5–12)</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>3</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral good</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>5–8 HD (Large); 9–12 HD (Huge)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>+2 (cohort)</td>
+    </tr>
+  </tbody>
+</table>
 
 A typical giant eagle stands about 10 feet tall, has a wingspan of up to 20 feet, and resembles its smaller cousins in nearly every way except size. It weighs about 500 pounds.
 
@@ -209,29 +279,147 @@ Elementals have varied combat abilities and tactics, but all have the same eleme
   </tbody>
 </table>
 
-|                          | **Air Elemental, Huge**                                                                                                                                     | **Air Elemental, Greater**                                                                                                                                                                 | **Air Elemental, Elder**                                                                                                                                                                           |
-|                          | Huge Elemental (Air, Extraplanar)                                                                                                                           | Huge Elemental (Air, Extraplanar)                                                                                                                                                          | Huge Elemental (Air, Extraplanar)                                                                                                                                                                  |
-| **Hit Dice:**            | 16d8+64 (136 hp)                                                                                                                                            | 21d8+84 (178 hp)                                                                                                                                                                           | 24d8+96 (204 hp)                                                                                                                                                                                   |
-| **Initiative:**          | +13                                                                                                                                                         | +14                                                                                                                                                                                        | +15                                                                                                                                                                                                |
-| **Speed:**               | Fly 100 ft. (perfect) (20 squares)                                                                                                                          | Fly 100 ft. (perfect) (20 squares)                                                                                                                                                         | Fly 100 ft. (perfect) (20 squares)                                                                                                                                                                 |
-| **Armor Class:**         | 21 (–2 size, +9 Dex, +4 natural), touch 17, flat-footed 12                                                                                                  | 26 (–2 size, +10 Dex, +8 natural), touch 18, flat-footed 16                                                                                                                                | 27 (–2 size, +11 Dex, +8 natural), touch 19, flat-footed 16                                                                                                                                        |
-| **Base Attack/Grapple:** | +12/+24                                                                                                                                                     | +15/+28                                                                                                                                                                                    | +18/+32                                                                                                                                                                                            |
-| **Attack:**              | Slam +19 melee (2d8+4)                                                                                                                                      | Slam +23 melee (2d8+5)                                                                                                                                                                     | Slam +27 melee (2d8+6)                                                                                                                                                                             |
-| **Full Attack:**         | 2 slams +19 melee (2d8+4)                                                                                                                                   | 2 slams +23 melee (2d8+5)                                                                                                                                                                  | 2 slams +27 melee (2d8+6)                                                                                                                                                                          |
-| **Space/Reach:**         | 15 ft./15 ft.                                                                                                                                               | 15 ft./15 ft.                                                                                                                                                                              | 15 ft./15 ft.                                                                                                                                                                                      |
-| **Special Attacks:**     | Air mastery, whirlwind                                                                                                                                      | Air mastery, whirlwind                                                                                                                                                                     | Air mastery, whirlwind                                                                                                                                                                             |
-| **Special Qualities:**   | Damage reduction 5/–, darkvision 60 ft., elemental traits                                                                                                   | Damage reduction 10/–, darkvision 60 ft., elemental traits                                                                                                                                 | Damage reduction 10/–, darkvision 60 ft., elemental traits                                                                                                                                         |
-| **Saves:**               | Fort +9, Ref +19, Will +5                                                                                                                                   | Fort +11, Ref +22, Will +9                                                                                                                                                                 | Fort +12, Ref +25, Will +10                                                                                                                                                                        |
-| **Abilities:**           | Str 18, Dex 29, Con 18, Int 6, Wis 11, Cha 11                                                                                                               | Str 20, Dex 31, Con 18, Int 8, Wis 11, Cha 11                                                                                                                                              | Str 22, Dex 33, Con 18, Int 10, Wis 11, Cha 11                                                                                                                                                     |
-| **Skills:**              | Listen +11, Spot +12                                                                                                                                        | Listen +14, Spot +14                                                                                                                                                                       | Listen +29, Spot +29                                                                                                                                                                               |
-| **Feats:**               | Alertness, Combat Reflexes, Dodge, Flyby Attack, Improved Initiative <sup>B</sup>, Mobility, Spring Attack, Weapon Finesse<sup>B</sup> | Alertness, Blind-fight, Combat Reflexes, Flyby Attack, Improved Initiative <sup>B</sup>, Iron Will, Mobility, Power Attack, Spring Attack, Weapon Finesse<sup>B</sup> | Alertness, Blind-fight, Cleave, Combat Reflexes, Flyby Attack, Improved Initiative <sup>B</sup>, Iron Will, Mobility, Power Attack, Spring Attack, Weapon Finesse<sup>B</sup> |
-| **Environment:**         | Elemental Plane of Air                                                                                                                                      | Elemental Plane of Air                                                                                                                                                                     | Elemental Plane of Air                                                                                                                                                                             |
-| **Organization:**        | Solitary                                                                                                                                                    | Solitary                                                                                                                                                                                   | Solitary                                                                                                                                                                                           |
-| **Challenge Rating:**    | 7                                                                                                                                                           | 9                                                                                                                                                                                          | 11                                                                                                                                                                                                 |
-| **Treasure:**            | None                                                                                                                                                        | None                                                                                                                                                                                       | None                                                                                                                                                                                               |
-| **Alignment:**           | Usually neutral                                                                                                                                             | Usually neutral                                                                                                                                                                            | Usually neutral                                                                                                                                                                                    |
-| **Advancement:**         | 17–20 HD (Huge)                                                                                                                                             | 22–23 HD (Huge)                                                                                                                                                                            | 25–48 HD (Huge)                                                                                                                                                                                    |
-| **Level Adjustment:**    | —                                                                                                                                                           | —                                                                                                                                                                                          | —                                                                                                                                                                                                  |
+<table>
+  <tbody>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Air Elemental, Huge</th>
+      <th>Air Elemental, Greater</th>
+      <th>Air Elemental, Elder</th>
+    </tr>
+    <tr>
+      <td>Huge Elemental (Air, Extraplanar)</td>
+      <td>Huge Elemental (Air, Extraplanar)</td>
+      <td>Huge Elemental (Air, Extraplanar)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>16d8+64 (136 hp)</td>
+      <td>21d8+84 (178 hp)</td>
+      <td>24d8+96 (204 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+13</td>
+      <td>+14</td>
+      <td>+15</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>Fly 100 ft. (perfect) (20 squares)</td>
+      <td>Fly 100 ft. (perfect) (20 squares)</td>
+      <td>Fly 100 ft. (perfect) (20 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>21 (–2 size, +9 Dex, +4 natural), touch 17, flat-footed 12</td>
+      <td>26 (–2 size, +10 Dex, +8 natural), touch 18, flat-footed 16</td>
+      <td>27 (–2 size, +11 Dex, +8 natural), touch 19, flat-footed 16</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+12/+24</td>
+      <td>+15/+28</td>
+      <td>+18/+32</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Slam +19 melee (2d8+4)</td>
+      <td>Slam +23 melee (2d8+5)</td>
+      <td>Slam +27 melee (2d8+6)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>2 slams +19 melee (2d8+4)</td>
+      <td>2 slams +23 melee (2d8+5)</td>
+      <td>2 slams +27 melee (2d8+6)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>15 ft./15 ft.</td>
+      <td>15 ft./15 ft.</td>
+      <td>15 ft./15 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Air mastery, whirlwind</td>
+      <td>Air mastery, whirlwind</td>
+      <td>Air mastery, whirlwind</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Damage reduction 5/–, darkvision 60 ft., elemental traits</td>
+      <td>Damage reduction 10/–, darkvision 60 ft., elemental traits</td>
+      <td>Damage reduction 10/–, darkvision 60 ft., elemental traits</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +9, Ref +19, Will +5</td>
+      <td>Fort +11, Ref +22, Will +9</td>
+      <td>Fort +12, Ref +25, Will +10</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 18, Dex 29, Con 18, Int 6, Wis 11, Cha 11</td>
+      <td>Str 20, Dex 31, Con 18, Int 8, Wis 11, Cha 11</td>
+      <td>Str 22, Dex 33, Con 18, Int 10, Wis 11, Cha 11</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Listen +11, Spot +12</td>
+      <td>Listen +14, Spot +14</td>
+      <td>Listen +29, Spot +29</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Alertness, Combat Reflexes, Dodge, Flyby Attack, Improved Initiative <sup>B</sup>, Mobility, Spring Attack, Weapon Finesse<sup>B</sup></td>
+      <td>Alertness, Blind-fight, Combat Reflexes, Flyby Attack, Improved Initiative <sup>B</sup>, Iron Will, Mobility, Power Attack, Spring Attack, Weapon Finesse<sup>B</sup></td>
+      <td>Alertness, Blind-fight, Cleave, Combat Reflexes, Flyby Attack, Improved Initiative <sup>B</sup>, Iron Will, Mobility, Power Attack, Spring Attack, Weapon Finesse<sup>B</sup></td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Elemental Plane of Air</td>
+      <td>Elemental Plane of Air</td>
+      <td>Elemental Plane of Air</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td> Solitary</td>
+      <td>Solitary</td>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>7</td>
+      <td>9</td>
+      <td>11</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>17–20 HD (Huge)</td>
+      <td>22–23 HD (Huge)</td>
+      <td>25–48 HD (Huge)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
 Air elementals speak Auran, though they rarely choose to do so. 
 
@@ -262,445 +450,356 @@ Those caught in the cloud must succeed on a Concentration check (DC 15 + spell l
 An elemental in whirlwind form cannot make slam attacks and does not threaten the area around it.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h5>Air Elemental Sizes</h5></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td><p><strong>—––—— Whirlwind
-——––—</strong></p></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Elemental</strong></p></td>
-<td><p><strong>Height</strong></p></td>
-<td><p><strong>Weight</strong></p></td>
-<td><p><strong>Save DC</strong></p></td>
-<td><p><strong>Damage</strong></p></td>
-<td><p><strong>Height</strong></p></td>
-</tr>
-<tr class="even">
-<td><p>Small</p></td>
-<td><p>4 ft.</p></td>
-<td><p>1 lb.</p></td>
-<td><p>11</p></td>
-<td><p>1d4</p></td>
-<td><p>10–20 ft.</p></td>
-</tr>
-<tr class="odd">
-<td><p>Medium</p></td>
-<td><p>8 ft.</p></td>
-<td><p>2 lb.</p></td>
-<td><p>13</p></td>
-<td><p>1d6</p></td>
-<td><p>10–30 ft.</p></td>
-</tr>
-<tr class="even">
-<td><p>Large</p></td>
-<td><p>16 ft.</p></td>
-<td><p>4 lb.</p></td>
-<td><p>16</p></td>
-<td><p>2d6</p></td>
-<td><p>10–40 ft.</p></td>
-</tr>
-<tr class="odd">
-<td><p>Huge</p></td>
-<td><p>32 ft.</p></td>
-<td><p>8 lb.</p></td>
-<td><p>22</p></td>
-<td><p>2d8</p></td>
-<td><p>10–50 ft.</p></td>
-</tr>
-<tr class="even">
-<td><p>Greater</p></td>
-<td><p>36 ft.</p></td>
-<td><p>10 lb.</p></td>
-<td><p>25</p></td>
-<td><p>2d8</p></td>
-<td><p>10–60 ft.</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>Elder</p></td>
-<td><p>40 ft.</p></td>
-<td><p>12 lb.</p></td>
-<td><p>28</p></td>
-<td><p>2d8</p></td>
-<td><p>10–60 ft.</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="air-elemental-sizes">Air Elemental Sizes</caption>
+  <thead>
+    <tr>
+      <th rowspan="2">Elemental</th>
+      <th rowspan="2">Height</th>
+      <th rowspan="2">Weight</th>
+      <th colspan="5">Whirlwind</th>
+    </tr>
+    <tr>
+      <th>Save DC</th>
+      <th>Damage</th>
+      <th>Height</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Small</td>
+      <td>4 ft.</td>
+      <td>1 lb.</td>
+      <td>11</td>
+      <td>1d4</td>
+      <td>10–20 ft.</td>
+    </tr>
+    <tr>
+      <td>Medium</td>
+      <td>8 ft.</td>
+      <td>2 lb.</td>
+      <td>13</td>
+      <td>1d6</td>
+      <td>10–30 ft.</td>
+    </tr>
+    <tr>
+      <td>Large</td>
+      <td>16 ft.</td>
+      <td>4 lb.</td>
+      <td>16</td>
+      <td>2d6</td>
+      <td>10–40 ft.</td>
+    </tr>
+    <tr>
+      <td>Huge</td>
+      <td>32 ft.</td>
+      <td>8 lb.</td>
+      <td>22</td>
+      <td>2d8</td>
+      <td>10–50 ft.</td>
+    </tr>
+    <tr>
+      <td>Greater</td>
+      <td>36 ft.</td>
+      <td>10 lb.</td>
+      <td>25</td>
+      <td>2d8</td>
+      <td>10–60 ft.</td>
+    </tr>
+    <tr>
+      <td>Elder</td>
+      <td>40 ft.</td>
+      <td>12 lb.</td>
+      <td>28</td>
+      <td>2d8</td>
+      <td>10–60 ft.</td>
+    </tr>
+  </tbody>
 </table>
 
 ### EARTH ELEMENTAL
 
 <table>
-<tbody>
-<tr class="odd">
-<td></td>
-<td><h4>Earth Elemental, Small</h4></td>
-<td><p><strong>Earth Elemental, Medium</strong></p></td>
-<td><p><strong>Earth Elemental, Large</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><p>Small Elemental (Earth, Extraplanar)</p></td>
-<td><p>Medium Elemental (Earth, Extraplanar)</p></td>
-<td><p>Large Elemental (Earth, Extraplanar)</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Hit Dice:</strong></p></td>
-<td><p>2d8+2 (11 hp)</p></td>
-<td><p>4d8+12 (30 hp)</p></td>
-<td><p>8d8+32 (68 hp)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Initiative:</strong></p></td>
-<td><p>–1</p></td>
-<td><p>–1</p></td>
-<td><p>–1</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Speed:</strong></p></td>
-<td><p>20 ft. (4 squares)</p></td>
-<td><p>20 ft. (4 squares)</p></td>
-<td><p>20 ft. (4 squares)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Armor Class:</strong></p></td>
-<td><p>17 (+1 size, –1 Dex, +7 natural), touch 10, flat-footed
-17</p></td>
-<td><p>18 (–1 Dex, +9 natural), touch 9, flat-footed 18</p></td>
-<td><p>18 (–1 size, –1 Dex, +10 natural), touch 8, flat-footed
-18</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Base Attack/Grapple:</strong></p></td>
-<td><p>+1/+0</p></td>
-<td><p>+3/+8</p></td>
-<td><p>+6/+17</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Attack:</strong></p></td>
-<td><p>Slam +5 melee (1d6+4)</p></td>
-<td><p>Slam +8 melee (1d8+7)</p></td>
-<td><p>Slam +12 melee (2d8+7)</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Full Attack:</strong></p></td>
-<td><p>Slam +5 melee (1d6+4)</p></td>
-<td><p>Slam +8 melee (1d8+7)</p></td>
-<td><p>2 slams +12 melee (2d8+7)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Space/Reach:</strong></p></td>
-<td><p>5 ft./5 ft.</p></td>
-<td><p>5 ft./5 ft.</p></td>
-<td><p>10 ft./10 ft.</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Special Attacks:</strong></p></td>
-<td><p>Earth mastery, push</p></td>
-<td><p>Earth mastery, push</p></td>
-<td><p>Earth mastery, push</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Special Qualities:</strong></p></td>
-<td><p>Darkvision 60 ft., earth glide, elemental traits</p></td>
-<td><p>Darkvision 60 ft., earth glide, elemental traits</p></td>
-<td><p>Damage reduction 5/–, earth glide, darkvision 60 ft.,
-elemental traits</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Saves:</strong></p></td>
-<td><p>Fort +4, Ref –1, Will +0</p></td>
-<td><p>Fort +7, Ref +0, Will +1</p></td>
-<td><p>Fort +10, Ref +1, Will +2</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Abilities:</strong></p></td>
-<td><p>Str 17, Dex 8, Con 13, Int 4, Wis 11, Cha 11</p></td>
-<td><p>Str 21, Dex 8, Con 17, Int 4, Wis 11, Cha 11</p></td>
-<td><p>Str 25, Dex 8, Con 19, Int 6, Wis 11, Cha 11</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Skills:</strong></p></td>
-<td><p>Listen +3, Spot +2</p></td>
-<td><p>Listen +4, Spot +3</p></td>
-<td><p>Listen +6, Spot +5</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Feats:</strong></p></td>
-<td><p>Power Attack</p></td>
-<td><p> Cleave, Power Attack</p></td>
-<td><p>Cleave, Great Cleave, Power Attack</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Environment:</strong></p></td>
-<td><p>Elemental Plane of Earth</p></td>
-<td><p>Elemental Plane of Earth</p></td>
-<td><p>Elemental Plane of Earth</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Organization:</strong></p></td>
-<td><p>Solitary</p></td>
-<td><p>Solitary</p></td>
-<td><p>Solitary</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Challenge Rating:</strong></p></td>
-<td><p>1</p></td>
-<td><p>3</p></td>
-<td><p>5</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Treasure:</strong></p></td>
-<td><p>None</p></td>
-<td><p>None</p></td>
-<td><p>None</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Alignment:</strong></p></td>
-<td><p>Usually neutral</p></td>
-<td><p>Usually neutral</p></td>
-<td><p>Usually neutral</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Advancement:</strong></p></td>
-<td><p>3 HD (Small)</p></td>
-<td><p>5–7 HD (Medium)</p></td>
-<td><p>9–15 HD (Large)</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Level Adjustment:</strong></p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><p><strong>Earth Elemental, Huge</strong></p></td>
-<td><p><strong>Earth Elemental, Greater</strong></p></td>
-<td><p><strong>Earth Elemental, Elder</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><p>Huge Elemental (Earth, Extraplanar)</p></td>
-<td><p>Huge Elemental (Earth, Extraplanar)</p></td>
-<td><p>Huge Elemental (Earth, Extraplanar)</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Hit Dice:</strong></p></td>
-<td><p>16d8+80 (152 hp)</p></td>
-<td><p>21d8+105 (199 hp)</p></td>
-<td><p>24d8+120 (228 hp)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Initiative:</strong></p></td>
-<td><p>–1</p></td>
-<td><p>–1</p></td>
-<td><p>–1</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Speed:</strong></p></td>
-<td><p>30 ft. (6 squares)</p></td>
-<td><p>30 ft. (6 squares)</p></td>
-<td><p>30 ft. (6 squares)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Armor Class:</strong></p></td>
-<td><p>18 (–2 size, –1 Dex, +11 natural), touch 7, flat-footed
-18</p></td>
-<td><p>20 (–2 size, –1 Dex, +13 natural), touch 7, flat-footed
-20</p></td>
-<td><p>22 (–2 size, –1 Dex, +15 natural), touch 7, flat-footed
-22</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Base Attack/Grapple:</strong></p></td>
-<td><p>+12/+29</p></td>
-<td><p>+15/+33</p></td>
-<td><p>+18/+37</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Attack:</strong></p></td>
-<td><p>Slam +19 melee (2d10+9)</p></td>
-<td><p>Slam +23 melee (2d10+10)</p></td>
-<td><p>Slam +27 melee (2d10+11/19–20)</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Full Attack:</strong></p></td>
-<td><p>2 slams +19 melee (2d10+9)</p></td>
-<td><p>2 slams +23 melee (2d10+10) 2</p></td>
-<td><p>slams +27 melee (2d10+11/19–20)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Space/Reach:</strong></p></td>
-<td><p>15 ft./15 ft.</p></td>
-<td><p>15 ft./15 ft.</p></td>
-<td><p>15 ft./15 ft.</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Special Attacks:</strong></p></td>
-<td><p>Earth mastery, push</p></td>
-<td><p>Earth mastery, push</p></td>
-<td><p>Earth mastery, push</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Special Qualities:</strong></p></td>
-<td><p>Damage reduction 5/–, earth glide, darkvision 60 ft.,
-elemental traits</p></td>
-<td><p>Damage reduction 10/–, earth glide, darkvision 60 ft.,
-elemental traits</p></td>
-<td><p>Damage reduction 10/–, earth glide, darkvision 60 ft.,
-elemental traits</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Saves:</strong></p></td>
-<td><p>Fort +15, Ref +4, Will +7</p></td>
-<td><p>Fort +17, Ref +6, Will +9</p></td>
-<td><p>Fort +19, Ref +7, Will +10</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Abilities:</strong></p></td>
-<td><p>Str 29, Dex 8, Con 21, Int 6, Wis 11, Cha 11</p></td>
-<td><p>Str 31, Dex 8, Con 21, Int 8, Wis 11, Cha 11</p></td>
-<td><p>Str 33, Dex 8, Con 21, Int 10, Wis 11, Cha 11</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Skills:</strong></p></td>
-<td><p>Listen +10, Spot +9</p></td>
-<td><p>Listen +14, Spot +14</p></td>
-<td><p>Listen +29, Spot +29</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Feats:</strong></p></td>
-<td><p>Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Iron
-Will, Power Attack</p></td>
-<td><p>Alertness, Awesome Blow, Cleave, Great Cleave, Improved Bull
-Rush, Improved Sunder, Iron Will, Power Attack</p></td>
-<td><p>Alertness, Awesome Blow, Cleave, Great Cleave, Improved Bull
-Rush, Improved Critical (slam), Improved Sunder, Iron Will, Power
-Attack</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Environment:</strong></p></td>
-<td><p>Elemental Plane of Earth</p></td>
-<td><p>Elemental Plane of Earth</p></td>
-<td><p>Elemental Plane of Earth</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Organization:</strong></p></td>
-<td><p>Solitary</p></td>
-<td><p>Solitary</p></td>
-<td><p>Solitary</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Challenge Rating:</strong></p></td>
-<td><p>7</p></td>
-<td><p>9</p></td>
-<td><p>11</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Treasure:</strong></p></td>
-<td><p>None</p></td>
-<td><p>None</p></td>
-<td><p>None</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Alignment:</strong></p></td>
-<td><p>Usually neutral</p></td>
-<td><p>Usually neutral</p></td>
-<td><p>Usually neutral</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Advancement:</strong></p></td>
-<td><p>17–20 HD (Huge)</p></td>
-<td><p>22–23 HD (Huge)</p></td>
-<td><p>25–48 HD (Huge)</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Level Adjustment:</strong></p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-<td><p>—</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Earth Elemental, Small</th>
+      <th>Earth Elemental, Medium</th>
+      <th>Earth Elemental, Large</th>
+    </tr>
+    <tr>
+      <td>Small Elemental (Earth, Extraplanar)</td>
+      <td>Medium Elemental (Earth, Extraplanar)</td>
+      <td>Large Elemental (Earth, Extraplanar)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>2d8+2 (11 hp)</td>
+      <td>4d8+12 (30 hp)</td>
+      <td>8d8+32 (68 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>–1</td>
+      <td>–1</td>
+      <td>–1</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>20 ft. (4 squares)</td>
+      <td>20 ft. (4 squares)</td>
+      <td>20 ft. (4 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>17 (+1 size, –1 Dex, +7 natural), touch 10, flat-footed 17</td>
+      <td>18 (–1 Dex, +9 natural), touch 9, flat-footed 18</td>
+      <td>18 (–1 size, –1 Dex, +10 natural), touch 8, flat-footed 18</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+1/+0</td>
+      <td>+3/+8</td>
+      <td>+6/+17</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Slam +5 melee (1d6+4)</td>
+      <td>Slam +8 melee (1d8+7)</td>
+      <td>Slam +12 melee (2d8+7)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Slam +5 melee (1d6+4)</td>
+      <td>Slam +8 melee (1d8+7)</td>
+      <td>2 slams +12 melee (2d8+7)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+      <td>5 ft./5 ft.</td>
+      <td>10 ft./10 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Earth mastery, push</td>
+      <td>Earth mastery, push</td>
+      <td>Earth mastery, push</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Darkvision 60 ft., earth glide, elemental traits</td>
+      <td>Darkvision 60 ft., earth glide, elemental traits</td>
+      <td>Damage reduction 5/–, earth glide, darkvision 60 ft., elemental traits</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +4, Ref –1, Will +0</td>
+      <td>Fort +7, Ref +0, Will +1</td>
+      <td>Fort +10, Ref +1, Will +2</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 17, Dex 8, Con 13, Int 4, Wis 11, Cha 11</td>
+      <td>Str 21, Dex 8, Con 17, Int 4, Wis 11, Cha 11</td>
+      <td>Str 25, Dex 8, Con 19, Int 6, Wis 11, Cha 11</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Listen +3, Spot +2</td>
+      <td>Listen +4, Spot +3</td>
+      <td>Listen +6, Spot +5</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Power Attack</td>
+      <td>Cleave, Power Attack</td>
+      <td>Cleave, Great Cleave, Power Attack</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Elemental Plane of Earth</td>
+      <td>Elemental Plane of Earth</td>
+      <td>Elemental Plane of Earth</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary</td>
+      <td>Solitary</td>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>1</td>
+      <td>3</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>3 HD (Small)</td>
+      <td>5–7 HD (Medium)</td>
+      <td>9–15 HD (Large)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Earth Elemental, Huge</th>
+      <th>Earth Elemental, Greater</th>
+      <th>Earth Elemental, Elder</th>
+    </tr>
+    <tr>
+      <td>Huge Elemental (Earth, Extraplanar)</td>
+      <td>Huge Elemental (Earth, Extraplanar)</td>
+      <td>Huge Elemental (Earth, Extraplanar)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>16d8+80 (152 hp)</td>
+      <td>21d8+105 (199 hp)</td>
+      <td>24d8+120 (228 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>–1</td>
+      <td>–1</td>
+      <td>–1</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>30 ft. (6 squares)</td>
+      <td>30 ft. (6 squares)</td>
+      <td>30 ft. (6 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>18 (–2 size, –1 Dex, +11 natural), touch 7, flat-footed 18</td>
+      <td>20 (–2 size, –1 Dex, +13 natural), touch 7, flat-footed 20</td>
+      <td>22 (–2 size, –1 Dex, +15 natural), touch 7, flat-footed 22</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+12/+29</td>
+      <td>+15/+33</td>
+      <td>+18/+37</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Slam +19 melee (2d10+9)</td>
+      <td>Slam +23 melee (2d10+10)</td>
+      <td>Slam +27 melee (2d10+11/19–20)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>2 slams +19 melee (2d10+9)</td>
+      <td>2 slams +23 melee (2d10+10) 2</td>
+      <td>slams +27 melee (2d10+11/19–20)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>15 ft./15 ft.</td>
+      <td>15 ft./15 ft.</td>
+      <td>15 ft./15 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Earth mastery, push</td>
+      <td>Earth mastery, push</td>
+      <td>Earth mastery, push</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Damage reduction 5/–, earth glide, darkvision 60 ft., elemental traits</td>
+      <td>Damage reduction 10/–, earth glide, darkvision 60 ft., elemental traits</td>
+      <td>Damage reduction 10/–, earth glide, darkvision 60 ft., elemental traits</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +15, Ref +4, Will +7</td>
+      <td>Fort +17, Ref +6, Will +9</td>
+      <td>Fort +19, Ref +7, Will +10</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 29, Dex 8, Con 21, Int 6, Wis 11, Cha 11</td>
+      <td>Str 31, Dex 8, Con 21, Int 8, Wis 11, Cha 11</td>
+      <td>Str 33, Dex 8, Con 21, Int 10, Wis 11, Cha 11</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Listen +10, Spot +9</td>
+      <td>Listen +14, Spot +14</td>
+      <td>Listen +29, Spot +29</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Iron Will, Power Attack</td>
+      <td>Alertness, Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Sunder, Iron Will, Power Attack</td>
+      <td>Alertness, Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Critical (slam), Improved Sunder, Iron Will, Power Attack</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Elemental Plane of Earth</td>
+      <td>Elemental Plane of Earth</td>
+      <td>Elemental Plane of Earth</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary</td>
+      <td>Solitary</td>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>7</td>
+      <td>9</td>
+      <td>11</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>17–20 HD (Huge)</td>
+      <td>22–23 HD (Huge)</td>
+      <td>25–48 HD (Huge)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
 </table>
 
 When summoned to the Material Plane, an earth elemental consists of whatever types of dirt, stones, precious metals, and gems it was conjured from.
@@ -717,61 +816,331 @@ Though an earth elemental moves slowly, it is a relentless opponent. It can trav
 
 **Earth Glide (Ex):** An earth elemental can glide through stone, dirt, or almost any other sort of earth except metal as easily as a fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any ripple or other signs of its presence. A *move earth* spell cast on an area containing a burrowing earth elemental flings the elemental back 30 feet, stunning the creature for 1 round unless it succeeds on a DC 15 Fortitude save.
 
-| **Earth Elemental Sizes**
-| **Elemental**             | **Height** | **Weight** | **Elemental** | **Height** | **Weight** |
-| Small                     | 4 ft.      | 80 lb.     | Huge          | 32 ft.     | 48,000 lb. |
-| Medium                    | 8 ft.      | 750 lb.    | Greater       | 36 ft.     | 54,000 lb. |
-| Large                     | 16 ft.     | 6,000 lb.  | Elder         | 40 ft.     | 60,000 lb. |
+<table>
+  <caption id="earth-elemental-sizes">Earth Elemental Sizes</caption>
+  <thead>
+    <tr>
+      <th>Elemental</th>
+      <th>Height</th>
+      <th>Weight</th>
+      <th>Elemental</th>
+      <th>Height</th>
+      <th>Weight</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Small</td>
+      <td>4 ft.</td>
+      <td>80 lb.</td>
+      <td>Huge</td>
+      <td>32 ft.</td>
+      <td>48,000 lb.</td>
+    </tr>
+    <tr>
+      <td>Medium</td>
+      <td>8 ft.</td>
+      <td>750 lb.</td>
+      <td>Greater</td>
+      <td>36 ft.</td>
+      <td>54,000 lb.</td>
+    </tr>
+    <tr>
+      <td>Large</td>
+      <td>16 ft.</td>
+      <td>6,000 lb.</td>
+      <td>Elder</td>
+      <td>40 ft.</td>
+      <td>60,000 lb.</td>
+    </tr>
+  </tbody>
+</table>
 
 ### FIRE ELEMENTAL
 
-|                          | **Fire Elemental, Small**                                                                                                                                | **Fire Elemental, Medium**                                                                                                                                                                        | **Fire Elemental, Large**                                                                                                                                                                                          |
-|                          | Small Elemental (Fire, Extraplanar)                                                                                                                      | Medium Elemental (Fire, Extraplanar)                                                                                                                                                              | Large Elemental (Fire, Extraplanar)                                                                                                                                                                                |
-| **Hit Dice:**            | 2d8 (9 hp)                                                                                                                                               | 4d8+8 (26 hp)                                                                                                                                                                                     | 8d8+24 (60 hp)                                                                                                                                                                                                     |
-| **Initiative:**          | +5                                                                                                                                                       | +7                                                                                                                                                                                                | +9                                                                                                                                                                                                                 |
-| **Speed:**               | 50 ft. (10 squares)                                                                                                                                      | 50 ft. (10 squares)                                                                                                                                                                               | 50 ft. (10 squares)                                                                                                                                                                                                |
-| **Armor Class:**         | 15 (+1 size, +1 Dex, +3 natural), touch 12, flat-footed 14                                                                                               | 16 (+3 Dex, +3 natural), touch 13, flat-footed 13                                                                                                                                                 | 18 (–1 size, +5 Dex, +4 natural), touch 14, flat-footed 13                                                                                                                                                         |
-| **Base Attack/Grapple:** | +1/–3                                                                                                                                                    | +3/+4                                                                                                                                                                                             | +6/+12                                                                                                                                                                                                             |
-| **Attack:**              | Slam +3 melee (1d4 plus 1d4 fire)                                                                                                                        | Slam +6 melee (1d6+1 plus 1d6 fire)                                                                                                                                                               | Slam +10 melee (2d6+2 plus 2d6 fire)                                                                                                                                                                               |
-| **Full Attack:**         | Slam +3 melee (1d4 plus 1d4 fire)                                                                                                                        | Slam +6 melee (1d6+1 plus 1d6 fire)                                                                                                                                                               | 2 slams +10 melee (2d6+2 plus 2d6 fire)                                                                                                                                                                            |
-| **Space/Reach:**         | 5 ft./5 ft.                                                                                                                                              | 5 ft./5 ft.                                                                                                                                                                                       | 10 ft./10 ft.                                                                                                                                                                                                      |
-| **Special Attacks:**     | Burn                                                                                                                                                     | Burn                                                                                                                                                                                              | Burn                                                                                                                                                                                                               |
-| **Special Qualities:**   | Darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold                                                                             | Darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold                                                                                                                      | Damage reduction 5/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold                                                                                                                 |
-| **Saves:**               | Fort +0, Ref +4, Will +0                                                                                                                                 | Fort +3, Ref +7, Will +1                                                                                                                                                                          | Fort +5, Ref +11, Will +2                                                                                                                                                                                          |
-| **Abilities:**           | Str 10, Dex 13, Con 10, Int 4, Wis 11, Cha 11                                                                                                            | Str 12, Dex 17, Con 14, Int 4, Wis 11, Cha 11                                                                                                                                                     | Str 14, Dex 21, Con 16, Int 6, Wis 11, Cha 11                                                                                                                                                                      |
-| **Skills:**              | Listen +2, Spot +3                                                                                                                                       | Listen +3, Spot +4                                                                                                                                                                                | Listen +5, Spot +6                                                                                                                                                                                                 |
-| **Feats:**               | Dodge, Improved Initiative<sup>B</sup>, Weapon Finesse<sup>B</sup>                                                                  | Dodge, Improved Initiative<sup>B</sup>, Mobility, Weapon Finesse<sup>B</sup>                                                                                                 | Dodge, Improved Initiative <sup>B</sup>, Mobility, Spring Attack, Weapon Finesse<sup>B</sup>                                                                                                  |
-| **Environment:**         | Elemental Plane of Fire                                                                                                                                  | Elemental Plane of Fire                                                                                                                                                                           | Elemental Plane of Fire                                                                                                                                                                                            |
-| **Organization:**        | Solitary                                                                                                                                                 | Solitary                                                                                                                                                                                          | Solitary                                                                                                                                                                                                           |
-| **Challenge Rating:**    | 1                                                                                                                                                        | 3                                                                                                                                                                                                 | 5                                                                                                                                                                                                                  |
-| **Treasure:**            | None                                                                                                                                                     | None                                                                                                                                                                                              | None                                                                                                                                                                                                               |
-| **Alignment:**           | Usually neutral                                                                                                                                          | Usually neutral                                                                                                                                                                                   | Usually neutral                                                                                                                                                                                                    |
-| **Advancement:**         | 3 HD (Small)                                                                                                                                             | 5–7 HD (Medium)                                                                                                                                                                                   | 9–15 HD (Large)                                                                                                                                                                                                    |
-| **Level Adjustment:**    | —                                                                                                                                                        | —                                                                                                                                                                                                 | —                                                                                                                                                                                                                  |
+<table>
+  <tbody>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Fire Elemental, Small</th>
+      <th>Fire Elemental, Medium</th>
+      <th>Fire Elemental, Large</th>
+    </tr>
+    <tr>
+      <td>Small Elemental (Fire, Extraplanar)</td>
+      <td>Medium Elemental (Fire, Extraplanar)</td>
+      <td>Large Elemental (Fire, Extraplanar)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>2d8 (9 hp)</td>
+      <td>4d8+8 (26 hp)</td>
+      <td>8d8+24 (60 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+5</td>
+      <td>+7</td>
+      <td>+9</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>50 ft. (10 squares)</td>
+      <td>50 ft. (10 squares)</td>
+      <td>50 ft. (10 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>15 (+1 size, +1 Dex, +3 natural), touch 12, flat-footed 14</td>
+      <td>16 (+3 Dex, +3 natural), touch 13, flat-footed 13</td>
+      <td>18 (–1 size, +5 Dex, +4 natural), touch 14, flat-footed 13</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+1/–3</td>
+      <td>+3/+4</td>
+      <td>+6/+12</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Slam +3 melee (1d4 plus 1d4 fire)</td>
+      <td>Slam +6 melee (1d6+1 plus 1d6 fire)</td>
+      <td>Slam +10 melee (2d6+2 plus 2d6 fire)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Slam +3 melee (1d4 plus 1d4 fire)</td>
+      <td>Slam +6 melee (1d6+1 plus 1d6 fire)</td>
+      <td>2 slams +10 melee (2d6+2 plus 2d6 fire)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+      <td>5 ft./5 ft.</td>
+      <td>10 ft./10 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Burn</td>
+      <td>Burn</td>
+      <td>Burn</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold</td>
+      <td>Darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold</td>
+      <td>Damage reduction 5/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +0, Ref +4, Will +0</td>
+      <td>Fort +3, Ref +7, Will +1</td>
+      <td>Fort +5, Ref +11, Will +2</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 10, Dex 13, Con 10, Int 4, Wis 11, Cha 11</td>
+      <td>Str 12, Dex 17, Con 14, Int 4, Wis 11, Cha 11</td>
+      <td>Str 14, Dex 21, Con 16, Int 6, Wis 11, Cha 11</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Listen +2, Spot +3</td>
+      <td>Listen +3, Spot +4</td>
+      <td>Listen +5, Spot +6</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Dodge, Improved Initiative<sup>B</sup>, Weapon Finesse<sup>B</sup></td>
+      <td>Dodge, Improved Initiative<sup>B</sup>, Mobility, Weapon Finesse<sup>B</sup></td>
+      <td>Dodge, Improved Initiative <sup>B</sup>, Mobility, Spring Attack, Weapon Finesse<sup>B</sup></td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Elemental Plane of Fire</td>
+      <td>Elemental Plane of Fire</td>
+      <td>Elemental Plane of Fire</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td> Solitary</td>
+      <td>Solitary</td>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>1</td>
+      <td>3</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>3 HD (Small)</td>
+      <td>5–7 HD (Medium)</td>
+      <td>9–15 HD (Large)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
-|                          | **Fire Elemental, Huge**                                                                                                                                 | **Fire Elemental, Greater**                                                                                                                                                                       | **Fire Elemental, Elder**                                                                                                                                                                                          |
-|                          | Huge Elemental (Fire, Extraplanar)                                                                                                                       | Huge Elemental (Fire, Extraplanar)                                                                                                                                                                | Huge Elemental (Fire, Extraplanar)                                                                                                                                                                                 |
-| **Hit Dice:**            | 16d8+64 (136 hp)                                                                                                                                         | 21d8+84 (178 hp)                                                                                                                                                                                  | 24d8+96 (204 hp)                                                                                                                                                                                                   |
-| **Initiative:**          | +11                                                                                                                                                      | +12                                                                                                                                                                                               | +13                                                                                                                                                                                                                |
-| **Speed:**               | 60 ft. (12 squares)                                                                                                                                      | 60 ft. (12 squares)                                                                                                                                                                               | 60 ft. (12 squares)                                                                                                                                                                                                |
-| **Armor Class:**         | 19 (–2 size, +7 Dex, +4 natural), touch 15, flat-footed 12                                                                                               | 24 (–2 size, +8 Dex, +8 natural), touch 16, flat-footed 16                                                                                                                                        | 25 (–2 size, +9 Dex, +8 natural), touch 17, flat-footed 16                                                                                                                                                         |
-| **Base Attack/Grapple:** | +12/+24                                                                                                                                                  | +15/+28                                                                                                                                                                                           | +18/+32                                                                                                                                                                                                            |
-| **Attack:**              | Slam +17 melee (2d8+4 plus 2d8 fire)                                                                                                                     | Slam +22 melee (2d8+5 plus 2d8 fire)                                                                                                                                                              | Slam +26 melee (2d8+6 plus 2d8 fire)                                                                                                                                                                               |
-| **Full Attack:**         | 2 slams +17 melee (2d8+4 plus 2d8 fire)                                                                                                                  | 2 slams +22 melee (2d8+5 plus 2d8 fire)                                                                                                                                                           | 2 slams +26 melee (2d8+6 plus 2d8 fire)                                                                                                                                                                            |
-| **Space/Reach:**         | 15 ft./15 ft.                                                                                                                                            | 15 ft./15 ft.                                                                                                                                                                                     | 15 ft./15 ft.                                                                                                                                                                                                      |
-| **Special Attacks:**     | Burn                                                                                                                                                     | Burn                                                                                                                                                                                              | Burn                                                                                                                                                                                                               |
-| **Special Qualities:**   | Damage reduction 5/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold                                                       | Damage reduction 10/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold                                                                                               | Damage reduction 10/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold                                                                                                                |
-| **Saves:**               | Fort +9, Ref +17, Will +7                                                                                                                                | Fort +11, Ref +20, Will +9                                                                                                                                                                        | Fort +14, Ref +23, Will +10                                                                                                                                                                                        |
-| **Abilities:**           | Str 18, Dex 25, Con 18, Int 6, Wis 11, Cha 11                                                                                                            | Str 20, Dex 27, Con 18, Int 6, Wis 11, Cha 11                                                                                                                                                     | Str 22, Dex 29, Con 18, Int 6, Wis 11, Cha 11                                                                                                                                                                      |
-| **Skills:**              | Listen +11, Spot +12                                                                                                                                     | Listen +14, Spot +14                                                                                                                                                                              | Listen +28, Spot +29                                                                                                                                                                                               |
-| **Feats:**               | Alertness, Combat Reflexes, Dodge, Improved Initiative <sup>B</sup>, Iron Will, Mobility, Spring Attack, Weapon Finesse<sup>B</sup> | Alertness, Blind-Fight, Combat Reflexes, Dodge, Improved Initiative <sup>B</sup>, Iron Will, Mobility, Spring Attack, Weapon Finesse<sup>B</sup>, Weapon Focus (slam) | Alertness, Blind-Fight, Combat Reflexes, Dodge, Improved Initiative <sup>B</sup>, Great Fortitude, Iron Will, Mobility, Spring Attack, Weapon Finesse<sup>B</sup>, Weapon Focus (slam) |
-| **Environment:**         | Elemental Plane of Fire                                                                                                                                  | Elemental Plane of Fire                                                                                                                                                                           | Elemental Plane of Fire                                                                                                                                                                                            |
-| **Organization:**        | Solitary                                                                                                                                                 | Solitary                                                                                                                                                                                          | Solitary                                                                                                                                                                                                           |
-| **Challenge Rating:**    | 7                                                                                                                                                        | 9                                                                                                                                                                                                 | 11                                                                                                                                                                                                                 |
-| **Treasure:**            | None                                                                                                                                                     | None                                                                                                                                                                                              | None                                                                                                                                                                                                               |
-| **Alignment:**           | Usually neutral                                                                                                                                          | Usually neutral                                                                                                                                                                                   | Usually neutral                                                                                                                                                                                                    |
-| **Advancement:**         | 17–20 HD (Huge)                                                                                                                                          | 22–23 HD (Huge)                                                                                                                                                                                   | 25–48 HD (Huge)                                                                                                                                                                                                    |
-| **Level Adjustment:**    | —                                                                                                                                                        | —                                                                                                                                                                                                 | —                                                                                                                                                                                                                  |
+<table>
+  <tbody>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Fire Elemental, Huge</th>
+      <th>Fire Elemental, Greater</th>
+      <th>Fire Elemental, Elder</th>
+    </tr>
+    <tr>
+      <td>Huge Elemental (Fire, Extraplanar)</td>
+      <td>Huge Elemental (Fire, Extraplanar)</td>
+      <td>Huge Elemental (Fire, Extraplanar)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>16d8+64 (136 hp)</td>
+      <td>21d8+84 (178 hp)</td>
+      <td>24d8+96 (204 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+11</td>
+      <td>+12</td>
+      <td>+13</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>60 ft. (12 squares)</td>
+      <td>60 ft. (12 squares)</td>
+      <td>60 ft. (12 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>19 (–2 size, +7 Dex, +4 natural), touch 15, flat-footed 12</td>
+      <td>24 (–2 size, +8 Dex, +8 natural), touch 16, flat-footed 16</td>
+      <td>25 (–2 size, +9 Dex, +8 natural), touch 17, flat-footed 16</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+12/+24</td>
+      <td>+15/+28</td>
+      <td>+18/+32</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Slam +17 melee (2d8+4 plus 2d8 fire)</td>
+      <td>Slam +22 melee (2d8+5 plus 2d8 fire)</td>
+      <td>Slam +26 melee (2d8+6 plus 2d8 fire)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>2 slams +17 melee (2d8+4 plus 2d8 fire)</td>
+      <td>2 slams +22 melee (2d8+5 plus 2d8 fire)</td>
+      <td>2 slams +26 melee (2d8+6 plus 2d8 fire)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>15 ft./15 ft.</td>
+      <td>15 ft./15 ft.</td>
+      <td>15 ft./15 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Burn</td>
+      <td>Burn</td>
+      <td>Burn</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Damage reduction 5/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold</td>
+      <td>Damage reduction 10/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold</td>
+      <td>Damage reduction 10/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +9, Ref +17, Will +7</td>
+      <td>Fort +11, Ref +20, Will +9</td>
+      <td>Fort +14, Ref +23, Will +10</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 18, Dex 25, Con 18, Int 6, Wis 11, Cha 11</td>
+      <td>Str 20, Dex 27, Con 18, Int 6, Wis 11, Cha 11</td>
+      <td>Str 22, Dex 29, Con 18, Int 6, Wis 11, Cha 11</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Listen +11, Spot +12</td>
+      <td>Listen +14, Spot +14</td>
+      <td>Listen +28, Spot +29</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Alertness, Combat Reflexes, Dodge, Improved Initiative <sup>B</sup>, Iron Will, Mobility, Spring Attack, Weapon Finesse<sup>B</sup></td>
+      <td>Alertness, Blind-Fight, Combat Reflexes, Dodge, Improved Initiative <sup>B</sup>, Iron Will, Mobility, Spring Attack, Weapon Finesse<sup>B</sup>, Weapon Focus (slam)</td>
+      <td>Alertness, Blind-Fight, Combat Reflexes, Dodge, Improved Initiative <sup>B</sup>, Great Fortitude, Iron Will, Mobility, Spring Attack, Weapon Finesse<sup>B</sup>, Weapon Focus (slam)</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Elemental Plane of Fire</td>
+      <td>Elemental Plane of Fire</td>
+      <td>Elemental Plane of Fire</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td> Solitary</td>
+      <td>Solitary</td>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>7</td>
+      <td>9</td>
+      <td>11</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>17–20 HD (Huge)</td>
+      <td>22–23 HD (Huge)</td>
+      <td>25–48 HD (Huge)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
 A fire elemental cannot enter water or any other nonflammable liquid. A body of water is an impassible barrier unless the fire elemental can step or jump over it.
 
@@ -786,125 +1155,340 @@ A fire elemental is a fierce opponent that attacks its enemies directly and sava
 Creatures hitting a fire elemental with natural weapons or unarmed attacks take fire damage as though hit by the elemental’s attack, and also catch on fire unless they succeed on a Reflex save.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h5>Fire Elemental Sizes</h5></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><h5>Elemental</h5></td>
-<td><h5>Height</h5></td>
-<td><h5>Weight</h5></td>
-<td><h5>Burn Save DC</h5></td>
-</tr>
-<tr class="even">
-<td><p>Small</p></td>
-<td><p>4 ft.</p></td>
-<td><p>1 lb.</p></td>
-<td><p>11</p></td>
-</tr>
-<tr class="odd">
-<td><p>Medium</p></td>
-<td><p>8 ft.</p></td>
-<td><p>2 lb.</p></td>
-<td><p>14</p></td>
-</tr>
-<tr class="even">
-<td><p>Large</p></td>
-<td><p>16 ft.</p></td>
-<td><p>4 lb.</p></td>
-<td><p>17</p></td>
-</tr>
-<tr class="odd">
-<td><p>Huge</p></td>
-<td><p>32 ft.</p></td>
-<td><p>8 lb.</p></td>
-<td><p>22</p></td>
-</tr>
-<tr class="even">
-<td><p>Greater</p></td>
-<td><p>36 ft.</p></td>
-<td><p>10 lb.</p></td>
-<td><p>24</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>Elder</p></td>
-<td><p>40 ft.</p></td>
-<td><p>12 lb.</p></td>
-<td><p>26</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <caption id="fire-elemental-sizes">Fire Elemental Sizes</caption>
+  <thead>
+    <tr>
+      <th>Elemental</th>
+      <th>Height</th>
+      <th>Weight</th>
+      <th>Burn Save DC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Small</td>
+      <td>4 ft.</td>
+      <td>1 lb.</td>
+      <td>11</td>
+    </tr>
+    <tr>
+      <td>Medium</td>
+      <td>8 ft.</td>
+      <td>2 lb.</td>
+      <td>14</td>
+    </tr>
+    <tr>
+      <td>Large</td>
+      <td>16 ft.</td>
+      <td>4 lb.</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <td>Huge</td>
+      <td>32 ft.</td>
+      <td>8 lb.</td>
+      <td>22</td>
+    </tr>
+    <tr>
+      <td>Greater</td>
+      <td>36 ft.</td>
+      <td>10 lb.</td>
+      <td>24</td>
+    </tr>
+    <tr>
+      <td>Elder</td>
+      <td>40 ft.</td>
+      <td>12 lb.</td>
+      <td>26</td>
+    </tr>
+  </tbody>
 </table>
 
 ### WATER ELEMENTAL
 
-|                          | **Water Elemental, Small**                                                   | **Water Elemental, Medium**                                                                                       | **Water Elemental, Large**                                                                                                                  |
-|                          | Small Elemental (Water, Extraplanar)                                         | Medium Elemental (Water, Extraplanar)                                                                             | Large Elemental (Water, Extraplanar)                                                                                                        |
-| **Hit Dice:**            | 2d8+2 (11 hp)                                                                | 4d8+12 (30 hp)                                                                                                    | 8d8+32 (68 hp)                                                                                                                              |
-| **Initiative:**          | +0                                                                           | +1                                                                                                                | +2                                                                                                                                          |
-| **Speed:**               | 20 ft. (4 squares), swim 90 ft.                                              | 20 ft. (4 squares), swim 90 ft.                                                                                   | 20 ft. (4 squares), swim 90 ft.                                                                                                             |
-| **Armor Class:**         | 17 (+1 size, +6 natural), touch 11, flat-footed 17                           | 19 (+1 Dex, +8 natural), touch 11, flat-footed 18                                                                 | 20 (–1 size, +2 Dex, +9 natural), touch 11, flat-footed 18                                                                                  |
-| **Base Attack/Grapple:** | +1/–1                                                                        | +3/+6                                                                                                             | +6/+15                                                                                                                                      |
-| **Attack:**              | Slam +4 melee (1d6+3)                                                        | Slam +6 melee (1d8+4)                                                                                             | Slam +10 melee (2d8+5)                                                                                                                      |
-| **Full Attack:**         | Slam +4 melee (1d6+3)                                                        | Slam +6 melee (1d8+4)                                                                                             | 2 slams +10 melee (2d8+5)                                                                                                                   |
-| **Space/Reach:**         | 5 ft./5 ft.                                                                  | 5 ft./5 ft.                                                                                                       | 10 ft./10 ft.                                                                                                                               |
-| **Special Attacks:**     | Water mastery, drench, vortex                                                | Water mastery, drench, vortex                                                                                     | Water mastery, drench, vortex                                                                                                               |
-| **Special Qualities:**   | Darkvision 60 ft., elemental traits                                          | Darkvision 60 ft., elemental traits                                                                               | Damage reduction 5/–, darkvision 60 ft., elemental traits                                                                                   |
-| **Saves:**               | Fort +4, Ref +0, Will +0                                                     | Fort +7, Ref +2, Will +1                                                                                          | Fort +10, Ref +4, Will +2                                                                                                                   |
-| **Abilities:**           | Str 14, Dex 10, Con 13, Int 4, Wis 11, Cha 11                                | Str 16, Dex 12, Con 17, Int 4, Wis 11, Cha 11                                                                     | Str 20, Dex 14, Con 19, Int 6, Wis 11, Cha 11                                                                                               |
-| **Skills:**              | Listen +2, Spot +3                                                           | Listen +3, Spot +4                                                                                                | Listen +5, Spot +6                                                                                                                          |
-| **Feats:**               | Power Attack                                                                 | Cleave, Power Attack                                                                                              | Cleave, Great Cleave, Power Attack                                                                                                          |
-| **Environment:**         | Elemental Plane of Water                                                     | Elemental Plane of Water                                                                                          | Elemental Plane of Water                                                                                                                    |
-| **Organization:**        | Solitary                                                                     | Solitary                                                                                                          | Solitary                                                                                                                                    |
-| **Challenge Rating:**    | 1                                                                            | 3                                                                                                                 | 5                                                                                                                                           |
-| **Treasure:**            | None                                                                         | None                                                                                                              | None                                                                                                                                        |
-| **Alignment:**           | Usually neutral                                                              | Usually neutral                                                                                                   | Usually neutral                                                                                                                             |
-| **Advancement:**         | 3 HD (Small)                                                                 | 5–7 HD (Medium)                                                                                                   | 9–15 HD (Large)                                                                                                                             |
-| **Level Adjustment:**    | —                                                                            | —                                                                                                                 | —                                                                                                                                           |
+<table>
+  <tbody>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Water Elemental, Small</th>
+      <th>Water Elemental, Medium</th>
+      <th>Water Elemental, Large</th>
+    </tr>
+    <tr>
+      <td>Small Elemental (Water, Extraplanar)</td>
+      <td>Medium Elemental (Water, Extraplanar)</td>
+      <td>Large Elemental (Water, Extraplanar)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>2d8+2 (11 hp)</td>
+      <td>4d8+12 (30 hp)</td>
+      <td>8d8+32 (68 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+0</td>
+      <td>+1</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>20 ft. (4 squares), swim 90 ft.</td>
+      <td>20 ft. (4 squares), swim 90 ft.</td>
+      <td>20 ft. (4 squares), swim 90 ft.</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>17 (+1 size, +6 natural), touch 11, flat-footed 17</td>
+      <td>19 (+1 Dex, +8 natural), touch 11, flat-footed 18</td>
+      <td>20 (–1 size, +2 Dex, +9 natural), touch 11, flat-footed 18</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+1/–1</td>
+      <td>+3/+6</td>
+      <td>+6/+15</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Slam +4 melee (1d6+3)</td>
+      <td>Slam +6 melee (1d8+4)</td>
+      <td>Slam +10 melee (2d8+5)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Slam +4 melee (1d6+3)</td>
+      <td>Slam +6 melee (1d8+4)</td>
+      <td>2 slams +10 melee (2d8+5)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+      <td>5 ft./5 ft.</td>
+      <td>10 ft./10 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Water mastery, drench, vortex</td>
+      <td>Water mastery, drench, vortex</td>
+      <td> Water mastery, drench, vortex</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Darkvision 60 ft., elemental traits</td>
+      <td> Darkvision 60 ft., elemental traits</td>
+      <td>Damage reduction 5/–, darkvision 60 ft., elemental traits</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +4, Ref +0, Will +0</td>
+      <td>Fort +7, Ref +2, Will +1</td>
+      <td>Fort +10, Ref +4, Will +2</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 14, Dex 10, Con 13, Int 4, Wis 11, Cha 11</td>
+      <td>Str 16, Dex 12, Con 17, Int 4, Wis 11, Cha 11</td>
+      <td>Str 20, Dex 14, Con 19, Int 6, Wis 11, Cha 11</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Listen +2, Spot +3</td>
+      <td>Listen +3, Spot +4</td>
+      <td>Listen +5, Spot +6</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Power Attack</td>
+      <td>Cleave, Power Attack</td>
+      <td>Cleave, Great Cleave, Power Attack</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Elemental Plane of Water</td>
+      <td>Elemental Plane of Water</td>
+      <td>Elemental Plane of Water</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary</td>
+      <td>Solitary</td>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>1</td>
+      <td>3</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>3 HD (Small)</td>
+      <td>5–7 HD (Medium)</td>
+      <td>9–15 HD (Large)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
-|                          | **Water Elemental, Huge**                                                    | **Water Elemental, Greater**                                                                                      | **Water Elemental, Elder**                                                                                                                  |
-|                          | Huge Elemental (Water, Extraplanar)                                          | Huge Elemental (Water, Extraplanar)                                                                               | Huge Elemental (Water, Extraplanar)                                                                                                         |
-| **Hit Dice:**            | 16d8+80 (152 hp)                                                             | 21d8+105 (199 hp)                                                                                                 | 24d8+120 (228 hp)                                                                                                                           |
-| **Initiative:**          | +4                                                                           | +5                                                                                                                | +6                                                                                                                                          |
-| **Speed:**               | 30 ft. (6 squares), swim 120 ft.                                             | 30 ft. (6 squares), swim 120 ft.                                                                                  | 30 ft. (6 squares), swim 120 ft.                                                                                                            |
-| **Armor Class:**         | 21 (–2 size, +4 Dex, +9 natural), touch 12, flat-footed 17                   | 22 (–2 size, +5 Dex, +9 natural), touch 13, flat-footed 17                                                        | 23 (–2 size, +6 Dex, +9 natural), touch 14, flat-footed 17                                                                                  |
-| **Base Attack/Grapple:** | +12/+27                                                                      | +15/+31                                                                                                           | +18/+35                                                                                                                                     |
-| **Attack:**              | Slam +17 melee (2d10+7)                                                      | Slam +21 melee (2d10+8)                                                                                           | Slam +25 melee (2d10+9/19–20)                                                                                                               |
-| **Full Attack:**         | 2 slams +17 melee (2d10+7)                                                   | 2 slams +21 melee (2d10+8)                                                                                        | 2 slams +25 melee (2d10+9/19–20)                                                                                                            |
-| **Space/Reach:**         | 15 ft./15 ft.                                                                | 15 ft./15 ft.                                                                                                     | 15 ft./15 ft.                                                                                                                               |
-| **Special Attacks:**     | Water mastery, drench, vortex                                                | Water mastery, drench, vortex                                                                                     | Water mastery, drench, vortex                                                                                                               |
-| **Special Qualities:**   | Damage reduction 5/–, darkvision 60 ft., elemental traits                    | Damage reduction 10/–, darkvision 60 ft., elemental traits                                                        | Damage reduction 10/–, darkvision 60 ft., elemental traits                                                                                  |
-| **Saves:**               | Fort +15, Ref +9, Will +7                                                    | Fort +17, Ref +14, Will +9                                                                                        | Fort +19, Ref +16, Will +10                                                                                                                 |
-| **Abilities:**           | Str 24, Dex 18, Con 21, Int 6, Wis 11, Cha 11                                | Str 26, Dex 20, Con 21, Int 8, Wis 11, Cha 11                                                                     | Str 28, Dex 22, Con 21, Int 10, Wis 11, Cha 11                                                                                              |
-| **Skills:**              | Listen +11, Spot +12                                                         | Listen +14, Spot +14                                                                                              | Listen +29, Spot +29                                                                                                                        |
-| **Feats:**               | Alertness, Cleave, Great Cleave, Power Attack, Improved Bull Rush, Iron Will | Alertness, Cleave, Great Cleave, Improved Bull Rush, Improved Sunder, Iron Will, Lightning Reflexes, Power Attack | Alertness, Cleave, Great Cleave, Improved Critical (slam), Improved Bull Rush, Improved Sunder, Iron Will, Lightning Reflexes, Power Attack |
-| **Environment:**         | Elemental Plane of Water                                                     | Elemental Plane of Water                                                                                          | Elemental Plane of Water                                                                                                                    |
-| **Organization:**        | Solitary                                                                     | Solitary                                                                                                          | Solitary                                                                                                                                    |
-| **Challenge Rating:**    | 7                                                                            | 9                                                                                                                 | 11                                                                                                                                          |
-| **Treasure:**            | None                                                                         | None                                                                                                              | None                                                                                                                                        |
-| **Alignment:**           | Usually neutral                                                              | Usually neutral                                                                                                   | Usually neutral                                                                                                                             |
-| **Advancement:**         | 17–20 HD (Huge)                                                              | 22–23 HD (Huge)                                                                                                   | 25–48 HD (Huge)                                                                                                                             |
-| **Level Adjustment:**    | —                                                                            | —                                                                                                                 | —                                                                                                                                           |
+<table>
+  <tbody>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Water Elemental, Huge</th>
+      <th>Water Elemental, Greater</th>
+      <th>Water Elemental, Elder</th>
+    </tr>
+    <tr>
+      <td>Huge Elemental (Water, Extraplanar)</td>
+      <td>Huge Elemental (Water, Extraplanar)</td>
+      <td>Huge Elemental (Water, Extraplanar)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>16d8+80 (152 hp)</td>
+      <td>21d8+105 (199 hp)</td>
+      <td>24d8+120 (228 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+6</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>30 ft. (6 squares), swim 120 ft.</td>
+      <td>30 ft. (6 squares), swim 120 ft.</td>
+      <td>30 ft. (6 squares), swim 120 ft.</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>21 (–2 size, +4 Dex, +9 natural), touch 12, flat-footed 17</td>
+      <td>22 (–2 size, +5 Dex, +9 natural), touch 13, flat-footed 17</td>
+      <td>23 (–2 size, +6 Dex, +9 natural), touch 14, flat-footed 17</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+12/+27</td>
+      <td>+15/+31</td>
+      <td>+18/+35</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Slam +17 melee (2d10+7)</td>
+      <td>Slam +21 melee (2d10+8)</td>
+      <td>Slam +25 melee (2d10+9/19–20)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>2 slams +17 melee (2d10+7)</td>
+      <td>2 slams +21 melee (2d10+8)</td>
+      <td>2 slams +25 melee (2d10+9/19–20)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>15 ft./15 ft.</td>
+      <td>15 ft./15 ft.</td>
+      <td>15 ft./15 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Water mastery, drench, vortex</td>
+      <td>Water mastery, drench, vortex</td>
+      <td>Water mastery, drench, vortex</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Damage reduction 5/–, darkvision 60 ft., elemental traits</td>
+      <td>Damage reduction 10/–, darkvision 60 ft., elemental traits</td>
+      <td>Damage reduction 10/–, darkvision 60 ft., elemental traits</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +15, Ref +9, Will +7</td>
+      <td>Fort +17, Ref +14, Will +9</td>
+      <td>Fort +19, Ref +16, Will +10</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 24, Dex 18, Con 21, Int 6, Wis 11, Cha 11</td>
+      <td>Str 26, Dex 20, Con 21, Int 8, Wis 11, Cha 11</td>
+      <td>Str 28, Dex 22, Con 21, Int 10, Wis 11, Cha 11</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Listen +11, Spot +12</td>
+      <td>Listen +14, Spot +14</td>
+      <td>Listen +29, Spot +29</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Alertness, Cleave, Great Cleave, Power Attack, Improved Bull Rush, Iron Will</td>
+      <td>Alertness, Cleave, Great Cleave, Improved Bull Rush, Improved Sunder, Iron Will, Lightning Reflexes, Power Attack</td>
+      <td>Alertness, Cleave, Great Cleave, Improved Critical (slam), Improved Bull Rush, Improved Sunder, Iron Will, Lightning Reflexes, Power Attack</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Elemental Plane of Water</td>
+      <td>Elemental Plane of Water</td>
+      <td>Elemental Plane of Water</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary</td>
+      <td>Solitary</td>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>7</td>
+      <td>9</td>
+      <td>11</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+      <td>Usually neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>17–20 HD (Huge)</td>
+      <td>22–23 HD (Huge)</td>
+      <td>25–48 HD (Huge)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
 A water elemental can’t venture more than 180 feet from the body of water from which it was conjured.
 
@@ -938,169 +1522,192 @@ An elemental in vortex form cannot make slam attacks and does not threaten the a
 
 Skills: A water elemental has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
-| **Water Elemental Sizes** |                   |                   |                                                                                                                                     |                   |                   |
-|                           |                   |                   | **––—––—— Vortex ——––––—** |                   |                   |
-| **Elemental**             | **Height** | **Weight** | **Save DC**                                                                                                                  | **Damage** | **Height** |
-| Small                     | 4 ft.      | 34 lb.     | 13                                                                                                                           | 1d4        | 10–20 ft.  |
-| Medium                    | 8 ft.      | 280 lb.    | 15                                                                                                                           | 1d6        | 10–30 ft.  |
-| Large                     | 16 ft.     | 2,250 lb.  | 19                                                                                                                           | 2d6        | 10–40 ft.  |
-| Huge                      | 32 ft.     | 18,000 lb. | 25                                                                                                                           | 2d8        | 10–50 ft.  |
-| Greater                   | 36 ft.     | 21,000 lb. | 28                                                                                                                           | 2d8        | 10–60 ft.  |
-| Elder                     | 40 ft.     | 24,000 lb. | 31                                                                                                                           | 2d8        | 10–60 ft.  |
+<table>
+  <caption id="water-elemental-sizes">Water Elemental Sizes</caption>
+  <thead>
+    <tr>
+      <th rowspan="2">Elemental</th>
+      <th rowspan="2">Height</th>
+      <th rowspan="2">Weight</th>
+      <th colspan="3">Vortex</th>
+    </tr>
+    <tr>
+      <th>Save DC</th>
+      <th>Damage</th>
+      <th>Height</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Small</td>
+      <td>4 ft.</td>
+      <td>34 lb.</td>
+      <td>13</td>
+      <td>1d4</td>
+      <td>10–20 ft.</td>
+    </tr>
+    <tr>
+      <td>Medium</td>
+      <td>8 ft.</td>
+      <td>280 lb.</td>
+      <td>15</td>
+      <td>1d6</td>
+      <td>10–30 ft.</td>
+    </tr>
+    <tr>
+      <td>Large</td>
+      <td>16 ft.</td>
+      <td>2,250 lb.</td>
+      <td>19</td>
+      <td>2d6</td>
+      <td>10–40 ft.</td>
+    </tr>
+    <tr>
+      <td>Huge</td>
+      <td>32 ft.</td>
+      <td>18,000 lb.</td>
+      <td>25</td>
+      <td>2d8</td>
+      <td>10–50 ft.</td>
+    </tr>
+    <tr>
+      <td>Greater</td>
+      <td>36 ft.</td>
+      <td>21,000 lb.</td>
+      <td>28</td>
+      <td>2d8</td>
+      <td>10–60 ft.</td>
+    </tr>
+    <tr>
+      <td>Elder</td>
+      <td>40 ft.</td>
+      <td>24,000 lb.</td>
+      <td>31</td>
+      <td>2d8</td>
+      <td>10–60 ft.</td>
+    </tr>
+  </tbody>
+</table>
 
 ## ELF
 
 <table>
-<tbody>
-<tr class="odd">
-<td></td>
-<td><p><strong>Elf, 1st-Level Warrior</strong></p></td>
-<td><p><strong>Drow, 1st-Level Warrior</strong></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td><p>Medium Humanoid (Elf )</p></td>
-<td><p>Medium Humanoid (Elf )</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Hit Dice:</strong></p></td>
-<td><p>1d8 (4 hp)</p></td>
-<td><p>1d8 (4 hp)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Initiative:</strong></p></td>
-<td><p>+1</p></td>
-<td><p>+1</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Speed:</strong></p></td>
-<td><p>30 ft. (6 squares)</p></td>
-<td><p>30 ft. (6 squares)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Armor Class:</strong></p></td>
-<td><p>15 (+1 Dex, +3 studded leather, +1 light shield), touch 11,
-flat-footed 14</p></td>
-<td><p>16 (+1 Dex, +4 chain shirt, +1 light shield) touch 11,
-flat-footed 15</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Base Attack/Grapple:</strong></p></td>
-<td><p>+1/+2</p></td>
-<td><p>+1/+2</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Attack:</strong></p></td>
-<td><p>Longsword +2 melee (1d8+1/19–20) or longbow +3 ranged
-(1d8/x3)</p></td>
-<td><p> Rapier +3 melee (1d6+1/18–20) or hand crossbow +2 ranged
-(1d4/19–20)</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Full Attack:</strong></p></td>
-<td><p>Longsword +2 melee(1d8+1/19–20) or longbow +3 ranged
-(1d8/x3)</p></td>
-<td><p>Rapier +3 melee (1d6+1/18–20) or hand crossbow +2 ranged
-(1d4/19–20)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Space/Reach:</strong></p></td>
-<td><p>5 ft./5 ft.</p></td>
-<td><p>5 ft./5 ft.</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Special Attacks:</strong></p></td>
-<td><p>None</p></td>
-<td><p>Poison, spell-like abilities</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Special Qualities:</strong></p></td>
-<td><p>Elven traits</p></td>
-<td><p>Drow traits, spell resistance 12</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Saves:</strong></p></td>
-<td><p>Fort +2, Ref +1, Will –1*</p></td>
-<td><p>Fort +2, Ref +1, Will –1*</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Abilities:</strong></p></td>
-<td><p>Str 13, Dex 13, Con 10, Int 10, Wis 9, Cha 8</p></td>
-<td><p>Str 13, Dex 13, Con 10, Int 12, Wis 9, Cha 10</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Skills:</strong></p></td>
-<td><p>Hide +1, Listen +2, Search +3, Spot +2</p></td>
-<td><p>Hide +0, Listen +2, Search +4, Spot +3</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Feats:</strong></p></td>
-<td><p>Weapon Focus (longbow)</p></td>
-<td><p>Weapon Focus (rapier)</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Environment:</strong></p></td>
-<td><p>Temperate forest</p>
-<p>(Half-elf: Temperate forests)</p>
-<p>(Aquatic: Temperate aquatic)</p>
-<p>(Gray: Temperate mountains)</p>
-<p>(Wild: Warm forests)</p>
-<p>(Wood: Temperate forests)</p></td>
-<td><p>Underground</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Organization:</strong></p></td>
-<td><p>Squad (2–4), company (11–20 plus 2 3rd-level sergeants and 1
-leader of 3rd–6th level), or band (30–100 plus 20% noncombatants plus 1
-3rd-level sergeant per 10 adults, 5 5th-level lieutenants, and 3
-7th-level captains)</p></td>
-<td><p>Squad (2–4), patrol (5–8 plus 2 2nd-level sergeants and 1
-leader of 3rd–6th level), or band (20–50 plus 10% noncombatants plus 1
-2nd-level sergeant per 5 adults, 2d4 6th-level lieutenants, and 1d4
-9th-level captains)</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Challenge Rating:</strong></p></td>
-<td><p>1/2</p></td>
-<td><p>1 (see text)</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Treasure:</strong></p></td>
-<td><p>Standard</p></td>
-<td><p>Standard</p></td>
-</tr>
-<tr class="even">
-<td><p><strong>Alignment:</strong></p></td>
-<td><p>Usually chaotic good</p>
-<p>(Wood: Usually neutral)</p></td>
-<td><p>Usually neutral evil</p></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Advancement:</strong></p></td>
-<td><p>By character class</p></td>
-<td><p>By character class</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Level Adjustment:</strong></p></td>
-<td><p>+0</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Elf, 1st-Level Warrior</th>
+      <th>Drow, 1st-Level Warrior</th>
+    </tr>
+    <tr>
+      <td>Medium Humanoid (Elf)</td>
+      <td>Medium Humanoid (Elf)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>1d8 (4 hp)</td>
+      <td>1d8 (4 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+1</td>
+      <td>+1</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>30 ft. (6 squares)</td>
+      <td>30 ft. (6 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>15 (+1 Dex, +3 studded leather, +1 light shield), touch 11, flat-footed 14</td>
+      <td>16 (+1 Dex, +4 chain shirt, +1 light shield) touch 11, flat-footed 15</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+1/+2</td>
+      <td>+1/+2</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Longsword +2 melee (1d8+1/19–20) or longbow +3 ranged (1d8/x3)</td>
+      <td> Rapier +3 melee (1d6+1/18–20) or hand crossbow +2 ranged (1d4/19–20)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Longsword +2 melee(1d8+1/19–20) or longbow +3 ranged (1d8/x3)</td>
+      <td>Rapier +3 melee (1d6+1/18–20) or hand crossbow +2 ranged (1d4/19–20)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+      <td>5 ft./5 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>None</td>
+      <td>Poison, spell-like abilities</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Elven traits</td>
+      <td>Drow traits, spell resistance 12</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +2, Ref +1, Will –1*</td>
+      <td>Fort +2, Ref +1, Will –1*</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 13, Dex 13, Con 10, Int 10, Wis 9, Cha 8</td>
+      <td>Str 13, Dex 13, Con 10, Int 12, Wis 9, Cha 10</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Hide +1, Listen +2, Search +3, Spot +2</td>
+      <td>Hide +0, Listen +2, Search +4, Spot +3</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Weapon Focus (longbow)</td>
+      <td>Weapon Focus (rapier)</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Temperate forest (Half-elf: Temperate forests) (Aquatic: Temperate aquatic) (Gray: Temperate mountains) (Wild: Warm forests) (Wood: Temperate forests)</td>
+      <td>Underground</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Squad (2–4), company (11–20 plus 2 3rd-level sergeants and 1 leader of 3rd–6th level), or band (30–100 plus 20% noncombatants plus 1 3rd-level sergeant per 10 adults, 5 5th-level lieutenants, and 3 7th-level captains)</td>
+      <td>Squad (2–4), patrol (5–8 plus 2 2nd-level sergeants and 1 leader of 3rd–6th level), or band (20–50 plus 10% noncombatants plus 1 2nd-level sergeant per 5 adults, 2d4 6th-level lieutenants, and 1d4 9th-level captains)</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>1/2</td>
+      <td>1 (see text)</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>Standard</td>
+      <td>Standard</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually chaotic good (Wood: Usually neutral)</td>
+      <td>Usually neutral evil</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>By character class</td>
+      <td>By character class</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>+0</td>
+      <td>+2</td>
+    </tr>
+  </tbody>
 </table>
 
 Elves average 5 feet tall and typically weigh just over 100 pounds. They live on fruits and grains, though they occasionally hunt for fresh meat. Elves prefer colorful clothes, usually with a green-and-gray cloak that blends well with the colors of the forest.
@@ -1153,7 +1760,7 @@ Half-elves are not truly an elf subrace, but they are often mistaken for elves. 
 
 —A half-elf ’s base land speed is 30 feet.
 
-—Immunity to *sleep *spells and similar magical effects, and a +2 racial bonus on saving throws against enchantment spells or effects.
+—Immunity to *sleep* spells and similar magical effects, and a +2 racial bonus on saving throws against enchantment spells or effects.
 
 —Low-light vision.
 
@@ -1239,7 +1846,7 @@ Wild elves are barbaric and tribal. Wild elves’ hair color ranges from black t
 
 — +2 Dexterity, –2 Intelligence. These adjustments replace the high elf’s ability score adjustments.
 
-—Favored Class: Sorcerer. This trait replaces the high elf ’s favored class.
+—Favored Class: Sorcerer. This trait replaces the high elf’s favored class.
 
 #### Wood Elf
 
@@ -1253,28 +1860,98 @@ Their hair color ranges from yellow to a coppery red, and they are more muscular
 
 ## ETHEREAL FILCHER
 
-|                          | Medium Aberration                                 |
-| **Hit Dice:**            | 5d8 (22 hp)                                       |
-| **Initiative:**          | +8                                                |
-| **Speed:**               | 40 ft. (8 squares)                                |
-| **Armor Class:**         | 17 (+4 Dex, +3 natural), touch 14, flat-footed 13 |
-| **Base Attack/Grapple:** | +3/+3                                             |
-| **Attack:**              | Bite +3 melee (1d4)                               |
-| **Full Attack:**         | Bite +3 melee (1d4)                               |
-| **Space/Reach:**         | 5 ft./5 ft.                                       |
-| **Special Attacks:**     | —                                                 |
-| **Special Qualities:**   | Darkvision 60 ft., detect magic, ethereal jaunt   |
-| **Saves:**               | Fort +1, Ref +5, Will +5                          |
-| **Abilities:**           | Str 10, Dex 18, Con 11, Int 7, Wis 12, Cha 10     |
-| **Skills:**              | Listen +9, Sleight of Hand +12, Spot +9           |
-| **Feats:**               | Dodge, Improved Initiative                        |
-| **Environment:**         | Underground                                       |
-| **Organization:**        | Solitary                                          |
-| **Challenge Rating:**    | 3                                                 |
-| **Treasure:**            | No coins; standard goods; double items            |
-| **Alignment:**           | Usually neutral                                   |
-| **Advancement:**         | 6–7 HD (Medium); 8–15 HD (Large)                  |
-| **Level Adjustment:**    | —                                                 |
+<table>
+  <tbody>
+    <tr>
+      <td></td>
+      <td>Medium Aberration</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>5d8 (22 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+8</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>40 ft. (8 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>17 (+4 Dex, +3 natural), touch 14, flat-footed 13</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+3/+3</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Bite +3 melee (1d4)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Bite +3 melee (1d4)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Darkvision 60 ft., detect magic, ethereal jaunt</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +1, Ref +5, Will +5</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 10, Dex 18, Con 11, Int 7, Wis 12, Cha 10</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Listen +9, Sleight of Hand +12, Spot +9</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Dodge, Improved Initiative</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Underground </td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>3</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>No coins; standard goods; double items</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>6–7 HD (Medium); 8–15 HD (Large)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
 Ethereal filchers are bizarre-looking creatures with a penchant for snatching trinkets from passersby. Their ability to move quickly between the Ethereal Plane and the Material Plane makes them spectacular pickpockets.
 
@@ -1331,28 +2008,98 @@ Once a marauder locates prey, it shifts to the Material Plane to attack, attempt
 
 ## ETTERCAP
 
-|                          | Medium Aberration
-| **Hit Dice:**            | 5d8+5 (27 hp)
-| **Initiative:**          | +3
-| **Speed:**               | 30 ft. (6 squares), climb 30 ft.
-| **Armor Class:**         | 14 (+3 Dex, +1 natural), touch 13, flat-footed 11
-| **Base Attack/Grapple:** | +3/+5
-| **Attack:**              | Bite +5 melee (1d8+2 plus poison)
-| **Attack:**              | Bite +5 melee (1d8+2 plus poison) and 2 claws +3 melee (1d3+1)
-| **Space/Reach:**         | 5 ft./5 ft.
-| **Special Attacks:**     | Poison, web
-| **Special Qualities:**   | Low-light vision
-| **Saves:**               | Fort +4, Ref +4, Will +6
-| **Abilities:**           | Str 14, Dex 17, Con 13, Int 6, Wis 15, Cha 8
-| **Skills:**              | Climb +10, Craft (trapmaking) +4, Hide +9, Listen +4, Spot +8
-| **Feats:**               | Great Fortitude, Multiattack
-| **Environment:**         | Warm forests
-| **Organization:**        | Solitary, pair, or troupe (1–2 plus 2–4 Medium monstrous spiders)
-| **Challenge Rating:**    | 3
-| **Treasure:**            | Standard
-| **Alignment:**           | Usually neutral evil
-| **Advancement:**         | 6–7 HD (Medium); 8–15 HD (Large)
-| **Level Adjustment:**    | +4
+<table>
+  <tbody>
+    <tr>
+      <td></td>
+      <td>Medium Aberration</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>5d8+5 (27 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>30 ft. (6 squares), climb 30 ft.</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>14 (+3 Dex, +1 natural), touch 13, flat-footed 11</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+3/+5</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Bite +5 melee (1d8+2 plus poison)</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Bite +5 melee (1d8+2 plus poison) and 2 claws +3 melee (1d3+1)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Poison, web</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Low-light vision</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +4, Ref +4, Will +6</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 14, Dex 17, Con 13, Int 6, Wis 15, Cha 8</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Climb +10, Craft (trapmaking) +4, Hide +9, Listen +4, Spot +8</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Great Fortitude, Multiattack</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Warm forests</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary, pair, or troupe (1–2 plus 2–4 Medium monstrous spiders)</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>3</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>Standard</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral evil</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>6–7 HD (Medium); 8–15 HD (Large)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>+4</td>
+    </tr>
+  </tbody>
+</table>
 
 An ettercap is about 6 feet tall and weighs about 200 pounds.
 
@@ -1376,28 +2123,98 @@ An ettercap can move across its own sheet web at its climb speed and can determi
 
 ## ETTIN
 
-|                          | Large Giant
-| **Hit Dice:**            | 10d8+20 (65 hp)
-| **Initiative:**          | +3
-| **Speed:**               | 30 ft. in hide armor (6 squares); base speed 40 ft.
-| **Armor Class:**         | 18 (–1 size, –1 Dex, +7 natural, +3 hide), touch 8, flat-footed 18
-| **Base Attack/Grapple:** | +7/+17
-| **Attack:**              | Morningstar +12 melee (2d6+6) or javelin +5 ranged (1d8+6)
-| **Full Attack:**         | 2 morningstars +12/+7 melee (2d6+6) or 2 javelins +5 ranged (1d8+6)
-| **Space/Reach:**         | 10 ft./10 ft.
-| **Special Attacks:**     | —
-| **Special Qualities:**   | Low-light vision, superior two-weapon fighting
-| **Saves:**               | Fort +9, Ref +2, Will +5
-| **Abilities:**           | Str 23, Dex 8, Con 15, Int 6, Wis 10, Cha 11
-| **Skills:**              | Listen +10, Search +1, Spot +10
-| **Feats:**               | Alertness, Improved Initiative, Iron Will, Power Attack
-| **Environment:**         | Cold hills
-| **Organization:**        | Solitary, gang (2–4), troupe (1–2 plus 1–2 brown bears), band (3–5 plus 1–2 brown bears), or colony (3–5 plus 1–2 brown bears and 7–12 orcs or 9–16 goblins)
-| **Challenge Rating:**    | 6
-| **Treasure:**            | Standard
-| **Alignment:**           | Usually chaotic evil
-| **Advancement:**         | By character class
-| **Level Adjustment:**    | +5
+<table>
+  <tbody>
+    <tr>
+      <td></td>
+      <td>Large Giant</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>10d8+20 (65 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>30 ft. in hide armor (6 squares); base speed 40 ft.</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>18 (–1 size, –1 Dex, +7 natural, +3 hide), touch 8, flat-footed 18</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+7/+17</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Morningstar +12 melee (2d6+6) or javelin +5 ranged (1d8+6)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>2 morningstars +12/+7 melee (2d6+6) or 2 javelins +5 ranged (1d8+6)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>10 ft./10 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Low-light vision, superior two-weapon fighting</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +9, Ref +2, Will +5</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 23, Dex 8, Con 15, Int 6, Wis 10, Cha 11</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Listen +10, Search +1, Spot +10</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Alertness, Improved Initiative, Iron Will, Power Attack</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Cold hills</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td> Solitary, gang (2–4), troupe (1–2 plus 1–2 brown bears), band (3–5 plus 1–2 brown bears), or colony (3–5 plus 1–2 brown bears and 7–12 orcs or 9–16 goblins)</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>6</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>Standard</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually chaotic evil</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>By character class</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>+5</td>
+    </tr>
+  </tbody>
+</table>
 
 Ettins, or two-headed giants, are vicious and unpredictable hunters that stalk the night.
 
@@ -1456,7 +2273,7 @@ If a fiendish creature gains damage reduction, its natural weapons are treated a
 **Level Adjustment:** Same as the base creature +2.
 
 |   Hit Dice   |   Resistance to Cold and Fire   |   Damage Reduction   |
-|--------------|---------------------------------|----------------------|
+| ------------ | ------------------------------- | -------------------- |
 | 1–3          | 5                               | —                    |
 | 4–7          | 5                               | 5/magic              |
 | 8–11         | 10                              | 5/magic              |
@@ -1827,28 +2644,97 @@ Despite her utter lack of physical activity, the queen can cast spells and use s
 
 ## FROST WORM
 
-|                          | Huge Magical Beast (Cold)
-| **Hit Dice:**            | 14d10+70 (147 hp)
-| **Initiative:**          | +4
-| **Speed:**               | 30 ft. (6 squares), burrow 10 ft.
-| **Armor Class:**         | 18 (–2 size, +10 natural), touch 8, flat-footed 18
-| **Base Attack/Grapple:** | +14/+30
-| **Attack:**              | Bite +21 melee (2d8+12 plus 1d8 cold)
-| **Full Attack:**         | Bite +21 melee (2d8+12 plus 1d8 cold)
-| **Space/Reach:**         | 15 ft./10 ft.
-| **Special Attacks:**     | Trill, cold, breath weapon
-| **Special Qualities:**   | Darkvision 60 ft., death throes, immunity to cold, low-light vision, vulnerability to fire
-| **Saves:**               | Fort +14, Ref +9, Will +6
-| **Abilities:**           | Str 26, Dex 10, Con 20, Int 2, Wis 11, Cha 11
-| **Skills:**              | Hide +3\*, Listen +5, Spot +5
-| **Feats:**               | Alertness, Improved Initiative, Improved Natural Attack (bite), Iron Will, Weapon Focus (bite)
-| **Environment:**         | Cold plains
-| **Organization:**        | Solitary
-| **Challenge Rating:**    | 12
-| **Treasure:**            | None
-| **Alignment:**           | Usually neutral
-| **Advancement:**         | 15–21 HD (Huge); 22–42 HD (Gargantuan)
-| **Level Adjustment:**    | —
+<table>
+  <tbody>
+    <tr>
+      <td></td>
+      <td>Huge Magical Beast (Cold)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>14d10+70 (147 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+4
+    </tr>
+      <th>Speed:</th>
+      <td>30 ft. (6 squares), burrow 10 ft.</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>18 (–2 size, +10 natural), touch 8, flat-footed 18</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+14/+30</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Bite +21 melee (2d8+12 plus 1d8 cold)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Bite +21 melee (2d8+12 plus 1d8 cold)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>15 ft./10 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Trill, cold, breath weapon</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Darkvision 60 ft., death throes, immunity to cold, low-light vision, vulnerability to fire</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +14, Ref +9, Will +6</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 26, Dex 10, Con 20, Int 2, Wis 11, Cha 11</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Hide +3\*, Listen +5, Spot +5</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Alertness, Improved Initiative, Improved Natural Attack (bite), Iron Will, Weapon Focus (bite)</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Cold plains</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>12</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually neutral</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>15–21 HD (Huge); 22–42 HD (Gargantuan)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+    <tr>
+  <tbody>
+</table>
 
 A frost worn cannot burrow through stone, but can manage ice and frozen earth. When moving through such hard materials it leaves behind a usable tunnel about 5 feet in diameter.
 
@@ -1872,29 +2758,119 @@ They begin an attack with a trill and then set upon helpless prey with their bit
 
 ## FUNGUS
 
-|                          | **Shrieker**                                   | **Violet Fungus**                                                          |
-|                          | Medium Plant                                   | Medium Plant                                                               |
-| **Hit Dice:**            | 2d8+2 (11 hp)                                  | 2d8+6 (15 hp)                                                              |
-| **Initiative:**          | –5                                             | –1                                                                         |
-| **Speed:**               | 0 ft.                                          | 10 ft. (2 squares)                                                         |
-| **Armor Class:**         | 8 (–5 Dex, +3 natural), touch 5, flat-footed 8 | 13 (–1 Dex, +4 natural), touch 9, flat-footed 13                           |
-| **Base Attack/Grapple:** | +1/–4                                          | +1/+3                                                                      |
-| **Attack:**              | —                                              | Tentacle +3 melee (1d6+2 plus poison)                                      |
-| **Full Attack:**         | —                                              | 4 tentacles +3 melee (1d6+2 plus poison)                                   |
-| **Space/Reach:**         | 5 ft./0 ft.                                    | 5 ft./10 ft.                                                               |
-| **Special Attacks:**     | Shriek                                         | Poison                                                                     |
-| **Special Qualities:**   | Low-light vision, plant traits                 | Low-light vision, plant traits                                             |
-| **Saves:**               | Fort +4, Ref —, Will –4                        | Fort +6, Ref –1, Will +0                                                   |
-| **Abilities:**           | Str —, Dex —, Con 13, Int —, Wis 2, Cha 1      | Str 14, Dex 8, Con 16, Int —, Wis 11, Cha 9                                |
-| **Skills:**              | —                                              | —                                                                          |
-| **Feats:**               | —                                              | —                                                                          |
-| **Environment:**         | Underground                                    | Underground                                                                |
-| **Organization:**        | Solitary or patch (3–5)                        | Solitary, patch (2–4), or mixed patch (2–4 violet fungi and 3–5 shriekers) |
-| **Challenge Rating:**    | 1                                              | 3                                                                          |
-| **Treasure:**            | None                                           | None                                                                       |
-| **Alignment:**           | Always neutral                                 | Always neutral                                                             |
-| **Advancement:**         | 3 HD (Medium)                                  | 3–6 HD (Medium)                                                            |
-| **Level Adjustment:**    | —                                              | —                                                                          |
+<table>
+  <tbody>
+    <tr>
+      <th>Shrieker</th>
+      <th>Violet Fungus</th>
+    </tr>
+    <tr>
+      <td>Medium Plant</td>
+      <td>Medium Plant</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>2d8+2 (11 hp)</td>
+      <td>2d8+6 (15 hp)                                                              |
+    </tr>
+      <th>Initiative:</th>
+      <td>–5</td>
+      <td>–1</td>
+    </tr>
+    </tr>
+      <th>Speed:</th>
+      <td>0 ft.</td>
+      <td>10 ft. (2 squares)</td>
+    </tr>
+    </tr>
+      <th>Armor Class:</th>
+      <td>8 (–5 Dex, +3 natural), touch 5, flat-footed 8 | 13 (–1 Dex, +4 natural), touch 9, flat-footed 13</td>
+    </tr>
+    </tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+1/–4</td>
+      <td>+1/+3</td>
+    </tr>
+    </tr>
+      <th>Attack:</th>
+      <td>—</td>
+      <td>Tentacle +3 melee (1d6+2 plus poison)</td>
+    </tr>
+    </tr>
+      <th>Full Attack:</th>
+      <td>—</td>
+      <td>4 tentacles +3 melee (1d6+2 plus poison)</td>
+    </tr>
+    </tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./0 ft.</td>
+      <td>5 ft./10 ft.</td>
+    </tr>
+    </tr>
+      <th>Special Attacks:</th>
+      <td>Shriek</td>
+      <td>Poison                                                                     |
+    </tr>
+      <th>Special Qualities:</th>
+      <td>Low-light vision, plant traits</td>
+      <td>Low-light vision, plant traits</td>
+    </tr>
+    </tr>
+      <th>Saves:</th>
+      <td>Fort +4, Ref —, Will –4</td>
+      <td>Fort +6, Ref –1, Will +0</td>
+    </tr>
+    </tr>
+      <th>Abilities:</th>
+      <td>Str —, Dex —, Con 13, Int —, Wis 2, Cha 1</td>
+      <td>Str 14, Dex 8, Con 16, Int —, Wis 11, Cha 9</td>
+    </tr>
+    </tr>
+      <th>Skills:</th>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    </tr>
+      <th>Feats:</th>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    </tr>
+      <th>Environment:</th>
+      <td>Underground</td>
+      <td>Underground</td>
+    </tr>
+    </tr>
+      <th>Organization:</th>
+      <td>Solitary or patch (3–5)</td>
+      <td>Solitary, patch (2–4), or mixed patch (2–4 violet fungi and 3–5 shriekers) |
+    </tr>
+      <th>Challenge Rating:</th>
+      <td>1</td>
+      <td>3</td>
+    </tr>
+    </tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    </tr>
+      <th>Alignment:</th>
+      <td>Always neutral</td>
+      <td>Always neutral</td>
+    </tr>
+    </tr>
+      <th>Advancement:</th>
+      <td>3 HD (Medium)</td>
+      <td>3–6 HD (Medium)</td>
+    </tr>
+    </tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
 ### COMBAT
 

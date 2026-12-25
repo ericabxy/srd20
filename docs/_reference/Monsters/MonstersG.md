@@ -462,110 +462,124 @@ The original material items remain behind, just as the ghost's physical remains 
 
 ## GHOUL
 
-+----------------------+----------------------+----------------------+
-|                      |                   |                   |
-|                      | Ghoul** | Ghast** |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      || Medium              || Medium              |
-|                      | Undead  | Undead  |
-+----------------------+----------------------+----------------------+
-| Hit               || 2d12 (13            || 4d12+3 (29          |
-| Dice** | hp)     | hp)     |
-+----------------------+----------------------+----------------------+
-| Initia            || +2     || +3     |
-| tive** |                      |                      |
-+----------------------+----------------------+----------------------+
-| S                 || 30 ft. (6           || 30 ft. (6           |
-| peed** | s                    | s                    |
-|                      | quares) | quares) |
-+----------------------+----------------------+----------------------+
-| Armor             || 14 (+2 Dex, +2      || 17 (+3 Dex, +4      |
-| C                    | natural), touch 12,  | natural), touch 12,  |
-| lass** | flat-footed          | flat-footed          |
-|                      | 12      | 14      |
-+----------------------+----------------------+----------------------+
-| Base              || +1/+2  || +2/+5  |
-| Attack/Gra           |                      |                      |
-| pple** |                      |                      |
-+----------------------+----------------------+----------------------+
-| At                || Bite +2 melee       || Bite +5 melee       |
-| tack** | (1d6+1 plus          | (1d8+3 plus          |
-|                      | par                  | par                  |
-|                      | alysis) | alysis) |
-+----------------------+----------------------+----------------------+
-| Full              || Bite +2 melee       || Bite +5 melee       |
-| At                   | (1d6+1 plus          | (1d8+3 plus          |
-| tack** | paralysis) and 2     | paralysis) and 2     |
-|                      | claws +0 melee (1d3  | claws +3 melee       |
-|                      | plus                 | (1d4+1 plus          |
-|                      | par                  | par                  |
-|                      | alysis) | alysis) |
-+----------------------+----------------------+----------------------+
-| Space/R           || 5 ft./5             || 5 ft./5             |
-| each** | ft.     | ft.     |
-+----------------------+----------------------+----------------------+
-| Special           || Ghoul fever,        || Ghoul fever,        |
-| Att                  | pa                   | paralyis,            |
-| acks** | ralysis | stench  |
-+----------------------+----------------------+----------------------+
-| Special           || Darkvision 60 ft.,  || Darkvision 60 ft.,  |
-| Quali                | undead traits, +2    | undead traits, +2    |
-| ties** | turn                 | turn                 |
-|                      | res                  | res                  |
-|                      | istance | istance |
-+----------------------+----------------------+----------------------+
-| S                 || Fort +0, Ref +2,    || Fort +1, Ref +4,    |
-| aves** | Will +5 | Will +6 |
-+----------------------+----------------------+----------------------+
-| Abili             || Str 13, Dex 15, Con || Str 17, Dex 17, Con |
-| ties** | ---, Int 13, Wis 14, | ---, Int 13, Wis 14, |
-|                      | Cha 12  | Cha 16  |
-+----------------------+----------------------+----------------------+
-| Sk                || Balance +6, Climb   || Balance +7, Climb   |
-| ills** | +5, Hide +6, Jump    | +9, Hide +8, Jump    |
-|                      | +5, Move Silently    | +9, Move Silently    |
-|                      | +6, Spot             | +8, Spot             |
-|                      | +7      | +8      |
-+----------------------+----------------------+----------------------+
-| F                 || Mult                || Multiattack,        |
-| eats** | iattack | To                   |
-|                      |                      | ughness |
-+----------------------+----------------------+----------------------+
-| Environ           || Any    || Any    |
-| ment** |                      |                      |
-|                      || (Lacedon: Any       |                      |
-|                      | a                    |                      |
-|                      | quatic) |                      |
-+----------------------+----------------------+----------------------+
-| Organiza          || Solitary, gang      || Solitary, gang      |
-| tion** | (2--4), or pack      | (2--4), or pack      |
-|                      | (7--12) | (2--4 plus 7--12     |
-|                      |                      | ghouls) |
-+----------------------+----------------------+----------------------+
-| Challenge         || 1      || 3      |
-| Ra                   |                      |                      |
-| ting** |                      |                      |
-+----------------------+----------------------+----------------------+
-| Trea              || None   || S                   |
-| sure** |                      | tandard |
-+----------------------+----------------------+----------------------+
-| Align             || Always chaotic      || Always chaotic      |
-| ment** | evil    | evil    |
-+----------------------+----------------------+----------------------+
-| Advance           || 3 HD                || 5--8 HD             |
-| ment** | (                    | (                    |
-|                      | Medium) | Medium) |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| Level             || ---    || ---    |
-| Adjust               |                      |                      |
-| ment** |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
+<table>
+  <tbody>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Ghoul</th>
+      <th>Ghast</th>
+    </tr>
+    <tr>
+      <td>Medium Undead</td>
+      <td>Medium Undead</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>2d12 (13 hp)</td>
+      <td>4d12+3 (29 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+2</td>
+      <td>+3</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>30 ft. (6 squares)</td>
+      <td>30 ft. (6 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>14 (+2 Dex, +2 natural), touch 12, flat-footed 12</td>
+      <td>17 (+3 Dex, +4 natural), touch 12, flat-footed 14</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+1/+2</td>
+      <td>+2/+5</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Bite +2 melee (1d6+1 plus paralysis)</td>
+      <td>Bite +5 melee (1d8+3 plus paralysis)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Bite +2 melee (1d6+1 plus paralysis) and 2 claws +0 melee (1d3 plus paralysis)</td>
+      <td>Bite +5 melee (1d8+3 plus paralysis) and 2 claws +3 melee (1d4+1 plus paralysis)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+      <td>5 ft./5 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Ghoul fever, paralysis</td>
+      <td>Ghoul fever, paralyis, stench</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Darkvision 60 ft., undead traits, +2 turn resistance</td>
+      <td>Darkvision 60 ft., undead traits, +2 turn resistance</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +0, Ref +2, Will +5</td>
+      <td>Fort +1, Ref +4, Will +6</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 13, Dex 15, Con —, Int 13, Wis 14, Cha 12</td>
+      <td>Str 17, Dex 17, Con —, Int 13, Wis 14, Cha 16</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Balance +6, Climb +5, Hide +6, Jump +5, Move Silently +6, Spot +7</td>
+      <td>Balance +7, Climb +9, Hide +8, Jump +9, Move Silently +8, Spot +8</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Multiattack</td>
+      <td>Multiattack, Toughness</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Any (Lacedon: Any aquatic)</td>
+      <td>Any</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary, gang (2–4), or pack (7–12)</td>
+      <td>Solitary, gang (2–4), or pack (2–4 plus 7–12 ghouls)</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>1</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>Standard</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Always chaotic evil</td>
+      <td>Always chaotic evil</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>3 HD (Medium)</td>
+      <td>5–8 HD (Medium)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
 
 Ghouls speak the languages they spoke in life (usually Common).
 
@@ -1037,22 +1051,11 @@ Girallons are savage, magical cousins of the gorilla. When moving on the ground,
 
 ### COMBAT
 
-A solitary girallon usually conceals itself in the branches of a tree
-or under a pile of leaves and brush, with only its nose showing. When it
-spots or scents prey, it charges to the attack. A girallon picks up prey
-that is small enough to carry and withdraws, often vanishing into the
-trees before the victim's companions can do anything to retaliate.
-Against larger foes, a girallon seeks to tear a single opponent to bits
-as quickly as it can.
+A solitary girallon usually conceals itself in the branches of a tree or under a pile of leaves and brush, with only its nose showing. When it spots or scents prey, it charges to the attack. A girallon picks up prey that is small enough to carry and withdraws, often vanishing into the trees before the victim's companions can do anything to retaliate. Against larger foes, a girallon seeks to tear a single opponent to bits as quickly as it can.
 
-Rend (Ex) A girallon that hits with two or more claw
-attacks latches onto the opponent's body and tears the flesh. This
-attack automatically deals an extra 2d4+12 points of
-damage.
+Rend (Ex) A girallon that hits with two or more claw attacks latches onto the opponent's body and tears the flesh. This attack automatically deals an extra 2d4+12 points of damage.
 
-Skills A girallon has a +8 racial bonus on Climb
-checks and can always choose to take 10 on a Climb check, even if rushed
-or threatened.
+Skills A girallon has a +8 racial bonus on Climb checks and can always choose to take 10 on a Climb check, even if rushed or threatened.
 
 ## GNOLL
 
@@ -1079,31 +1082,17 @@ or threatened.
 | **Advancement**          | By character class
 | **Level Adjustment**     | +1
                                            
-Gnolls are hyena-headed, evil humanoids that wander in loose tribes.
-Most gnolls have dirty yellow or reddish-brown fur. A gnoll is a
-nocturnal carnivore, preferring intelligent creatures for food because
-they scream more. A gnoll is about 7-1/2 feet tall and weighs 300
-pounds. Gnolls speak Gnoll.
+Gnolls are hyena-headed, evil humanoids that wander in loose tribes. Most gnolls have dirty yellow or reddish-brown fur. A gnoll is a nocturnal carnivore, preferring intelligent creatures for food because they scream more. A gnoll is about 7-1/2 feet tall and weighs 300 pounds. Gnolls speak Gnoll.
 
 ### COMBAT
 
-Gnolls like to attack when they have the advantage of numbers, using
-horde tactics and their physical strength to overwhelm and knock down
-their opponents. They show little discipline when fighting unless they
-have a strong leader; at such times, they can maintain ranks and fight
-as a unit. While they do not usually prepare traps, they do use ambushes
-and try to attack from a flanking position. Because of its shield, a
-gnoll's modifier on Hide checks (untrained) is --2, which means gnolls
-always take special care to seek favorable conditions when laying
-ambushes (such as darkness, cover, or some other form of advantageous
-terrain).
+Gnolls like to attack when they have the advantage of numbers, using horde tactics and their physical strength to overwhelm and knock down their opponents. They show little discipline when fighting unless they have a strong leader; at such times, they can maintain ranks and fight as a unit. While they do not usually prepare traps, they do use ambushes and try to attack from a flanking position. Because of its shield, a gnoll's modifier on Hide checks (untrained) is --2, which means gnolls always take special care to seek favorable conditions when laying ambushes (such as darkness, cover, or some other form of advantageous terrain).
 
 ### GNOLLS AS CHARACTERS
 
 Gnoll characters possess the following racial traits.
 
----Strength +4, Constitution +2, Intelligence --2, Charisma
---2.
+---Strength +4, Constitution +2, Intelligence --2, Charisma --2.
 
 ---Size Medium.
 
