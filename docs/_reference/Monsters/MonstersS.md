@@ -936,9 +936,7 @@ A skeleton is seldom garbed in anything more than the rotting remnants of any cl
 | **Treasure:**                                                                          | None                                                                               | None                                                                                                   | None                                                                                                                 |
 | **Alignment:**                                                                         | Always neutral evil                                                                | Always neutral evil                                                                                    | Always neutral evil                                                                                                  |
 | **Advancement:**                                                                       | 13–16 HD (Huge); 17–20 HD (Gargantuan)                                             | —                                                                                                      | 20 HD (Huge)                                                                                                         |
-|                                                                                               |                                                                                           |                                                                                                               |                                                                                                                             |
-| **Level Adjustment:**                                                                  | —                                                                                  | —                                                                                                      | —                                                                                                                    |
-|                                                                                               |                                                                                           |                                                                                                               |                                                                                                                             |
+| **Level Adjustment:**                                                                  | —                                                                                  | —                                                                                                      | —
 
 ## SKUM
 
@@ -1045,122 +1043,85 @@ A skum has a +8 racial bonus on any Swim check to perform some special action or
 
 ## SPECTRE
 
-|                                 |                                                                                                                                |
-|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
-|                                 | Medium Undead (Incorporeal)                                                                                             |
-|                                 |                                                                                                                                |
-| **Hit Dice:**            | 7d12 (45 hp)                                                                                                            |
-| **Initiative:**          | +7                                                                                                                      |
-| **Speed:**               | 40 ft. (8 squares), fly 80 ft. (perfect)                                                                                |
-| **Armor Class:**         | 15 (+3 Dex, +2 deflection), touch 15, flat-footed 13                                                                    |
-| **Base Attack/Grapple:** | +3/—                                                                                                                    |
-| **Attack:**              | Incorporeal touch +6 melee (1d8 plus energy drain)                                                                      |
-| **Full Attack:**         | Incorporeal touch +6 melee (1d8 plus energy drain)                                                                      |
-| **Space/Reach:**         | 5 ft./5 ft.                                                                                                             |
-| **Special Attacks:**     | Energy drain, create spawn                                                                                              |
-| **Special Qualities:**   | Darkvision 60 ft., incorporeal traits, +2 turn resistance, sunlight powerlessness, undead traits, unnatural aura        |
-| **Saves:**               | Fort +2, Ref +5, Will +7                                                                                                |
-| **Abilities:**           | Str —, Dex 16, Con —, Int 14, Wis 14, Cha 15                                                                            |
-| **Skills:**              | Hide +13, Intimidate +12, Knowledge (religion) +12, Listen +14, Search +12, Spot +14, Survival +2 (+4 following tracks) |
-| **Feats:**               | Alertness, Blind-Fight, Improved Initiative                                                                             |
-| **Environment:**         | Any land and underground                                                                                                |
-| **Organization:**        | Solitary, gang (2–4), or swarm (6–11)                                                                                   |
-| **Challenge Rating:**    | 7                                                                                                                       |
-| **Treasure:**            | None                                                                                                                    |
-| **Alignment:**           | Always lawful evil                                                                                                      |
-| **Advancement:**         | 8–14 HD (Medium)                                                                                                        |
-|                                 |                                                                                                                                |
-| **Level Adjustment:**    | —                                                                                                                       |
-|                                 |                                                                                                                                |
+|                          | Medium Undead (Incorporeal)
+| **Hit Dice:**            | 7d12 (45 hp)
+| **Initiative:**          | +7
+| **Speed:**               | 40 ft. (8 squares), fly 80 ft. (perfect)
+| **Armor Class:**         | 15 (+3 Dex, +2 deflection), touch 15, flat-footed 13
+| **Base Attack/Grapple:** | +3/—
+| **Attack:**              | Incorporeal touch +6 melee (1d8 plus energy drain)
+| **Full Attack:**         | Incorporeal touch +6 melee (1d8 plus energy drain)
+| **Space/Reach:**         | 5 ft./5 ft.
+| **Special Attacks:**     | Energy drain, create spawn
+| **Special Qualities:**   | Darkvision 60 ft., incorporeal traits, +2 turn resistance, sunlight powerlessness, undead traits, unnatural aura
+| **Saves:**               | Fort +2, Ref +5, Will +7
+| **Abilities:**           | Str —, Dex 16, Con —, Int 14, Wis 14, Cha 15
+| **Skills:**              | Hide +13, Intimidate +12, Knowledge (religion) +12, Listen +14, Search +12, Spot +14, Survival +2 (+4 following tracks)
+| **Feats:**               | Alertness, Blind-Fight, Improved Initiative
+| **Environment:**         | Any land and underground
+| **Organization:**        | Solitary, gang (2–4), or swarm (6–11)
+| **Challenge Rating:**    | 7
+| **Treasure:**            | None
+| **Alignment:**           | Always lawful evil
+| **Advancement:**         | 8–14 HD (Medium)
+| **Level Adjustment:**    | —
 
-A spectre looks much as it did in life and can be easily recognized
-by those who knew the individual or have seen the individual’s face in a
-painting or a drawing. In many cases, the evidence of a violent death is
-visible on its body. A spectre is roughly human-sized and is
-weightless.
+A spectre looks much as it did in life and can be easily recognized by those who knew the individual or have seen the individual’s face in a painting or a drawing. In many cases, the evidence of a violent death is visible on its body. A spectre is roughly human-sized and is weightless.
 
 ### COMBAT
 
-In close combat a spectre attacks with its numbing, life-draining
-touch. It makes full use of its incorporeal nature, moving through
-walls, ceilings, and floors as it attacks.
+In close combat a spectre attacks with its numbing, life-draining touch. It makes full use of its incorporeal nature, moving through walls, ceilings, and floors as it attacks.
 
-**Energy Drain (Su):** Living creatures hit by a spectre’s
-incorporeal touch attack gain two negative levels. The DC is 15 for the
-Fortitude save to remove a negative level. The save DC is
-Charisma-based. For each such negative level bestowed, the spectre gains
-5 temporary hit points.
+**Energy Drain (Su):** Living creatures hit by a spectre’s incorporeal touch attack gain two negative levels. The DC is 15 for the Fortitude save to remove a negative level. The save DC is Charisma-based. For each such negative level bestowed, the spectre gains 5 temporary hit points.
 
-**Create Spawn (Su):** Any humanoid slain by a spectre becomes
-a spectre in 1d4 rounds. Spawn are under the command of the spectre that
-created them and remain enslaved until its death. They do not possess
-any of the abilities they had in life.
+**Create Spawn (Su):** Any humanoid slain by a spectre becomes a spectre in 1d4 rounds. Spawn are under the command of the spectre that created them and remain enslaved until its death. They do not possess any of the abilities they had in life.
 
-**Unnatural Aura (Su):** Animals, whether wild or
-domesticated, can sense the unnatural presence of a spectre at a
-distance of 30 feet. They do not willingly approach nearer than that and
-panic if forced to do so; they remain panicked as long as they are
-within that range.
+**Unnatural Aura (Su):** Animals, whether wild or domesticated, can sense the unnatural presence of a spectre at a distance of 30 feet. They do not willingly approach nearer than that and panic if forced to do so; they remain panicked as long as they are within that range.
 
 **Sunlight Powerlessness (Ex):** Spectres are powerless in natural sunlight (not merely a *daylight* spell) and flee from it. A spectre caught in sunlight cannot attack and can take only a single move or attack action in a round.
 
 ## SPHINX
 
-Sphinxes are enigmatic creatures with great, feathery wings and
-leonine bodies. All sphinxes are territorial, but the more intelligent
-ones can differentiate between deliberate intrusion and temporary or
-inadvertent trespass.
+Sphinxes are enigmatic creatures with great, feathery wings and leonine bodies. All sphinxes are territorial, but the more intelligent ones can differentiate between deliberate intrusion and temporary or inadvertent trespass.
 
-A typical sphinx is about 10 feet long and weighs about 800
-pounds.
+A typical sphinx is about 10 feet long and weighs about 800 pounds.
 
 Sphinxes speak Sphinx, Common, and Draconic.
 
 #### Combat
 
-Most sphinxes fight on the ground, using their wings to help them
-pounce much as lions do. If outnumbered by earthbound creatures, a
-sphinx takes wing and attacks on the fly.
+Most sphinxes fight on the ground, using their wings to help them pounce much as lions do. If outnumbered by earthbound creatures, a sphinx takes wing and attacks on the fly.
 
-**Pounce (Ex):** If a sphinx charges a foe, it can make a full
-attack, including two rake attacks.
+**Pounce (Ex):** If a sphinx charges a foe, it can make a full attack, including two rake attacks.
 
-**Rake (Ex):** A sphinx that pounces onto a creature can make
-two rake attacks with its hind legs. Each sphinx’s description provides
-its attack bonus and damage.
+**Rake (Ex):** A sphinx that pounces onto a creature can make two rake attacks with its hind legs. Each sphinx’s description provides its attack bonus and damage.
 
 ### ANDROSPHINX
 
-|                                 |                                                                                    |
-|---------------------------------|------------------------------------------------------------------------------------|
-|                                 | Large Magical Beast                                                         |
-|                                 |                                                                                    |
-| **Hit Dice:**            | 12d10+48 (114 hp)                                                           |
-| **Initiative:**          | +0                                                                          |
-| **Speed:**               | 50 ft. (10 squares), fly 80 ft. (poor)                                      |
-| **Armor Class:**         | 22 (–1 size, +13 natural), touch 9, flat-footed 22                          |
-| **Base Attack/Grapple:** | +12/+23                                                                     |
-| **Attack:**              | Claw +18 melee (2d4+7)                                                      |
-| **Full Attack:**         | 2 claws +18 melee (2d4+7)                                                   |
-| **Space/Reach:**         | 10 ft./5 ft.                                                                |
-| **Special Attacks:**     | Pounce, rake 2d4+3, roar, spells                                            |
-| **Special Qualities:**   | Darkvision 60 ft., low-light vision                                         |
-| **Saves:**               | Fort +12, Ref +8, Will +7                                                   |
-| **Abilities:**           | Str 25, Dex 10, Con 19, Int 16, Wis 17, Cha 17                              |
-| **Skills:**              | Intimidate +17, Knowledge (any one) +18, Listen +18, Spot +18, Survival +18 |
-| **Feats:**               | Alertness, Cleave, Great Cleave, Flyby Attack, Power Attack, Track          |
-| **Environment:**         | Warm deserts                                                                |
-| **Organization:**        | Solitary                                                                    |
-| **Challenge Rating:**    | 9                                                                           |
-| **Treasure:**            | Standard                                                                    |
-| **Alignment:**           | Always chaotic good                                                         |
-| **Advancement:**         | 13–18 HD (Large); 19–36 HD (Huge)                                           |
-|                                 |                                                                                    |
-| **Level Adjustment:**    | +5 (cohort)                                                                 |
-|                                 |                                                                                    |
+|                          | Large Magical Beast
+| **Hit Dice:**            | 12d10+48 (114 hp)
+| **Initiative:**          | +0
+| **Speed:**               | 50 ft. (10 squares), fly 80 ft. (poor)
+| **Armor Class:**         | 22 (–1 size, +13 natural), touch 9, flat-footed 22
+| **Base Attack/Grapple:** | +12/+23
+| **Attack:**              | Claw +18 melee (2d4+7)
+| **Full Attack:**         | 2 claws +18 melee (2d4+7)
+| **Space/Reach:**         | 10 ft./5 ft.
+| **Special Attacks:**     | Pounce, rake 2d4+3, roar, spells
+| **Special Qualities:**   | Darkvision 60 ft., low-light vision
+| **Saves:**               | Fort +12, Ref +8, Will +7
+| **Abilities:**           | Str 25, Dex 10, Con 19, Int 16, Wis 17, Cha 17
+| **Skills:**              | Intimidate +17, Knowledge (any one) +18, Listen +18, Spot +18, Survival +18
+| **Feats:**               | Alertness, Cleave, Great Cleave, Flyby Attack, Power Attack, Track
+| **Environment:**         | Warm deserts
+| **Organization:**        | Solitary
+| **Challenge Rating:**    | 9
+| **Treasure:**            | Standard
+| **Alignment:**           | Always chaotic good
+| **Advancement:**         | 13–18 HD (Large); 19–36 HD (Huge)
+| **Level Adjustment:**    | +5 (cohort)
 
-These sphinxes are always male. Androsphinxes are clever and
-generally good-natured, but they can be savage opponents. 
+These sphinxes are always male. Androsphinxes are clever and generally good-natured, but they can be savage opponents.
 
 #### Combat
 
@@ -1170,23 +1131,9 @@ In battle, an androsphinx rips apart enemies with its razor-sharp claws. It reli
 
 **Roar (Su):** Three times per day an androsphinx can loose a mighty roar. The first time it does this, all creatures within 500 feet must succeed on a DC 19 Will save or be affected as though by a *fear* spell for 2d6 rounds.
 
-If the sphinx roars a second time during the same encounter, all
-creatures within 250 feet must succeed on a DC 19 Fortitude save or be
-paralyzed for 1d4 rounds, and all those within 90 feet are deafened for
-2d6 rounds (no save). If it roars a third time during the same
-encounter, all those within 250 feet must succeed on a DC 19 Fortitude
-save or take 2d4 points of Strength damage for 2d4 rounds. In addition,
-any Medium or smaller creature within 90 feet must succeed on a DC 19
-Fortitude save or be thrown to the ground and take 2d8 points of damage.
-The force of this roar is so great that it deals 50 points of damage to
-any stone or crystalline object within 90 feet. Magic items and held or
-carried items can avoid damage with a DC 19 Reflex save. Other
-androsphinxes are immune to these effects. The save DCs are
-Charisma-based.
+If the sphinx roars a second time during the same encounter, all creatures within 250 feet must succeed on a DC 19 Fortitude save or be paralyzed for 1d4 rounds, and all those within 90 feet are deafened for 2d6 rounds (no save). If it roars a third time during the same encounter, all those within 250 feet must succeed on a DC 19 Fortitude save or take 2d4 points of Strength damage for 2d4 rounds. In addition, any Medium or smaller creature within 90 feet must succeed on a DC 19 Fortitude save or be thrown to the ground and take 2d8 points of damage. The force of this roar is so great that it deals 50 points of damage to any stone or crystalline object within 90 feet. Magic items and held or carried items can avoid damage with a DC 19 Reflex save. Other androsphinxes are immune to these effects. The save DCs are Charisma-based.
 
-**Spells:** An androsphinx casts divine spells as a 6th-level
-cleric from the cleric spell list and from the Good, Healing, and
-Protection domains. 
+**Spells:** An androsphinx casts divine spells as a 6th-level cleric from the cleric spell list and from the Good, Healing, and Protection domains. 
 
 *Typical Cleric Spells Prepared* (5/5/5/4; save DC 13 + spell level): 0—*cure minor wounds, detect magic, guidance, light, resistance;* 1st—*divine favor, protection from evil\*, shield of faith, remove fear, summon monster I;* 2nd—*bull’s strength, remove paralysis, resist energy, shield other\*, summon monster II;* 3rd—*cure serious wounds\*, daylight, invisibility purge,
 searing light.*
@@ -1195,10 +1142,7 @@ searing light.*
 
 ### CRIOSPHINX
 
-|                                 |                                                             |
-|---------------------------------|-------------------------------------------------------------|
-|                                 | Large Magical Beast                                  |
-|                                 |                                                             |
+|                          | Large Magical Beast                                  |
 | **Hit Dice:**            | 10d10+30 (85 hp)                                     |
 | **Initiative:**          | +0                                                   |
 | **Speed:**               | 30 ft. (6 squares), fly 60 ft. (poor)                |
@@ -1219,9 +1163,7 @@ searing light.*
 | **Treasure:**            | Standard                                             |
 | **Alignment:**           | Always neutral                                       |
 | **Advancement:**         | 11–15 HD (Large); 16–30 HD (Huge)                    |
-|                                 |                                                             |
 | **Level Adjustment:**    | +3 (cohort)                                          |
-|                                 |                                                             |
 
 These sphinxes are always male. Neither good nor evil, they lack the intelligence of the androsphinx.
 
@@ -1233,41 +1175,34 @@ Criosphinxes attack with their claws, as do their kin, but they can also butt wi
 
 ### GYNOSPHINX
 
-|                                 |                                                                                                                                    |
-|---------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | Large Magical Beast                                                                                                         |
-|                                 |                                                                                                                                    |
-| **Hit Dice:**            | 8d10+8 (52 hp)                                                                                                              |
-| **Initiative:**          | +5                                                                                                                          |
-| **Speed:**               | 40 ft. (8 squares), fly 60 ft. (poor)                                                                                       |
-| **Armor Class:**         | 21 (–1 size, +1 Dex, +11 natural), touch 10, flat-footed 20                                                                 |
-| **Base Attack/Grapple:** | +8/+16                                                                                                                      |
-| **Attack:**              | Claw +11 melee (1d6+4)                                                                                                      |
-| **Full Attack:**         | 2 claws +11 melee (1d6+4)                                                                                                   |
-| **Space/Reach:**         | 10 ft./5 ft.                                                                                                                |
-| **Special Attacks:**     | Pounce, rake 1d6+2, spell-like abilities                                                                                    |
-| **Special Qualities:**   | Darkvision 60 ft., low-light vision                                                                                         |
-| **Saves:**               | Fort +7, Ref +7, Will +8                                                                                                    |
-| **Abilities:**           | Str 19, Dex 12, Con 13, Int 18, Wis 19, Cha 19                                                                              |
-| **Skills:**              | Bluff +15, Concentration +12, Diplomacy +8, Disguise +4 (+6 acting), Intimidate +13, Listen +17, Sense Motive +15, Spot +17 |
-| **Feats:**               | Combat Casting, Improved Initiative, Iron Will                                                                              |
-| **Environment:**         | Warm deserts                                                                                                                |
-| **Organization:**        | Solitary or covey (2–4)                                                                                                     |
-| **Challenge Rating:**    | 8                                                                                                                           |
-| **Treasure:**            | Double standard                                                                                                             |
-| **Alignment:**           | Always neutral                                                                                                              |
-| **Advancement:**         | 9–12 HD (Large); 13–24 HD (Huge)                                                                                            |
-|                                 |                                                                                                                                    |
-| **Level Adjustment:**    | +4 (cohort)                                                                                                                 |
-|                                 |                                                                                                                                    |
+|                          | Large Magical Beast
+| **Hit Dice:**            | 8d10+8 (52 hp)
+| **Initiative:**          | +5
+| **Speed:**               | 40 ft. (8 squares), fly 60 ft. (poor)
+| **Armor Class:**         | 21 (–1 size, +1 Dex, +11 natural), touch 10, flat-footed 20
+| **Base Attack/Grapple:** | +8/+16
+| **Attack:**              | Claw +11 melee (1d6+4)
+| **Full Attack:**         | 2 claws +11 melee (1d6+4)
+| **Space/Reach:**         | 10 ft./5 ft.
+| **Special Attacks:**     | Pounce, rake 1d6+2, spell-like abilities
+| **Special Qualities:**   | Darkvision 60 ft., low-light vision
+| **Saves:**               | Fort +7, Ref +7, Will +8
+| **Abilities:**           | Str 19, Dex 12, Con 13, Int 18, Wis 19, Cha 19
+| **Skills:**              | Bluff +15, Concentration +12, Diplomacy +8, Disguise +4 (+6 acting), Intimidate +13, Listen +17, Sense Motive +15, Spot +17
+| **Feats:**               | Combat Casting, Improved Initiative, Iron Will
+| **Environment:**         | Warm deserts
+| **Organization:**        | Solitary or covey (2–4)
+| **Challenge Rating:**    | 8
+| **Treasure:**            | Double standard
+| **Alignment:**           | Always neutral
+| **Advancement:**         | 9–12 HD (Large); 13–24 HD (Huge)
+| **Level Adjustment:**    | +4 (cohort)
 
 These sphinxes are the female counterparts of androsphinxes. 
 
 #### Combat
 
-In close combat, gynosphinxes use their powerful claws to flay the
-flesh from their enemies. Despite their deadly nature, they prefer to
-avoid combat whenever possible.
+In close combat, gynosphinxes use their powerful claws to flay the flesh from their enemies. Despite their deadly nature, they prefer to avoid combat whenever possible.
 
 **Rake (Ex):** Attack bonus +11 melee, damage 1d6+2.
 
@@ -1277,10 +1212,7 @@ Once per week a gynosphinx can create a *symbol of death,* a *symbol of fear,* a
 
 ### HIERACOSPHINX
 
-|                                 |                                                                   |
-|---------------------------------|-------------------------------------------------------------------|
-|                                 | Large Magical Beast                                        |
-|                                 |                                                                   |
+|                          | Large Magical Beast                                        |
 | **Hit Dice:**            | 9d10+18 (67 hp)                                            |
 | **Initiative:**          | +2                                                         |
 | **Speed:**               | 30 ft. (6 squares), fly 90 ft. (poor)                      |
@@ -1301,16 +1233,11 @@ Once per week a gynosphinx can create a *symbol of death,* a *symbol of fear,* a
 | **Treasure:**            | None                                                       |
 | **Alignment:**           | Always chaotic evil                                        |
 | **Advancement:**         | 10–14 HD (Large); 15–27 HD (Huge)                          |
-|                                 |                                                                   |
 | **Level Adjustment:**    | +3 (cohort)                                                |
-|                                 |                                                                   |
 
 #### Combat
 
-Hieracosphinxes can make short work of even the most dangerous
-opponents with their claws. They are not particularly intelligent, but
-are cunning enough to dive at their enemies from above with their flying
-ability.
+Hieracosphinxes can make short work of even the most dangerous opponents with their claws. They are not particularly intelligent, but are cunning enough to dive at their enemies from above with their flying ability.
 
 **Rake (Ex):** Attack bonus +13 melee, damage 1d6+2.
 
@@ -1318,10 +1245,7 @@ ability.
 
 ## SPIDER EATER
 
-|                                 |                                                                       |
-|---------------------------------|-----------------------------------------------------------------------|
-|                                 | Large Magical Beast                                            |
-|                                 |                                                                       |
+|                          | Large Magical Beast                                            |
 | **Hit Dice:**            | 4d10+20 (42 hp)                                                |
 | **Initiative:**          | +1                                                             |
 | **Speed:**               | 30 ft. (6 squares), fly 60 ft. (good)                          |
@@ -1342,9 +1266,7 @@ ability.
 | **Treasure:**            | None                                                           |
 | **Alignment:**           | Always neutral                                                 |
 | **Advancement:**         | 5–12 HD (Huge)                                                 |
-|                                 |                                                                       |
 | **Level Adjustment:**    | —                                                              |
-|                                 |                                                                       |
 
 A spider eater is about 10 feet long and 4 feet high, and has a wingspan of about 20 feet. It weighs about 4,000 pounds.
 
@@ -1364,14 +1286,9 @@ A spider eater attacks with its venomous sting and powerful mandibles. Its usual
 
 A spider eater requires training before it can bear a rider in combat.
 
-Training a spider eater requires six weeks of work and a DC 25 Handle
-Animal check. Riding a spider eater requires an exotic saddle. A spider
-eater can fight while carrying a rider, but the rider cannot also attack
-unless he or she succeeds on a Ride check.
+Training a spider eater requires six weeks of work and a DC 25 Handle Animal check. Riding a spider eater requires an exotic saddle. A spider eater can fight while carrying a rider, but the rider cannot also attack unless he or she succeeds on a Ride check.
 
-Spider eater eggs are worth 2,000 gp apiece on the open market, while
-young are worth 3,000 gp each. Professional trainers charge 3,000 gp to
-rear or train a spider eater.
+Spider eater eggs are worth 2,000 gp apiece on the open market, while young are worth 3,000 gp each. Professional trainers charge 3,000 gp to rear or train a spider eater.
 
 **Carrying Capacity:** A light load for a spider eater is up to 306 pounds; a medium load, 307–612 pounds; and a heavy load, 613–920 pounds.
 
@@ -1643,13 +1560,9 @@ A bat swarm is nocturnal, and is never found aboveground in daylight.
 
 #### Combat
 
-A bat swarm seeks to surround and attack any warm-blooded prey it
-encounters. The swarm deals 1d6 points of damage to any creature whose
-space it occupies at the end of its move.
+A bat swarm seeks to surround and attack any warm-blooded prey it encounters. The swarm deals 1d6 points of damage to any creature whose space it occupies at the end of its move.
 
-**Distraction (Ex):** Any living creature that begins its turn
-with a swarm in its space must succeed on a DC 11 Fortitude save or be
-nauseated for 1 round. The save DC is Constitution-based.
+**Distraction (Ex):** Any living creature that begins its turn with a swarm in its space must succeed on a DC 11 Fortitude save or be nauseated for 1 round. The save DC is Constitution-based.
 
 **Wounding (Ex):** Any living creature damaged by a bat swarm continues to bleed, losing 1 hit point per round thereafter. Multiple wounds do not result in cumulative bleeding loss. The bleeding can be stopped by a DC 10 Heal check or the application of a *cure* spell or some other healing magic.
 
@@ -1689,22 +1602,13 @@ nauseated for 1 round. The save DC is Constitution-based.
 
 #### Combat
 
-A centipede swarm seeks to surround and attack any living prey it
-encounters. A swarm deals 2d6 points of damage to any creature whose
-space it occupies at the end of its move.
+A centipede swarm seeks to surround and attack any living prey it encounters. A swarm deals 2d6 points of damage to any creature whose space it occupies at the end of its move.
 
-**Distraction (Ex):** Any living creature that begins its turn
-with a centipede swarm in its space must succeed on a DC 13 Fortitude
-save or be nauseated for 1 round. The save DC is Constitution-based.
+**Distraction (Ex):** Any living creature that begins its turn with a centipede swarm in its space must succeed on a DC 13 Fortitude save or be nauseated for 1 round. The save DC is Constitution-based.
 
-**Poison (Ex):** Injury, Fortitude DC 13, initial and
-secondary damage 1d4 Dex. The save DC is Constitution-based.
+**Poison (Ex):** Injury, Fortitude DC 13, initial and secondary damage 1d4 Dex. The save DC is Constitution-based.
 
-**Skills:** A centipede swarm has a +4 racial bonus on Spot
-checks and a +8 racial bonus on Climb checks, and uses its Dexterity
-modifier instead of its Strength modifier for Climb checks. A centipede
-swarm has a +8 racial bonus on Climb checks and can always choose to
-take 10 on a Climb check, even if rushed or threatened.
+**Skills:** A centipede swarm has a +4 racial bonus on Spot checks and a +8 racial bonus on Climb checks, and uses its Dexterity modifier instead of its Strength modifier for Climb checks. A centipede swarm has a +8 racial bonus on Climb checks and can always choose to take 10 on a Climb check, even if rushed or threatened.
 
 ### HELLWASP SWARM
 
