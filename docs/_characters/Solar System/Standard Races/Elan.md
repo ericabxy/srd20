@@ -52,7 +52,32 @@ Elan characters possess the following background traits.
 
 ### Bonus Spells or Powers
 
+
+
 Elan spellcasters gain bonus spells as if the governing ability score were 2 points higher. This benefit does not grant them the ability to cast spells unless they gain that ability through levels in a spellcaster class.
+
+## Age, Height, and Weight
+
+__Adulthood:__ 20 years.
+
+__Soulknife or Wilder:__ +2d4.
+
+__Psychic Warrior:__ +2d6.
+
+__Psion:__ +3d6.
+
+__Middle Age:__ 200 years.
+
+__Old:__ 400 years.
+
+__Venerable:__ 1,000 years.
+
+__Maximum Age:__ +10d% years.
+
+| Gender | Base Height | Modifer | Base Weight | Modifier
+| ------ | ----------- | ------- | ----------- | --------
+| Male   | 4′10″       | 2d10    | 120 lb. | &times;(2d4) lb.
+| Female | 4′5″        | 2d10    | 85 lb.  | &times;(2d4) lb.
 
 ## References
 

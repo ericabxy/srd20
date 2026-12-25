@@ -7,6 +7,8 @@ wisdom:             –2
 favored_class:      Sorcerer
 ---
 
+{% include work-in-progress.html %}
+
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
 # Rakshasa

@@ -2,7 +2,17 @@
 title: Troglodyte
 ---
 
-### Troglodyte Traits
+{% include work-in-progress.html %}
+
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
+# Troglodyte
+
+Troglodytes are a human variant adapted to life in the cold and darkness of caves.
+
+## Troglodyte Traits
+
+Troglodyte characters possess the following racial traits.
 
 ---Humanoid (human): Troglodytes are humanoids with the human subtype.
 
@@ -19,3 +29,9 @@ title: Troglodyte
 ---Camouflage: The skin of a troglodyte changes color somewhat, allowing it to blend in with its surroundings like a chameleon and providing a +4 racial bonus on Hide checks. In rocky or underground settings, this bonus improves to +8.
 
 --- +2 natural bonus on Listen checks.
+
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, Rich Baker, Andy Collins, David Noonan, Rich Redman, Bruce R. Cordell, John D. Rateliff, Thomas Reid, James Wyatt, based on original material by E. Gary Gygax and Dave Arneson.
