@@ -2,6 +2,8 @@
 title: The Iovis System
 ---
 
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
 # Iovian System Overview
 
 Iovis is a colossal gas giant in the outer Solar System. Its surface is a roiling sea of storms and colorful jet streams. Its gravitational field has captured over a hundred moons, moonlets, and asteroids which have been settled over the millennia by the Solar System's inhabitants.

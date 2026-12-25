@@ -3,19 +3,23 @@ title: The Outer Sky of Iovis
 permalink: OuterSky
 ---
 
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
+
 # The Outer Sky of Iovis
 
-Iovis dominates the view of every inhabitant in the Outer Sky. It is a colossus of layered clouds, banded with colors and marred by slow, grinding storms older than some civilizations. Its innermost rings a dark bands of dust faintly visible and spread out along the plane of the giant's rotation.
+The gas giant Iovis dominates the view of every inhabitant of the Outer Sky. It is a colossus of layered clouds, banded with colors and marred by slow, grinding storms older than some civilizations. Natural and artificial structures orbit Iovis in this region: moons and meteors, active and abandoned space stations, debris fields and rogue objects.
 
-Natural and artificial bodies orbit the giant like a solemn procession; moons and asteroids, active and abandoned space stations, debris fields and objects on decaying orbits, and structures whose original purpose has been forgotten. It is home to everyone from settlers and traders to cultists and archivists. To travel through the Outer Sky is to move through bands of influence as varied as the surface of Iovis and as real as its gravitational pull.
+## The World of Ione
 
-[Ione](Ione) is the largest moon this close to Iovis. It is a world settled by myriad cultures in regions clustered around its most habitable zones. From its surface Iovis appears to fill a third of the heavens. Many of its inhabitants observe and map the gas giant above, while others interpret its signs as the passing of ages and the telling of omens.
+The Iovian moon [_Ione_](/Ione) marks the outer limits of the Outer Sky. It is a young, geologically active world of lava fields and sulfur deserts interspersed with warm plains and jungles where its people live. Ione is habitable thanks to a millennia-long terraforming project (known as Earth-shaping to the locals) begun by unknown progenitors. Ionians busy themselves stewarding Ione's young ecosystems and maintaining ancient machines that process the world's air and water.
 
-The Outer Sky is a collection of places to be and places to go, yet distances are vast and travel measured in days and weeks. Communication lags, news travels slow, and people appear and disappear by accident and design. To live here is to be constantly aware of your own smallness, the immensity of the sky, and the intangible threads connecting people and places.
+## Thebe and the Iovian Rings
 
-## Locations
+The much smaller natural satellite _Thebe_ marks the outer edge of Iovis' system of dusty rings. Most of the Outer Sky's non-Ionian inhabitants live in or travel between structures between Thebe's orbit and Ione. Here is a network of ships and settlements facilitating production, trade, and cultural exchange across the Outer Sky.
 
-[Ione](Ione)
+## Races
+
+## Classes
 
 ## Images
 

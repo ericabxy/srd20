@@ -1,14 +1,13 @@
 ---
-author: AKSmith
-company: Wizards of the Coast
-date: 2003-08-26 09:24:00 -0800
-title: Ability Scores
-source: MSRD
+author:   AKSmith
+company:  Wizards of the Coast
+date:     2003-08-26 09:24:00 -0800
+title:    Ability Scores
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-## ABILITY SCORES
+# ABILITY SCORES
 
 Every character has six basic Ability Scores:
 
@@ -30,7 +29,7 @@ A character with a CON of 0 is dead. A 0 in any other score means the character 
 
 Keeping track of negative ability score points is never necessary. A character's ability score can't drop below 0.
 
-### Ability Modifiers
+## Ability Modifiers
 
 Each ability will have a modifier. The modifier can be calculated using this formula:
 
@@ -38,21 +37,21 @@ Each ability will have a modifier. The modifier can be calculated using this for
 
 The modifier is the number you add to or subtract from the die roll when your character tries to do something related to that ability. A positive modifier is called a bonus, and a negative modifier is called a penalty.
 
-Use Of Ability Scores
+## Use Of Ability Scores
 
-#### Strength
+### Strength
 
 Any creature that can physically manipulate other objects has at least 1 point of Strength.
 
 A creature with no Strength score can\'t exert force, usually because it has no physical body or because it doesn\'t move. The creature automatically fails Strength checks. If the creature can attack, it applies its Dexterity modifier to its base attack instead of a Strength modifier.
 
-#### Dexterity
+### Dexterity
 
 Any creature that can move has at least 1 point of Dexterity.
 
 A creature with no Dexterity score can\'t move. If it can act, it applies its Intelligence modifier to initiative checks instead of a Dexterity modifier. The creature fails all Reflex saves and Dexterity checks.
 
-#### Constitution
+### Constitution
 
 If a character\'s Constitution changes enough to alter his or her Constitution modifier, his or her hit points also increase or decrease accordingly at the same time.
 
@@ -60,23 +59,23 @@ Any living creature has at least 1 point of Constitution.
 
 A creature with no Constitution has no body or no metabolism. It is immune to any effect that requires a Fortitude save unless the effect works on objects. The creature is also immune to ability damage, ability drain, energy drain, and massive damage, and always fails Constitution checks.
 
-#### Intelligence
+### Intelligence
 
 Any creature that can think, learn, or remember has at least 1 point of Intelligence.
 
 A creature with no Intelligence score is an automaton, operating on simple instincts or programmed instructions. It is immune to all mind-influencing effects (charms, compulsions, phantasms, patterns and morale effects) and automatically fails Intelligence checks.
 
-#### Wisdom
+### Wisdom
 
 Any creature that can perceive its environment in any fashion has at least 1 point of Wisdom.
 
 Anything with no Wisdom score is an object, not a creature. Anything without a Wisdom score also has no Charisma score, and vice versa.
 
-#### Charisma
+### Charisma
 
 Any creature capable of telling the difference between itself and things that are not itself has at least 1 point of Charisma.
 
-Changing Ability Scores
+### Changing Ability Scores
 
 Ability scores can increase with no limit.
 
