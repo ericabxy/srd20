@@ -13,15 +13,9 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Astral Wilder
 
-The astral wilder channels energy through the force of raw emotion.
+The astral wilder channels astral energy through the force of raw emotion.
 
-## Game Rule Information
-
-__Alignment:__ Any.
-
-__Hit Die:__ Six-sided (1d6).
-
-__Base Attack Bonus:__ Class level &times; &frac34; (as cleric).
+{% include game-rule-information.html %}
 
 ### Class Skills
 
@@ -29,7 +23,7 @@ The wilder’s class skills (and the key ability for each skill) are Autohypnosi
 
 \*New skill or expanded use of existing skill.
 
-__Skills Known:__ 4 + Int modifier.
+{% include skills-known.html %}
 
 ### Class Features
 

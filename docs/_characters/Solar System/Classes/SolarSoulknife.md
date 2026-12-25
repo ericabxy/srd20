@@ -13,13 +13,7 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Soul Blade
 
-## Game Rule Information
-
-__Hit Die:__ Ten-sided (1d10).
-
-__Base Attack Bonus:__ Class level &times; &frac34; (as cleric).
-
-__Good Save Bonuses:__ Reflex and Will.
+{% include game-rule-information.html %}
 
 ### Class Skills
 
@@ -27,7 +21,7 @@ The soulknife’s class skills (and the key ability for each skill) are Autohypn
 
 \*New skill or expanded use of existing skill.
 
-**Skills Known:** 4 + Int modifier.
+{% include skills-known.html %}
 
 ### Class Features
 

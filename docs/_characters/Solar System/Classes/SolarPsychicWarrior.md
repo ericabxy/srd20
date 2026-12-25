@@ -13,21 +13,13 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Psychic Warrior
 
-## Game Rule Information
-
-__Alignment:__ Any.
-
-__Hit Die:__ Eight-sided (1d8).
-
-__Base Attack Bonus:__ Class level &times; &frac34; (as cleric).
-
-__Good Saving Throw:__ Fortitude.
+{% include game-rule-information.html %}
 
 ### Class Skills
 
-The psychic warrior’s class skills (and the key ability for each skill) are [Autohypnosis (Wis)]({{ site.data.psionic.skills.Autohypnosis }}), [Climb (Str)]({{ site.data.skills.Climb }}), [Concentration (Con)]({{ site.data.psionic.skills.Concentration }}), [Craft (Int)]({{ site.data.skills.Craft }}), [Jump (Str)]({{ site.data.skills.Jump }}), [Knowledge (psionics) (Int)]({{ site.data.psionic.skills.KnowledgePsionics }}), [Profession (Wis)]({{ site.data.skills.Profession }}), [Ride (Dex)]({{ site.data.skills.Ride }}), [Search (Int)]({{ site.data.skills.Search }}), and [Swim (Str)]({{ site.data.skills.Swim }}).
+The psychic warrior’s class skills (and the key ability for each skill) are [Autohypnosis (Wis)](/Autohypnosis), [Climb (Str)](/Climb), [Concentration (Con)]({{ site.data.psionic.skills.Concentration }}), [Craft (Int)](/Craft), [Jump (Str)](/Jump), [Knowledge (psionics) (Int)]({{ site.data.psionic.skills.KnowledgePsionics }}), [Profession (Wis)]({{ site.data.modern.skills.Profession.url }}), [Ride (Dex)](/Ride), [Search (Int)](/Search), and [Swim (Str)](/Swim).
 
-__Skills Known:__ 2 + Int modifier.
+{% include skills-known.html %}
 
 ### Class Features
 

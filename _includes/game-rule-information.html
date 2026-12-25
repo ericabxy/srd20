@@ -1,0 +1,47 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+
+<h2>Game Rule Information</h2>
+
+{% if page.hitdie == 4 %}
+  <p><strong>Hit Die:</strong> Four-sided (1d4).</p>
+{% elsif page.hitdie == 6 %}
+  <p><strong>Hit Die:</strong> Six-sided (1d6).</p>
+{% elsif page.hitdie == 8 %}
+  <p><strong>Hit Die:</strong> Eight-sided (1d8).</p>
+{% elsif page.hitdie == 10 %}
+  <p><strong>Hit Die:</strong> Ten-sided (1d10).</p>
+{% elsif page.hitdie == 12 %}
+  <p><strong>Hit Die:</strong> Twelve-sided (1d12).</p>
+{% endif %}
+
+{% if page.attack == "Poor" %}
+  <p><strong>Base Attack Bonus:</strong> Class level &times; &frac12;{% unless classname == "wizard" %} (as wizard){% endunless %}.</p>
+{% elsif page.attack == "Average" %}
+  <p><strong>Base Attack Bonus:</strong> Class level &times; &frac34;{% unless classname == "cleric" %} (as cleric){% endunless %}.</p>
+{% elsif page.attack == "Good" %}
+  <p><strong>Base Attack Bonus:</strong> Class level &times; 1{% unless classname == "fighter" %} (as fighter){% endunless %}.</p>
+{% endif %}
+
+{% if page.fort == "Good" %}
+  <p><strong>Fortitude Save:</strong> 2 + (Class level &times; &frac12;) (Good).</p>
+{% elsif page.fort == "Average" %}
+  <p><strong>Fortitude Save:</strong> Class level &times; &frac12; (Average).</p>
+{% else %}
+  <p><strong>Fortitude Save:</strong> Class level &times; &frac13; (Poor).</p>
+{% endif %}
+
+{% if page.ref == "Good" %}
+  <p><strong>Reflex Save:</strong> 2 + (Class level &times; &frac12;) (Good).</p>
+{% elsif page.ref == "Average" %}
+  <p><strong>Reflex Save:</strong> Class level &times; &frac12;. (Average)</p>
+{% else %}
+  <p><strong>Reflex Save:</strong> Class level &times; &frac13; (Poor).</p>
+{% endif %}
+
+{% if page.will == "Good" %}
+  <p><strong>Will Save:</strong> 2 + (Class level &times; &frac12;) (Good).</p>
+{% elsif page.will == "Average" %}
+  <p><strong>Will Save:</strong> Class level &times; &frac12;. (Average)</p>
+{% else %}
+  <p><strong>Will Save:</strong> Class level &times; &frac13; (Poor).</p>
+{% endif %}

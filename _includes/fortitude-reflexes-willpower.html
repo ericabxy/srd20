@@ -1,0 +1,13 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+
+{% if page.fort == "Good" %}
+<p><strong>Fighter's Fortitude:</strong> The {{ classname }} gets a +2 bonus on all Fortitude saving throws.</p>
+{% endif %}
+
+{% if page.ref == "Good" %}
+<p><strong>Rogue's Reflexes:</strong> The {{ classname }} gets a +2 bonus on all Reflex saving throws.</p>
+{% endif %}
+
+{% if page.will == "Good" %}
+<p><strong>Wizard's Willpower:</strong> The {{ classname }} gets a +2 bonus on all Will saving throws.</p>
+{% endif %}

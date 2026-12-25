@@ -52,8 +52,7 @@ __Critical Attack (Ex):__ Once per day, the 8th-level and higher fighter can cho
 
 __Armor Specialization (Ex):__ At 12th-level the fighter becomes proficient at deflecting attacks with their armor. The armor bonus for any armor the fighter uses increases by +1 for Light and Medium armor and +2 for Heavy armor. So plate mail provides the fighter a +10 armor bonus rather than +8. Enhancement bonuses on the armor are not affected.
 
-__Oversize Weapons (Ex):__ At 16th level and
-beyond a fighter can use weapons one size category larger than themselves as one-handed weapons, and two size categories larger than themselves as two-handed weapons. Thus, a xeph fighter could use a greatsword in one hand (with a shield) or a giant’s sword in both hands.
+__Oversize Weapons (Ex):__ At 16th level and beyond a fighter can use weapons one size category larger than themselves as one-handed weapons, and two size categories larger than themselves as two-handed weapons. Thus, a xeph fighter could use a greatsword in one hand (with a shield) or a giant’s sword in both hands.
 
 __Weapon Mastery (Ex):__ At 20th-level the fighter gains a +4 damage bonus with a single weapon of their choice. The weapon chosen need not be the same weapon the character uses with Weapon Specialization, but the fighter still must have Weapon Focus with the chosen weapon.
 
@@ -69,3 +68,5 @@ __Weapon Mastery (Ex):__ At 20th-level the fighter gains a +4 damage bonus with 
 Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
 
 System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, Rich Baker, Andy Collins, David Noonan, Rich Redman, Bruce R. Cordell, John D. Rateliff, Thomas Reid, James Wyatt, based on original material by E. Gary Gygax and Dave Arneson.
+
+_Monte Cook’s Arcana Unearthed_ Copyright 2003 Monte J. Cook. All rights reserved.

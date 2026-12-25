@@ -1,57 +1,57 @@
 Appraise:
   modifier: Int
-  url: /SkillsI#appraise-int
+  url: /msrdskillsi#appraise-int
 Balance:
   modifier: Dex
-  url: /SkillsI#balance-dex-armor-check-penalty
+  url: /msrdskillsi#balance-dex-armor-penalty
 Bluff:
   modifier: Cha
-  url: /SkillsI#bluff-cha
+  url: /msrdskillsi#bluff-cha
 Climb:
   modifier: Str
-  url: /SkillsI#climb-str-armor-check-penalty
+  url: /msrdskillsi#climb-str-armor-penalty
 Concentration:
   modifier: Con
-  url: /SkillsI#concentration-con
+  url: /msrdskillsi#concentration-con
 Craft:
   modifier: Int
-  url: /SkillsI#craft-int
+  url: /msrdskillsi#craft-int
 Decipher Script:
   modifier: Int
-  url: /SkillsI#decipher-script-int-trained-only
+  url: /msrdskillsi#decipher-script-int-trained-only
 Diplomacy:
   modifier: Cha
-  url: /SkillsI#diplomacy-cha
+  url: /msrdskillsi#diplomacy-cha
 Disable Device:
   modifier: Int
-  url: /SkillsI#disable-device-int-trained-only
+  url: /msrdskillsi#disable-device-int-trained-only
 Disguise:
   modifier: Cha
-  url: /SkillsI#disguise-cha
+  url: /msrdskillsi#disguise-cha
 Escape Artist:
   modifier: Dex
-  url: /SkillsI#escape-artist-dex-armor-check-penalty
+  url: /msrdskillsi#escape-artist-dex-armor-penalty
 Forgery:
   modifier: Int
-  url: /SkillsI#forgery-int
+  url: /msrdskillsi#forgery-int
 Gather Information:
   modifier: Cha
-  url: /SkillsI#gather-information-cha
+  url: /msrdskillsii#gather-information-cha
 Handle Animal:
   modifier: Cha
-  url: /SkillsI#handle-animal-cha-trained-only
+  url: /msrdskillsii#handle-animal-cha-trained-only
 Heal:
   modifier: Wis
-  url: /SkillsII#heal-wis
+  url: /msrdskillsii#heal-wis
 Hide:
   modifier: Dex
-  url: /msrdskillsii#hide-dex-armor-check-penalty
+  url: /msrdskillsii#hide-dex-armor-penalty
 Intimidate:
   modifier: Cha
   url: /msrdskillsii#intimidate-cha
 Jump:
   modifier: Str
-  url: /msrdskillsii#jump-str-armor-check-penalty
+  url: /msrdskillsii#jump-str-armor-penalty
 Knowledge:
   modifier: Int
   url: /msrdskillsii#knowledge-int-trained-only

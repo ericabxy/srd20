@@ -12,15 +12,7 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Astral Psion
 
-## Game Rule Information
-
-__Alignment:__ Any.
-
-__Hit Die:__ Four-sided (1d4).
-
-__Base Attack Bonus:__ Class level &times; &frac12; (as wizard).
-
-__Good Save Bonus:__ Will.
+{% include game-rule-information.html %}
 
 ### Class Skills
 
@@ -28,7 +20,7 @@ The psion’s class skills (and the key ability for each skill) are Concentratio
 
 \*New skill or expanded use of existing skill.
 
-__Skills Known:__ 2 + Int modifier.
+{% include skills-known.html %}
 
 ### Class Features
 
