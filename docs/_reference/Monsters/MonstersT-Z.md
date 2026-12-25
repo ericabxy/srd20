@@ -726,7 +726,7 @@ A treant is about 30 feet tall, with a "trunk" about 2 feet in diameter. It weig
 
 Treants speak their own language, plus Common and Sylvan. Most also can manage a smattering of just about all other humanoid tongues---at least enough to say "Get away from my trees!"
 
-COMBAT
+### COMBAT
 
 Treants prefer to watch potential foes carefully before attacking. They often charge suddenly from cover to trample the despoilers of forests. If sorely pressed, they animate trees as reinforcements.
 
@@ -1524,7 +1524,7 @@ Vampire spawn are undead creatures that come into being when vampires slay morta
 
 Vampire spawn speak Common.
 
-COMBAT
+### COMBAT
 
 Vampire spawn use their inhuman strength when engaging mortals, hammering their foes with powerful blows and dashing them against rocks or walls. They also use their gaseous form and flight abilities to strike where opponents are most vulnerable.
 
