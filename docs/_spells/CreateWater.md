@@ -2,7 +2,7 @@
 title:              Create Water
 School:             Conjuration
 Subschool:          Creation
-Level:              [Acolyte 0]
+Level:              [Divine 0]
 Components:         [V, S]
 Casting Time:       Attack action
 Range:              Close (25 ft. + 5 ft./2 levels)

@@ -2,7 +2,7 @@
 title:              Cure Minor Wounds
 School:             Conjuration
 Subschool:          Healing
-Level:              [Acolyte 0]
+Level:              [Divine 0]
 Components:         [V, S]
 Casting Time:       Attack action
 Range:              Touch

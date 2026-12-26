@@ -2,7 +2,7 @@
 title:              Cause Fear
 School:             Necromancy
 Descriptors:        [Fear, Mind-Affecting]
-Level:              [Acolyte 1, Mage 1]
+Level:              [Divine 1, Arcane 1]
 Components:         [V, S]
 Casting Time:       Attack action
 Range:              Close (25 ft. + 5 ft./2 levels)

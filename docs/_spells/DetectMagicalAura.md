@@ -1,7 +1,7 @@
 ---
 title:            Detect Magical Aura
 School:           Universal
-Level:            [Acolyte 0, Mage 0]
+Level:            [Divine 0, Arcane 0]
 Components:       [V, S]
 Casting Time:     Attack action
 Range:            60 ft.

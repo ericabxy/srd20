@@ -1,14 +1,14 @@
 ---
 title:              Detect Psionics
 Ability:            Wisdom
-Level:              [Telepath 0/Battle Mind 0]
+Level:              [Psionic 0]
 Display:            [Visual, Audible]
-Manifestation Time: Attack action
+Casting Time:       Attack action
 Range:              60 ft.
 Area:               Quarter-circle emanating from you to the extreme of the range
 Duration:           Concentration, up to 1 minute/\_level (D)
 Saving Throw:       None
-Power Resistance:   No
+Spell Resistance:   No
 Power Point Cost:   1
 ---
 

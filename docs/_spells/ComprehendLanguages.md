@@ -1,7 +1,7 @@
 ---
 title:          Comprehend Languages
 School:         Divination
-Level:          [Acolyte 1, Mage 1]
+Level:          [Divine 1, Arcane 1]
 Components:     [V, S, M/DF]
 Casting Time:   Attack action
 Range:          Personal

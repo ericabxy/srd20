@@ -2,14 +2,14 @@
 title:                Daze
 Ability:              Charisma
 Descriptors:          [Compulsion, Mind-Affecting]
-Level:                [Telepath 0]
+Level:                [Psionic 0]
 Display:              [Mental, Material]
-Manifestation Time:   Attack action
+Casting Time:         Attack action
 Range:                Close (25 ft. + 5 ft./2 levels)
 Target:               One person
 Duration:             1 round
 Saving Throw:         Will negates
-Power Resistance:     Yes
+Spell Resistance:     Yes
 Power Point Cost:     1
 ---
 

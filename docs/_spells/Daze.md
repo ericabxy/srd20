@@ -2,7 +2,7 @@
 title:              Daze
 School:             Enchantment
 Descriptors:        [Mind-Affecting]
-Level:              [Mage 0]
+Level:              [Arcane 0]
 Components:         [V, S, M]
 Casting Time:       Attack action
 Range:              Close (25 ft. + 5 ft./2 levels)

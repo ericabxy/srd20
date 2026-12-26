@@ -1,7 +1,7 @@
 ---
 title:          Change Self
 School:         Illusion
-Level:          [Mage 1]
+Level:          [Arcane 1]
 Components:     [V, S]
 Casting Time:   Attack action
 Range:          Personal

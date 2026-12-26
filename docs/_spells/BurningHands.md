@@ -2,7 +2,7 @@
 title:              Burning Hands
 School:             Transmutation
 Descriptors:        [Fire]
-Level:              [Mage 1]
+Level:              [Arcane 1]
 Components:         [V, S]
 Casting Time:       Attack action
 Range:              10 ft.

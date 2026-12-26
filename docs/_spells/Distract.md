@@ -2,14 +2,14 @@
 title:                Distract
 Ability:              Charisma
 Descriptors:          [Mind-Affecting]
-Level:                [Telepath 0]
+Level:                [Psionic 0]
 Display:              [Audible]
 Manifestation Time:   Attack action
 Range:                Close (25 ft. + 5 ft./2 levels)
 Target:               One living creature
 Duration:             Concentration, up to 1 minute/level (D)
 Saving Throw:         Will negates
-Power Resistance:     "Yes"
+Spell Resistance:     Yes
 Power Point Cost:     1
 ---
 

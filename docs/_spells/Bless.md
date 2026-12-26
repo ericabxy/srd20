@@ -1,7 +1,8 @@
 ---
 title:              Bless
 School:             Enchantment
-Level:              [Acolyte 1]
+Descriptors:        [Mind-Effecting]
+Level:              [Divine 1]
 Components:         [V, S, DF]
 Casting Time:       Attack action
 Range:              50 ft.
@@ -15,11 +16,7 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Bless
 
-Enchantment \[Mind-Affecting\]
-
 {% include spell-stats.html %}
-
-**Level:** Acolyte 1; **Components:** V, S, DF; **Casting Time:** Attack action; **Range:** 50 ft.; **Area:** All allies within 50 ft.; **Duration:** 1 minute/level; **Saving Throw:** None; **Spell Resistance:** Yes (harmless)
 
 The caster’s allies gain a morale bonus of +1 on their attack rolls and a morale bonus of +1 on saving throws against fear effects.
 
