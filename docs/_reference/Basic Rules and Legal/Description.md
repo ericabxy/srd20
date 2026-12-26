@@ -7,13 +7,13 @@ title: Alignment and Description
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-## ALIGNMENT
+# ALIGNMENT
 
 A creature's general moral and personal attitudes are represented by its alignment: lawful good, neutral good, chaotic good, lawful neutral, neutral, chaotic neutral, lawful evil, neutral evil, or chaotic evil.
 
 Alignment is a tool for developing your character's identity. It is not a straitjacket for restricting your character. Each alignment represents a broad range of personality types or personal philosophies, so two characters of the same alignment can still be quite different from each other. In addition, few people are completely consistent.
 
-### GOOD VS. EVIL
+## GOOD VS. EVIL
 
 Good characters and creatures protect innocent life. Evil characters and creatures debase or destroy innocent life, whether for fun or profit.
 
@@ -27,7 +27,7 @@ Being good or evil can be a conscious choice. For most people, though, being goo
 
 Animals and other creatures incapable of moral action are neutral rather than good or evil. Even deadly vipers and tigers that eat people are neutral because they lack the capacity for morally right or wrong behavior.
 
-### LAW VS. CHAOS
+## LAW VS. CHAOS
 
 Lawful characters tell the truth, keep their word, respect authority, honor tradition, and judge those who fall short of their duties.
 
@@ -43,7 +43,7 @@ Devotion to law or chaos may be a conscious choice, but more often it is a perso
 
 Animals and other creatures incapable of moral action are neutral. Dogs may be obedient and cats free-spirited, but they do not have the moral capacity to be truly lawful or chaotic.
 
-### THE NINE ALIGNMENTS
+## THE NINE ALIGNMENTS
 
 Nine distinct alignments define all the possible combinations of the lawful--chaotic axis with the good--evil axis. Each alignment description below depicts a typical character of that alignment. Remember that individuals vary from this norm, and that a given character may act more or less in accord with his or her alignment from day to day. Use these descriptions as guidelines, not as scripts.
 
@@ -105,16 +105,69 @@ You can choose or randomly generate your character's age. If you choose it, it m
 
 Alternatively, refer to Table: Random Starting Ages and roll dice to determine how old your character is.
 
-| Table: Random Starting Ages
-| Race     | Adulthood | Barbarian Rogue Sorcerer | Bard Fighter Paladin Ranger | Cleric Druid Monk Wizard
-| -------- | --------- | ------------------------ | --------------------------- | ------------------------
-| Human    | 15 years  | +1d4                     | +1d6                        | +2d6
-| Dwarf    | 40 years  | +3d6                     | +5d6                        | +7d6
-| Elf      | 110 years | +4d6                     | +6d6                        | +10d6
-| Gnome    | 40 years  | +4d6                     | +6d6                        | +9d6
-| Half-elf | 20 years  | +1d6                     | +2d6                        | +3d6
-| Half-orc | 14 years  | +1d4                     | +1d6                        | +2d6
-| Halfling | 20 years  | +2d4                     | +3d6                        | +4d6
+<table>
+  <caption id="table-random-starting-ages">Table: Random Starting Ages</caption>
+  <thead>
+    <tr>
+      <th>Race</th>
+      <th>Adulthood</th>
+      <th>Barbarian Rogue Sorcerer</th>
+      <th>Bard Fighter Paladin Ranger</th>
+      <th>Cleric Druid Monk Wizard</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Human</td>
+      <td>15 years</td>
+      <td>+1d4</td>
+      <td>+1d6</td>
+      <td>+2d6</td>
+    </tr>
+    <tr>
+      <td>Dwarf</td>
+      <td>40 years</td>
+      <td>+3d6</td>
+      <td>+5d6</td>
+      <td>+7d6</td>
+    </tr>
+    <tr>
+      <td>Elf</td>
+      <td>110 years</td>
+      <td>+4d6</td>
+      <td>+6d6</td>
+      <td>+10d6</td>
+    </tr>
+    <tr>
+      <td>Gnome</td>
+      <td>40 years</td>
+      <td>+4d6</td>
+      <td>+6d6</td>
+      <td>+9d6</td>
+    </tr>
+    <tr>
+      <td>Half-elf</td>
+      <td>20 years</td>
+      <td>+1d6</td>
+      <td>+2d6</td>
+      <td>+3d6</td>
+    </tr>
+    <tr>
+      <td>Half-orc</td>
+      <td>14 years</td>
+      <td>+1d4</td>
+      <td>+1d6</td>
+      <td>+2d6</td>
+    </tr>
+    <tr>
+      <td>Halfling</td>
+      <td>20 years</td>
+      <td>+2d4</td>
+      <td>+3d6</td>
+      <td>+4d6</td>
+    </tr>
+  </tbody>
+</table>
 
 With age, a character's physical ability scores decrease and his or her mental ability scores increase (see Table: Aging Effects). The effects of each aging step are cumulative. However, none of a character's ability scores can be reduced below 1 in this way.
 
@@ -122,39 +175,190 @@ When a character reaches venerable age, secretly roll his or her maximum age, wh
 
 The maximum ages are for player characters. Most people in the world at large die from pestilence, accidents, infections, or violence before getting to venerable age.
 
-| Table: Aging Effects
-| Race     | Middle Age¹ | Old²      | Venerable³ | Maximum Age
-| -------- | ----------- | --------- | ---------- | -----------
-| Human    | 35 years    | 53 years  | 70 years   | +2d20 years
-| Dwarf    | 125 years   | 188 years | 250 years  | +2d% years
-| Elf      | 175 years   | 263 years | 350 years  | +4d% years
-| Gnome    | 100 years   | 150 years | 200 years  | +3d% years
-| Half-elf | 62 years    | 93 years  | 125 years  | +3d20 years
-| Half-orc | 30 years    | 45 years  | 60 years   | +2d10 years
-| Halfling | 50 years    | 75 years  | 100 years  | +5d20 years
-
-1. At middle age, –1 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
-2. At old age, –2 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
-3. At venerable age, –3 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
+<table>
+  <caption id="table-aging-effects">Table: Aging Effects</caption>
+  <thead>
+    <tr>
+      <th>Race</th>
+      <th>Middle Age¹</th>
+      <th>Old²</th>
+      <th>Venerable³</th>
+      <th>Maximum Age</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Human</td>
+      <td>35 years</td>
+      <td>53 years</td>
+      <td>70 years</td>
+      <td>+2d20 years</td>
+    </tr>
+    <tr>
+      <td>Dwarf</td>
+      <td>125 years</td>
+      <td>188 years</td>
+      <td>250 years</td>
+      <td>+2d% years</td>
+    </tr>
+    <tr>
+      <td>Elf</td>
+      <td>175 years</td>
+      <td>263 years</td>
+      <td>350 years</td>
+      <td>+4d% years</td>
+    </tr>
+    <tr>
+      <td>Gnome</td>
+      <td>100 years</td>
+      <td>150 years</td>
+      <td>200 years</td>
+      <td>+3d% years</td>
+    </tr>
+    <tr>
+      <td>Half-elf</td>
+      <td>62 years</td>
+      <td>93 years</td>
+      <td>125 years</td>
+      <td>+3d20 years</td>
+    </tr>
+    <tr>
+      <td>Half-orc</td>
+      <td>30 years</td>
+      <td>45 years</td>
+      <td>60 years</td>
+      <td>+2d10 years</td>
+    </tr>
+    <tr>
+      <td>Halfling</td>
+      <td>50 years</td>
+      <td>75 years</td>
+      <td>100 years</td>
+      <td>+5d20 years</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="5">1 At middle age, –1 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</td>
+      <td colspan="5">2 At old age, –2 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</td>
+      <td colspan="5">3 At venerable age, –3 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</td>
+    </tr>
+  </tfoot>
+</table>
 
 ### HEIGHT AND WEIGHT
 
 The dice roll given in the Height Modifier column determines the character's extra height beyond the base height. That same number multiplied by the dice roll or quantity given in the Weight Modifier column determines the character's extra weight beyond the base weight.
 
-| Table: Random Height and Weight
-| Race             | Base Height | Height Modifier | Base Weight | Weight Modifier
-| ---------------- | ----------- | --------------- | ----------- | ---------------
-| Human, male      | 4´ 10˝      | +2d10           | 120 lb.     | × (2d4) lb.
-| Human, female    | 4´ 5˝       | +2d10           | 85 lb.      | × (2d4) lb.
-| Dwarf, male      | 3´ 9˝       | +2d4            | 130 lb.     | × (2d6) lb.
-| Dwarf, female    | 3´ 7˝       | +2d4            | 100 lb.     | × (2d6) lb.
-| Elf, male        | 4´ 5˝       | +2d6            | 85 lb.      | × (1d6) lb.
-| Elf, female      | 4´ 5˝       | +2d6            | 80 lb.      | × (1d6) lb.
-| Gnome, male      | 3´ 0˝       | +2d4            | 40 lb.      | × 1 lb.
-| Gnome, female    | 2´ 10˝      | +2d4            | 35 lb.      | × 1 lb.
-| Half-elf, male   | 4´ 7˝       | +2d8            | 100 lb.     | × (2d4) lb.
-| Half-elf, female | 4´ 5˝       | +2d8            | 80 lb.      | × (2d4) lb.
-| Half-orc, male   | 4´ 10˝      | +2d12           | 150 lb.     | × (2d6) lb.
-| Half-orc, female | 4´ 5˝       | +2d12           | 110 lb.     | × (2d6) lb.
-| Halfling, male   | 2´ 8˝       | +2d4            | 30 lb.      | × 1 lb.
-| Halfling, female | 2´ 6˝       | +2d4            | 25 lb.      | × 1 lb.
+<table>
+  <caption id="table-random-height-and-weight">Table: Random Height and Weight</caption>
+  <thead>
+    <tr>
+      <th>Race</th>
+      <th>Base Height</th>
+      <th>Height Modifier</th>
+      <th>Base Weight</th>
+      <th>Weight Modifier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Human, male</td>
+      <td>4´ 10˝</td>
+      <td>+2d10</td>
+      <td>120 lb.</td>
+      <td>× (2d4) lb.</td>
+    </tr>
+    <tr>
+      <td>Human, female</td>
+      <td>4´ 5˝</td>
+      <td>+2d10</td>
+      <td>85 lb.</td>
+      <td>× (2d4) lb.</td>
+    </tr>
+    <tr>
+      <td>Dwarf, male</td>
+      <td>3´ 9˝</td>
+      <td>+2d4</td>
+      <td>130 lb.</td>
+      <td>× (2d6) lb.</td>
+    </tr>
+    <tr>
+      <td>Dwarf, female</td>
+      <td>3´ 7˝</td>
+      <td>+2d4</td>
+      <td>100 lb.</td>
+      <td>× (2d6) lb.</td>
+    </tr>
+    <tr>
+      <td>Elf, male</td>
+      <td>4´ 5˝</td>
+      <td>+2d6</td>
+      <td>85 lb.</td>
+      <td>× (1d6) lb.</td>
+    </tr>
+    <tr>
+      <td>Elf, female</td>
+      <td>4´ 5˝</td>
+      <td>+2d6</td>
+      <td>80 lb.</td>
+      <td>× (1d6) lb.</td>
+    </tr>
+    <tr>
+      <td>Gnome, male</td>
+      <td>3´ 0˝</td>
+      <td>+2d4</td>
+      <td>40 lb.</td>
+      <td>× 1 lb.</td>
+    </tr>
+    <tr>
+      <td>Gnome, female</td>
+      <td>2´ 10˝</td>
+      <td>+2d4</td>
+      <td>35 lb.</td>
+      <td>× 1 lb.</td>
+    </tr>
+    <tr>
+      <td>Half-elf, male</td>
+      <td>4´ 7˝</td>
+      <td>+2d8</td>
+      <td>100 lb.</td>
+      <td>× (2d4) lb.</td>
+    </tr>
+    <tr>
+      <td>Half-elf, female</td>
+      <td>4´ 5˝</td>
+      <td>+2d8</td>
+      <td>80 lb.</td>
+      <td>× (2d4) lb.</td>
+    </tr>
+    <tr>
+      <td>Half-orc, male</td>
+      <td>4´ 10˝</td>
+      <td>+2d12</td>
+      <td>150 lb.</td>
+      <td>× (2d6) lb.</td>
+    </tr>
+    <tr>
+      <td>Half-orc, female</td>
+      <td>4´ 5˝</td>
+      <td>+2d12</td>
+      <td>110 lb.</td>
+      <td>× (2d6) lb.</td>
+    </tr>
+    <tr>
+      <td>Halfling, male</td>
+      <td>2´ 8˝</td>
+      <td>+2d4</td>
+      <td>30 lb.</td>
+      <td>× 1 lb.</td>
+    </tr>
+    <tr>
+      <td>Halfling, female</td>
+      <td>2´ 6˝</td>
+      <td>+2d4</td>
+      <td>25 lb.</td>
+      <td>× 1 lb.</td>
+    </tr>
+  </tbody>
+</table>
