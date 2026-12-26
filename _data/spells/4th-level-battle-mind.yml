@@ -1,0 +1,16 @@
+Fire Storm:
+  ability: Intelligence
+  description: Deals 5d6 fire damage in 30-foot radius.
+  permalink: /FireStorm
+Greater Bioweapon:
+  ability: Strength
+  description: Creates a staff of bioenergy that deals 2d8 bludgeoning damage.
+  permalink: /GreaterBioweapon
+Natural Armor:
+  ability: Strength
+  description: Manifester gains a +4 natural armor bonus to Defense.
+  permalink: /NaturalArmor
+Psychofeedback:
+  ability: Strength
+  description: Use power points to boost Str, Dex, and/or Con modifiers.
+  permalink: /Psychofeedback

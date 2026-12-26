@@ -1,0 +1,16 @@
+Domination:
+  ability: Cha
+  description: Subject obeys manifester’s will.
+  permalink: /Domination
+Forced Mindlink:
+  ability: Cha
+  description: Forge mental bond with unwilling target.
+  permalink: /ForcedMindlink
+Tailor Memory:
+  ability: Cha
+  description: Plant false memory in target.
+  permalink: /TailorMemory
+Telekinesis:
+  ability: Con
+  description: Lift or move 25 pounds per level at long range.
+  permalink: /Telekinesis

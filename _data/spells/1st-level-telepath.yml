@@ -1,0 +1,18 @@
+Attraction:
+  ability: Charisma
+  description: Target develops an attraction the manifester specifies.
+Charm Person:
+  ability: Charisma
+  description: Makes target manifester’s friend.
+Control Object:
+  ability: Constitution
+  description: Telekinetically animate a small object.
+Lesser Body Adjustment:
+  ability: Strength
+  description: Heal 1d8 hp, or gain +1 bonus on next Fortitude save to resist poison or disease, or heal 1 point of ability damage.
+Lesser Mindlink:
+  ability: Charisma
+  description: Forge a limited mental bond with target.
+Object Reading:
+  ability: Wisdom
+  description: Reveal an object’s past.

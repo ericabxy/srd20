@@ -1,0 +1,24 @@
+Claws of the Bear:
+  ability: Strength
+  description: Manifester’s claw attack deals 1d12 damage.
+  permalink: /ClawsOfTheBear
+Combat Focus:
+  ability: Wisdom
+  description: Gain a +4 insight bonus to initiative.
+  permalink: /CombatFocus
+Combat Prescience:
+  ability: Wisdom
+  description: Gain a +2 insight bonus on attack rolls.
+  permalink: /CombatPresence
+Concussion:
+  ability: Constitution
+  description: Mentally pummel target for 3d6 damage.
+  permalink: /Concussion
+Darkvision:
+  ability: Wisdom
+  description: See in the dark.
+  permalink: /DarkvisionPsionic
+Electric Charge:
+  ability: Intelligence
+  description: Shocking touch deals 2d6 damage to target.
+  permalink: /ElectricCharge

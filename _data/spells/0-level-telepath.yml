@@ -1,0 +1,32 @@
+Burst:
+  ability: Dexterity
+  description: Speed improves by 10 feet for 1 round.
+  permalink: /BurstPower
+Daze:
+  ability: Charisma
+  description: Target loses next action.
+  permalink: /DazePower
+Detect Psionics:
+  ability: Wisdom
+  description: Manifester can detect the presence of psionic activity.
+  permalink: /DetectPsionics
+Distract:
+  ability: Charisma
+  description: Target’s mind wanders, imparting a –1 penalty on certain actions.
+  permalink: /DistractPower
+Far Hand:
+  ability: Constitution
+  description: Minor telekinesis.
+  permalink: /FarHand
+Finger of Fire:
+  ability: Intelligence
+  description: Deal 1d3 fire damage to target.
+  permalink: /FingerOfFire
+Missive:
+  ability: Charisma
+  description: Send a one-way telepathic message.
+  permalink: /MissivePower
+Verve:
+  ability: Strength
+  description: Gain 1 temporary hit point.
+  permalink: /VervePower

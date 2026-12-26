@@ -1,0 +1,12 @@
+Mindprobe:
+  ability: Charisma
+  description: Discover a target’s secret thoughts.
+  permalink: /Mindprobe
+Power Resistance:
+  ability: Wisdom
+  description: Target gains power resistance 12.
+  permalink: /PowerResistance
+Sending:
+  ability: Dexterity
+  description: Deliver short message anywhere instantly.
+  permalink: /Sending

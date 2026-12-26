@@ -1,0 +1,20 @@
+Lightning Strike:
+  ability: Intelligence
+  description: Deals 3d6 electrical damage in a 30-foot radius.
+  permalink: /LightningStrike
+Metaphysical Weapon:
+  ability: Intelligence
+  description: Weapon gains a +3 enhancement bonus.
+  permalink: /MetaphysicalWeapon
+Mind Darts:
+  ability: Intelligence
+  description: A flurry of mental bursts deals 5d6 damage to target.
+  permalink: /MindDarts
+Negate Psionics:
+  ability: Constitution
+  description: Cancels psionic powers and effects.
+  permalink: /NegatePsionics
+Whitefire:
+  ability: Intelligence
+  description: Deals 5d4 fire damage in 20-foot radius.
+  permalink: /Whitefire

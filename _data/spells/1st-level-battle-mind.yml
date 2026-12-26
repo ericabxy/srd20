@@ -1,0 +1,20 @@
+Combat Precognition:
+  ability: Wisdom
+  description: Gain a +1 insight bonus to Defense.
+  permalink: /CombatPrecognition
+Fire Bolt:
+  ability: Intelligence
+  description: Deals 1d6+1 fire damage to target.
+  permalink: /FireBolt
+Lesser Bioweapon:
+  ability: Strength
+  description: Create a staff of bioenergy that deals 1d4 bludgeoning damage.
+  permalink: /LesserBioweapon
+Lesser Concussion:
+  ability: Constitution
+  description: Mentally pummel target for 1d6 damage.
+  permalink: /LesserConcussion
+Vigor:
+  ability: Strength
+  description: Gain 3 temporary hit points.
+  permalink: /VigorPsionic

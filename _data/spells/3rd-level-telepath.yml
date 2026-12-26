@@ -1,0 +1,20 @@
+False Sensory Input:
+  ability: Charisma
+  description: Falsify one of the target’s senses.
+  permalink: /FalseSensoryInput
+Lesser Domination:
+  ability: Charisma
+  description: Forces target to obey manifester’s will.
+  permalink: /LesserDomination
+Mental Blast:
+  ability: Charisma
+  description: Target stunned for 3d4 rounds.
+  permalink: /MentalBlast
+Mindlink:
+  ability: Charisma
+  description: Forge a mental bond with others.
+  permalink: /Mindlink
+Negate Psionics:
+  ability: Constitution
+  description: Cancels psionic powers and effects.
+  permalink: /NegatePsionics

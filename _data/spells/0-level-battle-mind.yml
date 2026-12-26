@@ -1,0 +1,20 @@
+Detect Psionics:
+  ability: Wisdom
+  description: Manifester can detect the presence of psionic activity.
+  permalink: /DetectPsionics
+Far Punch:
+  ability: Constitution
+  description: Telekinetic strike deals 1 damage.
+  permalink: /FarPunch
+Finger of Fire:
+  ability: Intelligence
+  description: Deal 1d3 fire damage to target.
+  permalink: /FingerOfFire
+Valor:
+  ability: Strength
+  description: Gain a +1 morale bonus on saving throws.
+  permalink: /ValorPsionic
+Verve:
+  ability: Strength
+  description: Gain 1 temporary hit point.
+  permalink: /VervePsionic
