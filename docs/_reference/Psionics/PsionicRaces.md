@@ -1,9 +1,7 @@
 ---
 author:     asmith
-category:   Psionics
 company:    Wizards of the Coast
 date:       2004-04-07 11:11:00 -0800
-source:     SRD
 title:      Psionic Races
 ---
 
@@ -386,5 +384,6 @@ penalties due to their size.
       <td>2d10</td>
       <td>75 lb.</td>
       <td>x(2d4) lb.</td>
+    </tr>
   </tbody>
 </table>

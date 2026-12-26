@@ -40,98 +40,102 @@ Often, a natural cavern complex connects with another type of dungeons, the cave
 Sometimes, masonry walls---stones piled on top of each other (usually but not always held in place with mortar)---divide dungeons into corridors and chambers. Dungeon walls can also be hewn from solid rock, leaving them with a rough, chiseled look. Or, dungeon walls can be the smooth, unblemished stone of a naturally occurring cave. Dungeon walls are difficult to break down or through, but they’re generally easy to climb.
 
 <table>
-  <tr>
-    <th colspan=6>Table: Walls</th>
-  </tr>
-  <tr>
-    <th>Wall Type</th>
-    <th>Typical Thickness</th>
-    <th>Break DC</th>
-    <th>Hardness</th>
-    <th>Hit Points<sup>1</sup></th>
-    <th>Climb DC</th>
-  </tr>
-  <tr>
-    <td>Masonry</td>
-    <td>1 ft.</td>
-    <td>35</td>
-    <td>8</td>
-    <td>90 hp</td>
-    <td>15</td>
-  </tr>
-  <tr>
-    <td>Superior masonry</td>
-    <td>1 ft.</td>
-    <td>35</td>
-    <td>8</td>
-    <td>90 hp</td>
-    <td>20</td>
-  </tr>
-  <tr>
-    <td>Reinforced masonry</td>
-    <td>1 ft.</td>
-    <td>45</td>
-    <td>8</td>
-    <td>180 hp</td>
-    <td>15</td>
-  </tr>
-  <tr>
-    <td>Hewn stone</td>
-    <td>3 ft.</td>
-    <td>50</td>
-    <td>8</td>
-    <td>540 hp</td>
-    <td>22</td>
-  </tr>
-  <tr>
-    <td>Unworked stone</td>
-    <td>5 ft.</td>
-    <td>65</td>
-    <td>8</td>
-    <td>900 hp</td>
-    <td>20</td>
-  </tr>
-  <tr>
-    <td>Iron</td>
-    <td>3 in.</td>
-    <td>30</td>
-    <td>10</td>
-    <td>90 hp</td>
-    <td>25</td>
-  </tr>
-  <tr>
-    <td>Paper</td>
-    <td>Paper-thin</td>
-    <td>1</td>
-    <td>—</td>
-    <td>1 hp</td>
-    <td>30</td>
-  </tr>
-  <tr>
-    <td>Wood</td>
-    <td>6 in.</td>
-    <td>20</td>
-    <td>5</td>
-    <td>60 hp</td>
-    <td>21</td>
-  </tr>
-  <tr>
-    <td>Magically treated<sup>2</sup></td>
-    <td>—</td>
-    <td>20</td>
-    <td>×2</td>
-    <td>×2<sup>3</sup></td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td colspan=6>1 Per 10-foot-by-10-foot section.</td>
-  </tr>
-  <tr>
-    <td colspan=6>2 These modifiers can be applied to any of the other wall types.</td>
-  </tr>
-  <tr>
-    <td colspan=6>3 Or an additional 50 hit points, whichever is greater.</td>
-  </tr>
+  <caption id="table-walls">Table: Walls</caption>
+  <thead>
+    <tr>
+      <th>Wall Type</th>
+      <th>Typical Thickness</th>
+      <th>Break DC</th>
+      <th>Hardness</th>
+      <th>Hit Points<sup>1</sup></th>
+      <th>Climb DC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Masonry</td>
+      <td>1 ft.</td>
+      <td>35</td>
+      <td>8</td>
+      <td>90 hp</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>Superior masonry</td>
+      <td>1 ft.</td>
+      <td>35</td>
+      <td>8</td>
+      <td>90 hp</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>Reinforced masonry</td>
+      <td>1 ft.</td>
+      <td>45</td>
+      <td>8</td>
+      <td>180 hp</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>Hewn stone</td>
+      <td>3 ft.</td>
+      <td>50</td>
+      <td>8</td>
+      <td>540 hp</td>
+      <td>22</td>
+    </tr>
+    <tr>
+      <td>Unworked stone</td>
+      <td>5 ft.</td>
+      <td>65</td>
+      <td>8</td>
+      <td>900 hp</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>Iron</td>
+      <td>3 in.</td>
+      <td>30</td>
+      <td>10</td>
+      <td>90 hp</td>
+      <td>25</td>
+    </tr>
+    <tr>
+      <td>Paper</td>
+      <td>Paper-thin</td>
+      <td>1</td>
+      <td>—</td>
+      <td>1 hp</td>
+      <td>30</td>
+    </tr>
+    <tr>
+      <td>Wood</td>
+      <td>6 in.</td>
+      <td>20</td>
+      <td>5</td>
+      <td>60 hp</td>
+      <td>21</td>
+    </tr>
+    <tr>
+      <td>Magically treated<sup>2</sup></td>
+      <td>—</td>
+      <td>20</td>
+      <td>×2</td>
+      <td>×2<sup>3</sup></td>
+      <td>—</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=6>1 Per 10-foot-by-10-foot section.</td>
+    </tr>
+    <tr>
+      <td colspan=6>2 These modifiers can be applied to any of the other wall types.</td>
+    </tr>
+    <tr>
+      <td colspan=6>3 Or an additional 50 hit points, whichever is greater.</td>
+    </tr>
+  </tfoot>
 </table>
 
 **Masonry Walls:** The most common kind of dungeon wall, masonry walls are usually at least 1 foot thick. Often these ancient walls sport cracks and crevices, and sometimes dangerous slimes or small monsters live in these areas and wait for prey. Masonry walls stop all but the loudest noises. It takes a DC 20 Climb check to travel along a masonry wall.
@@ -144,7 +148,7 @@ Sometimes, masonry walls---stones piled on top of each other (usually but not al
 
 ### SPECIAL WALLS
 
-**Reinforced Walls:*** *These are masonry walls with iron bars on one or both sides of the wall, or placed within the wall to strengthen it. The hardness of a reinforced wall remains the same, but its hit points are doubled and the Strength check DC to break through it is increased by 10.
+**Reinforced Walls:** These are masonry walls with iron bars on one or both sides of the wall, or placed within the wall to strengthen it. The hardness of a reinforced wall remains the same, but its hit points are doubled and the Strength check DC to break through it is increased by 10.
 
 **Iron Walls:** These walls are placed within dungeons around important places such as vaults.
 
@@ -197,95 +201,99 @@ Doors in dungeons are much more than mere entrances and exits. Often they can be
 Dungeon doors come in three basic types: wooden, stone, and iron.
 
 <table>
-  <tr>
-    <th colspan=6>Table: Doors</th>
-  </tr>
-  <tr>
-    <th rowspan=2>Door Type</th>
-    <th rowspan=2>Typical Thickness</th>
-    <th rowspan=2>Hardness</th>
-    <th rowspan=2>Hit Points</th>
-    <th colspan=2>Break DC</th>
-  </tr>
-  <tr>
-    <th>Stuck</th>
-    <th>Locked</th>
-  </tr>
-  <tr>
-    <td>Simple wooden</td>
-    <td>1 in.</td>
-    <td>5</td>
-    <td>10 hp</td>
-    <td>13</td>
-    <td>15</td>
-  </tr>
-  <tr>
-    <td>Good wooden</td>
-    <td>1-1/2 in.</td>
-    <td>5</td>
-    <td>15 hp</td>
-    <td>16</td>
-    <td>18</td>
-  </tr>
-  <tr>
-    <td>Strong wooden</td>
-    <td>2 in.</td>
-    <td>5</td>
-    <td>20 hp</td>
-    <td>23</td>
-    <td>25</td>
-  </tr>
-  <tr>
-    <td>Stone</td>
-    <td>4 in.</td>
-    <td>8</td>
-    <td>60 hp</td>
-    <td>28</td>
-    <td>28</td>
-  </tr>
-  <tr>
-    <td>Iron</td>
-    <td>2 in.</td>
-    <td>10</td>
-    <td>60 hp</td>
-    <td>28</td>
-    <td>28</td>
-  </tr>
-  <tr>
-    <td>Portcullis, wooden</td>
-    <td>3 in</td>
-    <td>5</td>
-    <td>30 hp</td>
-    <td>25<sup>1</sup></td>
-    <td>25<sup>1</sup></td>
-  </tr>
-  <tr>
-    <td>Portcullis, iron</td>
-    <td>2 in.</td>
-    <td>10</td>
-    <td>60 hp</td>
-    <td>25<sup>1</sup></td>
-    <td>25<sup>1</sup></td>
-  </tr>
-  <tr>
-    <td>Lock</td>
-    <td>—</td>
-    <td>15</td>
-    <td>30 hp</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Hinge</td>
-    <td>—</td>
-    <td>10</td>
-    <td>30 hp</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td colspan=6>1 DC to lift. Use appropriate door figure for breaking.</td>
-  </tr>
+  <caption id="table-doors">Table: Doors</caption>
+  <thead>
+    <tr>
+      <th rowspan=2>Door Type</th>
+      <th rowspan=2>Typical Thickness</th>
+      <th rowspan=2>Hardness</th>
+      <th rowspan=2>Hit Points</th>
+      <th colspan=2>Break DC</th>
+    </tr>
+    <tr>
+      <th>Stuck</th>
+      <th>Locked</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Simple wooden</td>
+      <td>1 in.</td>
+      <td>5</td>
+      <td>10 hp</td>
+      <td>13</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>Good wooden</td>
+      <td>1-1/2 in.</td>
+      <td>5</td>
+      <td>15 hp</td>
+      <td>16</td>
+      <td>18</td>
+    </tr>
+    <tr>
+      <td>Strong wooden</td>
+      <td>2 in.</td>
+      <td>5</td>
+      <td>20 hp</td>
+      <td>23</td>
+      <td>25</td>
+    </tr>
+    <tr>
+      <td>Stone</td>
+      <td>4 in.</td>
+      <td>8</td>
+      <td>60 hp</td>
+      <td>28</td>
+      <td>28</td>
+    </tr>
+    <tr>
+      <td>Iron</td>
+      <td>2 in.</td>
+      <td>10</td>
+      <td>60 hp</td>
+      <td>28</td>
+      <td>28</td>
+    </tr>
+    <tr>
+      <td>Portcullis, wooden</td>
+      <td>3 in</td>
+      <td>5</td>
+      <td>30 hp</td>
+      <td>25<sup>1</sup></td>
+      <td>25<sup>1</sup></td>
+    </tr>
+    <tr>
+      <td>Portcullis, iron</td>
+      <td>2 in.</td>
+      <td>10</td>
+      <td>60 hp</td>
+      <td>25<sup>1</sup></td>
+      <td>25<sup>1</sup></td>
+    </tr>
+    <tr>
+      <td>Lock</td>
+      <td>—</td>
+      <td>15</td>
+      <td>30 hp</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Hinge</td>
+      <td>—</td>
+      <td>10</td>
+      <td>30 hp</td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=6>1 DC to lift. Use appropriate door figure for breaking.</td>
+    </tr>
+  </tfoot>
 </table>
 
 **Wooden Doors:** Constructed of thick planks nailed together, sometimes bound with iron for strength (and to reduce swelling from dungeon dampness), wooden doors are the most common type. Wooden doors come in varying strengths: simple, good, and strong doors. Simple doors (break DC 13) are not meant to keep out motivated attackers. Good doors (break DC 16), while sturdy and long-lasting, are still not meant to take much punishment. Strong doors (break DC 23) are bound in iron and are a sturdy barrier to those attempting to get past them. Iron hinges fasten the door to its frame, and typically a circular pull-ring in the center is there to help open it. Sometimes, instead of a pull-ring, a door has an iron pull-bar on one or both sides of the door to serve as a handle. In inhabited dungeons, these doors are usually well maintained (not stuck) and unlocked, although important areas are locked up if possible.
@@ -300,9 +308,7 @@ Attempts to literally chop a door down with a slashing or bludgeoning weapon use
 
 *DC 10 or Lower:* a door just about anyone can break open.
 
-*DC 11–15:* a door that a strong person could break with one try and an average person might be able to
-
-break with one try.
+*DC 11–15:* a door that a strong person could break with one try and an average person might be able to break with one try.
 
 *DC 16–20:* a door that almost anyone could break, given time.
 
@@ -350,7 +356,7 @@ Stone walls, iron walls, and iron doors are usually thick enough to block most *
 
 Rooms in dungeons vary in shape and size. Although many are simple in construction and appearance, particularly interesting rooms have multiple levels joined by stairs, ramps, or ladders, as well as statuary, altars, pits, chasms, bridges, and more.
 
-Underground chambers are prone to collapse, so many rooms--- particularly large ones---have arched ceilings or pillars to support the weight of the rock overhead.
+Underground chambers are prone to collapse, so many rooms---particularly large ones---have arched ceilings or pillars to support the weight of the rock overhead.
 
 Common dungeon rooms fall into the following broad categories.
 
@@ -539,7 +545,7 @@ Forest terrain can be divided into three categories: sparse, medium, and dense. 
 
 The table below describes in general terms how likely it is that a given square has a terrain element in it.
 
-**Forest Terrain Features**
+#### Forest Terrain Features
 
 <table>
   <tr>
@@ -615,7 +621,7 @@ Two categories of marsh exist: relatively dry moors and watery swamps. Both are 
 
 The table below describes terrain features found in marshes.
 
-**Marsh Terrain Features**
+#### Marsh Terrain Features
 
 <table>
   <tr>
@@ -682,7 +688,7 @@ A marsh imposes no penalties on Listen checks, and using the Move Silently skill
 
 A hill can exist in most other types of terrain, but hills can also dominate the landscape. Hills terrain is divided into two categories: gentle hills and rugged hills. Hills terrain often serves as a transition zone between rugged terrain such as mountains and flat terrain such as plains.
 
-**Hills Terrain Features**
+#### Hills Terrain Features
 
 <table>
   <tr>
@@ -737,7 +743,7 @@ The three mountain terrain categories are alpine meadows, rugged mountains, and 
 
 Mountains have an important terrain element, the rock wall, that is marked on the border between squares rather than taking up squares itself.
 
-**Mountain Terrain Features**
+#### Mountain Terrain Features
 
 <table>
   <tr>
@@ -851,7 +857,7 @@ Tundra differs from the other desert categories in two important ways. Because s
 
 The table above describes terrain elements found in each of the three desert categories. The terrain elements on this table are mutually exclusive; for instance, a square of tundra may contain either light undergrowth or an ice sheet, but not both.
 
-**Desert Terrain Features**
+#### Desert Terrain Features
 
 <table>
   <tr>
@@ -923,7 +929,7 @@ The table below shows the proportions of terrain elements in the different categ
 
 The terrain elements in the table below are mutually exclusive.
 
-**Plains Terrain Features**
+#### Plains Terrain Features
 
 <table>
   <tr>
@@ -1008,66 +1014,70 @@ Land-based creatures can have considerable difficulty when fighting in water. Wa
 **Fire:** Nonmagical fire (including alchemist’s fire) does not burn underwater. Spells or spell-like effects with the fire descriptor are ineffective underwater unless the caster makes a Spellcraft check (DC 20 + spell level). If the check succeeds, the spell creates a bubble of steam instead of its usual fiery effect, but otherwise the spell works as described. A supernatural fire effect is ineffective underwater unless its description states otherwise. The surface of a body of water blocks line of effect for any fire spell. If the caster has made a Spellcraft check to make the fire spell usable underwater, the surface still blocks the spell’s line of effect.
 
 <table>
-  <tr>
-    <th colspan=5>Table: Combat Adjustments Underwater</th>
-  </tr>
-  <tr>
-    <th rowspan=2>Condition</th>
-    <th colspan=2>Attack/Damage</th>
-    <th rowspan=2>Movement</th>
-    <th rowspan=2>Off Balance?<sup>4</sup></th>
-  </tr>
-  <tr>
-    <th>Slashing or Bludgeoning</th>
-    <th>Tail</th>
-  </tr>
-  <tr>
-    <td><em>Freedom of movement</em></td>
-    <td>normal/normal</td>
-    <td>normal/normal</td>
-    <td>normal</td>
-    <td>No</td>
-  </tr>
-  <tr>
-    <td>Has a swim speed</td>
-    <td>–2/half</td>
-    <td>normal</td>
-    <td>normal</td>
-    <td>No</td>
-  </tr>
-  <tr>
-    <td>Successful Swim check</td>
-    <td>–2/half<sup>1</sup></td>
-    <td>–2/half</td>
-    <td>quarter or half<sup>2</sup></td>
-    <td>No</td>
-  </tr>
-  <tr>
-    <td>Firm footing<sup>3</sup></td>
-    <td>–2/half</td>
-    <td>–2/half</td>
-    <td>half</td>
-    <td>No</td>
-  </tr>
-  <tr>
-    <td>None of the above</td>
-    <td>–2/half</td>
-    <td>–2/half</td>
-    <td>normal</td>
-    <td>Yes</td>
-  </tr>
-  <tr>
-    <td colspan=5>1 A creature without a <em>freedom of movement</em> effects or a swim speed makes grapple checks underwater at a –2 penalty, but deals damage normally when grappling.</td>
-  </tr>
-  <tr>
-    <td colspan=5>2 A successful Swim check lets a creature move one-quarter its speed as a move action or one-half its speed as a full-round action.</td>
-  </tr>
-  <tr>
-    <td colspan=5>3 Creatures have firm footing when walking along the bottom, braced against a ship’s hull, or the like. A creature can only walk along the bottom if it wears or carries enough gear to weigh itself down---at least 16 pounds for Medium creatures, twice that for each size category larger than Medium, and half that for each size category smaller than Medium.</td>
-  </tr>
-  <tr>
-    <td colspan=5>4 Creatures flailing about in the water (usually because they failed their Swim checks) have a hard time fighting effectively. An off-balance creature loses its Dexterity bonus to Armor Class, and opponents gain a +2 bonus on attacks against it.</td>
-  </tr>
+  <caption id="table-combat-adjustments-underwater">Table: Combat Adjustments Underwater</caption>
+  <thead>
+    <tr>
+      <th rowspan=2>Condition</th>
+      <th colspan=2>Attack/Damage</th>
+      <th rowspan=2>Movement</th>
+      <th rowspan=2>Off Balance?<sup>4</sup></th>
+    </tr>
+    <tr>
+      <th>Slashing or Bludgeoning</th>
+      <th>Tail</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><em>Freedom of movement</em></td>
+      <td>normal/normal</td>
+      <td>normal/normal</td>
+      <td>normal</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Has a swim speed</td>
+      <td>–2/half</td>
+      <td>normal</td>
+      <td>normal</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Successful Swim check</td>
+      <td>–2/half<sup>1</sup></td>
+      <td>–2/half</td>
+      <td>quarter or half<sup>2</sup></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Firm footing<sup>3</sup></td>
+      <td>–2/half</td>
+      <td>–2/half</td>
+      <td>half</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>None of the above</td>
+      <td>–2/half</td>
+      <td>–2/half</td>
+      <td>normal</td>
+      <td>Yes</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=5>1 A creature without a <em>freedom of movement</em> effects or a swim speed makes grapple checks underwater at a –2 penalty, but deals damage normally when grappling.</td>
+    </tr>
+    <tr>
+      <td colspan=5>2 A successful Swim check lets a creature move one-quarter its speed as a move action or one-half its speed as a full-round action.</td>
+    </tr>
+    <tr>
+      <td colspan=5>3 Creatures have firm footing when walking along the bottom, braced against a ship’s hull, or the like. A creature can only walk along the bottom if it wears or carries enough gear to weigh itself down---at least 16 pounds for Medium creatures, twice that for each size category larger than Medium, and half that for each size category smaller than Medium.</td>
+    </tr>
+    <tr>
+      <td colspan=5>4 Creatures flailing about in the water (usually because they failed their Swim checks) have a hard time fighting effectively. An off-balance creature loses its Dexterity bonus to Armor Class, and opponents gain a +2 bonus on attacks against it.</td>
+    </tr>
+  </tfoot>
 </table>
 
 #### Floods
@@ -1131,60 +1141,64 @@ The majority of a city guard force is made up of warriors, mostly 1st level. Off
 Siege engines are large weapons, temporary structures, or pieces of equipment traditionally used in besieging a castle or fortress.
 
 <table>
-  <tr>
-    <th colspan=6>Table: Siege Engines</th>
-  </tr>
-  <tr>
-    <th>Item</th>
-    <th>Cost </th>
-    <th>Damage</th>
-    <th>Critical</th>
-    <th>Range Increment</th>
-    <th>Typical Crew</th>
-  </tr>
-  <tr>
-    <td>Catapult, heavy</td>
-    <td>800 gp</td>
-    <td>6d6</td>
-    <td>—</td>
-    <td>200 ft. (100 ft. minimum)</td>
-    <td>4</td>
-  </tr>
-  <tr>
-    <td>Catapult, light</td>
-    <td>550 gp</td>
-    <td>4d6</td>
-    <td>—</td>
-    <td>150 ft. (100 ft. minimum)</td>
-    <td>2</td>
-  </tr>
-  <tr>
-    <td>Ballista</td>
-    <td>500 gp</td>
-    <td>3d8</td>
-    <td>19–20</td>
-    <td>120 ft.</td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td>Ram</td>
-    <td>1,000 gp</td>
-    <td>3d6*</td>
-    <td>—</td>
-    <td>—</td>
-    <td>10</td>
-  </tr>
-  <tr>
-    <td>Siege tower</td>
-    <td>2,000 gp</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-    <td>20</td>
-  </tr>
-  <tr>
-    <td colspan=6>* See description for special rules.</td>
-  </tr>
+  <caption id="table-siege-engines">Table: Siege Engines</caption>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Cost </th>
+      <th>Damage</th>
+      <th>Critical</th>
+      <th>Range Increment</th>
+      <th>Typical Crew</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Catapult, heavy</td>
+      <td>800 gp</td>
+      <td>6d6</td>
+      <td>—</td>
+      <td>200 ft. (100 ft. minimum)</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>Catapult, light</td>
+      <td>550 gp</td>
+      <td>4d6</td>
+      <td>—</td>
+      <td>150 ft. (100 ft. minimum)</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Ballista</td>
+      <td>500 gp</td>
+      <td>3d8</td>
+      <td>19–20</td>
+      <td>120 ft.</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Ram</td>
+      <td>1,000 gp</td>
+      <td>3d6*</td>
+      <td>—</td>
+      <td>—</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>Siege tower</td>
+      <td>2,000 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>20</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=6>* See description for special rules.</td>
+    </tr>
+  </tfoot>
 </table>
 
 <table>
@@ -1257,7 +1271,7 @@ Eventually a character runs out of roof, requiring a long jump across to the nex
 
 Most city buildings fall into three categories. The majority of buildings in the city are two to five stories high, built side by side to form long rows separated by secondary or main streets. These row houses usually have businesses on the ground floor, with offices or apartments above.
 
-Inns, successful businesses, and large warehouses---as well as millers, tanners, and other businesses that require extra space--- are generally large, free-standing buildings with up to five stories.
+Inns, successful businesses, and large warehouses---as well as millers, tanners, and other businesses that require extra space---are generally large, free-standing buildings with up to five stories.
 
 Finally, small residences, shops, warehouses, or storage sheds are simple, one-story wooden buildings, especially if they’re in poorer neighborhoods.
 
@@ -1268,45 +1282,47 @@ Most city buildings are made of a combination of stone or clay brick (on the low
 Characters might want to buy their own buildings or even construct  their own castle. Use the prices in Table: Buildings directly, or as a guide when for extrapolating costs for more exotic structures.
 
 <table>
-  <tr>
-    <th colspan=2>Table: Buildings</th>
-  </tr>
-  <tr>
-    <th>Item</th>
-    <th>Cost</th>
-  </tr>
-  <tr>
-    <td>Simple house</td>
-    <td>1,000 gp</td>
-  </tr>
-  <tr>
-    <td>Grand house</td>
-    <td>5,000 gp</td>
-  </tr>
-  <tr>
-    <td>Mansion</td>
-    <td>100,000 gp</td>
-  </tr>
-  <tr>
-    <td>Tower</td>
-    <td>50,000 gp</td>
-  </tr>
-  <tr>
-    <td>Keep</td>
-    <td>150,000 gp</td>
-  </tr>
-  <tr>
-    <td>Castle</td>
-    <td>500,000 gp</td>
-  </tr>
-  <tr>
-    <td>Huge castle</td>
-    <td>1,000,000 gp</td>
-  </tr>
-  <tr>
-    <td>Moat with bridge</td>
-    <td>50,000 gp</td>
-  </tr>
+  <caption id="table-buildings">Table: Buildings</caption>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Cost</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Simple house</td>
+      <td>1,000 gp</td>
+    </tr>
+    <tr>
+      <td>Grand house</td>
+      <td>5,000 gp</td>
+    </tr>
+    <tr>
+      <td>Mansion</td>
+      <td>100,000 gp</td>
+    </tr>
+    <tr>
+      <td>Tower</td>
+      <td>50,000 gp</td>
+    </tr>
+    <tr>
+      <td>Keep</td>
+      <td>150,000 gp</td>
+    </tr>
+    <tr>
+      <td>Castle</td>
+      <td>500,000 gp</td>
+    </tr>
+    <tr>
+      <td>Huge castle</td>
+      <td>1,000,000 gp</td>
+    </tr>
+    <tr>
+      <td>Moat with bridge</td>
+      <td>50,000 gp</td>
+    </tr>
+  </tbody>
 </table>
 
 *Simple House:* This one- to three-room house is made of wood and has a thatched roof.
@@ -1362,57 +1378,61 @@ Table: Random Weather is an appropriate weather table for general use, and can b
 **Windy:** Wind speeds are moderate to strong (10 to 30 mph); see Table: Wind Effects on the following page.
 
 <table>
-  <tr>
-    <th colspan=5>Table: Random Weather</th>
-  </tr>
-  <tr>
-    <th>d%</th>
-    <th>Weather</th>
-    <th>Cold Climate</th>
-    <th>Temperate Climate<sup>1</sup></th>
-    <th>Desert</th>
-  </tr>
-  <tr>
-    <td>01–70</td>
-    <td>Normal weather</td>
-    <td>Cold, calm</td>
-    <td>Normal for season<sup>2</sup></td>
-    <td>Hot, calm</td>
-  </tr>
-  <tr>
-    <td>71–80</td>
-    <td>Abnormal weather</td>
-    <td>Heat wave (01–30) or cold snap (31–100)</td>
-    <td>Heat wave (01–50) or cold snap (51–100)</td>
-    <td>Hot, windy</td>
-  </tr>
-  <tr>
-    <td>81–90</td>
-    <td>Inclement weather</td>
-    <td>Precipitation (snow)</td>
-    <td>Precipitation (normal for season)</td>
-    <td>Hot, windy</td>
-  </tr>
-  <tr>
-    <td>91–99</td>
-    <td>Storm</td>
-    <td>Snowstorm</td>
-    <td>Thunderstorm, snowstorm<sup>3</sup></td>
-    <td>Duststorm</td>
-  </tr>
-  <tr>
-    <td>100</td>
-    <td>Powerful storm</td>
-    <td>Blizzard</td>
-    <td>Windstorm, blizzard<sup>4</sup>, hurricane, tornado</td>
-    <td>Downpour</td>
-  </tr>
-  <tr>
-    <td colspan=5>1 Temperate includes forest, hills, marsh, mountains, plains, and warm aquatic.</td>
-  </tr>
-  <tr>
-    <td colspan=5>2 Winter is cold, summer is warm, spring and autumn are temperate. Marsh regions are slightly warmer in winter.</td>
-  </tr>
+  <caption id="table-random-weather">Table: Random Weather</caption>
+  <thead>
+    <tr>
+      <th>d%</th>
+      <th>Weather</th>
+      <th>Cold Climate</th>
+      <th>Temperate Climate<sup>1</sup></th>
+      <th>Desert</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>01–70</td>
+      <td>Normal weather</td>
+      <td>Cold, calm</td>
+      <td>Normal for season<sup>2</sup></td>
+      <td>Hot, calm</td>
+    </tr>
+    <tr>
+      <td>71–80</td>
+      <td>Abnormal weather</td>
+      <td>Heat wave (01–30) or cold snap (31–100)</td>
+      <td>Heat wave (01–50) or cold snap (51–100)</td>
+      <td>Hot, windy</td>
+    </tr>
+    <tr>
+      <td>81–90</td>
+      <td>Inclement weather</td>
+      <td>Precipitation (snow)</td>
+      <td>Precipitation (normal for season)</td>
+      <td>Hot, windy</td>
+    </tr>
+    <tr>
+      <td>91–99</td>
+      <td>Storm</td>
+      <td>Snowstorm</td>
+      <td>Thunderstorm, snowstorm<sup>3</sup></td>
+      <td>Duststorm</td>
+    </tr>
+    <tr>
+      <td>100</td>
+      <td>Powerful storm</td>
+      <td>Blizzard</td>
+      <td>Windstorm, blizzard<sup>4</sup>, hurricane, tornado</td>
+      <td>Downpour</td>
+    </tr>
+    <tr>
+      <td colspan=5>1 Temperate includes forest, hills, marsh, mountains, plains, and warm aquatic.</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=5>2 Winter is cold, summer is warm, spring and autumn are temperate. Marsh regions are slightly warmer in winter.</td>
+    </tr>
+  </tfoot>
 </table>
 
 #### Rain, Snow, Sleet, and Hail
@@ -1472,136 +1492,140 @@ The wind can create a stinging spray of sand or dust, fan a large fire, heel ove
 *Tornado (CR 10):* All flames are extinguished. All ranged attacks are impossible (even with siege weapons), as are Listen checks. Instead of being blown away (see Table: Wind Effects), characters in close proximity to a tornado who fail their Fortitude saves are sucked toward the tornado. Those who come in contact with the actual funnel cloud are picked up and whirled around for 1d10 rounds, taking 6d6 points of damage per round, before being violently expelled (falling damage may apply). While a tornado’s rotational speed can be as great as 300 mph, the funnel itself moves forward at an average of 30 mph (roughly 250 feet per round). A tornado uproots trees, destroys buildings, and causes other similar forms of major destruction.
 
 <table>
-  <tr>
-    <th colspan=6>Table: Wind Effects</th>
-  </tr>
-  <tr>
-    <th>Wind Force</th>
-    <th>Wind Speed</th>
-    <th>Ranged Attacks Normal/Siege Weapons<sup>1</sup></th>
-    <th>Creature Size<sup>2</sup></th>
-    <th>Wind Effect on Creatures</th>
-    <th>Fort Save DC</th>
-  </tr>
-  <tr>
-    <td>Light</td>
-    <td>0–10 mph</td>
-    <td>—/—</td>
-    <td>Any</td>
-    <td>None</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>Moderate</td>
-    <td>11–20 mph</td>
-    <td>—/—</td>
-    <td>Any</td>
-    <td>None</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td rowspan=2>Strong</td>
-    <td rowspan=2>21–30 mph</td>
-    <td rowspan=2>–2/—</td>
-    <td>Tiny or smaller</td>
-    <td>Knocked down</td>
-    <td rowspan=2>10</td>
-  </tr>
-  <tr>
-    <td>Small or larger</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td rowspan=4>Severe</td>
-    <td rowspan=4>31–50 mph</td>
-    <td rowspan=4>–4/—</td>
-    <td>Tiny</td>
-    <td>Blown away</td>
-    <td rowspan=4>15</td>
-  </tr>
-  <tr>
-    <td>Small</td>
-    <td>Knocked down</td>
-  </tr>
-  <tr>
-    <td>Medium</td>
-    <td>Checked</td>
-  </tr>
-  <tr>
-    <td>Large or larger</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td rowspan=4>Windstorm</td>
-    <td rowspan=4>51–74 mph</td>
-    <td rowspan=4>Impossible/–4</td>
-    <td>Small or smaller</td>
-    <td>Blown away</td>
-    <td rowspan=4>18</td>
-  </tr>
-  <tr>
-    <td>Medium</td>
-    <td>Knocked down</td>
-  </tr>
-  <tr>
-    <td>Large or Huge</td>
-    <td>Checked</td>
-  </tr>
-  <tr>
-    <td>Gargantuan or Colossal</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td rowspan=4>Hurricane</td>
-    <td rowspan=4>75–174 mph</td>
-    <td rowspan=4>Impossible/–8</td>
-    <td>Medium or smaller</td>
-    <td>Blown away</td>
-    <td rowspan=4>20</td>
-  </tr>
-  <tr>
-    <td>Large</td>
-    <td>Knocked down</td>
-  </tr>
-  <tr>
-    <td>Huge</td>
-    <td>Checked</td>
-  </tr>
-  <tr>
-    <td>Gargantuan or Colossal</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td rowspan=3>Tornado</td>
-    <td rowspan=3>175–300 mph</td>
-    <td rowspan=3>Impossible/impossible</td>
-    <td>Large or smaller</td>
-    <td>Blown away</td>
-    <td rowspan=3>30</td>
-  </tr>
-  <tr>
-    <td>Huge</td>
-    <td>Knocked down</td>
-  </tr>
-  <tr>
-    <td>Gargantuan or Colossal</td>
-    <td>Checked</td>
-  </tr>
-  <tr>
-    <td colspan=6>1 The siege weapon category includes ballista and catapult attacks as well as boulders tossed by giants.</td>
-  </tr>
-  <tr>
-    <td colspan=6>2 Flying or airborne creatures are treated as one size category smaller than their actual size, so an airborne Gargantuan dragon is treated as Huge for purposes of wind effects.</td>
-  </tr>
-  <tr>
-    <td colspan=6><em>Checked: </em>Creatures are unable to move forward against the force of the wind. Flying creatures are blown back 1d6×5 feet.</td>
-  </tr>
-  <tr>
-    <td colspan=6><em>Knocked Down: </em>Creatures are knocked prone by the force of the wind. Flying creatures are instead blown back 1d6×10 feet.</td>
-  </tr>
-  <tr>
-    <td colspan=6><em>Blown Away: </em>Creatures on the ground are knocked prone and rolled 1d4×10 feet, taking 1d4 points of nonlethal damage per 10 feet. Flying creatures are blown back 2d6×10 feet and take 2d6 points of nonlethal damage due to battering and buffeting.</td>
-  </tr>
+  <caption id="table-wind-effects">Table: Wind Effects</caption>
+  <thead>
+    <tr>
+      <th>Wind Force</th>
+      <th>Wind Speed</th>
+      <th>Ranged Attacks Normal/Siege Weapons<sup>1</sup></th>
+      <th>Creature Size<sup>2</sup></th>
+      <th>Wind Effect on Creatures</th>
+      <th>Fort Save DC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Light</td>
+      <td>0–10 mph</td>
+      <td>—/—</td>
+      <td>Any</td>
+      <td>None</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Moderate</td>
+      <td>11–20 mph</td>
+      <td>—/—</td>
+      <td>Any</td>
+      <td>None</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td rowspan=2>Strong</td>
+      <td rowspan=2>21–30 mph</td>
+      <td rowspan=2>–2/—</td>
+      <td>Tiny or smaller</td>
+      <td>Knocked down</td>
+      <td rowspan=2>10</td>
+    </tr>
+    <tr>
+      <td>Small or larger</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td rowspan=4>Severe</td>
+      <td rowspan=4>31–50 mph</td>
+      <td rowspan=4>–4/—</td>
+      <td>Tiny</td>
+      <td>Blown away</td>
+      <td rowspan=4>15</td>
+    </tr>
+    <tr>
+      <td>Small</td>
+      <td>Knocked down</td>
+    </tr>
+    <tr>
+      <td>Medium</td>
+      <td>Checked</td>
+    </tr>
+    <tr>
+      <td>Large or larger</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td rowspan=4>Windstorm</td>
+      <td rowspan=4>51–74 mph</td>
+      <td rowspan=4>Impossible/–4</td>
+      <td>Small or smaller</td>
+      <td>Blown away</td>
+      <td rowspan=4>18</td>
+    </tr>
+    <tr>
+      <td>Medium</td>
+      <td>Knocked down</td>
+    </tr>
+    <tr>
+      <td>Large or Huge</td>
+      <td>Checked</td>
+    </tr>
+    <tr>
+      <td>Gargantuan or Colossal</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td rowspan=4>Hurricane</td>
+      <td rowspan=4>75–174 mph</td>
+      <td rowspan=4>Impossible/–8</td>
+      <td>Medium or smaller</td>
+      <td>Blown away</td>
+      <td rowspan=4>20</td>
+    </tr>
+    <tr>
+      <td>Large</td>
+      <td>Knocked down</td>
+    </tr>
+    <tr>
+      <td>Huge</td>
+      <td>Checked</td>
+    </tr>
+    <tr>
+      <td>Gargantuan or Colossal</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td rowspan=3>Tornado</td>
+      <td rowspan=3>175–300 mph</td>
+      <td rowspan=3>Impossible/impossible</td>
+      <td>Large or smaller</td>
+      <td>Blown away</td>
+      <td rowspan=3>30</td>
+    </tr>
+    <tr>
+      <td>Huge</td>
+      <td>Knocked down</td>
+    </tr>
+    <tr>
+      <td>Gargantuan or Colossal</td>
+      <td>Checked</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=6>1 The siege weapon category includes ballista and catapult attacks as well as boulders tossed by giants.</td>
+    </tr>
+    <tr>
+      <td colspan=6>2 Flying or airborne creatures are treated as one size category smaller than their actual size, so an airborne Gargantuan dragon is treated as Huge for purposes of wind effects.</td>
+    </tr>
+    <tr>
+      <td colspan=6><em>Checked: </em>Creatures are unable to move forward against the force of the wind. Flying creatures are blown back 1d6×5 feet.</td>
+    </tr>
+    <tr>
+      <td colspan=6><em>Knocked Down: </em>Creatures are knocked prone by the force of the wind. Flying creatures are instead blown back 1d6×10 feet.</td>
+    </tr>
+    <tr>
+      <td colspan=6><em>Blown Away: </em>Creatures on the ground are knocked prone and rolled 1d4×10 feet, taking 1d4 points of nonlethal damage per 10 feet. Flying creatures are blown back 2d6×10 feet and take 2d6 points of nonlethal damage due to battering and buffeting.</td>
+    </tr>
+  </tfoot>
 </table>
 
 ## THE ENVIRONMENT
@@ -1632,7 +1656,7 @@ Extreme cold (below –20° F) deals 1d6 points of lethal damage per minute (no 
 
 Characters walking on ice must spend 2 squares of movement to enter a square covered by ice, and the DC for Balance and Tumble checks increases by +5. Characters in prolonged contact with ice may run the risk of taking damage from severe cold (see above).
 
-DARKNESS
+### DARKNESS
 
 Darkvision allows many characters and monsters to see perfectly well without any light at all, but characters with normal vision (or low-light vision, for that matter) can be rendered completely blind by putting out the lights. Torches or lanterns can be blown out by sudden gusts of subterranean wind, magical light sources can be dispelled or countered, or magical traps might create fields of impenetrable darkness.
 
@@ -1658,7 +1682,7 @@ A creature blinded by darkness can make a Listen check as a free action each rou
 
 ---A creature with the scent ability automatically pinpoints unseen creatures within 5 feet of its location.
 
-FALLING
+### FALLING
 
 **Falling Damage:** The basic rule is simple: 1d6 points of damage per 10 feet fallen, to a maximum of 20d6.
 
@@ -1670,7 +1694,7 @@ Falls onto yielding surfaces (soft ground, mud) also convert the first 1d6 of da
 
 Characters who deliberately dive into water take no damage on a successful DC 15 Swim check or DC 15 Tumble check, so long as the water is at least 10 feet deep for every 30 feet fallen. However, the DC of the check increases by 5 for every 50 feet of the dive.
 
-FALLING OBJECTS
+### FALLING OBJECTS
 
 Just as characters take damage when they fall more than 10 feet, so too do they take damage when they are hit by falling objects.
 
@@ -1681,44 +1705,46 @@ For each 200 pounds of an object’s weight, the object deals 1d6 points of dama
 Objects smaller than 200 pounds also deal damage when dropped, but they must fall farther to deal the same damage. Use Table: Damage from Falling Objects to see how far an object of a given weight must drop to deal 1d6 points of damage.
 
 <table>
-  <tr>
-    <th colspan=2>Table: Damage from Falling Objects</th>
-  </tr>
-  <tr>
-    <th>Object Weight</th>
-    <th>Falling Distance</th>
-  </tr>
-  <tr>
-    <td>200–101 lb.</td>
-    <td>20 ft.</td>
-  </tr>
-  <tr>
-    <td>100–51 lb.</td>
-    <td>30 ft.</td>
-  </tr>
-  <tr>
-    <td>50–31 lb.</td>
-    <td>40 ft.</td>
-  </tr>
-  <tr>
-    <td>30–11 lb.</td>
-    <td>50 ft.</td>
-  </tr>
-  <tr>
-    <td>10–6 lb.</td>
-    <td>60 ft.</td>
-  </tr>
-  <tr>
-    <td>5–1 lb.</td>
-    <td>70 ft.</td>
-  </tr>
+  <caption id="table-damage-from-falling-objects">Table: Damage from Falling Objects</caption>
+  <thead>
+    <tr>
+      <th>Object Weight</th>
+      <th>Falling Distance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>200–101 lb.</td>
+      <td>20 ft.</td>
+    </tr>
+    <tr>
+      <td>100–51 lb.</td>
+      <td>30 ft.</td>
+    </tr>
+    <tr>
+      <td>50–31 lb.</td>
+      <td>40 ft.</td>
+    </tr>
+    <tr>
+      <td>30–11 lb.</td>
+      <td>50 ft.</td>
+    </tr>
+    <tr>
+      <td>10–6 lb.</td>
+      <td>60 ft.</td>
+    </tr>
+    <tr>
+      <td>5–1 lb.</td>
+      <td>70 ft.</td>
+    </tr>
+  </tbody>
 </table>
 
 For each additional increment an object falls, it deals an additional 1d6 points of damage.
 
 Objects weighing less than 1 pound do not deal damage to those they land upon, no matter how far they have fallen.
 
-HEAT DANGERS
+### HEAT DANGERS
 
 Heat deals nonlethal damage that cannot be recovered until the character gets cooled off (reaches shade, survives until nightfall, gets doused in water, is targeted by *endure elements*, and so forth). Once rendered unconscious through the accumulation of nonlethal damage, the character begins to take lethal damage at the same rate.
 
@@ -1734,7 +1760,7 @@ Extreme heat (air temperature over 140° F, fire, boiling water, lava) deals let
 
 Boiling water deals 1d6 points of scalding damage, unless the character is fully immersed, in which case it deals 10d6 points of damage per round of exposure.
 
-### Catching on Fire
+#### Catching on Fire
 
 Characters exposed to burning oil, bonfires, and noninstantaneous magic fires might find their clothes, hair, or equipment on fire. Spells with an instantaneous duration don’t normally set a character on fire, since the heat and flame from these come and go in a flash.
 
@@ -1744,7 +1770,7 @@ A character on fire may automatically extinguish the flames by jumping into enou
 
 Those unlucky enough to have their clothes or equipment catch fire must make DC 15 Reflex saves for each item. Flammable items that fail take the same amount of damage as the character.
 
-### Lava Effects
+#### Lava Effects
 
 Lava or magma deals 2d6 points of damage per round of exposure, except in the case of total immersion (such as when a character falls into the crater of an active volcano), which deals 20d6 points of damage per round.
 
@@ -1752,13 +1778,13 @@ Damage from magma continues for 1d3 rounds after exposure ceases, but this addit
 
 An immunity or resistance to fire serves as an immunity to lava or magma. However, a creature immune to fire might still drown if completely immersed in lava (see Drowning, below).
 
-SMOKE EFFECTS
+### SMOKE EFFECTS
 
 A character who breathes heavy smoke must make a Fortitude save each round (DC 15, +1 per previous check) or spend that round choking and coughing. A character who chokes for 2 consecutive rounds takes 1d6 points of nonlethal damage.
 
 Smoke obscures vision, giving concealment (20% miss chance) to characters within it.
 
-STARVATION AND THIRST
+### STARVATION AND THIRST
 
 Characters might find themselves without food or water and with no means to obtain them. In normal climates, Medium characters need at least a gallon of fluids and about a pound of decent food per day to avoid starvation. (Small characters need half as much.) In very hot climates, characters need two or three times as much water to avoid dehydration.
 
@@ -1768,7 +1794,7 @@ A character can go without food for 3 days, in growing discomfort. After this ti
 
 Characters who have taken nonlethal damage from lack of food or water are fatigued. Nonlethal damage from thirst or starvation cannot be recovered until the character gets food or water, as needed---not even magic that restores hit points heals this damage.
 
-SUFFOCATION
+### SUFFOCATION
 
 A character who has no air to breathe can hold her breath for 2 rounds per point of Constitution. After this period of time, the character must make a DC 10 Constitution check in order to continue holding her breath. The save must be repeated each round, with the DC increasing by +1 for each previous success.
 
@@ -1778,7 +1804,7 @@ When the character fails one of these Constitution checks, she begins to suffoca
 
 Small characters consume half as much air as Medium characters. A larger volume of air, of course, lasts for a longer time.
 
-WATER DANGERS
+### WATER DANGERS
 
 Any character can wade in relatively calm water that isn’t over his head, no check required. Similarly, swimming in calm water only requires skill checks with a DC of 10. Trained swimmers can just take 10. (Remember, however, that armor or heavy gear makes any attempt at swimming much more difficult. See the Swim skill description*.*)
 
@@ -1786,7 +1812,7 @@ By contrast, fast-moving water is much more dangerous. On a successful DC 15 Swi
 
 Very deep water is not only generally pitch black, posing a navigational hazard, but worse, it deals water pressure damage of 1d6 points per minute for every 100 feet the character is below the surface. A successful Fortitude save (DC 15, +1 for each previous check) means the diver takes no damage in that minute. Very cold water deals 1d6 points of nonlethal damage from hypothermia per minute of exposure.
 
-### Drowning
+#### Drowning
 
 Any character can hold her breath for a number of rounds equal to twice her Constitution score. After this period of time, the character must make a DC 10 Constitution check every round in order to continue holding her breath. Each round, the DC increases by 1.
 

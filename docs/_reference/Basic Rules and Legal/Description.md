@@ -240,7 +240,11 @@ The maximum ages are for player characters. Most people in the world at large di
   <tfoot>
     <tr>
       <td colspan="5">1 At middle age, –1 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</td>
+    </tr>
+    <tr>
       <td colspan="5">2 At old age, –2 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</td>
+    </tr>
+    <tr>
       <td colspan="5">3 At venerable age, –3 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</td>
     </tr>
   </tfoot>
