@@ -1,0 +1,4 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign primary = include.first | default: "16th" %}
+
+<p><strong>Weapon Size Increase (Ex):</strong> {{ classname | capitalize }}s of {{ primary }} level and beyond can use weapons one size category larger than themselves as one-handed weapons, and two size categories larger than themselves as two-handed weapons. Thus, a human {{ classname }} could use a greatsword in one hand (with a shield) or a giant’s sword in both hands.</p>

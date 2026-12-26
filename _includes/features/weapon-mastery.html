@@ -1,0 +1,4 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign primary = include.first | default: "20th" %}
+
+<p><strong>Weapon Mastery (Ex):</strong> The {{ primary }}-level and higher {{ classname }} advances in the skills learned with Weapon Specialization, increasing the damage bonus to +4 rather than +2. The weapon chosen need not be the same weapon the character uses with Weapon Specialization, but the {{ classname }} still must have Weapon Focus with the chosen weapon.</p>

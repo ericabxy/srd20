@@ -1,0 +1,4 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign primary = include.first | default: "12th" %}
+
+<p><strong>Armor Specialization (Ex):</strong> The {{ primary }}-level and higher {{ classname }} becomes proficient at moving so as to allow her armor to deflect the most possible force from each attack. The armor bonus for any armor the {{ classname }} uses increases by +1 for Light and Medium armor and +2 for Heavy armor. So plate armor provides the {{ classname }} a +10 armor bonus rather than +8. Enhancement bonuses on the armor are not affected.</p>

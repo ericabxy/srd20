@@ -1,0 +1,86 @@
+<center>
+  <p>
+    <strong>
+      {% if page.School %}
+        {{ page.School }}
+      {% elsif page.Ability %}
+        {{ page.Ability }}
+      {% endif %}
+      {% if page.Subschool %}
+        ({{ page.Subschool }})
+      {% endif %}
+      {% if page.Descriptors %}
+        [{% for desc in page.Descriptors %}{{ desc }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+      {% endif %}
+    </strong>
+  </p>
+</center>
+
+<table>
+{% if page["Level"] %}
+  <tr>
+    <th>Level:</th>
+    <td>{% for item in page["Level"] %}{{ item }}{% unless forloop.last %}, {% endunless %}{% endfor %}</td>
+  </tr>
+{% endif %}
+{% if page["Components"] %}
+  <tr>
+    <th>Components:</th>
+    <td>{% for item in page["Components"] %}{{ item }}{% unless forloop.last %}, {% endunless %}{% endfor %}</td>
+  </tr>
+{% endif %}
+{% if page["Display"] %}
+  <tr>
+    <th>Display:</th>
+    <td>{{ page["Display"] }}</td>
+  </tr>
+{% endif %}
+{% if page["Casting Time"] %}
+  <tr>
+    <th>Casting Time:</th>
+    <td>{{ page["Casting Time"] }}</td>
+  </tr>
+{% endif %}
+{% if page["Range"] %}
+  <tr>
+    <th>Range:</th>
+    <td>{{ page["Range"] }}</td>
+  </tr>
+{% endif %}
+{% if page["Area"] %}
+  <tr>
+    <th>Area:</th>
+    <td>{{ page["Area"] }}</td>
+  </tr>
+{% endif %}
+{% if page["Target"] %}
+  <tr>
+    <th>Target:</th>
+    <td>{{ page["Target"] }}</td>
+  </tr>
+{% endif %}
+{% if page["Duration"] %}
+  <tr>
+    <th>Duration:</th>
+    <td>{{ page["Duration"] }}</td>
+  </tr>
+{% endif %}
+{% if page["Saving Throw"] %}
+  <tr>
+    <th>Saving Throw:</th>
+    <td>{{ page["Saving Throw"] }}</td>
+  </tr>
+{% endif %}
+{% if page["Spell Resistance"] %}
+  <tr>
+    <th>Spell Resistance:</th>
+    <td>{{ page["Spell Resistance"] }}</td>
+  </tr>
+{% endif %}
+{% if page["Point Cost"] %}
+  <tr>
+    <th>Power Point Cost:</th>
+    <td>{{ page["Point Cost"] }}</td>
+  </tr>
+{% endif %}
+</table>
