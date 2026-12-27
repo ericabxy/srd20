@@ -768,7 +768,6 @@ A skeleton is seldom garbed in anything more than the rotting remnants of any cl
 **Damage:** Natural and manufactured weapons deal damage normally. A claw attack deals damage depending on the skeleton’s size. (If the base creature already had claw attacks with its hands, use the skeleton claw damage only if it’s better.)
 
 | Diminutive or Fine | 1   |
-|--------------------|-----|
 | Tiny               | 1d2 |
 | Small              | 1d3 |
 | Medium             | 1d4 |
@@ -954,53 +953,273 @@ A skeleton is seldom garbed in anything more than the rotting remnants of any cl
   </tr>
 </table>
 
-|                                                                                               | **Troll Skeleton**                                                                 | **Chimera Skeleton**                                                                                   | **Ettin Skeleton**                                                                                                   |
-|                                                                                               | Large Undead                                                                       | Large Undead                                                                                           | Large Undead                                                                                                         |
-| **Hit Dice:**                                                                          | 6d12 (39 hp)                                                                       | 9d12 (58 hp)                                                                                           | 10d12 (65 hp)                                                                                                        |
-| **Initiative:**                                                                        | +7                                                                                 | +6                                                                                                     | +4                                                                                                                   |
-| **Speed:**                                                                             | 30 ft. (6 squares)                                                                 | 30 ft. (6 squares)                                                                                     | 40 ft. (8 squares)                                                                                                   |
-| **Armor Class:**                                                                       | 14 (+3 Dex, –1 size, +2 natural), touch 12, flat-footed 11                         | 13 (+2 Dex., –1 size, +2 natural), touch 11, flat-footed 11                                            | 11 (–1 size, +2 natural), touch 9, flat-footed 11                                                                    |
-| **Base Attack/Grapple:**                                                               | +3/+13                                                                             | +4/+12                                                                                                 | +5/+15                                                                                                               |
-| **Attack:**                                                                            | Claw +8 melee (1d6+6)                                                              | Bite +7 melee (2d6+4)                                                                                  | Morningstar +10 melee (2d6+6) or claw +10 melee (1d6+6) or javelin +4 ranged (1d8+6)                                 |
-| **Full Attack:**                                                                       | 2 claws +8 melee (1d6+6) and bite +3 melee (1d6+3)                                 | Bite +7 melee (2d6+4) and bite+7 melee (1d8+4) and gore +7 melee (1d8+4) and 2 claws +2 melee (1d6+2)  | 2 morningstars +10 melee (2d6+6) or 2 claws +10 melee (1d6+6) or 2 javelins +4 ranged (1d8+6)                        |
-| **Space/Reach:**                                                                       | 10 ft./10 ft                                                                       | 10 ft./5 ft                                                                                            | 10 ft./10 ft.                                                                                                        |
-| **Special Attacks:**                                                                   | —                                                                                  | —                                                                                                      | —                                                                                                                    |
-| **Special Qualities:**                                                                 | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits                     | Damage reduction 5/bludgeoning, darkvision 60 ft., darkvision 60 ft., immunity to cold, superior twoweapon           |
-| **Saves:**                                                                             | Fort +2, Ref +5, Will +5                                                           | Fort +3, Ref +5, Will +6                                                                               | Fort +3, Ref +3, Will +7                                                                                             |
-| **Abilities:**                                                                         | Str 23, Dex 16, Con —, Int —, Wis 10, Cha 1                                        | Str 19, Dex 15, Con —, Int —, Wis 10, Cha 1                                                            | Str 23, Dex 10, Con —, Int —, Wis 10, Cha 1                                                                          |
-| **Feats:**                                                                             | Improved Initiative                                                                | Improved Initiative                                                                                    | Improved Initiative                                                                                                  |
-| **Environment:**                                                                       | Cold mountains                                                                     | Temperate hills                                                                                        | Cold hills                                                                                                           |
-| **Organization:**                                                                      | Any                                                                                | Any                                                                                                    | Any                                                                                                                  |
-| **Challenge Rating:**                                                                  | 3                                                                                  | 4                                                                                                      | 5                                                                                                                    |
-| **Treasure:**                                                                          | None                                                                               | None                                                                                                   | None                                                                                                                 |
-| **Alignment:**                                                                         | Always neutral evil                                                                | Always neutral evil                                                                                    | Always neutral evil                                                                                                  |
-| **Advancement:**                                                                       | —                                                                                  | 10–13 HD (Large); 14–27 HD (Huge)                                                                      | —                                                                                                                    |
-|                                                                                               |                                                                                           |                                                                                                               |                                                                                                                             |
-| **Level Adjustment:**                                                                  | —                                                                                  | —                                                                                                      | —                                                                                                                    |
-|                                                                                               |                                                                                           |                                                                                                               |                                                                                                                             |
-|                                                                                               | **Advanced Megaraptor Skeleton**                                                   | **Cloud Giant Skeleton**                                                                               | **Young Adult Red Dragon Skeleton**                                                                                  |
-|                                                                                               |                                                                                           |                                                                                                               |                                                                                                                             |
-|                                                                                               | Huge Undead                                                                        | Huge Undead                                                                                            | Huge Undead (Fire)                                                                                                   |
-| **Hit Dice:**                                                                          | 12d12 (78 hp)                                                                      | 17d12 (110 hp)                                                                                         | 19d12 (123 hp)                                                                                                       |
-| **Initiative:**                                                                        | +7                                                                                 | +6                                                                                                     | +5                                                                                                                   |
-| **Speed:**                                                                             | 60 ft. (12 squares)                                                                | 50 ft. (10 squares)                                                                                    | 40 ft. (8 squares)                                                                                                   |
-| **Armor Class:**                                                                       | 14 (–2 size, +3 Dex, +3 natural), touch 11, flat-footed 11                         | 13 (–2 size, +2 Dex, +3 natural), touch 10, flat-footed 11                                             | 12 (–2 size, +1 Dex, +3 natural), touch 9, flat-footed 11                                                            |
-| **Base Attack/Grapple:**                                                               | +6/+19                                                                             | +8/+28                                                                                                 | +9/+27                                                                                                               |
-| **Attack:**                                                                            | Talons +9 melee (2d8+5)                                                            | Gargantuan morningstar +18 melee (4d6+18) or claw +18 melee (1d8+12) or rock +8 ranged (2d8+12)        | Bite +17 melee (2d8+10)                                                                                              |
-| **Full Attack:**                                                                       | Talons +9 melee (2d8+5) and 2 claws +4 melee (1d8+2) and bite +4 melee (2d6+2)     | Gargantuan morningstar +18/+13 melee (4d6+18) or 2 claws +18 melee (1d8+12) or rock +8 ranged (2d8+12) | Bite +17 melee (2d8+10) and 2 claws +12 melee (2d6+5) and 2 wings +12 melee (1d8+5) and tail slap +12 melee (2d6+15) |
-| **Space/Reach:**                                                                       | 15 ft./10 ft.                                                                      | 15 ft./15 ft.                                                                                          | 15 ft./10 ft.                                                                                                        |
-| **Special Attacks:**                                                                   | —                                                                                  | —                                                                                                      | —                                                                                                                    |
-| **Special Qualities:**                                                                 | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, oversize weapon, undead traits    | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold and fire, undead traits                          |
-| **Saves:**                                                                             | Fort +4, Ref +7, Will +8                                                           | Fort +5, Ref +7, Will +10                                                                              | Fort +6, Ref +7, Will +8                                                                                             |
-| **Abilities:**                                                                         | Str 21, Dex 17, Con —, Int —, Wis 10, Cha 1                                        | Str 35, Dex 15, Con —, Int —, Wis 10, Cha 1                                                            | Str 31, Dex 12, Con —, Int —, Wis 10, Cha 1                                                                          |
-| **Feats:**                                                                             | Improved Initiative                                                                | Improved Initiative                                                                                    | Improved Initiative                                                                                                  |
-| **Environment:**                                                                       | Warm forests                                                                       | Temperate mountains                                                                                    | Warm mountains                                                                                                       |
-| **Organization:**                                                                      | Any                                                                                | Any                                                                                                    | Any                                                                                                                  |
-| **Challenge Rating:**                                                                  | 6                                                                                  | 7                                                                                                      | 8                                                                                                                    |
-| **Treasure:**                                                                          | None                                                                               | None                                                                                                   | None                                                                                                                 |
-| **Alignment:**                                                                         | Always neutral evil                                                                | Always neutral evil                                                                                    | Always neutral evil                                                                                                  |
-| **Advancement:**                                                                       | 13–16 HD (Huge); 17–20 HD (Gargantuan)                                             | —                                                                                                      | 20 HD (Huge)                                                                                                         |
-| **Level Adjustment:**                                                                  | —                                                                                  | —                                                                                                      | —
+<table>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Troll Skeleton</th>
+      <th>Chimera Skeleton</th>
+      <th>Ettin Skeleton</th>
+    </tr>
+    <tr>
+      <td>Large Undead</td>
+      <td>Large Undead</td>
+      <td>Large Undead</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>6d12 (39 hp)</td>
+      <td>9d12 (58 hp)</td>
+      <td>10d12 (65 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+7</td>
+      <td>+6</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>30 ft. (6 squares)</td>
+      <td>30 ft. (6 squares)</td>
+      <td>ft. (8 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>14 (+3 Dex, –1 size, +2 natural), touch 12, flat-footed 11</td>
+      <td>13 (+2 Dex., –1 size, +2 natural), touch 11, flat-footed 11</td>
+      <td>11 (–1 size, +2 natural), touch 9, flat-footed 11</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+3/+13</td>
+      <td>+4/+12</td>
+      <td>+5/+15</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Claw +8 melee (1d6+6)</td>
+      <td>Bite +7 melee (2d6+4)</td>
+      <td>Morningstar +10 melee (2d6+6) or claw +10 melee (1d6+6) or javelin +4 ranged (1d8+6)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>2 claws +8 melee (1d6+6) and bite +3 melee (1d6+3)</td>
+      <td>Bite +7 melee (2d6+4) and bite+7 melee (1d8+4) and gore +7 melee (1d8+4) and 2 claws +2 melee (1d6+2)</td>
+      <td>2 morningstars +10 melee (2d6+6) or 2 claws +10 melee (1d6+6) or 2 javelins +4 ranged (1d8+6)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>10 ft./10 ft</td>
+      <td>10 ft./5 ft</td>
+      <td>10 ft./10 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits</td>
+      <td>Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits</td>
+      <td>Damage reduction 5/bludgeoning, darkvision 60 ft., darkvision 60 ft., immunity to cold, superior twoweapon</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +2, Ref +5, Will +5</td>
+      <td>Fort +3, Ref +5, Will +6</td>
+      <td>Fort +3, Ref +3, Will +7</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 23, Dex 16, Con —, Int —, Wis 10, Cha 1</td>
+      <td>Str 19, Dex 15, Con —, Int —, Wis 10, Cha 1</td>
+      <td>Str 23, Dex 10, Con —, Int —, Wis 10, Cha 1</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Improved Initiative</td>
+      <td>Improved Initiative</td>
+      <td>Improved Initiative</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Cold mountains</td>
+      <td>Temperate hills</td>
+      <td>Cold hills</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Any</td>
+      <td>Any</td>
+      <td>Any</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>3</td>
+      <td>4</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Always neutral evil</td>
+      <td>Always neutral evil</td>
+      <td>neutral evil</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>—</td>
+      <td>10–13 HD (Large); 14–27 HD (Huge)</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>— </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Advanced Megaraptor Skeleton</th>
+      <th>Cloud Giant Skeleton</th>
+      <th>Young Adult Red Dragon Skeleton</th>
+    </tr>
+    <tr>
+      <td>Huge Undead</td>
+      <td>Huge Undead</td>
+      <td>Huge Undead (Fire)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>12d12 (78 hp)</td>
+      <td>17d12 (110 hp)</td>
+      <td>19d12 (123 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+7</td>
+      <td>+6</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>60 ft. (12 squares)</td>
+      <td>50 ft. (10 squares)</td>
+      <td>40 ft. (8 squares)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>14 (–2 size, +3 Dex, +3 natural), touch 11, flat-footed 11</td>
+      <td>13 (–2 size, +2 Dex, +3 natural), touch 10, flat-footed 11</td>
+      <td>12 (–2 size, +1 Dex, +3 natural), touch 9, flat-footed 11</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+6/+19</td>
+      <td>+8/+28</td>
+      <td>+9/+27</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Talons +9 melee (2d8+5)</td>
+      <td>Gargantuan morningstar +18 melee (4d6+18) or claw +18 melee (1d8+12) or rock +8 ranged (2d8+12)</td>
+      <td>Bite +17 melee (2d8+10)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Talons +9 melee (2d8+5) and 2 claws +4 melee (1d8+2) and bite +4 melee (2d6+2)</td>
+      <td>Gargantuan morningstar +18/+13 melee (4d6+18) or 2 claws +18 melee (1d8+12) or rock +8 ranged (2d8+12)</td>
+      <td>Bite +17 melee (2d8+10) and 2 claws +12 melee (2d6+5) and 2 wings +12 melee (1d8+5) and tail slap +12 melee (2d6+15)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>15 ft./10 ft.</td>
+      <td>15 ft./15 ft.</td>
+      <td>15 ft./10 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits</td>
+      <td>Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, oversize weapon, undead traits</td>
+      <td>Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold and fire, undead traits</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +4, Ref +7, Will +8</td>
+      <td>Fort +5, Ref +7, Will +10</td>
+      <td>Fort +6, Ref +7, Will +8</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 21, Dex 17, Con —, Int —, Wis 10, Cha 1</td>
+      <td>Str 35, Dex 15, Con —, Int —, Wis 10, Cha 1</td>
+      <td>Str 31, Dex 12, Con —, Int —, Wis 10, Cha 1</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Improved Initiative</td>
+      <td>Improved Initiative</td>
+      <td>Improved Initiative</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Warm forests</td>
+      <td>Temperate mountains</td>
+      <td>Warm mountains</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Any</td>
+      <td>Any</td>
+      <td>Any</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>6</td>
+      <td>7</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Always neutral evil</td>
+      <td>Always neutral evil</td>
+      <td>Always neutral evil</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>13–16 HD (Huge); 17–20 HD (Gargantuan)</td>
+      <td>—</td>
+      <td>20 HD (Huge)</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+</table>
 
 ## SKUM
 
