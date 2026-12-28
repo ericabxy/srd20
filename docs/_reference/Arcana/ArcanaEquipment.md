@@ -1254,7 +1254,7 @@ A creature that is proficient in medium or heavy armor is also proficient in the
   </thead>
   <tbody>
     <tr>
-      <th><em>Light Armor</em></th>
+      <th colspan="11"><em>Light Armor</em></th>
     </tr>
     <tr>
       <td>Padded</td>
@@ -1309,7 +1309,7 @@ A creature that is proficient in medium or heavy armor is also proficient in the
       <td>—</td>
     </tr>
     <tr>
-      <th><em>Medium Armor</em></th>
+      <th colspan="11"><em>Medium Armor</em></th>
     </tr>
     <tr>
       <td>Hide</td>
@@ -1364,7 +1364,7 @@ A creature that is proficient in medium or heavy armor is also proficient in the
       <td>—</td>
     </tr>
     <tr>
-      <th><em>Heavy Armor</em></th>
+      <th colspan="11"><em>Heavy Armor</em></th>
     </tr>
     <tr>
       <td>Splint mail</td>
@@ -1921,7 +1921,7 @@ A shotgun mike can pick up sounds up to 100 feet away, but must be pointed direc
 
 Commonly called a “bug,” this tiny microphone is the size of a nickel and sends a signal to a waiting transmitter. Average quality bugs have a range of 100 feet, good quality bugs have a range of 300 feet, and amazing quality bugs can reach one mile. For +1 to the purchase DC, microtransmitters can be built into pens, calculators, clocks, and other mundane items. Finding a microtransmitter requires a Search check opposed by the Hide skill of the person who planted it. A good quality microtransmitter grants a +2 equipment bonus on Hide checks. An amazing quality microtransmitter provides a +4 equipment bonus on Hide checks.
 
-#### Police Scanner**
+#### Police Scanner
 
 A police scanner allows a person to listen to emergency broadcast frequencies—fire, medical, animal control, and so forth. It has a range of 10 miles.
 
@@ -1933,7 +1933,7 @@ Incorporating a tiny pinhole camera and a microtransmitter, these otherwise ordi
 
 This category covers a wide variety of specialized equipment used by professionals in adventure-related fields. Some of these are kits that contain a variety of items bundled in one package.
 
-#### Breaking and Entering Kit**
+#### Breaking and Entering Kit
 
 This kit is designed for stealthy individuals who try to get into someplace without being seen and while making minimal noise. It includes a contractor field bag (black), circular glasscutter, boltcutters, car opening kit, contact microphone, penlight, lockpick set, lock release gun, microphone headset (walkie-talkie bought separately), and a multipurpose tool.
 
@@ -1991,17 +1991,11 @@ Sometimes it’s necessary to enter an area that someone really doesn’t want y
 
 #### Marbles, Bag of
 
-About two dozen assorted glass spheres in a pouch. Commonly used as a
-toy, but also useful for checking slopes (just set one down and see
-which way it rolls) or as a nondamaging alternative to caltrops, one bag
-covers a 5-foot square. Creatures moving through or fighting in the area
-must make a Balance check (DC 15) every round they remain within that
-area or fall prone.
+About two dozen assorted glass spheres in a pouch. Commonly used as a toy, but also useful for checking slopes (just set one down and see which way it rolls) or as a nondamaging alternative to caltrops, one bag covers a 5-foot square. Creatures moving through or fighting in the area must make a Balance check (DC 15) every round they remain within that area or fall prone.
 
-**Vampire Slayer’s Kit**
+#### Vampire Slayer’s Kit
 
-This kit is specially tailored for dealing with undead bloodsuckers.
-Because not all vampires are vulnerable to the same things the kit covers a variety of possiblities. The kit contains the following items: 5 wooden stakes, Mossberg shotgun, 5 white phosphorous shotgun shells, silver holy symbols (various faiths), hand crossbow, 5 bolts with wooden tips, small metal mirror, garlic clove necklace. All this is packaged in an aluminum travel case.
+This kit is specially tailored for dealing with undead bloodsuckers. Because not all vampires are vulnerable to the same things the kit covers a variety of possiblities. The kit contains the following items: 5 wooden stakes, Mossberg shotgun, 5 white phosphorous shotgun shells, silver holy symbols (various faiths), hand crossbow, 5 bolts with wooden tips, small metal mirror, garlic clove necklace. All this is packaged in an aluminum travel case.
 
 #### Winch, Portable
 
@@ -2070,7 +2064,7 @@ For game purposes, skis and snowboards operate the same way. When moving downhil
   </thead>
   <tbody>
     <tr>
-      <td colspon="13">General Purpose Aircraft</td>
+      <td colspan="13">General Purpose Aircraft</td>
     </tr>
     <tr>
       <td>Ultralight</td>
@@ -2103,7 +2097,7 @@ For game purposes, skis and snowboards operate the same way. When moving downhil
       <td>Lic (+1)</td>
     </tr>
     <tr>
-      <td colspon="13">General Purpose Bicycles</td>
+      <td colspan="13">General Purpose Bicycles</td>
     </tr>
     <tr>
       <td>Diamondback X-20 (mountain)</td>
@@ -2151,7 +2145,7 @@ For game purposes, skis and snowboards operate the same way. When moving downhil
       <td>—</td>
     </tr>
     <tr>
-      <td colspon="13">Civilian Cars</td>
+      <td colspan="13">Civilian Cars</td>
     </tr>
     <tr>
       <td>1967 Chevrolet Camaro (sports coupe)</td>
@@ -2199,7 +2193,7 @@ For game purposes, skis and snowboards operate the same way. When moving downhil
       <td>Res (+2)</td>
     </tr>
     <tr>
-      <td colspon="13">General Purpose Motorcycles</td>
+      <td colspan="13">General Purpose Motorcycles</td>
     </tr>
     <tr>
       <td>Police motorcycle (street bike)</td>
@@ -2247,7 +2241,7 @@ For game purposes, skis and snowboards operate the same way. When moving downhil
       <td>Lic (+1)</td>
     </tr>
     <tr>
-      <td colspon="13">General Purpose Trucks</td>
+      <td colspan="13">General Purpose Trucks</td>
     </tr>
     <tr>
       <td>Jeep Wrangler (SUV)</td>
@@ -2295,7 +2289,7 @@ For game purposes, skis and snowboards operate the same way. When moving downhil
       <td>Lic (+1)</td>
     </tr>
     <tr>
-      <td colspon="13">General Purpose Water Vehicles</td>
+      <td colspan="13">General Purpose Water Vehicles</td>
     </tr>
     <tr>
       <td>Tug boat</td>
@@ -2343,7 +2337,7 @@ For game purposes, skis and snowboards operate the same way. When moving downhil
       <td>Lic (+1)</td>
     </tr>
     <tr>
-      <td colspon="13">Other General Purpose Vehicles</td>
+      <td colspan="13">Other General Purpose Vehicles</td>
     </tr>
     <tr>
       <td>Emergency aid vehicle</td>
@@ -2465,7 +2459,7 @@ The rider must use a full-round action to climb up a significant slope and can o
 
 • Bicycle tires have 2 hit points each.
 
-General Purpose Cars
+### General Purpose Cars
 
 Most new general purpose cars include such standard features as air conditioning, air bags, antilock brakes, cruise control, keyless entry, and AM/FM radio with CD player. Luxury vehicles also include extras like heated side mirrors, power seats, leather upholstery, and sunroofs. In general, these luxury amenities can be added to a non-luxury car with a +1 increase in the vehicle’s purchase DC.
 

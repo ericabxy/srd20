@@ -35,7 +35,7 @@ You get to choose your character's race from those options and decide on their s
 
 Solar System culture is made up of workers, artisans, experts, administrators, and all manner of people needed to maintain a society. However, your character is meant to also be capable of exciting adventures. The following classes are occupations and disciplines that will prepare your character to successfully confront dangerous or important challenges.
 
-[Astral Psion](/AstralPsion) &bull; [Astral Wilder](/AstralWilder) &bull; [Cleric](/SolarCleric) &bull; [Fighter](/SolarFighter) &bull; [Psychic Warrior](/PsychicWarrior) &bull; Rogue &bull; [Mind Blade](/MindBlade) &bull; [Wizard](/SolarWizard)
+[Astral Psion](/AstralPsion) &bull; [Astral Wilder](/AstralWilder) &bull; [Cleric](/SolarCleric) &bull; [Fighter](/SolarFighter) &bull; [Psychic Warrior](/PsychicWarrior) &bull; Rogue &bull; [Soulknife](/Soulknife) &bull; [Wizard](/SolarWizard)
 
 ## Images
 

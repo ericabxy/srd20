@@ -1,12 +1,13 @@
 ---
-title:    Thalassa
+title:      Thalassa
+subtitle:   The Neptunian Waterworld
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
 # Thalassa
 
-__The Neptunian Waterworld__
+{% include subtitle.html %}
 
 Thalassa is a peculiar ocean world in the Neptunus system. It appears to outside observers as a relatively flat disc covered in a vast sea. The surface is strewn with rocky archipelagos and dotted with ancient coral formations. Yet the reaches and depths of its ocean extend far beyond what appears physically possible.
 
@@ -22,14 +23,29 @@ Below the realm of surface, shallow, and deep-surface dwellers extends a sparsel
 
 Deeper still the Thalassan sea transforms into an infinite abyss, the reaches of which extend beyond material reality into a realm of cosmic horrors. Most Thalassans know nothing of this realm, living far above on the surface and separated by the dangerous aboleth realm. But occasionally a surface dweller ventures into Thalassa's abyss, or one of the abyssal horrors wanders into the aboleth domain or even closer to the surface.
 
+## Characters
+
+[Swashbuckler](/Swashbuckler)
+
+[Cecrops the Mariner](/CecropsTheMariner)
+
 ## Locations
 
 [The Broken Shallows](/BrokenShallows)
 
+## Creatures
+
+- [Aboleth](/Aboleth)
+- [Locathah](/Locathah)
+- [Merrow](/Merrow)
+- [Sahuagin](/Sahuagin)
+
 ## Copying
 
-The world of Thalassa is not considered Product Identity and is entirely Open Game Content. You are free to use all the locations, concepts, characters, text, etc. of Thalassa under the terms of the [Open Game License](/OpenGameLicense).
+The world of Thalassa is entirely Open Game Content. You are free to use all locations, concepts, characters, text, etc. of Thalassa under the terms of the Open Game License.
 
 ## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
 
 _Thalassa, the Neptunian Waterworld_ Copyright 2026 Eric Abides.

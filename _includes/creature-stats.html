@@ -1,0 +1,140 @@
+<p>
+  <details>
+    <summary>Creature Statistics</summary>
+    <table>
+      <tr>
+        <td rowspan="2"></td>
+        <th>{{ page.title }}</th>
+      </tr>
+      <tr>
+        <td>{{ page.sizeandtype }}</td>
+      </tr>
+{% if page["Hit Dice"] %}
+      <tr>
+        <th>Hit Dice:</th>
+        <td>{{ page["Hit Dice"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Initiative"] %}
+      <tr>
+        <th>Initiative:</th>
+        <td>{{ page["Initiative"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Speed"] %}
+      <tr>
+        <th>Speed:</th>
+        <td>{{ page["Speed"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Armor Class"] %}
+      <tr>
+        <th>Armor Class:</th>
+        <td>{{ page["Armor Class"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Base Attack/Grapple"] %}
+      <tr>
+        <th>Base Attack/Grapple:</th>
+        <td>{{ page["Base Attack/Grapple"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Attack"] %}
+      <tr>
+        <th>Attack:</th>
+        <td>{{ page["Attack"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Full Attack"] %}
+      <tr>
+        <th>Full Attack:</th>
+        <td>{{ page["Full Attack"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Space/Reach"] %}
+      <tr>
+        <th>Space/Reach:</th>
+        <td>{{ page["Space/Reach"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Special Attacks"] %}
+      <tr>
+        <th>Special Attacks:</th>
+        <td>{{ page["Special Attacks"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Special Qualities"] %}
+    <tr>
+      <th>Special Qualities:</th>
+      <td>{{ page["Special Qualities"] }}</td>
+    </tr>
+{% endif %}
+{% if page["Saves"] %}
+      <tr>
+        <th>Saves:</th>
+        <td>{{ page["Saves"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Abilities"] %}
+      <tr>
+        <th>Abilities:</th>
+        <td>{{ page["Abilities"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Skills"] %}
+      <tr>
+        <th>Skills:</th>
+        <td>{{ page["Skills"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Feats"] %}
+      <tr>
+        <th>Feats:</th>
+        <td>{{ page["Feats"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Environment"] %}
+      <tr>
+        <th>Environment:</th>
+        <td>{{ page["Environment"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Organization"] %}
+      <tr>
+        <th>Organization:</th>
+        <td>{{ page["Organization"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Challenge Rating"] %}
+      <tr>
+        <th>Challenge Rating:</th>
+        <td>{{ page["Challenge Rating"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Treasure"] %}
+      <tr>
+        <th>Treasure:</th>
+        <td>{{ page["Treasure"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Alignment"] %}
+      <tr>
+        <th>Alignment:</th>
+        <td>{{ page["Alignment"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Advancement"] %}
+      <tr>
+        <th>Advancement:</th>
+        <td>{{ page["Advancement"] }}</td>
+      </tr>
+{% endif %}
+{% if page["Level Adjustment"] %}
+      <tr>
+        <th>Level Adjustment:</th>
+        <td>{{ page["Level Adjustment"] }}</td>
+      </tr>
+{% endif %}
+    </table>
+  </details>
+</p>

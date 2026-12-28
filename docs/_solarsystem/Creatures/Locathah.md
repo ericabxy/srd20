@@ -10,13 +10,13 @@ Attack:               Longspear +2 melee (1d8/×3) or light crossbow +2 ranged (
 Full Attack:          Longspear +2 melee (1d8/×3) or light crossbow +2 ranged (1d8/19--20)
 Space/Reach:          5 ft./5 ft.
 Saves:                Fort +3, Ref +1, Will +1
-Special Attacks:      &mdash;
-Special Qualities:    &mdash;
+Special Attacks:      —
+Special Qualities:    —
 Abilities:            Str 10, Dex 12, Con 10, Int 13, Wis 13, Cha 11
 Skills:               Craft (any one) +6, Listen +6, Spot +6, Swim +8
 Feats:                Weapon Focus (longspear)
 Environment:          Warm aquatic
-Organization:         Company (2&ndash;4), patrol (11&ndash;20 plus 2 3rd-level sergeants and 1 leader of 3rd&ndash;6th level), or tribe (30&ndash;100 plus 100% noncombatants plus 1 3rd-level sergeant per 10 adults, 5 5th-level lieutenants, and 3 7th-level captains)
+Organization:         Company (2–4), patrol (11–20 plus 2 3rd-level sergeants and 1 leader of 3rd–6th level), or tribe (30–100 plus 100% noncombatants plus 1 3rd-level sergeant per 10 adults, 5 5th-level lieutenants, and 3 7th-level captains)
 Challenge Rating:     1/2
 Treasure:             Standard
 Alignment:            Usually neutral

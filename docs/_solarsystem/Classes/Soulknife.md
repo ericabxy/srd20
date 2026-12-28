@@ -1,5 +1,5 @@
 ---
-title:    Mind Blade
+title:    Soulknife
 hitdie:   10
 skills:   4
 attack:   Average
@@ -11,7 +11,9 @@ wealth:   5d6
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-# Mind Blade
+# Soulknife
+
+## Game Rule Information
 
 {% include game-rule-information.html %}
 
