@@ -1,10 +1,15 @@
-title: Srd20 Project
+title: The World Mill
 email: ericabxy@gmail.com
-description: An Open Game Content documentation project.
+description: An open RPG worldbuilding project.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://srd20.radicalgnu.xyz" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  ericabxy
 theme: minima
+header_pages:
+- _pages/adventures.md
+- _pages/reference.md
+- _pages/about.md
+
 # Collections
 collections_dir: docs
 collections:
@@ -29,7 +34,7 @@ collections:
   pages:
     output: true
     permalink: /:title
-  powers:
+  spells:
     output: true
     permalink: /:title
   reference:
@@ -39,6 +44,9 @@ collections:
     output: true
     permalink: /:title
   skills:
+    output: true
+    permalink: /:title
+  solarsystem:
     output: true
     permalink: /:title
 # End of collections
@@ -54,83 +62,12 @@ defaults:
   values:
     layout: feature
 - scope:
-    path: '_powers'
+    path: '_spells'
   values:
-    layout: power
+    layout: spell
 - scope:
     path: ''
     type: skills
   values:
     layout: skill
-- scope:
-    path: ''
-    type: arcana
-  values:
-    group: Arcana
-    layout: reference
-- scope:
-    path: ''
-    type: basic_rules
-  values:
-    group: Basic Rules and Legal
-    layout: reference
-- scope:
-    path: ''
-    type: divine
-  values:
-    group: Divine
-    layout: reference
-- scope:
-    path: ''
-    type: epic
-  values:
-    group: Epic
-    layout: reference
-- scope:
-    path: ''
-    type: future
-  values:
-    group: Future
-    layout: reference
-- scope:
-    path: ''
-    type: magic_items
-  values:
-    group: Magic Items
-    layout: reference
-- scope:
-    path: ''
-    type: menaces
-  values:
-    group: Menaces
-    layout: reference
-- scope:
-    path: ''
-    type: modern_basics
-  values:
-    group: Modern Basics
-    layout: reference
-- scope:
-    path: ''
-    type: monsters
-  values:
-    group: Monsters
-    layout: reference
-- scope:
-    path: ''
-    type: psionics
-  values:
-    group: Psionics
-    layout: reference
-- scope:
-    path: ''
-    type: spells
-  values:
-    group: Spells
-    layout: reference
-- scope:
-    path: ''
-    type: special_abilities
-  values:
-    layout: special-ability
 # End of defaults
