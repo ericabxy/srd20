@@ -20,26 +20,35 @@
   <p><strong>Base Attack Bonus:</strong> Class level &times; 1{% unless classname == "fighter" %} (as fighter){% endunless %}.</p>
 {% endif %}
 
+<p>
+  <strong>Fortitude Save Bonus:</strong>
 {% if page.fort == "Good" %}
-  <p><strong>Fortitude Save:</strong> 2 + (Class level &times; &frac12;) (Good).</p>
+  2 + (Class level &times; &frac12;) (Good)
 {% elsif page.fort == "Average" %}
-  <p><strong>Fortitude Save:</strong> Class level &times; &frac12; (Average).</p>
+  Class level &times; &frac12; (Average)
 {% else %}
-  <p><strong>Fortitude Save:</strong> Class level &times; &frac13; (Poor).</p>
+  Class level &times; &frac13; (Poor)
 {% endif %}
+</p>
 
+<p>
+  <strong>Reflex Save Bonus:</strong>
 {% if page.ref == "Good" %}
-  <p><strong>Reflex Save:</strong> 2 + (Class level &times; &frac12;) (Good).</p>
+  2 + (Class level &times; &frac12;) (Good)
 {% elsif page.ref == "Average" %}
-  <p><strong>Reflex Save:</strong> Class level &times; &frac12;. (Average)</p>
+  Class level &times; &frac12; (Average)
 {% else %}
-  <p><strong>Reflex Save:</strong> Class level &times; &frac13; (Poor).</p>
+  Class level &times; &frac13; (Poor)
 {% endif %}
+</p>
 
+<p>
+  <strong>Will Save Bonus:</strong>
 {% if page.will == "Good" %}
-  <p><strong>Will Save:</strong> 2 + (Class level &times; &frac12;) (Good).</p>
+  2 + (Class level &times; &frac12;) (Good)
 {% elsif page.will == "Average" %}
-  <p><strong>Will Save:</strong> Class level &times; &frac12;. (Average)</p>
+  Class level &times; &frac12; (Average)
 {% else %}
-  <p><strong>Will Save:</strong> Class level &times; &frac13; (Poor).</p>
+  Class level &times; &frac13; (Poor)
 {% endif %}
+</p>

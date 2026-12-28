@@ -74,7 +74,12 @@
 {% if page["Spell Resistance"] %}
   <tr>
     <th>Spell Resistance:</th>
-    <td>{{ page["Spell Resistance"] }}</td>
+    <td>Yes</td>
+  </tr>
+{% elsif !page["Spell Resistance"] %}
+  <tr>
+    <th>Spell Resistance:</th>
+    <td>No</td>
   </tr>
 {% endif %}
 {% if page["Point Cost"] %}

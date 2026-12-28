@@ -1,10 +1,10 @@
 ---
-title:              Fairy
-size_and_type:      Small fey
-favored_class:      Sorcerer
+title:          Fairy
+sizeandtype:    Small fey
+favoredclass:   Sorcerer
 ---
 
-<small>This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.</small>
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
 # Fairy
 
@@ -12,7 +12,7 @@ favored_class:      Sorcerer
 
 ## Fairy Traits
 
-Fairy characters possess the following background traits.
+Fairy characters possess the following racial traits.
 
 * Fairies receive a +2 racial bonus to Dexterity and a –2 racial penalty to Strength.
 * Small: +1 bonus to Armor Class, +1 bonus on attack rolls, +4 bonus on Hide checks, –4 penalty on grapple checks, lifting and carrying limits 3/4 those of Medium characters.
