@@ -16,13 +16,7 @@ Fighters are expert or veteran [warriors](https://en.wikipedia.org/wiki/Warrior)
 
 ## Game Rule Information
 
-__Hit Die:__ Ten-sided (1d10).
-
-__Base Attack Bonus:__ Class level &times; 1.
-
-__Fortitude and Will Save Bonus:__ Class level &times; &frac12;.
-
-__Reflex Save Bonus:__ Class level &times; &frac13;.
+{% include game-rule-information.html %}
 
 ### Class Skills
 
@@ -38,7 +32,7 @@ __Weapon and Armor Proficiency:__ A fighter is proficient with all simple and ma
 
 __Fighter's Fortitude:__ The fighter gets a +2 bonus on all Fortitude saving throws.
 
-__Sturdy:__ At 1st level, the fighter adds double her Constitution bonus (rather than just her Constitution bonus) to her hit point total. If double the her bonus is less than 4, she gains 4 hp. This effect happens once, not every level.
+{% include features/sturdy-feat.html %}
 
 __Weapon Focus:__ At 1st level, the fighter gains [Weapon Focus](/Feats#weapon-focus-general) for their choice of weapon as a bonus feat.
 
@@ -48,13 +42,13 @@ These bonus feats are in addition to the feat that a character of any class gets
 
 __Weapon Specialization (Ex):__ On achieving 4th level, the fighter gains the [Weapon Specialization](/Feats#weapon-specialization-general) feat with a weapon of their choice. Weapon Specialization adds a +2 damage bonus with the chosen weapon. The fighter needs to have Weapon Focus with that weapon to gain Weapon Specialization.
 
-__Critical Attack (Ex):__ Once per day, the 8th-level and higher fighter can choose to channel great physical power into a single strike in melee combat (which can be a part of either a full attack or a single attack action). The attack, if successful, inflicts damage as if the weapon inflicted a critical hit---even if striking a foe normally immune to critical hits. If the critical attack inflicts an actual critical hit, increase the critical’s multiplier by +1; thus, a longsword inflicts a × 3 critical hit, while a greataxe inflicts a × 4 critical hit. If the critical attack misses, the ability is still considered used for that day. A critical attack does not trigger special effects that occur only when critical hits occur, such as the decapitating power of a vorpal weapon. Starting at 15th level, the fighter can make two critical attacks per day.
+{% include features/crushing-blow.html %}
 
-__Armor Specialization (Ex):__ At 12th-level the fighter becomes proficient at deflecting attacks with their armor. The armor bonus for any armor the fighter uses increases by +1 for Light and Medium armor and +2 for Heavy armor. So plate mail provides the fighter a +10 armor bonus rather than +8. Enhancement bonuses on the armor are not affected.
+{% include features/armor-specialization.html %}
 
-__Oversize Weapons (Ex):__ At 16th level and beyond a fighter can use weapons one size category larger than themselves as one-handed weapons, and two size categories larger than themselves as two-handed weapons. Thus, a xeph fighter could use a greatsword in one hand (with a shield) or a giant’s sword in both hands.
+{% include features/oversize-weapons.html %}
 
-__Weapon Mastery (Ex):__ At 20th-level the fighter gains a +4 damage bonus with a single weapon of their choice. The weapon chosen need not be the same weapon the character uses with Weapon Specialization, but the fighter still must have Weapon Focus with the chosen weapon.
+{% include features/weapon-mastery.html %}
 
 {% include starting-equipment-and-wealth-solar-system.html %}
 

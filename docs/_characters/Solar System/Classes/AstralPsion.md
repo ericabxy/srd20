@@ -12,13 +12,13 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Astral Psion
 
+## Game Rule Information
+
 {% include game-rule-information.html %}
 
 ### Class Skills
 
-The psion’s class skills (and the key ability for each skill) are Concentration\* (Con), Craft (Int), Knowledge (all skills, taken individually)\* (Int), Profession (Wis), and Psicraft\* (Int). In addition, a psion gains access to additional class skills based on his discipline:
-
-\*New skill or expanded use of existing skill.
+The psion’s class skills (and the key ability for each skill) are [Concentration (Con)](/Concentration), [Craft (Int)](/Craft), Knowledge (all skills, taken individually) (Int), [Profession (Wis)](/Profession), and [Psicraft (Int)](/Psicraft).
 
 {% include skills-known.html %}
 

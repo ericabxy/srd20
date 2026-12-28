@@ -1,6 +1,7 @@
 ---
 title:    Cleric
 hitdie:   8
+skills:   4
 attack:   Average
 fort:     Good
 will:     Good
@@ -13,11 +14,15 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Cleric
 
+Clerics are divine spellcasters who channel their power from the positive or negative energy plane.
+
+## Game Rule Information
+
 {% include game-rule-information.html %}
 
 ### Class Skills
 
-The cleric’s class skills (and the key ability for each skill) are .
+The cleric’s class skills (and the key ability for each skill) are Concentration (Con), Craft (structural, visual arts, writing) (Int), [Diplomacy (Cha)](/Diplomacy), Knowledge (behavioral sciences, earth and life sciences, theology and philosophy) (Int), [Listen (Wis)](/Listen), [Profession (Wis)](/Profession), Read/Write Language (none), [Sense Motive (Wis)](/SenseMotive), Speak Language (none), [Spellcraft (Int)](/Spellcraft), [Treat Injury (Wis)](/TreatInjury).
 
 {% include skills-known.html %}
 
@@ -25,13 +30,26 @@ The cleric’s class skills (and the key ability for each skill) are .
 
 All of the following are class features of the cleric.
 
-__Weapon and Armor Proficiency:__ .
+__Weapon and Armor Proficiency:__ Clerics are proficient with all simple weapons, with all types of armor (light, medium, and heavy), and with shields (except tower shields).
+
+__Alignment:__ At 1st level the cleric must decide if her alignment leans toward the positive energy plane or negative energy plane. This choice determines how the cleric uses certain aspects of her faith and power.
+
+__Holy Symbol:__ 1st level.
+
+__Turn or Rebuke Creature:__ At 5th, 10th, and 15th level the cleric can choose to wield power over creatures with the undead, magical beast, or outsider type.
+
+_Undead:_ The cleric gains the supernatural ability to affect undead creatures, such as zombies, skeletons, ghosts, and vampires. The Acolyte’s allegiance (good or evil) determines the effect she can have on these unholy abominations. A character of the good allegiance can turn undead, driving them away or perhaps destroying them. One of the evil allegiance can use negative energy to rebuke undead, causing the creatures to cower in her presence. (In the text that follows, up to the section on Effect and Duration of Turning, “turning” refers to turning or rebuking, whichever is appropriate for a particular cleric.)
+
+_Magical Beast:_ The cleric gains the supernatural ability to affect magical beasts. This ability works just like turning undead, except the creature type is magical beast. Magical beasts, unlike undead creatures, can’t be destroyed or commanded. All other rules pertaining to turning apply. The number of times per day the cleric can make a turning attempt (3 + Cha modifier) does not increase.
+
+_Outsider:_ The cleric gains the supernatural ability to affect outsiders. This ability works just like turning undead and magical beasts, except the creature type is outsider. Outsiders, unlike undead creatures, can’t be destroyed or commanded. All other rules pertaining to turning apply. The number of times per day the cleric can make a turning attempt (3 + Cha modifier) does not increase.
 
 {% include starting-equipment-and-wealth-solar-system.html %}
 
 ## References
 
 - [The Cleric](/ClassesI#cleric)
+- [The Acolyte](/msrdadvancedclassesII#acolyte)
 
 ## Copyright Notice
 
