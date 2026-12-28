@@ -25,7 +25,7 @@ __Special:__ A character can take 10 when making a Sleight of Hand check, but ca
 
 A character can make an untrained Sleight of Hand check to conceal a weapon or object, but must always take 10.
 
-A character with the [Nimble](/msrdfeats#nimble-general) feat and at least 1 rank in this skill gets a +2 bonus on all Sleight of Hand checks.
+A character with the [Nimble](/msrdfeats#nimble) feat and at least 1 rank in this skill gets a +2 bonus on all Sleight of Hand checks.
 
 __Time:__ A Sleight of Hand check is an attack action.
 

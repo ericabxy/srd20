@@ -43,10 +43,14 @@ __Special:__ When several characters are listening to the same thing, the GM can
 
 A character can take 10 or take 20 when making a Listen check. Taking 20 means the character spends 1 minute attempting to hear something that may or may not be there to hear.
 
-A character with the [Alertness](/msrdfeats#alertness-general) feat gets a +2 bonus on all Listen checks.
+A character with the [Alertness](/msrdfeats#alertness) feat gets a +2 bonus on all Listen checks.
 
 A sleeping character can make Listen checks, but takes a --10 penalty on the checks.
 
 __Time:__ A Listen check is either a reaction (if called for by the GM) or a move action (if a character actively takes the time to try to hear something).
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

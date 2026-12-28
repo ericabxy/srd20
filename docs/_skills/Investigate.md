@@ -36,8 +36,12 @@ __Special:__ A character can take 10 when making an Investigate check, but canno
 
 Collecting evidence requires an evidence kit. If the character does not have the appropriate kit, the character takes a --4 penalty on his or her check.
 
-A character with the [Attentive](/msrdfeats#attentive-general) feat and at least 1 rank in this skill gets a +2 bonus on all Investigate checks.
+A character with the [Attentive](/msrdfeats#attentive) feat and at least 1 rank in this skill gets a +2 bonus on all Investigate checks.
 
 __Time:__ Analyzing a clue is a full-round action. Collecting evidence generally takes 1d4 minutes per object.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

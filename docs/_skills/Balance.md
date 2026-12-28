@@ -28,10 +28,14 @@ The character can attempt to charge across a precarious surface. Charging requir
 
 __Special:__ A character can take 10 when making a Balance check, but can't take 20.
 
-A character with the [Focused](/msrdfeats#focused-general) feat gets a +2 bonus on all Balance checks.
+A character with the [Focused](/msrdfeats#focused) feat gets a +2 bonus on all Balance checks.
 
 __Time:__ Balancing while moving one-half the character's speed is a move action.
 
 Accelerated movement, allowing the character to balance while moving his or her full speed, is also a move action.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

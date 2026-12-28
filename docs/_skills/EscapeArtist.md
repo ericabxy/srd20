@@ -30,8 +30,12 @@ __Try Again?:__ A character can make another check after a failed check if the c
 
 __Special:__ A character can take 10 on an Escape Artist check. A character can take 20 if he or she is not being actively opposed (a character can take 20 if he or she is tied up, even though it's an opposed check, because the opponent isn't actively opposing the character).
 
-A character with the [Nimble](/msrdfeats#nimble-general) feat gets a +2 bonus on all Escape Artist checks.
+A character with the [Nimble](/msrdfeats#nimble) feat gets a +2 bonus on all Escape Artist checks.
 
 __Time:__ Making a check to escape from being bound by ropes, handcuffs, or other restraints (except a grappler) requires 1 minute. Escaping a net is a full-round action. Squeezing through a tight space takes at least 1 minute, maybe longer, depending on the distance that must be crossed.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

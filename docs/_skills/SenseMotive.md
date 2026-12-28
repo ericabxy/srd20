@@ -15,7 +15,7 @@ __Try Again?:__ No, though the character may make a Sense Motive check for each 
 
 __Special:__ A character can take 10 when making a Sense Motive check, but can't take 20.
 
-A character with the [Attentive](/msrdfeats#attentive-general) feat gets a +2 bonus on all Sense Motive checks.
+A character with the [Attentive](/msrdfeats#attentive) feat gets a +2 bonus on all Sense Motive checks.
 
 A character can use Sense Motive to detect that a hidden message is being transmitted via the Bluff skill (DC equal to the bluff check result of the sender). If the character's check result beats the DC by 5 or more, the character understands the secret message as well. If the character's check fails by 5 or more, the character misinterprets the message in some fashion.
 

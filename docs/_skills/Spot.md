@@ -23,7 +23,7 @@ __Try Again?:__ A character can make a Spot check every time he or she has the o
 
 __Special:__ A character can take 10 or take 20 when making a Spot check.
 
-A character with the [Alertness](/msrdfeats#alertness-general) feat gets a +2 bonus on all Spot checks.
+A character with the [Alertness](/msrdfeats#alertness) feat gets a +2 bonus on all Spot checks.
 
 __Time:__ A Spot check is either a reaction (if called for by the GM) or a full-round action (if a character actively takes the time to try to notice something).
 

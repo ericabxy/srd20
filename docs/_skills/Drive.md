@@ -15,10 +15,14 @@ __Try Again?:__ Most driving checks have consequences for failure that make tryi
 
 __Special:__ A character can take 10 when driving, but can't take 20.
 
-A character with the [Vehicle Expert](/msrdfeats#vehicle-expert-general) feat gets a +2 bonus on all Drive checks.
+A character with the [Vehicle Expert](/msrdfeats#vehicle-expert-) feat gets a +2 bonus on all Drive checks.
 
-There is no penalty for operating a general-purpose motor vehicle. Other types of motor vehicles (heavy wheeled, powerboat, sailboat, ship, and tracked) require the corresponding [Surface Vehicle Operation](/msrdfeats#surface-vehicle-operation-general) feat, or the character takes a --4 penalty on Drive checks.
+There is no penalty for operating a general-purpose motor vehicle. Other types of motor vehicles (heavy wheeled, powerboat, sailboat, ship, and tracked) require the corresponding [Surface Vehicle Operation](/msrdfeats#surface-vehicle-operation) feat, or the character takes a --4 penalty on Drive checks.
 
 __Time:__ A Drive check is a move action.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

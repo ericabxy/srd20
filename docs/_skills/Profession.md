@@ -23,6 +23,10 @@ How many ranks a character has in the Profession skill (including ranks the char
 
 __Special:__ If the Gamemaker deems it appropriate, a character can add his or her Profession modifier when making a Reputation check to deal with a work- or career-related situation.
 
-Every time a character takes the [Windfall](/msrdfeats#windfall-general) feat, he or she gets a cumulative +1 bonus on all Profession checks.
+Every time a character takes the [Windfall](/msrdfeats#windfall) feat, he or she gets a cumulative +1 bonus on all Profession checks.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

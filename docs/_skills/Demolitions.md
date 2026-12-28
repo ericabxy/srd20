@@ -24,12 +24,16 @@ __Disarm Explosive Device:__ Disarming an explosive that has been set to go off 
 
 __Special:__ A character can take 10 when using the Demolitions skill, but can't take 20.
 
-A character with the [Cautious](/msrdfeats#cautious-general) feat and at least 1 rank in this skill gets a +2 bonus on all Demolitions checks.
+A character with the [Cautious](/msrdfeats#cautious) feat and at least 1 rank in this skill gets a +2 bonus on all Demolitions checks.
 
 A character without a demolitions kit takes a --4 penalty on Demolitions checks.
 
-Making an explosive requires the Craft (chemical) skill. See that skill description for details.
+Making an explosive requires the [Craft (chemical)](/msrdskillsi#craft-chemical-int-trainedonly) skill. See that skill description for details.
 
 __Time:__ Setting a detonator is usually a full-round action. Placing an explosive device takes 1 minute or more, depending on the scope of the job.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

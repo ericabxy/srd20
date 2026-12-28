@@ -75,8 +75,12 @@ __Special:__ A character can take 10 or take 20 when handling animals.
 
 An untrained character uses Charisma checks to handle and push animals, but he or she can't teach or train animals.
 
-A character with the [Animal Affinity](/msrdfeats#animal-affinity-general) feat and at least 1 rank in this skill gets a +2 bonus on all Handle Animal checks.
+A character with the [Animal Affinity](/msrdfeats#animal-affinity) feat and at least 1 rank in this skill gets a +2 bonus on all Handle Animal checks.
 
 __Time:__ See above. Teaching or training an animal takes a number of days. The character does not have to spend the entire time training the animal; 3 hours per day is enough. (Spending more than 3 hours per day does not reduce the number of days required.) The character cannot spread the days out; if the character does not complete the training during a period of consecutive days, the effort is wasted.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

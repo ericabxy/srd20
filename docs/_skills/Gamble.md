@@ -31,8 +31,12 @@ __Try Again?:__ No, unless the character wants to put up another stake.
 
 __Special:__ A character can't take 10 or take 20 when making a Gamble check.
 
-A character with the [Confident](/msrdfeats#confident-general) feat gets a +2 bonus on all Gamble checks.
+A character with the [Confident](/msrdfeats#confident) feat gets a +2 bonus on all Gamble checks.
 
 __Time:__ A Gamble check requires 1 hour.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

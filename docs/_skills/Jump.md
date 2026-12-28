@@ -136,10 +136,14 @@ __Special:__ Effects that increase a character's speed also increase the charact
 
 A character can take 10 when making a Jump check. If there is no danger associated with failing, the character can take 20.
 
-A character with the [Acrobatic](/msrdfeats#acrobatic-general) feat gets a +2 bonus on all Jump checks. A character with the [Run](/msrdfeats#run-general) feat gains a +2 competence bonus on Jump checks preceded by a 20-foot move.
+A character with the [Acrobatic](/msrdfeats#acrobatic) feat gets a +2 bonus on all Jump checks. A character with the [Run](/msrdfeats#run) feat gains a +2 competence bonus on Jump checks preceded by a 20-foot move.
 
 [Tumble](/Tumble) can provide a +2 synergy bonus on Jump checks (see Skill Synergy).
 
 __Time:__ Using the Jump skill is either a move action or a full-round action, depending on whether the character starts and completes the jump during a single move action or a full-round action.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

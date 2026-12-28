@@ -34,7 +34,7 @@ A character can take 10 while climbing, but can't take 20.
 
 A character without climbing gear takes a --4 penalty on Climb checks. At the GM's discretion, certain kinds of climbing attempts might require only a rope or some other implement, or even just one's hands and feet, rather than a full set of climbing gear to avoid the penalty.
 
-A character with the [Athletic](Athletic) feat gets a +2 bonus on all Climb checks.
+A character with the [Athletic](/msrdfeats#athletic) feat gets a +2 bonus on all Climb checks.
 
 | DC     | Example Wall or Surface or Task
 | ------ | -------------------------------
@@ -56,4 +56,8 @@ __Time:__ Climbing at one-half your speed is a full-round action. Moving half th
 
 Accelerated climbing, allowing the character to climb at his or her full speed, is a full-round action. A character can move half that far (one-half his or her speed) as a move action.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

@@ -46,8 +46,12 @@ Possessing the proper tools gives a character the best chance of succeeding on a
 
 A lock release gun can open a mechanical lock of cheap or average quality without a Disable Device check.
 
-A character with the [Cautious](/msrdfeats#cautious-general) feat and at least 1 rank in this skill gets a +2 bonus on all Disable Device checks.
+A character with the [Cautious](/msrdfeats#cautious) feat and at least 1 rank in this skill gets a +2 bonus on all Disable Device checks.
 
 __Time:__ Disabling a simple mechanical device is a full-round action. Intricate or complex devices require 2d4 rounds.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

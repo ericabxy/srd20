@@ -88,7 +88,7 @@ The DC to write a program is 20; the time required is 1 hour.
 __Operate Remote Device:__ Many devices are computer-operated via remote links. If the character has access to the computer that controls such systems, the character can either shut them off or change their operating parameters. The DC depends on the nature of the operation. If the character fails the check by 5 or more, the system immediately alerts its administrator that there has been an unauthorized use of the equipment. An alerted administrator may attempt to identify the character or cut off his or her access to the system.
 
 |  Type of Operation                                              |  DC    |  Time               |
-|-----------------------------------------------------------------|--------|---------------------|
+| --------------------------------------------------------------- | ------ | ------------------- |
 | Shut down passive remote (including cameras and door locks)     | 20     | 1 round per remote  |
 | Shut down active remote (including motion detectors and alarms) | 25     | 1 round per remote  |
 | Reset parameters                                                | 30     | 1 minute per remote |
@@ -100,8 +100,12 @@ __Operate Remote Device:__ Many devices are computer-operated via remote links. 
 
 __Special:__ A character can take 10 when using the Computer Use skill. A character can take 20 in some cases, but not in those that involve a penalty for failure. (A character cannot take 20 to defeat computer security or defend security.)
 
-A character with the [Gearhead](Gearhead) feat gets a +2 bonus on all Computer Use checks.
+A character with the [Gearhead](/msrdfeats#gearhead) feat gets a +2 bonus on all Computer Use checks.
 
 __Time:__ Computer Use requires at least a full-round action. The GM may determine that some tasks require several rounds, a few minutes, or longer, as described above.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

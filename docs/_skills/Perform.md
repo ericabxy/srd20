@@ -47,10 +47,12 @@ __Special:__ A character can take 10 when making a Perform check, but can't take
 
 A character without an appropriate instrument automatically fails any Perform (keyboard), Perform (percussion), Perform (stringed), or Perform (wind) check he or she attempts. At the GM's discretion, impromptu instruments may be employed, but the performer must take a --4 penalty on the check because his or her equipment, although usable, is inappropriate for the skill.
 
-Every time a character takes the Creative feat, he or she gets a +2 bonus on checks involving two Perform skills the character designates. See the feat description for more information.
+Every time a character takes the [Creative](/msrdfeats#creative) feat, he or she gets a +2 bonus on checks involving two Perform skills the character designates. See the feat description for more information.
 
 __Time:__ A Perform check usually requires at least several minutes to an hour or more.
 
 ## Copyright Notice
 
-{% include copying-msrd.html %}
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

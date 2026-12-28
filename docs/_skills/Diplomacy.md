@@ -9,17 +9,17 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 {% include skill-stats.html %}
 
-**Check:** A character can change others' attitudes with a successful check (see the table below. In negotiations, participants roll opposed Diplomacy checks to see who gains the advantage. Opposed checks also resolve cases where two advocates or diplomats plead opposing cases before a third party.
+__Check:__ A character can change others' attitudes with a successful check (see the table below. In negotiations, participants roll opposed Diplomacy checks to see who gains the advantage. Opposed checks also resolve cases where two advocates or diplomats plead opposing cases before a third party.
 
 Diplomacy can be used to influence a GM character's attitude. The GM chooses the character's initial attitude based on circumstances. Most of the time, the people the heroes meet are indifferent toward them, but a specific situation may call for a different initial attitude. The DCs given in the accompanying table show what it takes to change someone's attitude with the use of the Diplomacy skill. The character doesn't declare a specific outcome he or she is trying for; instead, make the check and compare the result to the table on the next page.
 
-**Try Again?:** Generally, trying again doesn't work. Even if the initial check succeeds, the other character can only be persuaded so far. If the initial check fails, the other character has probably become more firmly committed to his or her position, and trying again is futile.
+__Try Again?:__ Generally, trying again doesn't work. Even if the initial check succeeds, the other character can only be persuaded so far. If the initial check fails, the other character has probably become more firmly committed to his or her position, and trying again is futile.
 
-**Special:** A character can take 10 when making a Diplomacy check, but can't take 20.
+__Special:__ A character can take 10 when making a Diplomacy check, but can't take 20.
 
 A character with the Trustworthy feat gets a +2 bonus on all Diplomacy checks.
 
-**Time:** Diplomacy is at least a full-round action. The GM may determine that some negotiations require a longer period of time.
+__Time:__ Diplomacy is at least a full-round action. The GM may determine that some negotiations require a longer period of time.
 
 | Attitude    | Means                                | Possible Actions
 | ----------- | ------------------------------------ | --------------------
@@ -94,4 +94,8 @@ To bribe a character, make a Wealth check. Typical DCs are shown on below, but t
 | Informant      | 7
 | Police officer | 10
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

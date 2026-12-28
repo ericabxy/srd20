@@ -41,10 +41,14 @@ __Special:__ A character can take 10 or take 20 when establishing a disguise.
 
 A character without a disguise kit takes a --4 penalty on Disguise checks.
 
-A character with the [Deceptive](/msrdfeats#deceptive-general) feat gets a +2 bonus on all Disguise checks.
+A character with the [Deceptive](/msrdfeats#deceptive) feat gets a +2 bonus on all Disguise checks.
 
 A character can help someone else create a disguise for him or her, treating it as an aid another attempt.
 
 __Time:__ A Disguise check requires 1d4 &times;10 minutes of preparation. The GM makes [Spot](/Spot) checks for those who encounter the character immediately upon meeting the character and again each hour or day thereafter, depending on circumstances.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

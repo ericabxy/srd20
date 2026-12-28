@@ -23,7 +23,7 @@ A successful check removes the dazed, stunned, or unconscious condition from an 
 
 __Stabilize Dying Character (DC 15):__ With a medical kit, a character can tend to a character who is dying. As an attack action, a successful Treat Injury check stabilizes another character. The stabilized character regains no hit points, but he or she stops losing them. The character must have a medical kit to stabilize a dying character.
 
-__Surgery (DC 20):__ With a surgery kit, a character can conduct field surgery. This application of the Treat Injury skill carries a --4 penalty, which can be negated with the [Surgery](/msrdfeats#surgery-general) feat. Surgery requires 1d4 hours; if the patient is at negative hit points, add an additional hour for every point below 0 the patient has fallen.
+__Surgery (DC 20):__ With a surgery kit, a character can conduct field surgery. This application of the Treat Injury skill carries a --4 penalty, which can be negated with the [Surgery](/msrdfeats#surgery) feat. Surgery requires 1d4 hours; if the patient is at negative hit points, add an additional hour for every point below 0 the patient has fallen.
 
 Surgery restores 1d6 hit points for every character level of the patient (up to the patient's full normal total of hit points) with a successful skill check. Surgery can only be used successfully on a character once in a 24-hour period.
 
@@ -35,7 +35,7 @@ __Treat Poison (DC 15):__ A character can tend to a poisoned character. When a p
 
 __Try Again?:__ Yes, for restoring hit points, reviving dazed, stunned, or unconscious characters, stabilizing dying characters, and surgery. No, for all other uses of the skill.
 
-__Special:__ The [Surgery](/msrdfeats#surgery-general) feat gives a character the extra training he or she needs to use Treat Injury to help a wounded character by means of an operation.
+__Special:__ The [Surgery](/msrdfeats#surgery) feat gives a character the extra training he or she needs to use Treat Injury to help a wounded character by means of an operation.
 
 A character can take 10 when making a Treat Injury check. A character can take 20 only when restoring hit points or attempting to revive dazed, stunned, or unconscious characters.
 
@@ -43,7 +43,7 @@ Long-term care, restoring hit points, treating disease, treating poison, or stab
 
 A character can use the Treat Injury skill on his or herself only to restore hit points, treat disease, or treat poison. The character takes a --5 penalty on your check any time he or she treats his or herself.
 
-A character with the [Medical Expert](/msrdfeats#medical-expert-general) feat gets a +2 bonus on all Treat Injury checks.
+A character with the [Medical Expert](/msrdfeats#medical-expert) feat gets a +2 bonus on all Treat Injury checks.
 
 __Time:__ Treat Injury checks take different amounts of time based on the task at hand, as described above.
 

@@ -117,10 +117,14 @@ __Special:__ To forge documents and detect for­geries, one must be able to read
 
 A character can take 10 when making a Forgery check, but can't take 20.
 
-A character with the [Meticulous](/msrdfeats#meticulous-general) feat gets a +2 bonus on all Forgery checks.
+A character with the [Meticulous](/msrdfeats#meticulous) feat gets a +2 bonus on all Forgery checks.
 
 A character without a forgery kit takes a --4 penalty on Forgery checks.
 
 __Time:__ Forging a short, simple document takes about 1 minute. Longer or more complex documents take 1d4 minutes per page or longer.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

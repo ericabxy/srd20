@@ -30,8 +30,12 @@ __Try Again?:__ Yes, but it takes 1d4+1 hours for each check, and characters may
 
 __Special:__ A character can take 10 when making a Gather Information check, but cannot take 20.
 
-A character with the [Trustworthy](/msrdfeats#trustworthy-general) feat gets a +2 bonus on all Gather Information checks.
+A character with the [Trustworthy](/msrdfeats#trustworthy) feat gets a +2 bonus on all Gather Information checks.
 
 __Time:__ A Gather Information check takes 1d4+1 hours.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

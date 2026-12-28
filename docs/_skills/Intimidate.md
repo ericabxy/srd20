@@ -27,8 +27,12 @@ A character immune to fear effects can't be intimidated.
 
 A character may add a +2 bonus to his or her Intimidate check for every size category the character is larger than his or her target. Conversely, the character takes a --2 penalty to his or her check for every size category the character is smaller than his or her target.
 
-A character with the [Confident](/msrdfeats#confident-general) feat gets a +2 bonus on all Intimidate checks and on level checks to resist intimidation.
+A character with the [Confident](/msrdfeats#confident) feat gets a +2 bonus on all Intimidate checks and on level checks to resist intimidation.
 
 __Time:__ An Intimidate check is a full-round action.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

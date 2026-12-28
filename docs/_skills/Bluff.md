@@ -43,8 +43,12 @@ __Try Again?:__ Generally, a failed Bluff check makes the target too suspicious 
 
 __Special:__ A character can take 10 when making a bluff (except for feinting in combat), but can't take 20.
 
-A character with the [Deceptive](/msrdfeats#deceptive-general) feat gets a +2 bonus on all Bluff checks.
+A character with the [Deceptive](/msrdfeats#deceptive) feat gets a +2 bonus on all Bluff checks.
 
 __Time:__ A bluff takes at least 1 round (and is at least a full-round action) but can take much longer if the character tries something elaborate. Using Bluff as a feint in combat is an attack action.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

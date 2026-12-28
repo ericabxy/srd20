@@ -30,7 +30,7 @@ __Special:__ A character takes a penalty of --1 for every 5 pounds of gear he or
 
 A character can take 10 when making a Swim check, but can't take 20.
 
-A character with the [Athletic](/msrdfeats#athletic-general) feat gets a +2 bonus on all Swim checks.
+A character with the [Athletic](/msrdfeats#athletic) feat gets a +2 bonus on all Swim checks.
 
 __Time:__ A Swim check is either a move action or a full-round action, as described above.
 

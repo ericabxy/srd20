@@ -31,10 +31,14 @@ __Special:__ A character can take 10 or take 20 on a Repair check. When making a
 
 Repair requires an electrical tool kit, a mechanical tool kit, or a multipurpose tool, depending on the task. If the character do not have the appropriate tools, he or she takes a --4 penalty on the check.
 
-Craft (mechanical) or Craft (electronic) can provide a +2 synergy bonus on Repair checks made for mechanical or electronic devices (see Skill Synergy).
+[Craft (mechanical)](/msrdskillsi#craft-mechanical-int-trained-only) or [Craft (electronic)](/msrdskillsi#craft-electronic-int-trained-only) can provide a +2 synergy bonus on Repair checks made for mechanical or electronic devices (see Skill Synergy).
 
-A character with the [Gearhead](Gearhead) feat and at least 1 rank in this skill gets a +2 bonus on all Repair checks.
+A character with the [Gearhead](/msrdfeats#gearhead) feat and at least 1 rank in this skill gets a +2 bonus on all Repair checks.
 
 __Time:__ See the table for guidelines. A character can make a jury-rig repair as a full-round action, but the work only lasts until the end of the current encounter.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

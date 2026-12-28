@@ -19,10 +19,14 @@ __Try Again?:__ Yes.
 
 __Special:__ A character can take 10 or take 20 on a Research check.
 
-A character with the [Studious](Studious) feat gets a +2 bonus on all Research checks.
+A character with the [Studious](/msrdfeats#studious) feat gets a +2 bonus on all Research checks.
 
-[Computer Use](ComputerUse) can provide a +2 synergy bonus on a Research check when searching computer records for data (see [Skill Synergy](msrdskillsoverview#skill-synergy)).
+[Computer Use](/ComputerUse) can provide a +2 synergy bonus on a Research check when searching computer records for data (see [Skill Synergy](msrdskillsoverview#skill-synergy)).
 
 __Time:__ A Research check takes 1d4 hours.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

@@ -30,8 +30,12 @@ A character can use Navigate to determine his or her position on earth without t
 
 __Special:__ A character can take 10 when making a Navigate check. A character can take 20 only when determining his or her location, not when traveling.
 
-A character with the [Guide](/Guide) feat gets a +2 bonus on all Navigate checks.
+A character with the [Guide](/msrdfeats#guide) feat gets a +2 bonus on all Navigate checks.
 
 __Time:__ A Navigate check is a full-round action.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

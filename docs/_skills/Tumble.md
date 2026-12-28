@@ -25,7 +25,7 @@ __Special:__ A character with 5 or more ranks in Tumble gains a +3 dodge bonus t
 
 A character can take 10 when making a Tumble check, but can't take 20.
 
-A character with the [Acrobatic](/msrdfeats#acrobatic-general) feat and at least 1 rank in this skill gets a +2 bonus on all Tumble checks.
+A character with the [Acrobatic](/msrdfeats#acrobatic) feat and at least 1 rank in this skill gets a +2 bonus on all Tumble checks.
 
 __Time:__ A character can try to reduce damage from a fall as a reaction once per fall. A character can attempt to tumble as a free action that must be performed as part of a move action.
 

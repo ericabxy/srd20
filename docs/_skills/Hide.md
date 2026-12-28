@@ -37,8 +37,12 @@ __Tailing:__ A character can use Hide to tail a person in public. Using the skil
 
 __Special:__ A character can take 10 when making a Hide check, but can't take 20.
 
-A character with the [Stealthy](/msrdfeats#stealthy-general) feat gets a +2 bonus on all Hide checks.
+A character with the [Stealthy](/msrdfeats#stealthy) feat gets a +2 bonus on all Hide checks.
 
 __Time:__ A Hide check is an attack action.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.

@@ -17,7 +17,7 @@ __Guide with Knees (DC 5):__ The character can react instantly to guide his or h
 
 __Stay in Saddle (DC 5):__ The character can react instantly to try to avoid falling when his or her mount rears or bolts unexpectedly or when the character takes damage.
 
-__Fight while Mounted (DC 20):__ While in combat, the character can attempt to control a mount that is not trained in combat riding (see the [Handle Animal](HandleAnimal) skill). If the character succeeds, he or she uses only a move action, and the character can use his or her attack action to do something else. If the character fails, he or she can do nothing else that round. If the character fails by more than 5, he or she loses control of the animal.
+__Fight while Mounted (DC 20):__ While in combat, the character can attempt to control a mount that is not trained in combat riding (see the [Handle Animal](/HandleAnimal) skill). If the character succeeds, he or she uses only a move action, and the character can use his or her attack action to do something else. If the character fails, he or she can do nothing else that round. If the character fails by more than 5, he or she loses control of the animal.
 
 For animals trained in combat riding, the character does not need to make this check. Instead, the character can use his or her move action to have the animal perform a trick (commonly, to attack). The character can use his or her attack action normally.
 
@@ -33,8 +33,12 @@ __Special:__ If the character is riding bareback, he or she takes a --5 penalty 
 
 A character can take 10 when making a Ride check, but can't take 20.
 
-A character with the [Animal Affinity](AnimalAffinity) feat gets a +2 bonus on all Ride checks.
+A character with the [Animal Affinity](/msrdfeats#animal-affinity) feat gets a +2 bonus on all Ride checks.
 
 __Time:__ Ride is a move action, except when otherwise noted for the special tasks listed above.
 
-{% include copying-msrd.html %}
+## Copyright Notice
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+Modern System Reference Document Copyright 2002-2004, Wizards of the Coast, Inc.; Authors Bill Slavicsek, Jeff Grubb, Rich Redman, Charles Ryan, Eric Cagle, David Noonan, Stan!, Christopher Perkins, Rodney Thompson, and JD Wiker, based on material by Jonathan Tweet, Monte Cook, Skip Williams, Richard Baker, Peter Adkison, Bruce R. Cordell, John Tynes, Andy Collins, and JD Wiker.
