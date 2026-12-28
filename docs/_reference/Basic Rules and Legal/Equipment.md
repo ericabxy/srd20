@@ -1,9 +1,8 @@
 ---
-author: AKSmith
-date:   2003-07-02 13:23:00 -0800
-company: Wizards of the Coast
-category: Basic Rules and Legal
-title: Equipment
+author:   AKSmith
+company:  Wizards of the Coast
+date:     2003-07-02 13:23:00 -0800
+title:    Equipment
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
@@ -16,52 +15,129 @@ Assume a character owns at least one outfit of normal clothes. Pick any one of t
 
 ### COINS
 
-The most common coin is the gold piece (gp). A gold piece is worth 10
-silver pieces. Each silver piece is worth 10 copper pieces (cp). In
-addition to copper, silver, and gold coins, there are also platinum
-pieces (pp), which are each worth 10 gp.
+The most common coin is the gold piece (gp). A gold piece is worth 10 silver pieces. Each silver piece is worth 10 copper pieces (cp). In addition to copper, silver, and gold coins, there are also platinum pieces (pp), which are each worth 10 gp.
 
 The standard coin weighs about a third of an ounce (fifty to the pound).
 
-**Table: Coins** **————— Exchange Value ————**
-
-|                       | CP    | SP   | GP    | PP
-| --------------------- | ----- | ---- | ----- | --
-| Copper piece (cp) =   | 1     | 1/10 | 1/100 | 1/1,000
-| Silver piece (sp) =   | 10    | 1    | 1/10  | 1/100
-| Gold piece (gp) =     | 100   | 10   | 1     | 1/10
-| Platinum piece (pp) = | 1,000 | 100  | 10    | 1
+<table>
+  <caption id="table-coins">Table: Coins</caption>
+  <thead>
+    <tr>
+      <td rowspan="2"></td>
+      <th colspan="4">Exchange Value</th>
+    </tr>
+    <tr>
+      <th>CP</th>
+      <th>SP</th>
+      <th>GP</th>
+      <th>PP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Copper piece (cp) =</td>
+      <td>1</td>
+      <td>1/10</td>
+      <td>1/100</td>
+      <td>1/1,000</td>
+    </tr>
+    <tr>
+      <td>Silver piece (sp) =</td>
+      <td>10</td>
+      <td>1</td>
+      <td>1/10</td>
+      <td>1/100</td>
+    </tr>
+    <tr>
+      <td>Gold piece (gp) =</td>
+      <td>100</td>
+      <td>10</td>
+      <td>1</td>
+      <td>1/10</td>
+    </tr>
+    <tr>
+      <td>Platinum piece (pp) =</td>
+      <td>1,000</td>
+      <td>100</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
 
 ### WEALTH OTHER THAN COINS
 
-Merchants commonly exchange trade goods without using currency. As a
-means of comparison, some trade goods are detailed below.
+Merchants commonly exchange trade goods without using currency. As a means of comparison, some trade goods are detailed below.
 
-**Table: Trade Goods**
-
-| Cost   | Item
-| ------ | ----
-| 1 cp   | One pound of wheat
-| 2 cp   | One pound of flour, or one chicken
-| 1 sp   | One pound of iron
-| 5 sp   | One pound of tobacco or copper
-| 1 gp   | One pound of cinnamon, or one goat
-| 2 gp   | One pound of ginger or pepper, or one sheep
-| 3 gp   | One pig
-| 4 gp   | One square yard of linen
-| 5 gp   | One pound of salt or silver
-| 10 gp  | One square yard of silk, or one cow
-| 15 gp  | One pound of saffron or cloves, or one ox
-| 50 gp  | One pound of gold
-| 500 gp | One pound of platinum
+<table>
+  <caption id="table-trade-goods">Table: Trade Goods</caption>
+  <thead>
+    <tr>
+      <th>Cost</th>
+      <th>Item</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1 cp</td>
+      <td>One pound of wheat</td>
+    </tr>
+    <tr>
+      <td>2 cp</td>
+      <td>One pound of flour, or one chicken</td>
+    </tr>
+    <tr>
+      <td>1 sp</td>
+      <td>One pound of iron</td>
+    </tr>
+    <tr>
+      <td>5 sp</td>
+      <td>One pound of tobacco or copper</td>
+    </tr>
+    <tr>
+      <td>1 gp</td>
+      <td>One pound of cinnamon, or one goat</td>
+    </tr>
+    <tr>
+      <td>2 gp</td>
+      <td>One pound of ginger or pepper, or one sheep</td>
+    </tr>
+    <tr>
+      <td>3 gp</td>
+      <td>One pig</td>
+    </tr>
+    <tr>
+      <td>4 gp</td>
+      <td>One square yard of linen</td>
+    </tr>
+    <tr>
+      <td>5 gp</td>
+      <td>One pound of salt or silver</td>
+    </tr>
+    <tr>
+      <td>10 gp</td>
+      <td>One square yard of silk, or one cow</td>
+    </tr>
+    <tr>
+      <td>15 gp</td>
+      <td>One pound of saffron or cloves, or one ox</td>
+    </tr>
+    <tr>
+      <td>50 gp</td>
+      <td>One pound of gold</td>
+    </tr>
+    <tr>
+      <td>500 gp</td>
+      <td>One pound of platinum</td>
+    </tr>
+  </tbody>
+</table>
 
 ### SELLING LOOT
 
 In general, a character can sell something for half its listed price.
 
-Trade goods are the exception to the half-price rule. A trade good, in
-this sense, is a valuable good that can be easily exchanged almost as if
-it were cash itself.
+Trade goods are the exception to the half-price rule. A trade good, in this sense, is a valuable good that can be easily exchanged almost as if it were cash itself.
 
 ## WEAPONS
 
@@ -69,859 +145,1304 @@ it were cash itself.
 
 Weapons are grouped into several interlocking sets of categories.
 
-These categories pertain to what training is needed to become proficient
-in a weapon's use (simple, martial, or exotic), the weapon's usefulness
-either in close combat (melee) or at a distance (ranged, which includes
-both thrown and projectile weapons), its relative encumbrance (light,
-one-handed, or two-handed), and its size (Small, Medium, or Large).
+These categories pertain to what training is needed to become proficient in a weapon's use (simple, martial, or exotic), the weapon's usefulness either in close combat (melee) or at a distance (ranged, which includes both thrown and projectile weapons), its relative encumbrance (light, one-handed, or two-handed), and its size (Small, Medium, or Large).
 
-**Simple, Martial, and Exotic Weapons:** Anybody but a druid, monk,
-rogue, or wizard is proficient with all simple weapons. Barbarians,
-fighters, paladins, and rangers are proficient with all simple and all
-martial weapons. Characters of other classes are proficient with an
-assortment of mainly simple weapons and possibly also some martial or
-even exotic weapons. A character who uses a weapon with which he or she
-is not proficient takes a --4 penalty on attack rolls.
+**Simple, Martial, and Exotic Weapons:** Anybody but a druid, monk, rogue, or wizard is proficient with all simple weapons. Barbarians, fighters, paladins, and rangers are proficient with all simple and all martial weapons. Characters of other classes are proficient with an assortment of mainly simple weapons and possibly also some martial or even exotic weapons. A character who uses a weapon with which he or she is not proficient takes a --4 penalty on attack rolls.
 
-**Melee and Ranged Weapons:** Melee weapons are used for making melee
-attacks, though some of them can be thrown as well. Ranged weapons are
-thrown weapons or projectile weapons that are not effective in melee.
+**Melee and Ranged Weapons:** Melee weapons are used for making melee attacks, though some of them can be thrown as well. Ranged weapons are thrown weapons or projectile weapons that are not effective in melee.
 
-*Reach Weapons:* Glaives, guisarmes, lances, longspears, ranseurs,
-spiked chains, and whips are reach weapons. A reach weapon is a melee
-weapon that allows its wielder to strike at targets that aren't adjacent
-to him or her. Most reach double the wielder's natural reach, meaning
-that a typical Small or Medium wielder of such a weapon can attack a
-creature 10 feet away, but not a creature in an adjacent square. A
-typical Large character wielding a reach weapon of the appropriate size
-can attack a creature 15 or 20 feet away, but not adjacent creatures or
-creatures up to 10 feet away.
+*Reach Weapons:* Glaives, guisarmes, lances, longspears, ranseurs, spiked chains, and whips are reach weapons. A reach weapon is a melee weapon that allows its wielder to strike at targets that aren't adjacent to him or her. Most reach double the wielder's natural reach, meaning that a typical Small or Medium wielder of such a weapon can attack a creature 10 feet away, but not a creature in an adjacent square. A typical Large character wielding a reach weapon of the appropriate size can attack a creature 15 or 20 feet away, but not adjacent creatures or creatures up to 10 feet away.
 
-*Double Weapons:* Dire flails, dwarven urgroshes, gnome hooked hammers,
-orc double axes, quarterstaffs, and two-bladed swords are double
-weapons. A character can fight with both ends of a double weapon as if
-fighting with two weapons, but he or she incurs all the normal attack
-penalties associated with two-weapon combat, just as though the
-character were wielding a one-handed weapon and a light weapon.
+*Double Weapons:* Dire flails, dwarven urgroshes, gnome hooked hammers, orc double axes, quarterstaffs, and two-bladed swords are double weapons. A character can fight with both ends of a double weapon as if fighting with two weapons, but he or she incurs all the normal attack penalties associated with two-weapon combat, just as though the character were wielding a one-handed weapon and a light weapon.
 
-The character can also choose to use a double weapon two handed,
-attacking with only one end of it. A creature wielding a double weapon
-in one hand can't use it as a double weapon---only one end of the weapon
-can be used in any given round.
+The character can also choose to use a double weapon two handed, attacking with only one end of it. A creature wielding a double weapon in one hand can't use it as a double weapon---only one end of the weapon can be used in any given round.
 
-*Thrown Weapons:* Daggers, clubs, shortspears, spears, darts, javelins,
-throwing axes, light hammers, tridents, shuriken, and nets are thrown
-weapons. The wielder applies his or her Strength modifier to damage
-dealt by thrown weapons (except for splash weapons). It is possible to
-throw a weapon that isn't designed to be thrown (that is, a melee weapon
-that doesn't have a numeric entry in the Range Increment column on
-Table: Weapons), but a character who does so takes a --4 penalty on the
-attack roll. Throwing a light or one-handed weapon is a standard action,
-while throwing a two-handed weapon is a full-round action. Regardless of
-the type of weapon, such an attack scores a threat only on a natural
-roll of 20 and deals double damage on a critical hit. Such a weapon has
-a range increment of 10 feet.
+*Thrown Weapons:* Daggers, clubs, shortspears, spears, darts, javelins, throwing axes, light hammers, tridents, shuriken, and nets are thrown weapons. The wielder applies his or her Strength modifier to damage dealt by thrown weapons (except for splash weapons). It is possible to throw a weapon that isn't designed to be thrown (that is, a melee weapon that doesn't have a numeric entry in the Range Increment column on Table: Weapons), but a character who does so takes a --4 penalty on the attack roll. Throwing a light or one-handed weapon is a standard action, while throwing a two-handed weapon is a full-round action. Regardless of the type of weapon, such an attack scores a threat only on a natural roll of 20 and deals double damage on a critical hit. Such a weapon has a range increment of 10 feet.
 
-*Projectile Weapons:* Light crossbows, slings, heavy crossbows,
-shortbows, composite shortbows, longbows, composite longbows, hand
-crossbows, and repeating crossbows are projectile weapons. Most
-projectile weapons require two hands to use (see specific weapon
-descriptions). A character gets no Strength bonus on damage rolls with a
-projectile weapon unless it's a specially built composite shortbow,
-specially built composite longbow, or sling. If the character has a
-penalty for low Strength, apply it to damage rolls when he or she uses a
-bow or a sling.
+*Projectile Weapons:* Light crossbows, slings, heavy crossbows, shortbows, composite shortbows, longbows, composite longbows, hand crossbows, and repeating crossbows are projectile weapons. Most projectile weapons require two hands to use (see specific weapon descriptions). A character gets no Strength bonus on damage rolls with a projectile weapon unless it's a specially built composite shortbow, specially built composite longbow, or sling. If the character has a penalty for low Strength, apply it to damage rolls when he or she uses a bow or a sling.
 
-*Ammunition:* Projectile weapons use ammunition: arrows (for bows),
-bolts (for crossbows), or sling bullets (for slings). When using a bow,
-a character can draw ammunition as a free action; crossbows and slings
-require an action for reloading. Generally speaking, ammunition that
-hits its target is destroyed or rendered useless, while normal
-ammunition that misses has a 50% chance of being destroyed or lost.
+*Ammunition:* Projectile weapons use ammunition: arrows (for bows), bolts (for crossbows), or sling bullets (for slings). When using a bow, a character can draw ammunition as a free action; crossbows and slings require an action for reloading. Generally speaking, ammunition that hits its target is destroyed or rendered useless, while normal ammunition that misses has a 50% chance of being destroyed or lost.
 
-Although they are thrown weapons, shuriken are treated as ammunition for
-the purposes of drawing them, crafting masterwork or otherwise special
-versions of them (see Masterwork Weapons), and what happens to them
-after they are thrown.
+Although they are thrown weapons, shuriken are treated as ammunition for the purposes of drawing them, crafting masterwork or otherwise special versions of them (see Masterwork Weapons), and what happens to them after they are thrown.
 
-**Light, One-Handed, and Two-Handed Melee Weapons:** This designation is
-a measure of how much effort it takes to wield a weapon in combat. It
-indicates whether a melee weapon, when wielded by a character of the
-weapon's size category, is considered a light weapon, a one-handed
-weapon, or a two-handed weapon.
+**Light, One-Handed, and Two-Handed Melee Weapons:** This designation is a measure of how much effort it takes to wield a weapon in combat. It indicates whether a melee weapon, when wielded by a character of the weapon's size category, is considered a light weapon, a one-handed weapon, or a two-handed weapon.
 
-*Light:* A light weapon is easier to use in one's off hand than a
-one-handed weapon is, and it can be used while grappling. A light weapon
-is used in one hand. Add the wielder's Strength bonus (if any) to damage
-rolls for melee attacks with a light weapon if it's used in the primary
-hand, or one-half the wielder's Strength bonus if it's used in the off
-hand. Using two hands to wield a light weapon gives no advantage on
-damage; the Strength bonus applies as though the weapon were held in the
-wielder's primary hand only.
+*Light:* A light weapon is easier to use in one's off hand than a one-handed weapon is, and it can be used while grappling. A light weapon is used in one hand. Add the wielder's Strength bonus (if any) to damage rolls for melee attacks with a light weapon if it's used in the primary hand, or one-half the wielder's Strength bonus if it's used in the off hand. Using two hands to wield a light weapon gives no advantage on damage; the Strength bonus applies as though the weapon were held in the wielder's primary hand only.
 
 An unarmed strike is always considered a light weapon.
 
-*One-Handed:* A one-handed weapon can be used in either the primary hand
-or the off hand. Add the wielder's Strength bonus to damage rolls for
-melee attacks with a one-handed weapon if it's used in the primary hand,
-or 1/2 his or her Strength bonus if it's used in the off hand. If a
-one-handed weapon is wielded with two hands during melee combat, add
-1-1/2 times the character's Strength bonus to damage rolls.
+*One-Handed:* A one-handed weapon can be used in either the primary hand or the off hand. Add the wielder's Strength bonus to damage rolls for melee attacks with a one-handed weapon if it's used in the primary hand, or 1/2 his or her Strength bonus if it's used in the off hand. If a one-handed weapon is wielded with two hands during melee combat, add 1-1/2 times the character's Strength bonus to damage rolls.
 
-*Two-Handed:* Two hands are required to use a two-handed melee weapon
-effectively. Apply 1-1/2 times the character's Strength bonus to damage
-rolls for melee attacks with such a weapon.
+*Two-Handed:* Two hands are required to use a two-handed melee weapon effectively. Apply 1-1/2 times the character's Strength bonus to damage rolls for melee attacks with such a weapon.
 
-**Weapon Size:** Every weapon has a size category. This designation
-indicates the size of the creature for which the weapon was designed.
+**Weapon Size:** Every weapon has a size category. This designation indicates the size of the creature for which the weapon was designed.
 
-A weapon's size category isn't the same as its size as an object.
-Instead, a weapon's size category is keyed to the size of the intended
-wielder. In general, a light weapon is an object two size categories
-smaller than the wielder, a one-handed weapon is an object one size
-category smaller than the wielder, and a two-handed weapon is an object
-of the same size category as the wielder.
+A weapon's size category isn't the same as its size as an object. Instead, a weapon's size category is keyed to the size of the intended wielder. In general, a light weapon is an object two size categories smaller than the wielder, a one-handed weapon is an object one size category smaller than the wielder, and a two-handed weapon is an object of the same size category as the wielder.
 
-*Inappropriately Sized Weapons:* A creature can't make optimum use of a
-weapon that isn't properly sized for it. A cumulative --2 penalty
-applies on attack rolls for each size category of difference between the
-size of its intended wielder and the size of its actual wielder. If the
-creature isn't proficient with the weapon a --4 nonproficiency penalty
-also applies.
+*Inappropriately Sized Weapons:* A creature can't make optimum use of a weapon that isn't properly sized for it. A cumulative --2 penalty applies on attack rolls for each size category of difference between the size of its intended wielder and the size of its actual wielder. If the creature isn't proficient with the weapon a --4 nonproficiency penalty also applies.
 
-The measure of how much effort it takes to use a weapon (whether the
-weapon is designated as a light, one-handed, or two-handed weapon for a
-particular wielder) is altered by one step for each size category of
-difference between the wielder's size and the size of the creature for
-which the weapon was designed. If a weapon's designation would be
-changed to something other than light, one-handed, or two-handed by this
-alteration, the creature can't wield the weapon at all.
+The measure of how much effort it takes to use a weapon (whether the weapon is designated as a light, one-handed, or two-handed weapon for a particular wielder) is altered by one step for each size category of difference between the wielder's size and the size of the creature for which the weapon was designed. If a weapon's designation would be changed to something other than light, one-handed, or two-handed by this alteration, the creature can't wield the weapon at all.
 
-**Improvised Weapons:** Sometimes objects not crafted to be weapons
-nonetheless see use in combat. Because such objects are not designed for
-this use, any creature that uses one in combat is considered to be
-nonproficient with it and takes a --4 penalty on attack rolls made with
-that object. To determine the size category and appropriate damage for
-an improvised weapon, compare its relative size and damage potential to
-the weapon list to find a reasonable match. An improvised weapon scores
-a threat on a natural roll of 20 and deals double damage on a critical
-hit. An improvised thrown weapon has a range increment of 10 feet.
+**Improvised Weapons:** Sometimes objects not crafted to be weapons nonetheless see use in combat. Because such objects are not designed for this use, any creature that uses one in combat is considered to be nonproficient with it and takes a --4 penalty on attack rolls made with that object. To determine the size category and appropriate damage for an improvised weapon, compare its relative size and damage potential to the weapon list to find a reasonable match. An improvised weapon scores a threat on a natural roll of 20 and deals double damage on a critical hit. An improvised thrown weapon has a range increment of 10 feet.
 
 ### WEAPON QUALITIES
 
-Here is the format for weapon entries (given as column headings on
-Table: Weapons, below).
+Here is the format for weapon entries (given as column headings on Table: Weapons, below).
 
-**Cost:** This value is the weapon's cost in gold pieces (gp) or silver
-pieces (sp). The cost includes miscellaneous gear that goes with the
-weapon.
+**Cost:** This value is the weapon's cost in gold pieces (gp) or silver pieces (sp). The cost includes miscellaneous gear that goes with the weapon.
 
-This cost is the same for a Small or Medium version of the weapon. A
-Large version costs twice the listed price.
+This cost is the same for a Small or Medium version of the weapon. A Large version costs twice the listed price.
 
-**Damage:** The Damage columns give the damage dealt by the weapon on a
-successful hit. The column labeled "Dmg (S)" is for Small weapons. The
-column labeled "Dmg (M)" is for Medium weapons. If two damage ranges are
-given then the weapon is a double weapon. Use the second damage figure
-given for the double weapon's extra attack. Table: Tiny and Large Weapon
-Damage gives weapon damage values for weapons of those sizes.
+**Damage:** The Damage columns give the damage dealt by the weapon on a successful hit. The column labeled "Dmg (S)" is for Small weapons. The column labeled "Dmg (M)" is for Medium weapons. If two damage ranges are given then the weapon is a double weapon. Use the second damage figure given for the double weapon's extra attack. Table: Tiny and Large Weapon Damage gives weapon damage values for weapons of those sizes.
 
-**Table: Tiny and Large Weapon Damage**
+<table>
+  <caption id="table-trade-goods">Table: Tiny and Large Weapon Damage</caption>
+  <thead>
+    <tr>
+      <th>Medium Weapon Damage</th>
+      <th>Tiny Weapon Damage</th>
+      <th>Large Weapon Damage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1d2</td>
+      <td>—</td>
+      <td>1d3</td>
+    </tr>
+    <tr>
+      <td>1d3</td>
+      <td>1</td>
+      <td>1d4</td>
+    </tr>
+    <tr>
+      <td>1d4</td>
+      <td>1d2</td>
+      <td>1d6</td>
+    </tr>
+    <tr>
+      <td>1d6</td>
+      <td>1d3</td>
+      <td>1d8</td>
+    </tr>
+    <tr>
+      <td>1d8</td>
+      <td>1d4</td>
+      <td>2d6</td>
+    </tr>
+    <tr>
+      <td>1d10</td>
+      <td>1d6</td>
+      <td>2d8</td>
+    </tr>
+    <tr>
+      <td>1d12</td>
+      <td>1d8</td>
+      <td>3d6</td>
+    </tr>
+    <tr>
+      <td>2d4</td>
+      <td>1d4</td>
+      <td>2d6</td>
+    </tr>
+    <tr>
+      <td>2d6</td>
+      <td>1d8</td>
+      <td>3d6</td>
+    </tr>
+    <tr>
+      <td>2d8</td>
+      <td>1d10</td>
+      <td>3d8</td>
+    </tr>
+    <tr>
+      <td>2d10</td>
+      <td>2d6</td>
+      <td>4d8</td>
+    </tr>
+  </tbody>
+</table>
 
-| Medium Weapon Damage | Tiny Weapon Damage | Large Weapon Damage
-| -------------------- | ------------------ | -------------------
-| 1d2                  | —                  | 1d3
-| 1d3                  | 1                  | 1d4
-| 1d4                  | 1d2                | 1d6
-| 1d6                  | 1d3                | 1d8
-| 1d8                  | 1d4                | 2d6
-| 1d10                 | 1d6                | 2d8
-| 1d12                 | 1d8                | 3d6
-| 2d4                  | 1d4                | 2d6
-| 2d6                  | 1d8                | 3d6
-| 2d8                  | 1d10               | 3d8
-| 2d10                 | 2d6                | 4d8
+**Critical:** The entry in this column notes how the weapon is used with the rules for critical hits. When your character scores a critical hit, roll the damage two, three, or four times, as indicated by its critical multiplier (using all applicable modifiers on each roll), and add all the results together.
 
-**Critical:** The entry in this column notes how the weapon is used with
-the rules for critical hits. When your character scores a critical hit,
-roll the damage two, three, or four times, as indicated by its critical
-multiplier (using all applicable modifiers on each roll), and add all
-the results together.
-
-*Exception:* Extra damage over and above a weapon's normal damage is not
-multiplied when you score a critical hit.
+*Exception:* Extra damage over and above a weapon's normal damage is not multiplied when you score a critical hit.
 
 x*2:* The weapon deals double damage on a critical hit.
 
 x*3:* The weapon deals triple damage on a critical hit.
 
-x*3/*x*4:* One head of this double weapon deals triple damage on a
-critical hit. The other head deals quadruple damage on a critical hit.
+x*3/*x*4:* One head of this double weapon deals triple damage on a critical hit. The other head deals quadruple damage on a critical hit.
 
 x*4:* The weapon deals quadruple damage on a critical hit.
 
-*19--20/*x*2:* The weapon scores a threat on a natural roll of 19 or 20
-(instead of just 20) and deals double damage on a critical hit. (The
-weapon has a threat range of 19--20.)
+*19--20/*x*2:* The weapon scores a threat on a natural roll of 19 or 20 (instead of just 20) and deals double damage on a critical hit. (The weapon has a threat range of 19--20.)
 
-*18--20/*x*2:* The weapon scores a threat on a natural roll of 18, 19,
-or 20 (instead of just 20) and deals double damage on a critical hit.
-(The weapon has a threat range of 18--20.)
+*18--20/*x*2:* The weapon scores a threat on a natural roll of 18, 19, or 20 (instead of just 20) and deals double damage on a critical hit. (The weapon has a threat range of 18--20.)
 
-**Range Increment:** Any attack at less than this distance is not
-penalized for range. However, each full range increment imposes a
-cumulative --2 penalty on the attack roll. A thrown weapon has a maximum
-range of five range increments. A projectile weapon can shoot out to ten
-range increments.
+**Range Increment:** Any attack at less than this distance is not penalized for range. However, each full range increment imposes a cumulative --2 penalty on the attack roll. A thrown weapon has a maximum range of five range increments. A projectile weapon can shoot out to ten range increments.
 
-**Weight:** This column gives the weight of a Medium version of the
-weapon. Halve this number for Small weapons and double it for Large
-weapons.
+**Weight:** This column gives the weight of a Medium version of the weapon. Halve this number for Small weapons and double it for Large weapons.
 
-**Type:** Weapons are classified according to the type of damage they
-deal: bludgeoning, piercing, or slashing. Some monsters may be resistant
-or immune to attacks from certain types of weapons.
+**Type:** Weapons are classified according to the type of damage they deal: bludgeoning, piercing, or slashing. Some monsters may be resistant or immune to attacks from certain types of weapons.
 
-Some weapons deal damage of multiple types. If a weapon is of two types,
-the damage it deals is not half one type and half another; all of it is
-both types. Therefore, a creature would have to be immune to both types
-of damage to ignore any of the damage from such a weapon.
+Some weapons deal damage of multiple types. If a weapon is of two types, the damage it deals is not half one type and half another; all of it is both types. Therefore, a creature would have to be immune to both types of damage to ignore any of the damage from such a weapon.
 
-In other cases, a weapon can deal either of two types of damage. In a
-situation when the damage type is significant, the wielder can choose
-which type of damage to deal with such a weapon.
+In other cases, a weapon can deal either of two types of damage. In a situation when the damage type is significant, the wielder can choose which type of damage to deal with such a weapon.
 
-**Special:** Some weapons have special features. See the weapon
-descriptions for details.
+**Special:** Some weapons have special features. See the weapon descriptions for details.
 
 ### WEAPON DESCRIPTIONS
 
-| Table: Weapons
-| Simple Weapons          | Cost  | Dmg (S) | Dmg (M) | Critical | Range Increment | Weight¹ | Type²
-| ----------------------- | ----- | ------- | ------- | -------- | --------------- | ------- | -----
-| *Unarmed Attacks*
-| Gauntlet                | 2 gp  | 1d2     | 1d3     | x2       | —               | 1 lb.   | Bludgeoning
-| Unarmed strike          | —     | 1d23    | 1d33    | x2       | —               | —       | Bludgeoning
-| *Light Melee Weapons*
-| Dagger                  | 2 gp  | 1d3     | 1d4     | 19–20/x2 | 10 ft.          | 1 lb.   | Piercing or slashing
-| Dagger, punching        | 2 gp  | 1d3     | 1d4     | x3       | —               | 1 lb.   | Piercing
-| Gauntlet, spiked        | 5 gp  | 1d3     | 1d4     | x2       | —               | 1 lb.   | Piercing
-| Mace, light             | 5 gp  | 1d4     | 1d6     | x2       | —               | 4 lb.   | Bludgeoning
-| Sickle                  | 6 gp  | 1d4     | 1d6     | x2       | —               | 2 lb.   | Slashing
-| *One-Handed Melee Weapons*
-| Club                    | —     | 1d4     | 1d6     | x2       | 10 ft.          | 3 lb.   | Bludgeoning
-| Mace, heavy             | 12 gp | 1d6     | 1d8     | x2       | —               | 8 lb.   | Bludgeoning
-| Morningstar             | 8 gp  | 1d6     | 1d8     | x2       | —               | 6 lb.   | Bludgeoning and piercing
-| Shortspear              | 1 gp  | 1d4     | 1d6     | x2       | 20 ft.          | 3 lb.   | Piercing
-| *Two-Handed Melee Weapons*
-| Longspear⁴              | 5 gp  | 1d6     | 1d8     | x3       | —               | 9 lb.   | Piercing
-| Quarterstaff⁵           | —     | 1d4/1d4 | 1d6/1d6 | x2       | —               | 4 lb.   | Bludgeoning
-| Spear                   | 2 gp  | 1d6     | 1d8     | x3       | 20 ft.          | 6 lb.   | Piercing
-| *Ranged Weapons*
-| Crossbow, heavy         | 50 gp | 1d8     | 1d10    | 19–20/x2 | 120 ft.         | 8 lb.   | Piercing
-| ...Bolts, crossbow (10) | 1 gp  | —       | —       | —        | —               | 1 lb.   | —
-| Crossbow, light         | 35 gp | 1d6     | 1d8     | 19–20/x2 | 80 ft.          | 4 lb.   | Piercing
-| ...Bolts, crossbow (10) | 1 gp  | —       | —       | —        | —               | 1 lb.   | —
-| Dart                    | 5 sp  | 1d3     | 1d4     | x2       | 20 ft.          | 1/2 lb. | Piercing
-| Javelin                 | 1 gp  | 1d4     | 1d6     | x2       | 30 ft.          | 2 lb.   | Piercing
-| Sling                   | —     | 1d3     | 1d4     | x2       | 50 ft.          | 0 lb.   | Bludgeoning
-| ...Bullets, sling (10)  | 1 sp  | —       | —       | —        | —               | 5 lb.   | —
+<table>
+  <caption id="table-weapons">Table: Weapons</caption>
+  <thead>
+    <tr>
+      <th>Simple Weapons</th>
+      <th>Cost</th>
+      <th>Dmg (S)</th>
+      <th>Dmg (M)</th>
+      <th>Critical</th>
+      <th>Range Increment</th>
+      <th>Weight<sup>1</sup></th>
+      <th>Type<sup>2</sup></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="8"><em>Unarmed Attacks</em></td>
+    </tr>
+    <tr>
+      <td>Gauntlet</td>
+      <td>2 gp</td>
+      <td>1d2</td>
+      <td>1d3</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>1 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Unarmed strike</td>
+      <td>—</td>
+      <td>1d2<sup>3</sup></td>
+      <td>1d3<sup>3</sup></td>
+      <td>x2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td colspan="8"><em>Light Melee Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Dagger</td>
+      <td>2 gp</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>19–20/x2</td>
+      <td>10 ft.</td>
+      <td>1 lb.</td>
+      <td>Piercing or slashing</td>
+    </tr>
+    <tr>
+      <td>Dagger, punching</td>
+      <td>2 gp</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>1 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Gauntlet, spiked</td>
+      <td>5 gp</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>1 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Mace, light</td>
+      <td>5 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>4 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Sickle</td>
+      <td>6 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>2 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td colspan="8"><em>One-Handed Melee Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Club</td>
+      <td>—</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x2</td>
+      <td>10 ft.</td>
+      <td>3 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Mace, heavy</td>
+      <td>12 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>8 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Morningstar</td>
+      <td>8 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>6 lb.</td>
+      <td>Bludgeoning and piercing</td>
+    </tr>
+    <tr>
+      <td>Shortspear</td>
+      <td>1 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x2</td>
+      <td>20 ft.</td>
+      <td>3 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td colspan="8"><em>Two-Handed Melee Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Longspear<sup>4</sup></td>
+      <td>5 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>9 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Quarterstaff<sup>5</sup></td>
+      <td>—</td>
+      <td>1d4/1d4</td>
+      <td>1d6/1d6</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>4 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Spear</td>
+      <td>2 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>x3</td>
+      <td>20 ft.</td>
+      <td>6 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td colspan="8"><em>Ranged Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Crossbow, heavy</td>
+      <td>50 gp</td>
+      <td>1d8</td>
+      <td>1d10</td>
+      <td>19–20/x2</td>
+      <td>120 ft.</td>
+      <td>8 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>&emsp;Bolts, crossbow (10)</td>
+      <td>1 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>1 lb.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Crossbow, light</td>
+      <td>35 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>19–20/x2</td>
+      <td>80 ft.</td>
+      <td>4 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>&emsp;Bolts, crossbow (10)</td>
+      <td>1 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>1 lb.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Dart</td>
+      <td>5 sp</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>x2</td>
+      <td>20 ft.</td>
+      <td>1/2 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Javelin</td>
+      <td>1 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x2</td>
+      <td>30 ft.</td>
+      <td>2 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Sling</td>
+      <td>—</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>x2</td>
+      <td>50 ft.</td>
+      <td>0 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>&emsp;Bullets, sling (10)</td>
+      <td>1 sp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>5 lb.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Martial Weapons</th>
+      <th>Cost</th>
+      <th>Dmg (S)</th>
+      <th>Dmg (M)</th>
+      <th>Critical</th>
+      <th>Range Increment</th>
+      <th>Weight<sup>1</sup></th>
+      <th>Type<sup>2</sup></th>
+    </tr>
+    <tr>
+      <td colspan="8"><em>Light Melee Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Axe, throwing</td>
+      <td>8 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x2</td>
+      <td>10 ft.</td>
+      <td>2 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Hammer, light</td>
+      <td>1 gp</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>x2</td>
+      <td>20 ft.</td>
+      <td>2 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Handaxe</td>
+      <td>6 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>3 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Kukri</td>
+      <td>8 gp</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>18–20/x2</td>
+      <td>—</td>
+      <td>2 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Pick, light</td>
+      <td>4 gp</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>x4</td>
+      <td>—</td>
+      <td>3 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Sap</td>
+      <td>1 gp</td>
+      <td>1d43</td>
+      <td>1d63</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>2 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Shield, light</td>
+      <td>special</td>
+      <td>1d2</td>
+      <td>1d3</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>special</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Spiked armor</td>
+      <td>special</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>special</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Spiked shield, light</td>
+      <td>special</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>special</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Sword, short</td>
+      <td>10 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>19–20/x2</td>
+      <td>—</td>
+      <td>2 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td colspan="8"><em>One-Handed Melee Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Battleaxe</td>
+      <td>10 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>6 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Flail</td>
+      <td>8 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>5 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Longsword</td>
+      <td>15 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>19–20/x2</td>
+      <td>—</td>
+      <td>4 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Pick, heavy</td>
+      <td>8 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x4</td>
+      <td>—</td>
+      <td>6 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Rapier</td>
+      <td>20 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>18–20/x2</td>
+      <td>—</td>
+      <td>2 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Scimitar</td>
+      <td>15 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>18–20/x2</td>
+      <td>—</td>
+      <td>4 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Shield, heavy</td>
+      <td>special</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>special</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Spiked shield, heavy</td>
+      <td>special</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>special</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Trident</td>
+      <td>15 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>x2</td>
+      <td>10 ft.</td>
+      <td>4 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Warhammer</td>
+      <td>12 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>5 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td colspan="8"><em>Two-Handed Melee Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Falchion</td>
+      <td>75 gp</td>
+      <td>1d6</td>
+      <td>2d4</td>
+      <td>18–20/x2</td>
+      <td>—</td>
+      <td>8 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Glaive<sup>4</sup></td>
+      <td>8 gp</td>
+      <td>1d8</td>
+      <td>1d10</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>10 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Greataxe</td>
+      <td>20 gp</td>
+      <td>1d10</td>
+      <td>1d12</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>12 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Greatclub</td>
+      <td>5 gp</td>
+      <td>1d8</td>
+      <td>1d10</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>8 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Flail, heavy</td>
+      <td>15 gp</td>
+      <td>1d8</td>
+      <td>1d10</td>
+      <td>19–20/x2</td>
+      <td>—</td>
+      <td>10 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Greatsword</td>
+      <td>50 gp</td>
+      <td>1d10</td>
+      <td>2d6</td>
+      <td>19–20/x2</td>
+      <td>—</td>
+      <td>8 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Guisarme<sup>4</sup></td>
+      <td>9 gp</td>
+      <td>1d6</td>
+      <td>2d4</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>12 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Halberd</td>
+      <td>10 gp</td>
+      <td>1d8</td>
+      <td>1d10</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>12 lb.</td>
+      <td>Piercing or slashing</td>
+    </tr>
+    <tr>
+      <td>Lance<sup>4</sup></td>
+      <td>10 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>10 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Ranseur<sup>4</sup></td>
+      <td>10 gp</td>
+      <td>1d6</td>
+      <td>2d4</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>12 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Scythe</td>
+      <td>18 gp</td>
+      <td>1d6</td>
+      <td>2d4</td>
+      <td>x4</td>
+      <td>—</td>
+      <td>10 lb.</td>
+      <td>Piercing or slashing</td>
+    </tr>
+    <tr>
+      <td colspan="8"><em>Ranged Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Longbow</td>
+      <td>75 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>x3</td>
+      <td>100 ft.</td>
+      <td>3 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>&emsp;Arrows (20)</td>
+      <td>1 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>3 lb.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Longbow, composite</td>
+      <td>100 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>x3</td>
+      <td>110 ft.</td>
+      <td>3 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>&emsp;Arrows (20)</td>
+      <td>1 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>3 lb.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Shortbow</td>
+      <td>30 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x3</td>
+      <td>60 ft.</td>
+      <td>2 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>&emsp;Arrows (20)</td>
+      <td>1 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>3 lb.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Shortbow, composite</td>
+      <td>75 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x3</td>
+      <td>70 ft.</td>
+      <td>2 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>&emsp;Arrows (20)</td>
+      <td>1 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>3 lb.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Exotic Weapons</th>
+      <th>Cost</th>
+      <th>Dmg (S)</th>
+      <th>Dmg (M)</th>
+      <th>Critical</th>
+      <th>Range Increment</th>
+      <th>Weight<sup>1</sup></th>
+      <th>Type<sup>2</sup></th>
+    </tr>
+    <tr>
+      <td colspan="8"><em>Light Melee Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Kama</td>
+      <td>2 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>2 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Nunchaku</td>
+      <td>2 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>2 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Sai</td>
+      <td>1 gp</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>x2</td>
+      <td>10 ft.</td>
+      <td>1 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Siangham</td>
+      <td>3 gp</td>
+      <td>1d4</td>
+      <td>1d6</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>1 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td colspan="8"><em>One-Handed Melee Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Sword, bastard</td>
+      <td>35 gp</td>
+      <td>1d8</td>
+      <td>1d10</td>
+      <td>19–20/x2</td>
+      <td>—</td>
+      <td>6 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Waraxe, dwarven</td>
+      <td>30 gp</td>
+      <td>1d8</td>
+      <td>1d10</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>8 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Whip<sup>4</sup></td>
+      <td>1 gp</td>
+      <td>1d23</td>
+      <td>1d33</td>
+      <td>x2</td>
+      <td></td>
+      <td>2 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td colspan="8"><em>Two-Handed Melee Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Axe, orc double<sup>5</sup></td>
+      <td>60 gp</td>
+      <td>1d6/1d6</td>
+      <td>1d8/1d8</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>15 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Chain, spiked<sup>4</sup></td>
+      <td>25 gp</td>
+      <td>1d6</td>
+      <td>2d4</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>10 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>Flail, dire<sup>5</sup></td>
+      <td>90 gp</td>
+      <td>1d6/1d6</td>
+      <td>1d8/1d8</td>
+      <td>x2</td>
+      <td>—</td>
+      <td>10 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Hammer, gnome hooked<sup>5</sup></td>
+      <td>20 gp</td>
+      <td>1d6/1d4</td>
+      <td>1d8/1d6</td>
+      <td>x3/x4</td>
+      <td>—</td>
+      <td>6 lb.</td>
+      <td>Bludgeoning and piercing</td>
+    </tr>
+    <tr>
+      <td>Sword, two-bladed<sup>5</sup></td>
+      <td>100 gp</td>
+      <td>1d6/1d6</td>
+      <td>1d8/1d8</td>
+      <td>19–20/x2</td>
+      <td>—</td>
+      <td>10 lb.</td>
+      <td>Slashing</td>
+    </tr>
+    <tr>
+      <td>Urgrosh, dwarven<sup>5</sup></td>
+      <td>50 gp</td>
+      <td>1d6/1d4</td>
+      <td>1d8/1d6</td>
+      <td>x3</td>
+      <td>—</td>
+      <td>12 lb.</td>
+      <td>Slashing or piercing</td>
+    </tr>
+    <tr>
+      <td colspan="8"><em>Ranged Weapons</em></td>
+    </tr>
+    <tr>
+      <td>Bolas</td>
+      <td>5 gp</td>
+      <td>1d33</td>
+      <td>1d43</td>
+      <td>x2</td>
+      <td>10 ft.</td>
+      <td>2 lb.</td>
+      <td>Bludgeoning</td>
+    </tr>
+    <tr>
+      <td>Crossbow, hand</td>
+      <td>100 gp</td>
+      <td>1d3</td>
+      <td>1d4</td>
+      <td>19–20/x2</td>
+      <td>30 ft.</td>
+      <td>2 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>&emsp;Bolts (10)</td>
+      <td>1 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>1 lb.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Crossbow, repeating heavy</td>
+      <td>400 gp</td>
+      <td>1d8</td>
+      <td>1d10</td>
+      <td>19–20/x2</td>
+      <td>120 ft.</td>
+      <td>12 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>&emsp;Bolts (5)</td>
+      <td>1 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>1 lb.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Crossbow, repeating light</td>
+      <td>250 gp</td>
+      <td>1d6</td>
+      <td>1d8</td>
+      <td>19–20/x2</td>
+      <td>80 ft.</td>
+      <td>6 lb.</td>
+      <td>Piercing</td>
+    </tr>
+    <tr>
+      <td>&emsp;Bolts (5)</td>
+      <td>1 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>1 lb.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Net</td>
+      <td>20 gp</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>10 ft.</td>
+      <td>6 lb.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Shuriken (5)</td>
+      <td>1 gp</td>
+      <td>1</td>
+      <td>1d2</td>
+      <td>x2</td>
+      <td>10 ft.</td>
+      <td>1/2 lb.</td>
+      <td>Piercing</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="8">1 Weight figures are for Medium weapons. A Small weapon weighs half as much, and a Large weapon weighs twice as much.</td>
+    </tr>
+    <tr>
+      <td colspan="8">2 When two types are given, the weapon is both types if the entry specifies “and,” or either type (player’s choice at time of attack) if the entry specifies “or.”</td>
+    </tr>
+    <tr>
+      <td colspan="8">3 The weapon deals nonlethal damage rather than lethal damage.</td>
+    </tr>
+    <tr>
+      <td colspan="8">4 Reach weapon.</td>
+    </tr>
+    <tr>
+      <td colspan="8">5 Double weapon.</td>
+    </tr>
+  </tfoot>
+</table>
 
-| Martial Weapons      | Cost    | Dmg (S) | Dmg (M) | Critical | Range Increment | Weight¹ | Type²
-| -------------------- | ------- | ------- | ------- | -------- | --------------- | ------- | -----
-| *Light Melee Weapons*
-| Axe, throwing        | 8 gp    | 1d4     | 1d6     | x2       | 10 ft.          | 2 lb.   | Slashing
-| Hammer, light        | 1 gp    | 1d3     | 1d4     | x2       | 20 ft.          | 2 lb.   | Bludgeoning
-| Handaxe              | 6 gp    | 1d4     | 1d6     | x3       | —               | 3 lb.   | Slashing
-| Kukri                | 8 gp    | 1d3     | 1d4     | 18–20/x2 | —               | 2 lb.   | Slashing
-| Pick, light          | 4 gp    | 1d3     | 1d4     | x4       | —               | 3 lb.   | Piercing
-| Sap                  | 1 gp    | 1d43    | 1d63    | x2       | —               | 2 lb.   | Bludgeoning
-| Shield, light        | special | 1d2     | 1d3     | x2       | —               | special | Bludgeoning
-| Spiked armor         | special | 1d4     | 1d6     | x2       | —               | special | Piercing
-| Spiked shield, light | special | 1d3     | 1d4     | x2       | —               | special | Piercing
-| Sword, short         | 10 gp   | 1d4     | 1d6     | 19–20/x2 | —               | 2 lb.   | Piercing
-| *One-Handed Melee Weapons*
-| Battleaxe            | 10 gp   | 1d6     | 1d8     | x3       | —               | 6 lb.   | Slashing
-| Flail                | 8 gp    | 1d6     | 1d8     | x2       | —               | 5 lb.   | Bludgeoning
-| Longsword            | 15 gp   | 1d6     | 1d8     | 19–20/x2 | —               | 4 lb.   | Slashing
-| Pick, heavy          | 8 gp    | 1d4     | 1d6     | x4       | —               | 6 lb.   | Piercing
-| Rapier               | 20 gp   | 1d4     | 1d6     | 18–20/x2 | —               | 2 lb.   | Piercing
-| Scimitar             | 15 gp   | 1d4     | 1d6     | 18–20/x2 | —               | 4 lb.   | Slashing
-| Shield, heavy        | special | 1d3     | 1d4     | x2       | —               | special | Bludgeoning
-| Spiked shield, heavy | special | 1d4     | 1d6     | x2       | —               | special | Piercing
-| Trident              | 15 gp   | 1d6     | 1d8     | x2       | 10 ft.          | 4 lb.   | Piercing
-| Warhammer            | 12 gp   | 1d6     | 1d8     | x3       | —               | 5 lb.   | Bludgeoning
-| *Two-Handed Melee Weapons*
-| Falchion             | 75 gp   | 1d6  | 2d4  | 18–20/x2 | — | 8 lb.  | Slashing
-| Glaive⁴              | 8 gp    | 1d8  | 1d10 | x3       | — | 10 lb. | Slashing
-| Greataxe             | 20 gp   | 1d10 | 1d12 | x3       | — | 12 lb. | Slashing
-| Greatclub            | 5 gp    | 1d8  | 1d10 | x2       | — | 8 lb.  | Bludgeoning
-| Flail, heavy         | 15 gp   | 1d8  | 1d10 | 19–20/x2 | — | 10 lb. | Bludgeoning
-| Greatsword           | 50 gp   | 1d10 | 2d6  | 19–20/x2 | — | 8 lb.  | Slashing
-| Guisarme⁴            | 9 gp    | 1d6  | 2d4  | x3       | — | 12 lb. | Slashing
-| Halberd              | 10 gp   | 1d8  | 1d10 | x3       | — | 12 lb. | Piercing or slashing
-| Lance⁴               | 10 gp   | 1d6  | 1d8  | x3       | — | 10 lb. | Piercing
-| Ranseur⁴             | 10 gp   | 1d6  | 2d4  | x3       | — | 12 lb. | Piercing
-| Scythe               | 18 gp   | 1d6  | 2d4  | x4       | — | 10 lb. | Piercing or slashing
-| *Ranged Weapons*
-| Longbow              | 75 gp   | 1d6 | 1d8 | x3 | 100 ft. | 3 lb. | Piercing
-| ...Arrows (20)       | 1 gp    | —   | —   | —  | —       | 3 lb. | —
-| Longbow, composite   | 100 gp  | 1d6 | 1d8 | x3 | 110 ft. | 3 lb. | Piercing
-| ...Arrows (20)       | 1 gp    | —   | —   | —  | —       | 3 lb. | —
-| Shortbow             | 30 gp   | 1d4 | 1d6 | x3 | 60 ft.  | 2 lb. | Piercing
-| ...Arrows (20)       | 1 gp    | —   | —   | —  | —       | 3 lb. | —
-| Shortbow, composite  | 75 gp   | 1d4 | 1d6 | x3 | 70 ft.  | 2 lb. | Piercing
-| ...Arrows (20)       | 1 gp    | —   | —   | —  | —       | 3 lb. | —
+Weapons found on Table: Weapons that have special options for the wielder ("you") are described below. Splash weapons are described under Special Substances and Items.
 
-| Exotic Weapons            | Cost   | Dmg (S) | Dmg (M) | Critical | Range Increment | Weight¹ | Type²
-| ------------------------- | ------ | ------- | ------- | -------- | --------------- | ------- | ----
-| *Light Melee Weapons*
-| Kama                      | 2 gp   | 1d4     | 1d6     | x2       | —               | 2 lb.   | Slashing
-| Nunchaku                  | 2 gp   | 1d4     | 1d6     | x2       | —               | 2 lb.   | Bludgeoning
-| Sai                       | 1 gp   | 1d3     | 1d4     | x2       | 10 ft.          | 1 lb.   | Bludgeoning
-| Siangham                  | 3 gp   | 1d4     | 1d6     | x2       | —               | 1 lb.   | Piercing
-| *One-Handed Melee Weapons*
-| Sword, bastard            | 35 gp  | 1d8     | 1d10    | 19–20/x2 | —               | 6 lb.   | Slashing
-| Waraxe, dwarven           | 30 gp  | 1d8     | 1d10    | x3       | —               | 8 lb.   | Slashing
-| Whip4                     | 1 gp   | 1d23    | 1d33    | x2       |                 | 2 lb.   | Slashing
-| *Two-Handed Melee Weapons*
-| Axe, orc double⁵          | 60 gp  | 1d6/1d6 | 1d8/1d8 | x3       | —               | 15 lb.  | Slashing
-| Chain, spiked⁴            | 25 gp  | 1d6     | 2d4     | x2       | —               | 10 lb.  | Piercing
-| Flail, dire⁵              | 90 gp  | 1d6/1d6 | 1d8/1d8 | x2       | —               | 10 lb.  | Bludgeoning
-| Hammer, gnome hooked⁵     | 20 gp  | 1d6/1d4 | 1d8/1d6 | x3/x4    | —               | 6 lb.   | Bludgeoning and piercing
-| Sword, two-bladed⁵        | 100 gp | 1d6/1d6 | 1d8/1d8 | 19–20/x2 | —               | 10 lb.  | Slashing
-| Urgrosh, dwarven⁵         | 50 gp  | 1d6/1d4 | 1d8/1d6 | x3       | —               | 12 lb.
-| *Ranged Weapons*
-| Bolas                     | 5 gp   | 1d33    | 1d43    | x2       | 10 ft.          | 2 lb.   | Bludgeoning
-| Crossbow, hand            | 100 gp | 1d3     | 1d4     | 19–20/x2 | 30 ft.          | 2 lb.   | Piercing
-| ...Bolts (10)             | 1 gp   | —       | —       | —        | —               | 1 lb.   | —
-| Crossbow, repeating heavy | 400 gp | 1d8     | 1d10    | 19–20/x2 | 120 ft.         | 12 lb.  | Piercing
-| ...Bolts (5)              | 1 gp   | —       | —       | —        | 1 lb.           | —       |
-| Crossbow, repeating light | 250 gp | 1d6     | 1d8     | 19–20/x2 | 80 ft.
-| ...Bolts (5)              | 1 gp   | —       | —       | —        | 1 lb.           | —       |
-| Net                       | 20 gp  | —       | —       | 10 ft.   | 6 lb.           | —       |
-| Shuriken (5)              | 1 gp   | 1       | 1d2     | x2       | 10 ft.          | 1/2 lb. | Piercing
+**Arrows:** An arrow used as a melee weapon is treated as a light improvised weapon (--4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier x2). Arrows come in a leather quiver that holds 20 arrows. An arrow that hits its target is destroyed; one that misses has a 50% chance of being destroyed or lost.
 
-1. Weight figures are for Medium weapons. A Small weapon weighs half as much, and a Large weapon weighs twice as much.
-2. When two types are given, the weapon is both types if the entry specifies “and,” or either type (player’s choice at time of attack) if the entry specifies “or.”
-3. The weapon deals nonlethal damage rather than lethal damage.
-4. Reach weapon.
-5. Double weapon.
+**Axe, Orc Double:** An orc double axe is a double weapon. You can fight with it as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon.
 
-Weapons found on Table: Weapons that have special options for the
-wielder ("you") are described below. Splash weapons are described under
-Special Substances and Items.
+A creature wielding an orc double axe in one hand can't use it as a double weapon---only one end of the weapon can be used in any given round.
 
-**Arrows:** An arrow used as a melee weapon is treated as a light
-improvised weapon (--4 penalty on attack rolls) and deals damage as a
-dagger of its size (critical multiplier x2). Arrows come in a leather
-quiver that holds 20 arrows. An arrow that hits its target is destroyed;
-one that misses has a 50% chance of being destroyed or lost.
+**Bolas:** You can use this weapon to make a ranged trip attack against an opponent. You can't be tripped during your own trip attempt when using a set of bolas.
 
-**Axe, Orc Double:** An orc double axe is a double weapon. You can fight
-with it as if fighting with two weapons, but if you do, you incur all
-the normal attack penalties associated with fighting with two weapons,
-just as if you were using a one-handed weapon and a light weapon.
+**Bolts:** A crossbow bolt used as a melee weapon is treated as a light improvised weapon (--4 penalty on attack rolls) and deals damage as a dagger of its size (crit x2). Bolts come in a wooden case that holds 10 bolts (or 5, for a repeating crossbow). A bolt that hits its target is destroyed; one that misses has a 50% chance of being destroyed or lost.
 
-A creature wielding an orc double axe in one hand can't use it as a
-double weapon---only one end of the weapon can be used in any given
-round.
+**Bullets, Sling:** Bullets come in a leather pouch that holds 10 bullets. A bullet that hits its target is destroyed; one that misses has a 50% chance of being destroyed or lost.
 
-**Bolas:** You can use this weapon to make a ranged trip attack against
-an opponent. You can't be tripped during your own trip attempt when
-using a set of bolas.
+**Chain, Spiked:** A spiked chain has reach, so you can strike opponents 10 feet away with it. In addition, unlike most other weapons with reach, it can be used against an adjacent foe.
 
-**Bolts:** A crossbow bolt used as a melee weapon is treated as a light
-improvised weapon (--4 penalty on attack rolls) and deals damage as a
-dagger of its size (crit x2). Bolts come in a wooden case that holds 10
-bolts (or 5, for a repeating crossbow). A bolt that hits its target is
-destroyed; one that misses has a 50% chance of being destroyed or lost.
+You can make trip attacks with the chain. If you are tripped during your own trip attempt, you can drop the chain to avoid being tripped.
 
-**Bullets, Sling:** Bullets come in a leather pouch that holds 10
-bullets. A bullet that hits its target is destroyed; one that misses has
-a 50% chance of being destroyed or lost.
+When using a spiked chain, you get a +2 bonus on opposed attack rolls made to disarm an opponent (including the roll to avoid being disarmed if such an attempt fails).
 
-**Chain, Spiked:** A spiked chain has reach, so you can strike opponents
-10 feet away with it. In addition, unlike most other weapons with reach,
-it can be used against an adjacent foe.
+You can use the Weapon Finesse feat to apply your Dexterity modifier instead of your Strength modifier to attack rolls with a spiked chain sized for you, even though it isn't a light weapon for you.
 
-You can make trip attacks with the chain. If you are tripped during your
-own trip attempt, you can drop the chain to avoid being tripped.
+**Crossbow, Hand:** You can draw a hand crossbow back by hand. Loading a hand crossbow is a move action that provokes attacks of opportunity.
 
-When using a spiked chain, you get a +2 bonus on opposed attack rolls
-made to disarm an opponent (including the roll to avoid being disarmed
-if such an attempt fails).
+You can shoot, but not load, a hand crossbow with one hand at no penalty. You can shoot a hand crossbow with each hand, but you take a penalty on attack rolls as if attacking with two light weapons.
 
-You can use the Weapon Finesse feat to apply your Dexterity modifier
-instead of your Strength modifier to attack rolls with a spiked chain
-sized for you, even though it isn't a light weapon for you.
+**Crossbow, Heavy:** You draw a heavy crossbow back by turning a small winch. Loading a heavy crossbow is a full-round action that provokes attacks of opportunity.
 
-**Crossbow, Hand:** You can draw a hand crossbow back by hand. Loading a
-hand crossbow is a move action that provokes attacks of opportunity.
+Normally, operating a heavy crossbow requires two hands. However, you can shoot, but not load, a heavy crossbow with one hand at a --4 penalty on attack rolls. You can shoot a heavy crossbow with each hand, but you take a penalty on attack rolls as if attacking with two one-handed weapons. This penalty is cumulative with the penalty for one-handed firing.
 
-You can shoot, but not load, a hand crossbow with one hand at no
-penalty. You can shoot a hand crossbow with each hand, but you take a
-penalty on attack rolls as if attacking with two light weapons.
+**Crossbow, Light:** You draw a light crossbow back by pulling a lever. Loading a light crossbow is a move action that provokes attacks of opportunity.
 
-**Crossbow, Heavy:** You draw a heavy crossbow back by turning a small
-winch. Loading a heavy crossbow is a full-round action that provokes
-attacks of opportunity.
+Normally, operating a light crossbow requires two hands. However, you can shoot, but not load, a light crossbow with one hand at a --2 penalty on attack rolls. You can shoot a light crossbow with each hand, but you take a penalty on attack rolls as if attacking with two light weapons. This penalty is cumulative with the penalty for one-handed firing.
 
-Normally, operating a heavy crossbow requires two hands. However, you
-can shoot, but not load, a heavy crossbow with one hand at a --4 penalty
-on attack rolls. You can shoot a heavy crossbow with each hand, but you
-take a penalty on attack rolls as if attacking with two one-handed
-weapons. This penalty is cumulative with the penalty for one-handed
-firing.
+**Crossbow, Repeating:** The repeating crossbow (whether heavy or light) holds 5 crossbow bolts. As long as it holds bolts, you can reload it by pulling the reloading lever (a free action). Loading a new case of 5 bolts is a full-round action that provokes attacks of opportunity.
 
-**Crossbow, Light:** You draw a light crossbow back by pulling a lever.
-Loading a light crossbow is a move action that provokes attacks of
-opportunity.
+You can fire a repeating crossbow with one hand or fire a repeating crossbow in each hand in the same manner as you would a normal crossbow of the same size. However, you must fire the weapon with two hands in order to use the reloading lever, and you must use two hands to load a new case of bolts.
 
-Normally, operating a light crossbow requires two hands. However, you
-can shoot, but not load, a light crossbow with one hand at a --2 penalty
-on attack rolls. You can shoot a light crossbow with each hand, but you
-take a penalty on attack rolls as if attacking with two light weapons.
-This penalty is cumulative with the penalty for one-handed firing.
+**Dagger:** You get a +2 bonus on Sleight of Hand checks made to conceal a dagger on your body (see the Sleight of Hand skill).
 
-**Crossbow, Repeating:** The repeating crossbow (whether heavy or light)
-holds 5 crossbow bolts. As long as it holds bolts, you can reload it by
-pulling the reloading lever (a free action). Loading a new case of 5
-bolts is a full-round action that provokes attacks of opportunity.
+**Flail, Dire:** A dire flail is a double weapon. You can fight with it as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon. A creature wielding a dire flail in one hand can't use it as a double weapon---only one end of the weapon can be used in any given round.
 
-You can fire a repeating crossbow with one hand or fire a repeating
-crossbow in each hand in the same manner as you would a normal crossbow
-of the same size. However, you must fire the weapon with two hands in
-order to use the reloading lever, and you must use two hands to load a
-new case of bolts.
+When using a dire flail, you get a +2 bonus on opposed attack rolls made to disarm an enemy (including the opposed attack roll to avoid being disarmed if such an attempt fails).
 
-**Dagger:** You get a +2 bonus on Sleight of Hand checks made to conceal
-a dagger on your body (see the Sleight of Hand skill).
+You can also use this weapon to make trip attacks. If you are tripped during your own trip attempt, you can drop the dire flail to avoid being tripped.
 
-**Flail, Dire:** A dire flail is a double weapon. You can fight with it
-as if fighting with two weapons, but if you do, you incur all the normal
-attack penalties associated with fighting with two weapons, just as if
-you were using a one-handed weapon and a light weapon. A creature
-wielding a dire flail in one hand can't use it as a double weapon---
-only one end of the weapon can be used in any given round.
+**Flail or Heavy Flail:** With a flail, you get a +2 bonus on opposed attack rolls made to disarm an enemy (including the roll to avoid being disarmed if such an attempt fails).
 
-When using a dire flail, you get a +2 bonus on opposed attack rolls made
-to disarm an enemy (including the opposed attack roll to avoid being
-disarmed if such an attempt fails).
+You can also use this weapon to make trip attacks. If you are tripped during your own trip attempt, you can drop the flail to avoid being tripped.
 
-You can also use this weapon to make trip attacks. If you are tripped
-during your own trip attempt, you can drop the dire flail to avoid being
-tripped.
+**Gauntlet:** This metal glove lets you deal lethal damage rather than nonlethal damage with unarmed strikes. A strike with a gauntlet is otherwise considered an unarmed attack. The cost and weight given are for a single gauntlet. Medium and heavy armors (except breastplate) come with gauntlets.
 
-**Flail or Heavy Flail:** With a flail, you get a +2 bonus on opposed
-attack rolls made to disarm an enemy (including the roll to avoid being
-disarmed if such an attempt fails).
+**Gauntlet, Spiked:** Your opponent cannot use a disarm action to disarm you of spiked gauntlets. The cost and weight given are for a single gauntlet. An attack with a spiked gauntlet is considered an armed attack.
 
-You can also use this weapon to make trip attacks. If you are tripped
-during your own trip attempt, you can drop the flail to avoid being
-tripped.
+**Glaive:** A glaive has reach. You can strike opponents 10 feet away with it, but you can't use it against an adjacent foe.
 
-**Gauntlet:** This metal glove lets you deal lethal damage rather than
-nonlethal damage with unarmed strikes. A strike with a gauntlet is
-otherwise considered an unarmed attack. The cost and weight given are
-for a single gauntlet. Medium and heavy armors (except breastplate) come
-with gauntlets.
+**Guisarme:** A guisarme has reach. You can strike opponents 10 feet away with it, but you can't use it against an adjacent foe.
 
-**Gauntlet, Spiked:** Your opponent cannot use a disarm action to disarm
-you of spiked gauntlets. The cost and weight given are for a single
-gauntlet. An attack with a spiked gauntlet is considered an armed
-attack.
+You can also use it to make trip attacks. If you are tripped during your own trip attempt, you can drop the guisarme to avoid being tripped.
 
-**Glaive:** A glaive has reach. You can strike opponents 10 feet away
-with it, but you can't use it against an adjacent foe.
+**Halberd:** If you use a ready action to set a halberd against a charge, you deal double damage on a successful hit against a charging character.
 
-**Guisarme:** A guisarme has reach. You can strike opponents 10 feet
-away with it, but you can't use it against an adjacent foe.
+You can use a halberd to make trip attacks. If you are tripped during your own trip attempt, you can drop the halberd to avoid being tripped.
 
-You can also use it to make trip attacks. If you are tripped during your
-own trip attempt, you can drop the guisarme to avoid being tripped.
+**Hammer, Gnome Hooked:** A gnome hooked hammer is a double weapon. You can fight with it as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon. The hammer's blunt head is a bludgeoning weapon that deals 1d6 points of damage (crit x3). Its hook is a piercing weapon that deals 1d4 points of damage (crit x4). You can use either head as the primary weapon. The other head is the offhand weapon. A creature wielding a gnome hooked hammer in one hand can't use it as a double weapon---only one end of the weapon can be used in any given round.
 
-**Halberd:** If you use a ready action to set a halberd against a
-charge, you deal double damage on a successful hit against a charging
-character.
-
-You can use a halberd to make trip attacks. If you are tripped during
-your own trip attempt, you can drop the halberd to avoid being tripped.
-
-**Hammer, Gnome Hooked:** A gnome hooked hammer is a double weapon. You
-can fight with it as if fighting with two weapons, but if you do, you
-incur all the normal attack penalties associated with fighting with two
-weapons, just as if you were using a one-handed weapon and a light
-weapon. The hammer's blunt head is a bludgeoning weapon that deals 1d6
-points of damage (crit x3). Its hook is a piercing weapon that deals 1d4
-points of damage (crit x4). You can use either head as the primary
-weapon. The other head is the offhand weapon. A creature wielding a
-gnome hooked hammer in one hand can't use it as a double weapon---only
-one end of the weapon can be used in any given round.
-
-You can use a gnome hooked hammer to make trip attacks. If you are
-tripped during your own trip attempt, you can drop the gnome hooked
-hammer to avoid being tripped.
+You can use a gnome hooked hammer to make trip attacks. If you are tripped during your own trip attempt, you can drop the gnome hooked hammer to avoid being tripped.
 
 Gnomes treat gnome hooked hammers as martial weapons.
 
-**Javelin:** Since it is not designed for melee, you are treated as
-nonproficient with it and take a --4 penalty on attack rolls if you use
-a javelin as a melee weapon.
+**Javelin:** Since it is not designed for melee, you are treated as nonproficient with it and take a --4 penalty on attack rolls if you use a javelin as a melee weapon.
 
-**Kama:** The kama is a special monk weapon. This designation gives a
-monk wielding a kama special options.
+**Kama:** The kama is a special monk weapon. This designation gives a monk wielding a kama special options.
 
-You can use a kama to make trip attacks. If you are tripped during your
-own trip attempt, you can drop the kama to avoid being tripped.
+You can use a kama to make trip attacks. If you are tripped during your own trip attempt, you can drop the kama to avoid being tripped.
 
-**Lance:** A lance deals double damage when used from the back of a
-charging mount. It has reach, so you can strike opponents 10 feet away
-with it, but you can't use it against an adjacent foe.
+**Lance:** A lance deals double damage when used from the back of a charging mount. It has reach, so you can strike opponents 10 feet away with it, but you can't use it against an adjacent foe.
 
 While mounted, you can wield a lance with one hand.
 
-**Longbow:** You need at least two hands to use a bow, regardless of its
-size. A longbow is too unwieldy to use while you are mounted. If you
-have a penalty for low Strength, apply it to damage rolls when you use a
-longbow. If you have a bonus for high Strength, you can apply it to
-damage rolls when you use a composite longbow (see below) but not a
-regular longbow.
+**Longbow:** You need at least two hands to use a bow, regardless of its size. A longbow is too unwieldy to use while you are mounted. If you have a penalty for low Strength, apply it to damage rolls when you use a longbow. If you have a bonus for high Strength, you can apply it to damage rolls when you use a composite longbow (see below) but not a regular longbow.
 
-**Longbow, Composite:** You need at least two hands to use a bow,
-regardless of its size. You can use a composite longbow while mounted.
-All composite bows are made with a particular strength rating (that is,
-each requires a minimum Strength modifier to use with proficiency). If
-your Strength bonus is less than the strength rating of the composite
-bow, you can't effectively use it, so you take a --2 penalty on attacks
-with it. The default composite longbow requires a Strength modifier of
-+0 or higher to use with proficiency. A composite longbow can be made
-with a high strength rating to take advantage of an above-average
-Strength score; this feature allows you to add your Strength bonus to
-damage, up to the maximum bonus indicated for the bow. Each point of
-Strength bonus granted by the bow adds 100 gp to its cost.
+**Longbow, Composite:** You need at least two hands to use a bow, regardless of its size. You can use a composite longbow while mounted. All composite bows are made with a particular strength rating (that is, each requires a minimum Strength modifier to use with proficiency). If your Strength bonus is less than the strength rating of the composite bow, you can't effectively use it, so you take a --2 penalty on attacks with it. The default composite longbow requires a Strength modifier of +0 or higher to use with proficiency. A composite longbow can be made with a high strength rating to take advantage of an above-average Strength score; this feature allows you to add your Strength bonus to damage, up to the maximum bonus indicated for the bow. Each point of Strength bonus granted by the bow adds 100 gp to its cost.
 
-For purposes of weapon proficiency and similar feats, a composite
-longbow is treated as if it were a longbow.
+For purposes of weapon proficiency and similar feats, a composite longbow is treated as if it were a longbow.
 
-**Longspear:** A longspear has reach. You can strike opponents 10 feet
-away with it, but you can't use it against an adjacent foe. If you use a
-ready action to set a longspear against a charge, you deal double damage
-on a successful hit against a charging character.
+**Longspear:** A longspear has reach. You can strike opponents 10 feet away with it, but you can't use it against an adjacent foe. If you use a ready action to set a longspear against a charge, you deal double damage on a successful hit against a charging character.
 
-**Net:** A net is used to entangle enemies. When you throw a net, you
-make a ranged touch attack against your target. A net's maximum range is
-10 feet. If you hit, the target is entangled. An entangled creature
-takes a --2 penalty on attack rolls and a --4 penalty on Dexterity, can
-move at only half speed, and cannot charge or run. If you control the
-trailing rope by succeeding on an opposed Strength check while holding
-it, the entangled creature can move only within the limits that the rope
-allows. If the entangled creature attempts to cast a spell, it must make
-a DC 15 Concentration check or be unable to cast the spell.
+**Net:** A net is used to entangle enemies. When you throw a net, you make a ranged touch attack against your target. A net's maximum range is 10 feet. If you hit, the target is entangled. An entangled creature takes a --2 penalty on attack rolls and a --4 penalty on Dexterity, can move at only half speed, and cannot charge or run. If you control the trailing rope by succeeding on an opposed Strength check while holding it, the entangled creature can move only within the limits that the rope allows. If the entangled creature attempts to cast a spell, it must make a DC 15 Concentration check or be unable to cast the spell.
 
-An entangled creature can escape with a DC 20 Escape Artist check (a
-full-round action). The net has 5 hit points and can be burst with a DC
-25 Strength check (also a full-round action).
+An entangled creature can escape with a DC 20 Escape Artist check (a full-round action). The net has 5 hit points and can be burst with a DC 25 Strength check (also a full-round action).
 
 A net is useful only against creatures within one size category of you.
 
-A net must be folded to be thrown effectively. The first time you throw
-your net in a fight, you make a normal ranged touch attack roll. After
-the net is unfolded, you take a --4 penalty on attack rolls with it. It
-takes 2 rounds for a proficient user to fold a net and twice that long
-for a nonproficient one to do so.
+A net must be folded to be thrown effectively. The first time you throw your net in a fight, you make a normal ranged touch attack roll. After the net is unfolded, you take a --4 penalty on attack rolls with it. It takes 2 rounds for a proficient user to fold a net and twice that long for a nonproficient one to do so.
 
-**Nunchaku:** The nunchaku is a special monk weapon. This designation
-gives a monk wielding a nunchaku special options. With a nunchaku, you
-get a +2 bonus on opposed attack rolls made to disarm an enemy
-(including the roll to avoid being disarmed if such an attempt fails).
+**Nunchaku:** The nunchaku is a special monk weapon. This designation gives a monk wielding a nunchaku special options. With a nunchaku, you get a +2 bonus on opposed attack rolls made to disarm an enemy (including the roll to avoid being disarmed if such an attempt fails).
 
-**Quarterstaff:** A quarterstaff is a double weapon. You can fight with
-it as if fighting with two weapons, but if you do, you incur all the
-normal attack penalties associated with fighting with two weapons, just
-as if you were using a one-handed weapon and a light weapon. A creature
-wielding a quarterstaff in one hand can't use it as a double
-weapon---only one end of the weapon can be used in any given round.
+**Quarterstaff:** A quarterstaff is a double weapon. You can fight with it as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon. A creature wielding a quarterstaff in one hand can't use it as a double weapon---only one end of the weapon can be used in any given round.
 
-The quarterstaff is a special monk weapon. This designation gives a monk
-wielding a quarterstaff special options.
+The quarterstaff is a special monk weapon. This designation gives a monk wielding a quarterstaff special options.
 
-**Ranseur:** A ranseur has reach. You can strike opponents 10 feet away
-with it, but you can't use it against an adjacent foe.
+**Ranseur:** A ranseur has reach. You can strike opponents 10 feet away with it, but you can't use it against an adjacent foe.
 
-With a ranseur, you get a +2 bonus on opposed attack rolls made to
-disarm an opponent (including the roll to avoid being disarmed if such
-an attempt fails).
+With a ranseur, you get a +2 bonus on opposed attack rolls made to disarm an opponent (including the roll to avoid being disarmed if such an attempt fails).
 
-**Rapier:** You can use the Weapon Finesse feat to apply your Dexterity
-modifier instead of your Strength modifier to attack rolls with a rapier
-sized for you, even though it isn't a light weapon for you. You can't
-wield a rapier in two hands in order to apply 1-1/2 times your Strength
-bonus to damage.
+**Rapier:** You can use the Weapon Finesse feat to apply your Dexterity modifier instead of your Strength modifier to attack rolls with a rapier sized for you, even though it isn't a light weapon for you. You can't wield a rapier in two hands in order to apply 1-1/2 times your Strength bonus to damage.
 
-**Sai:** With a sai, you get a +4 bonus on opposed attack rolls made to
-disarm an enemy (including the roll to avoid being disarmed if such an
-attempt fails).
+**Sai:** With a sai, you get a +4 bonus on opposed attack rolls made to disarm an enemy (including the roll to avoid being disarmed if such an attempt fails).
 
-The sai is a special monk weapon. This designation gives a monk wielding
-a sai special options.
+The sai is a special monk weapon. This designation gives a monk wielding a sai special options.
 
-**Scythe:** A scythe can be used to make trip attacks. If you are
-tripped during your own trip attempt, you can drop the scythe to avoid
-being tripped.
+**Scythe:** A scythe can be used to make trip attacks. If you are tripped during your own trip attempt, you can drop the scythe to avoid being tripped.
 
-**Shield, Heavy or Light:** You can bash with a shield instead of using
-it for defense. See Armor for details.
+**Shield, Heavy or Light:** You can bash with a shield instead of using it for defense. See Armor for details.
 
-**Shortbow:** You need at least two hands to use a bow, regardless of
-its size. You can use a shortbow while mounted. If you have a penalty
-for low Strength, apply it to damage rolls when you use a shortbow. If
-you have a bonus for high Strength, you can apply it to damage rolls
-when you use a composite shortbow (see below) but not a regular
-shortbow.
+**Shortbow:** You need at least two hands to use a bow, regardless of its size. You can use a shortbow while mounted. If you have a penalty for low Strength, apply it to damage rolls when you use a shortbow. If you have a bonus for high Strength, you can apply it to damage rolls when you use a composite shortbow (see below) but not a regular shortbow.
 
-**Shortbow, Composite:** You need at least two hands to use a bow,
-regardless of its size. You can use a composite shortbow while mounted.
-All composite bows are made with a particular strength rating (that is,
-each requires a minimum Strength modifier to use with proficiency). If
-your Strength bonus is lower than the strength rating of the composite
-bow, you can't effectively use it, so you take a --2 penalty on attacks
-with it. The default composite shortbow requires a Strength modifier of
-+0 or higher to use with proficiency. A composite shortbow can be made
-with a high strength rating to take advantage of an above-average
-Strength score; this feature allows you to add your Strength bonus to
-damage, up to the maximum bonus indicated for the bow. Each point of
-Strength bonus granted by the bow adds 75 gp to its cost.
+**Shortbow, Composite:** You need at least two hands to use a bow, regardless of its size. You can use a composite shortbow while mounted. All composite bows are made with a particular strength rating (that is, each requires a minimum Strength modifier to use with proficiency). If your Strength bonus is lower than the strength rating of the composite bow, you can't effectively use it, so you take a --2 penalty on attacks with it. The default composite shortbow requires a Strength modifier of +0 or higher to use with proficiency. A composite shortbow can be made with a high strength rating to take advantage of an above-average Strength score; this feature allows you to add your Strength bonus to damage, up to the maximum bonus indicated for the bow. Each point of Strength bonus granted by the bow adds 75 gp to its cost.
 
-For purposes of weapon proficiency and similar feats, a composite
-shortbow is treated as if it were a shortbow.
+For purposes of weapon proficiency and similar feats, a composite shortbow is treated as if it were a shortbow.
 
-**Shortspear:** A shortspear is small enough to wield one-handed. It may
-also be thrown.
+**Shortspear:** A shortspear is small enough to wield one-handed. It may also be thrown.
 
-**Shuriken:** A shuriken is a special monk weapon. This designation
-gives a monk wielding shuriken special options. A shuriken can't be used
-as a melee weapon.
+**Shuriken:** A shuriken is a special monk weapon. This designation gives a monk wielding shuriken special options. A shuriken can't be used as a melee weapon.
 
-Although they are thrown weapons, shuriken are treated as ammunition for
-the purposes of drawing them, crafting masterwork or otherwise special
-versions of them and what happens to them after they are thrown.
+Although they are thrown weapons, shuriken are treated as ammunition for the purposes of drawing them, crafting masterwork or otherwise special versions of them and what happens to them after they are thrown.
 
-**Siangham:** The siangham is a special monk weapon. This designation
-gives a monk wielding a siangham special options.
+**Siangham:** The siangham is a special monk weapon. This designation gives a monk wielding a siangham special options.
 
-**Sickle:** A sickle can be used to make trip attacks. If you are
-tripped during your own trip attempt, you can drop the sickle to avoid
-being tripped.
+**Sickle:** A sickle can be used to make trip attacks. If you are tripped during your own trip attempt, you can drop the sickle to avoid being tripped.
 
-**Sling:** Your Strength modifier applies to damage rolls when you use a
-sling, just as it does for thrown weapons. You can fire, but not load, a
-sling with one hand. Loading a sling is a move action that requires two
-hands and provokes attacks of opportunity.
+**Sling:** Your Strength modifier applies to damage rolls when you use a sling, just as it does for thrown weapons. You can fire, but not load, a sling with one hand. Loading a sling is a move action that requires two hands and provokes attacks of opportunity.
 
-You can hurl ordinary stones with a sling, but stones are not as dense
-or as round as bullets. Thus, such an attack deals damage as if the
-weapon were designed for a creature one size category smaller than you
-and you take a --1 penalty on attack rolls.
+You can hurl ordinary stones with a sling, but stones are not as dense or as round as bullets. Thus, such an attack deals damage as if the weapon were designed for a creature one size category smaller than you and you take a --1 penalty on attack rolls.
 
-**Spear:** A spear can be thrown. If you use a ready action to set a
-spear against a charge, you deal double damage on a successful hit
-against a charging character.
+**Spear:** A spear can be thrown. If you use a ready action to set a spear against a charge, you deal double damage on a successful hit against a charging character.
 
-**Spiked Armor:** You can outfit your armor with spikes, which can deal
-damage in a grapple or as a separate attack. See Armor for details.
+**Spiked Armor:** You can outfit your armor with spikes, which can deal damage in a grapple or as a separate attack. See Armor for details.
 
-**Spiked Shield, Heavy or Light:** You can bash with a spiked shield
-instead of using it for defense. See Armor for details.
+**Spiked Shield, Heavy or Light:** You can bash with a spiked shield instead of using it for defense. See Armor for details.
 
-**Strike, Unarmed:** A Medium character deals 1d3 points of nonlethal
-damage with an unarmed strike. A Small character deals 1d2 points of
-nonlethal damage. A monk or any character with the Improved Unarmed
-Strike feat can deal lethal or nonlethal damage with unarmed strikes, at
-her option. The damage from an unarmed strike is considered weapon
-damage for the purposes of effects that give you a bonus on weapon
-damage rolls.
+**Strike, Unarmed:** A Medium character deals 1d3 points of nonlethal damage with an unarmed strike. A Small character deals 1d2 points of nonlethal damage. A monk or any character with the Improved Unarmed Strike feat can deal lethal or nonlethal damage with unarmed strikes, at her option. The damage from an unarmed strike is considered weapon damage for the purposes of effects that give you a bonus on weapon damage rolls.
 
-An unarmed strike is always considered a light weapon. Therefore, you
-can use the Weapon Finesse feat to apply your Dexterity modifier instead
-of your Strength modifier to attack rolls with an unarmed strike.
+An unarmed strike is always considered a light weapon. Therefore, you can use the Weapon Finesse feat to apply your Dexterity modifier instead of your Strength modifier to attack rolls with an unarmed strike.
 
-**Sword, Bastard:** A bastard sword is too large to use in one hand
-without special training; thus, it is an exotic weapon. A character can
-use a bastard sword two-handed as a martial weapon.
+**Sword, Bastard:** A bastard sword is too large to use in one hand without special training; thus, it is an exotic weapon. A character can use a bastard sword two-handed as a martial weapon.
 
-**Sword, Two-Bladed:** A two-bladed sword is a double weapon. You can
-fight with it as if fighting with two weapons, but if you do, you incur
-all the normal attack penalties associated with fighting with two
-weapons, just as if you were using a one-handed weapon and a light
-weapon. A creature wielding a two-bladed sword in one hand can't use it
-as a double weapon---only one end of the weapon can be used in any given
-round.
+**Sword, Two-Bladed:** A two-bladed sword is a double weapon. You can fight with it as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon. A creature wielding a two-bladed sword in one hand can't use it as a double weapon---only one end of the weapon can be used in any given round.
 
-**Trident:** This weapon can be thrown. If you use a ready action to set
-a trident against a charge, you deal double damage on a successful hit
-against a charging character.
+**Trident:** This weapon can be thrown. If you use a ready action to set a trident against a charge, you deal double damage on a successful hit against a charging character.
 
-**Urgrosh, Dwarven:** A dwarven urgrosh is a double weapon. You can
-fight with it as if fighting with two weapons, but if you do, you incur
-all the normal attack penalties associated with fighting with two
-weapons, just as if you were using a one-handed weapon and a light
-weapon. The urgrosh's axe head is a slashing weapon that deals 1d8
-points of damage. Its spear head is a piercing weapon that deals 1d6
-points of damage. You can use either head as the primary weapon. The
-other is the off-hand weapon. A creature wielding a dwarven urgrosh in
-one hand can't use it as a double weapon---only one end of the weapon
-can be used in any given round.
+**Urgrosh, Dwarven:** A dwarven urgrosh is a double weapon. You can fight with it as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon. The urgrosh's axe head is a slashing weapon that deals 1d8 points of damage. Its spear head is a piercing weapon that deals 1d6 points of damage. You can use either head as the primary weapon. The other is the off-hand weapon. A creature wielding a dwarven urgrosh in one hand can't use it as a double weapon---only one end of the weapon can be used in any given round.
 
-If you use a ready action to set an urgrosh against a charge, you deal
-double damage if you score a hit against a charging character. If you
-use an urgrosh against a charging character, the spear head is the part
-of the weapon that deals damage.
+If you use a ready action to set an urgrosh against a charge, you deal double damage if you score a hit against a charging character. If you use an urgrosh against a charging character, the spear head is the part of the weapon that deals damage.
 
 Dwarves treat dwarven urgroshes as martial weapons.
 
-**Waraxe, Dwarven:** A dwarven waraxe is too large to use in one hand
-without special training; thus, it is an exotic weapon. A Medium
-character can use a dwarven waraxe two-handed as a martial weapon, or a
-Large creature can use it one-handed in the same way. A dwarf treats a
-dwarven waraxe as a martial weapon even when using it in one hand.
+**Waraxe, Dwarven:** A dwarven waraxe is too large to use in one hand without special training; thus, it is an exotic weapon. A Medium character can use a dwarven waraxe two-handed as a martial weapon, or a Large creature can use it one-handed in the same way. A dwarf treats a dwarven waraxe as a martial weapon even when using it in one hand.
 
-**Whip:** A whip deals nonlethal damage. It deals no damage to any
-creature with an armor bonus of +1 or higher or a natural armor bonus of
-+3 or higher. The whip is treated as a melee weapon with 15-foot reach,
-though you don't threaten the area into which you can make an attack. In
-addition, unlike most other weapons with reach, you can use it against
-foes anywhere within your reach (including adjacent foes).
+**Whip:** A whip deals nonlethal damage. It deals no damage to any creature with an armor bonus of +1 or higher or a natural armor bonus of +3 or higher. The whip is treated as a melee weapon with 15-foot reach, though you don't threaten the area into which you can make an attack. In addition, unlike most other weapons with reach, you can use it against foes anywhere within your reach (including adjacent foes).
 
-Using a whip provokes an attack of opportunity, just as if you had used
-a ranged weapon.
+Using a whip provokes an attack of opportunity, just as if you had used a ranged weapon.
 
 You can make trip attacks with a whip. If you are tripped during your
 own trip attempt, you can drop the whip to avoid being tripped.
 
-When using a whip, you get a +2 bonus on opposed attack rolls made to
-disarm an opponent (including the roll to keep from being disarmed if
-the attack fails).
+When using a whip, you get a +2 bonus on opposed attack rolls made to disarm an opponent (including the roll to keep from being disarmed if the attack fails).
 
-You can use the Weapon Finesse feat to apply your Dexterity modifier
-instead of your Strength modifier to attack rolls with a whip sized for
-you, even though it isn't a light weapon for you.
+You can use the Weapon Finesse feat to apply your Dexterity modifier instead of your Strength modifier to attack rolls with a whip sized for you, even though it isn't a light weapon for you.
 
 ### MASTERWORK WEAPONS
 
-A masterwork weapon is a finely crafted version of a normal weapon.
-Wielding it provides a +1 enhancement bonus on attack rolls.
+A masterwork weapon is a finely crafted version of a normal weapon. Wielding it provides a +1 enhancement bonus on attack rolls.
 
-You can't add the masterwork quality to a weapon after it is created; it
-must be crafted as a masterwork weapon (see the Craft skill). The
-masterwork quality adds 300 gp to the cost of a normal weapon (or 6 gp
-to the cost of a single unit of ammunition). Adding the masterwork
-quality to a double weapon costs twice the normal increase (+600 gp).
+You can't add the masterwork quality to a weapon after it is created; it must be crafted as a masterwork weapon (see the Craft skill). The masterwork quality adds 300 gp to the cost of a normal weapon (or 6 gp to the cost of a single unit of ammunition). Adding the masterwork quality to a double weapon costs twice the normal increase (+600 gp).
 
-Masterwork ammunition is damaged (effectively destroyed) when used. The
-enhancement bonus of masterwork ammunition does not stack with any
-enhancement bonus of the projectile weapon firing it.
+Masterwork ammunition is damaged (effectively destroyed) when used. The enhancement bonus of masterwork ammunition does not stack with any enhancement bonus of the projectile weapon firing it.
 
-All magic weapons are automatically considered to be of masterwork
-quality. The enhancement bonus granted by the masterwork quality doesn't
-stack with the enhancement bonus provided by the weapon's magic.
+All magic weapons are automatically considered to be of masterwork quality. The enhancement bonus granted by the masterwork quality doesn't stack with the enhancement bonus provided by the weapon's magic.
 
-Even though some types of armor and shields can be used as weapons, you
-can't create a masterwork version of such an item that confers an
-enhancement bonus on attack rolls. Instead, masterwork armor and shields
-have lessened armor check penalties.
+Even though some types of armor and shields can be used as weapons, you can't create a masterwork version of such an item that confers an enhancement bonus on attack rolls. Instead, masterwork armor and shields have lessened armor check penalties.
 
 ## ARMOR
 
 ### ARMOR QUALITIES
 
-To wear heavier armor effectively, a character can select the Armor
-Proficiency feats, but most classes are automatically proficient with
-the armors that work best for them.
+To wear heavier armor effectively, a character can select the Armor Proficiency feats, but most classes are automatically proficient with the armors that work best for them.
 
 Armor and shields can take damage from some types of attacks.
 
-Here is the format for armor entries (given as column headings on Table:
-Armor and Shields, below).
+Here is the format for armor entries (given as column headings on Table: Armor and Shields, below).
 
-**Cost:** The cost of the armor for Small or Medium humanoid creatures.
-See Armor for Unusual Creatures, below, for armor prices for other
-creatures.
+**Cost:** The cost of the armor for Small or Medium humanoid creatures. See Armor for Unusual Creatures, below, for armor prices for other creatures.
 
-**Armor/Shield Bonus:** Each armor grants an armor bonus to AC, while
-shields grant a shield bonus to AC. The armor bonus from a suit of armor
-doesn't stack with other effects or items that grant an armor bonus.
-Similarly, the shield bonus from a shield doesn't stack with other
-effects that grant a shield bonus.
+**Armor/Shield Bonus:** Each armor grants an armor bonus to AC, while shields grant a shield bonus to AC. The armor bonus from a suit of armor doesn't stack with other effects or items that grant an armor bonus. Similarly, the shield bonus from a shield doesn't stack with other effects that grant a shield bonus.
 
-**Maximum Dex Bonus:** This number is the maximum Dexterity bonus to AC
-that this type of armor allows. Heavier armors limit mobility, reducing
-the wearer's ability to dodge blows. This restriction doesn't affect any
-other Dexterity-related abilities.
+**Maximum Dex Bonus:** This number is the maximum Dexterity bonus to AC that this type of armor allows. Heavier armors limit mobility, reducing the wearer's ability to dodge blows. This restriction doesn't affect any other Dexterity-related abilities.
 
-Even if a character's Dexterity bonus to AC drops to 0 because of armor,
-this situation does not count as losing a Dexterity bonus to AC.
+Even if a character's Dexterity bonus to AC drops to 0 because of armor, this situation does not count as losing a Dexterity bonus to AC.
 
-Your character's encumbrance (the amount of gear he or she carries) may
-also restrict the maximum Dexterity bonus that can be applied to his or
-her Armor Class.
+Your character's encumbrance (the amount of gear he or she carries) may also restrict the maximum Dexterity bonus that can be applied to his or her Armor Class.
 
 *Shields:* Shields do not affect a character's maximum Dexterity bonus.
 
-**Armor Check Penalty:** Any armor heavier than leather hurts a
-character's ability to use some skills. An armor check penalty number is
-the penalty that applies to Balance, Climb, Escape Artist, Hide, Jump,
-Move Silently, Sleight of Hand, and Tumble checks by a character wearing
-a certain kind of armor. Double the normal armor check penalty is
-applied to Swim checks. A character's encumbrance (the amount of gear
-carried, including armor) may also apply an armor check penalty.
+**Armor Check Penalty:** Any armor heavier than leather hurts a character's ability to use some skills. An armor check penalty number is the penalty that applies to Balance, Climb, Escape Artist, Hide, Jump, Move Silently, Sleight of Hand, and Tumble checks by a character wearing a certain kind of armor. Double the normal armor check penalty is applied to Swim checks. A character's encumbrance (the amount of gear carried, including armor) may also apply an armor check penalty.
 
-*Shields:* If a character is wearing armor and using a shield, both
-armor check penalties apply.
+*Shields:* If a character is wearing armor and using a shield, both armor check penalties apply.
 
-*Nonproficient with Armor Worn:* A character who wears armor and/or uses
-a shield with which he or she is not proficient takes the armor's
-(and/or shield's) armor check penalty on attack rolls and on all
-Strength-based and Dexterity-based ability and skill checks. The penalty
-for nonproficiency with armor stacks with the penalty for nonproficiency
-with shields.
+*Nonproficient with Armor Worn:* A character who wears armor and/or uses a shield with which he or she is not proficient takes the armor's (and/or shield's) armor check penalty on attack rolls and on all Strength-based and Dexterity-based ability and skill checks. The penalty for nonproficiency with armor stacks with the penalty for nonproficiency with shields.
 
-*Sleeping in Armor:* A character who sleeps in medium or heavy armor is
-automatically fatigued the next day. He or she takes a --2 penalty on
-Strength and Dexterity and can't charge or run. Sleeping in light armor
-does not cause fatigue.
+*Sleeping in Armor:* A character who sleeps in medium or heavy armor is automatically fatigued the next day. He or she takes a --2 penalty on Strength and Dexterity and can't charge or run. Sleeping in light armor does not cause fatigue.
 
-**Arcane Spell Failure:** Armor interferes with the gestures that a
-spellcaster must make to cast an arcane spell that has a somatic
-component. Arcane spellcasters face the possibility of arcane spell
-failure if they're wearing armor. Bards can wear light armor without
-incurring any arcane spell failure chance for their bard spells.
+**Arcane Spell Failure:** Armor interferes with the gestures that a spellcaster must make to cast an arcane spell that has a somatic component. Arcane spellcasters face the possibility of arcane spell failure if they're wearing armor. Bards can wear light armor without incurring any arcane spell failure chance for their bard spells.
 
-*Casting an Arcane Spell in Armor:* A character who casts an arcane
-spell while wearing armor must usually make an arcane spell failure
-roll. The number in the Arcane Spell Failure Chance column on Table:
-Armor and Shields is the chance that the spell fails and is ruined. If
-the spell lacks a somatic component, however, it can be cast with no
-chance of arcane spell failure.
+*Casting an Arcane Spell in Armor:* A character who casts an arcane spell while wearing armor must usually make an arcane spell failure roll. The number in the Arcane Spell Failure Chance column on Table: Armor and Shields is the chance that the spell fails and is ruined. If the spell lacks a somatic component, however, it can be cast with no chance of arcane spell failure.
 
-*Shields:* If a character is wearing armor and using a shield, add the
-two numbers together to get a single arcane spell failure chance.
+*Shields:* If a character is wearing armor and using a shield, add the two numbers together to get a single arcane spell failure chance.
 
-**Speed:** Medium or heavy armor slows the wearer down. The number on
-Table: Armor and Shields is the character's speed while wearing the
-armor. Humans, elves, half-elves, and half-orcs have an unencumbered
-speed of 30 feet.
+**Speed:** Medium or heavy armor slows the wearer down. The number on Table: Armor and Shields is the character's speed while wearing the armor. Humans, elves, half-elves, and half-orcs have an unencumbered speed of 30 feet.
 
-They use the first column. Dwarves, gnomes, and halflings have an
-unencumbered speed of 20 feet. They use the second column. Remember,
-however, that a dwarf 's land speed remains 20 feet even in medium or
-heavy armor or when carrying a medium or heavy load.
+They use the first column. Dwarves, gnomes, and halflings have an unencumbered speed of 20 feet. They use the second column. Remember, however, that a dwarf 's land speed remains 20 feet even in medium or heavy armor or when carrying a medium or heavy load.
 
 *Shields:* Shields do not affect a character's speed.
 
-**Weight:** This column gives the weight of the armor sized for a Medium
-wearer. Armor fitted for Small characters weighs half as much, and armor
-for Large characters weighs twice as much.
+**Weight:** This column gives the weight of the armor sized for a Medium wearer. Armor fitted for Small characters weighs half as much, and armor for Large characters weighs twice as much.
 
 <table>
   <caption id="table-armor-and-shields">Table: Armor and Shields</caption>
@@ -934,7 +1455,7 @@ for Large characters weighs twice as much.
       <th rowspan="2">Armor Check Penalty</th>
       <th rowspan="2">Arcane Spell Failure Chance</th>
       <th colspan="2">Speed</th>
-      <th rowspan="2">Weight¹</th>
+      <th rowspan="2">Weight<sup>1</sup></th>
     </tr>
     <tr>
       <th>(30 ft.)</th>
@@ -1020,7 +1541,7 @@ for Large characters weighs twice as much.
       <td>+5</td>
       <td>+2</td>
       <td>–5</td>
-      <td>30% </td>
+      <td>30%</td>
       <td>20 ft.</td>
       <td>15 ft.</td>
       <td>40 lb.</td>
@@ -1225,124 +1746,62 @@ You can't bash someone with a buckler.
 
 **Chainmail:** The suit includes gauntlets.
 
-**Full Plate:** The suit includes gauntlets, heavy leather boots, a
-visored helmet, and a thick layer of padding that is worn underneath the
-armor. Each suit of full plate must be individually fitted to its owner
-by a master armorsmith, although a captured suit can be resized to fit a
-new owner at a cost of 200 to 800 (2d4x100) gold pieces.
+**Full Plate:** The suit includes gauntlets, heavy leather boots, a visored helmet, and a thick layer of padding that is worn underneath the armor. Each suit of full plate must be individually fitted to its owner by a master armorsmith, although a captured suit can be resized to fit a new owner at a cost of 200 to 800 (2d4x100) gold pieces.
 
-**Gauntlet, Locked:** This armored gauntlet has small chains and braces
-that allow the wearer to attach a weapon to the gauntlet so that it
-cannot be dropped easily. It provides a +10 bonus on any roll made to
-keep from being disarmed in combat. Removing a weapon from a locked
-gauntlet or attaching a weapon to a locked gauntlet is a full-round
-action that provokes attacks of opportunity.
+**Gauntlet, Locked:** This armored gauntlet has small chains and braces that allow the wearer to attach a weapon to the gauntlet so that it cannot be dropped easily. It provides a +10 bonus on any roll made to keep from being disarmed in combat. Removing a weapon from a locked gauntlet or attaching a weapon to a locked gauntlet is a full-round action that provokes attacks of opportunity.
 
-The price given is for a single locked gauntlet. The weight given
-applies only if you're wearing a breastplate, light armor, or no armor.
-Otherwise, the locked gauntlet replaces a gauntlet you already have as
-part of the armor.
+The price given is for a single locked gauntlet. The weight given applies only if you're wearing a breastplate, light armor, or no armor. Otherwise, the locked gauntlet replaces a gauntlet you already have as part of the armor.
 
-While the gauntlet is locked, you can't use the hand wearing it for
-casting spells or employing skills. (You can still cast spells with
-somatic components, provided that your other hand is free.)
+While the gauntlet is locked, you can't use the hand wearing it for casting spells or employing skills. (You can still cast spells with somatic components, provided that your other hand is free.)
 
-Like a normal gauntlet, a locked gauntlet lets you deal lethal damage
-rather than nonlethal damage with an unarmed strike.
+Like a normal gauntlet, a locked gauntlet lets you deal lethal damage rather than nonlethal damage with an unarmed strike.
 
 **Half-Plate:** The suit includes gauntlets.
 
 **Scale Mail:** The suit includes gauntlets.
 
-**Shield, Heavy, Wooden or Steel:** You strap a shield to your forearm
-and grip it with your hand. A heavy shield is so heavy that you can't
-use your shield hand for anything else.
+**Shield, Heavy, Wooden or Steel:** You strap a shield to your forearm and grip it with your hand. A heavy shield is so heavy that you can't use your shield hand for anything else.
 
-*Wooden or Steel:* Wooden and steel shields offer the same basic
-protection, though they respond differently to special attacks.
+*Wooden or Steel:* Wooden and steel shields offer the same basic protection, though they respond differently to special attacks.
 
-*Shield Bash Attacks:* You can bash an opponent with a heavy shield,
-using it as an off-hand weapon. See Table: Weapons for the damage dealt
-by a shield bash. Used this way, a heavy shield is a martial bludgeoning
-weapon. For the purpose of penalties on attack rolls, treat a heavy
-shield as a one-handed weapon. If you use your shield as a weapon, you
-lose its AC bonus until your next action (usually until the next round).
-An enhancement bonus on a shield does not improve the effectiveness of a
-shield bash made with it, but the shield can be made into a magic weapon
-in its own right.
+*Shield Bash Attacks:* You can bash an opponent with a heavy shield, using it as an off-hand weapon. See Table: Weapons for the damage dealt by a shield bash. Used this way, a heavy shield is a martial bludgeoning weapon. For the purpose of penalties on attack rolls, treat a heavy shield as a one-handed weapon. If you use your shield as a weapon, you lose its AC bonus until your next action (usually until the next round). An enhancement bonus on a shield does not improve the effectiveness of a shield bash made with it, but the shield can be made into a magic weapon in its own right.
 
-**Shield, Light, Wooden or Steel:** You strap a shield to your forearm
-and grip it with your hand. A light shield's weight lets you carry other
-items in that hand, although you cannot use weapons with it.
+**Shield, Light, Wooden or Steel:** You strap a shield to your forearm and grip it with your hand. A light shield's weight lets you carry other items in that hand, although you cannot use weapons with it.
 
-*Wooden or Steel:* Wooden and steel shields offer the same basic
-protection, though they respond differently to special attacks.
+*Wooden or Steel:* Wooden and steel shields offer the same basic protection, though they respond differently to special attacks.
 
-*Shield Bash Attacks:* You can bash an opponent with a light shield,
-using it as an off-hand weapon. See Table: Weapons for the damage dealt
-by a shield bash. Used this way, a light shield is a martial bludgeoning
-weapon. For the purpose of penalties on attack rolls, treat a light
-shield as a light weapon. If you use your shield as a weapon, you lose
-its AC bonus until your next action (usually until the next round). An
-enhancement bonus on a shield does not improve the effectiveness of a
-shield bash made with it, but the shield can be made into a magic weapon
-in its own right.
+*Shield Bash Attacks:* You can bash an opponent with a light shield, using it as an off-hand weapon. See Table: Weapons for the damage dealt by a shield bash. Used this way, a light shield is a martial bludgeoning weapon. For the purpose of penalties on attack rolls, treat a light shield as a light weapon. If you use your shield as a weapon, you lose its AC bonus until your next action (usually until the next round). An enhancement bonus on a shield does not improve the effectiveness of a shield bash made with it, but the shield can be made into a magic weapon in its own right.
 
-**Shield, Tower:** This massive wooden shield is nearly as tall as you
-are. In most situations, it provides the indicated shield bonus to your
-AC. However, you can instead use it as total cover, though you must give
-up your attacks to do so. The shield does not, however, provide cover
-against targeted spells; a spellcaster can cast a spell on you by
-targeting the shield you are holding. You cannot bash with a tower
-shield, nor can you use your shield hand for anything else.
+**Shield, Tower:** This massive wooden shield is nearly as tall as you are. In most situations, it provides the indicated shield bonus to your AC. However, you can instead use it as total cover, though you must give up your attacks to do so. The shield does not, however, provide cover against targeted spells; a spellcaster can cast a spell on you by targeting the shield you are holding. You cannot bash with a tower shield, nor can you use your shield hand for anything else.
 
-When employing a tower shield in combat, you take a --2 penalty on
-attack rolls because of the shield's encumbrance.
+When employing a tower shield in combat, you take a --2 penalty on attack rolls because of the shield's encumbrance.
 
-**Shield Spikes:** When added to your shield, these spikes turn it into
-a martial piercing weapon that increases the damage dealt by a shield
-bash as if the shield were designed for a creature one size category
-larger than you. You can't put spikes on a buckler or a tower shield.
-Otherwise, attacking with a spiked shield is like making a shield bash
-attack (see above).
+**Shield Spikes:** When added to your shield, these spikes turn it into a martial piercing weapon that increases the damage dealt by a shield bash as if the shield were designed for a creature one size category larger than you. You can't put spikes on a buckler or a tower shield. Otherwise, attacking with a spiked shield is like making a shield bash attack (see above).
 
-An enhancement bonus on a spiked shield does not improve the
-effectiveness of a shield bash made with it, but a spiked shield can be
-made into a magic weapon in its own right.
+An enhancement bonus on a spiked shield does not improve the effectiveness of a shield bash made with it, but a spiked shield can be made into a magic weapon in its own right.
 
 **Splint Mail:** The suit includes gauntlets.
 
 ### MASTERWORK ARMOR
 
-Just as with weapons, you can purchase or craft masterwork versions of
-armor or shields. Such a well-made item functions like the normal
-version, except that its armor check penalty is lessened by 1.
+Just as with weapons, you can purchase or craft masterwork versions of armor or shields. Such a well-made item functions like the normal version, except that its armor check penalty is lessened by 1.
 
-A masterwork suit of armor or shield costs an extra 150 gp over and
-above the normal cost for that type of armor or shield.
+A masterwork suit of armor or shield costs an extra 150 gp over and above the normal cost for that type of armor or shield.
 
-The masterwork quality of a suit of armor or shield never provides a
-bonus on attack or damage rolls, even if the armor or shield is used as
-a weapon.
+The masterwork quality of a suit of armor or shield never provides a bonus on attack or damage rolls, even if the armor or shield is used as a weapon.
 
-All magic armors and shields are automatically considered to be of
-masterwork quality.
+All magic armors and shields are automatically considered to be of masterwork quality.
 
-You can't add the masterwork quality to armor or a shield after it is
-created; it must be crafted as a masterwork item.
+You can't add the masterwork quality to armor or a shield after it is created; it must be crafted as a masterwork item.
 
 ### ARMOR FOR UNUSUAL CREATURES
 
-Armor and shields for unusually big creatures, unusually little
-creatures, and nonhumanoid creatures have different costs and weights
-from those given on Table: Armor and Shields. Refer to the appropriate
-line on the table below and apply the multipliers to cost and weight for
-the armor type in question.
+Armor and shields for unusually big creatures, unusually little creatures, and nonhumanoid creatures have different costs and weights from those given on Table: Armor and Shields. Refer to the appropriate line on the table below and apply the multipliers to cost and weight for the armor type in question.
 
 |                  | Humanoid | Humanoid | Nonhumanoid | Nonhumanoid
 | Size             | Cost | Weight | Cost | Weight
 | ---------------- | ---- | ------ | ---- | ------
-| Tiny or smaller¹ | x1/2 | x1/10  | x1   | x1/10
+| Tiny or smaller<sup>1</sup> | x1/2 | x1/10  | x1   | x1/10
 | Small            | x1   | x1/2   | x2   | x1/2
 | Medium           | x1   | x1     | x2   | x1
 | Large            | x2   | x2     | x4   | x2
@@ -1354,29 +1813,22 @@ the armor type in question.
 
 ### GETTING INTO AND OUT OF ARMOR
 
-The time required to don armor depends on its type; see Table: Donning
-Armor.
+The time required to don armor depends on its type; see Table: Donning Armor.
 
-**Don:** This column tells how long it takes a character to put the
-armor on. (One minute is 10 rounds.) Readying (strapping on) a shield is
-only a move action.
+**Don:** This column tells how long it takes a character to put the armor on. (One minute is 10 rounds.) Readying (strapping on) a shield is only a move action.
 
-**Don Hastily:** This column tells how long it takes to put the armor on
-in a hurry. The armor check penalty and armor bonus for hastily donned
-armor are each 1 point worse than normal.
+**Don Hastily:** This column tells how long it takes to put the armor on in a hurry. The armor check penalty and armor bonus for hastily donned armor are each 1 point worse than normal.
 
-**Remove:** This column tells how long it takes to get the armor off.
-Loosing a shield (removing it from the arm and dropping it) is only a
-move action.
+**Remove:** This column tells how long it takes to get the armor off. Loosing a shield (removing it from the arm and dropping it) is only a move action.
 
 **Table: Donning Armor**
 
 | Armor Type                                                      | Don           | Don Hastily | Remove
 | --------------------------------------------------------------- | ------------- | ----------- | ------
 | Shield (any)                                                    | 1 move action | n/a         | 1 move action
-| Padded, leather, hide, studded leather, or chain shirt          | 1 minute      | 5 rounds    | 1 minute¹
-| Breastplate, scale mail, chainmail, banded mail, or splint mail | 4 minutes¹    | 1 minute    | 1 minute¹
-| Half-plate or full plate                                        | 4 minutes²    | 4 minutes¹  | 1d4+1 minutes¹
+| Padded, leather, hide, studded leather, or chain shirt          | 1 minute      | 5 rounds    | 1 minute<sup>1</sup>
+| Breastplate, scale mail, chainmail, banded mail, or splint mail | 4 minutes<sup>1</sup>    | 1 minute    | 1 minute<sup>1</sup>
+| Half-plate or full plate                                        | 4 minutes<sup>2</sup>    | 4 minutes<sup>1</sup>  | 1d4+1 minutes<sup>1</sup>
 
 1. If the character has some help, cut this time in half. A single character doing nothing else can help one or two adjacent characters. Two characters can't help each other don armor at the same time.
 2. The wearer must have help to don this armor. Without help, it can be donned only hastily.
@@ -1387,12 +1839,12 @@ move action.
 
 | Item                     | Cost     | Weight
 | ------------------------ | -------- | ------
-| Backpack (empty)         | 2 gp     | 2 lb.¹
+| Backpack (empty)         | 2 gp     | 2 lb.<sup>1</sup>
 | Barrel (empty)           | 2 gp     | 30 lb.
 | Basket (empty)           | 4 sp     | 1 lb.
-| Bedroll                  | 1 sp     | 5 lb.¹
+| Bedroll                  | 1 sp     | 5 lb.<sup>1</sup>
 | Bell                     | 1 gp     | —
-| Blanket, winter          | 5 sp     | 3 lb.¹
+| Blanket, winter          | 5 sp     | 3 lb.<sup>1</sup>
 | Block and tackle         | 5 gp     | 5 lb.
 | Bottle, wine, glass      | 2 gp     | —
 | Bucket (empty)           | 5 sp     | 2 lb.
@@ -1435,12 +1887,12 @@ move action.
 | Piton                    | 1 sp     | 1/2 lb.
 | Pole, 10-foot            | 2 sp     | 8 lb.
 | Pot, iron                | 5 sp     | 10 lb.
-| Pouch, belt (empty)      | 1 gp     | 1/2 lb.¹
+| Pouch, belt (empty)      | 1 gp     | 1/2 lb.<sup>1</sup>
 | Ram, portable            | 10 gp    | 20 lb.
-| Rations, trail (per day) | 5 sp     | 1 lb.¹
+| Rations, trail (per day) | 5 sp     | 1 lb.<sup>1</sup>
 | Rope, hempen (50 ft.)    | 1 gp     | 10 lb.
 | Rope, silk (50 ft.)      | 10 gp    | 5 lb.
-| Sack (empty)             | 1 sp     | 1/2 lb.¹
+| Sack (empty)             | 1 sp     | 1/2 lb.<sup>1</sup>
 | Sealing wax              | 1 gp     | 1 lb.
 | Sewing needle            | 5 sp     | —
 | Signal whistle           | 8 sp     | —
@@ -1449,10 +1901,10 @@ move action.
 | Soap (per lb.)           | 5 sp     | 1 lb.
 | Spade or shovel          | 2 gp     | 8 lb.
 | Spyglass                 | 1,000 gp | 1 lb.
-| Tent                     | 10 gp    | 20 lb.¹
+| Tent                     | 10 gp    | 20 lb.<sup>1</sup>
 | Torch                    | 1 cp     | 1 lb.
 | Vial, ink or potion      | 1 gp     | 1/10 lb.
-| Waterskin                | 1 gp     | 4 lb.¹
+| Waterskin                | 1 gp     | 4 lb.<sup>1</sup>
 | Whetstone                | 2 cp     | 1 lb.
 
 **Special Substances and Items**
@@ -1477,16 +1929,16 @@ move action.
 | Alchemist’s lab                | 500 gp   | 40 lb.
 | Artisan’s tools                | 5 gp     | 5 lb.
 | Artisan’s tools, masterwork    | 55 gp    | 5 lb.
-| Climber’s kit                  | 80 gp    | 5 lb.¹
-| Disguise kit                   | 50 gp    | 8 lb.¹
+| Climber’s kit                  | 80 gp    | 5 lb.<sup>1</sup>
+| Disguise kit                   | 50 gp    | 8 lb.<sup>1</sup>
 | Healer’s kit                   | 50 gp    | 1 lb.
 | Holly and mistletoe            | —        | —
 | Holy symbol, wooden            | 1 gp     | —
 | Holy symbol, silver            | 25 gp    | 1 lb.
 | Hourglass                      | 25 gp    | 1 lb.
 | Magnifying glass               | 100 gp   | —
-| Musical instrument, common     | 5 gp     | 3 lb.¹
-| Musical instrument, masterwork | 100 gp   | 3 lb.¹
+| Musical instrument, common     | 5 gp     | 3 lb.<sup>1</sup>
+| Musical instrument, masterwork | 100 gp   | 3 lb.<sup>1</sup>
 | Scale, merchant’s              | 2 gp     | 1 lb.
 | Spell component pouch          | 5 gp     | 2 lb.
 | Spellbook, wizard’s (blank)    | 15 gp    | 3 lb.
@@ -1499,18 +1951,18 @@ move action.
 
 | Item                 | Cost   | Weight
 | -------------------- | ------ | ------
-| Artisan’s outfit     | 1 gp   | 4 lb.¹
-| Cleric’s vestments   | 5 gp   | 6 lb.¹
-| Cold weather outfit  | 8 gp   | 7 lb.¹
-| Courtier’s outfit    | 30 gp  | 6 lb.¹
-| Entertainer’s outfit | 3 gp   | 4 lb.¹
-| Explorer’s outfit    | 10 gp  | 8 lb.¹
-| Monk’s outfit        | 5 gp   | 2 lb.¹
-| Noble’s outfit       | 75 gp  | 10 lb.¹
-| Peasant’s outfit     | 1 sp   | 2 lb.¹
-| Royal outfit         | 200 gp | 15 lb.¹
-| Scholar’s outfit     | 5 gp   | 6 lb.¹
-| Traveler’s outfit    | 1 gp   | 5 lb.¹
+| Artisan’s outfit     | 1 gp   | 4 lb.<sup>1</sup>
+| Cleric’s vestments   | 5 gp   | 6 lb.<sup>1</sup>
+| Cold weather outfit  | 8 gp   | 7 lb.<sup>1</sup>
+| Courtier’s outfit    | 30 gp  | 6 lb.<sup>1</sup>
+| Entertainer’s outfit | 3 gp   | 4 lb.<sup>1</sup>
+| Explorer’s outfit    | 10 gp  | 8 lb.<sup>1</sup>
+| Monk’s outfit        | 5 gp   | 2 lb.<sup>1</sup>
+| Noble’s outfit       | 75 gp  | 10 lb.<sup>1</sup>
+| Peasant’s outfit     | 1 sp   | 2 lb.<sup>1</sup>
+| Royal outfit         | 200 gp | 15 lb.<sup>1</sup>
+| Scholar’s outfit     | 5 gp   | 6 lb.<sup>1</sup>
+| Traveler’s outfit    | 1 gp   | 5 lb.<sup>1</sup>
 
 **Food, Drink, and Lodging**
 
@@ -1591,16 +2043,16 @@ move action.
 | Messenger           | 2 cp per mile
 | Road or gate toll   | 1 cp
 | Ship’s passage      | 1 sp per mile
-| Spell, 0-level      | Caster level x5 gp²
-| Spell, 1st-level    | Caster level x10 gp²
-| Spell, 2nd-level    | Caster level x20 gp²
-| Spell, 3rd-level    | Caster level x30 gp²
-| Spell, 4th-level    | Caster level x40 gp²
-| Spell, 5th-level    | Caster level x50 gp²
-| Spell, 6th-level    | Caster level x60 gp²
-| Spell, 7th-level    | Caster level x70 gp²
-| Spell, 8th-level    | Caster level x80 gp²
-| Spell, 9th-level    | Caster level x90 gp²
+| Spell, 0-level      | Caster level x5 gp<sup>2</sup>
+| Spell, 1st-level    | Caster level x10 gp<sup>2</sup>
+| Spell, 2nd-level    | Caster level x20 gp<sup>2</sup>
+| Spell, 3rd-level    | Caster level x30 gp<sup>2</sup>
+| Spell, 4th-level    | Caster level x40 gp<sup>2</sup>
+| Spell, 5th-level    | Caster level x50 gp<sup>2</sup>
+| Spell, 6th-level    | Caster level x60 gp<sup>2</sup>
+| Spell, 7th-level    | Caster level x70 gp<sup>2</sup>
+| Spell, 8th-level    | Caster level x80 gp<sup>2</sup>
+| Spell, 9th-level    | Caster level x90 gp<sup>2</sup>
 
 --- No weight, or no weight worth noting.
 

@@ -1369,7 +1369,7 @@ Creatures who don’t sleep (such as elves, but not half-elves) or don’t dream
 
 The messenger is unaware of its own surroundings or of the activities around it while in the trance. It is defenseless both physically and mentally (always fails any saving throw) while in the trance.
 
-Eagle’s Splendor
+### Eagle’s Splendor
 
 Transmutation
 

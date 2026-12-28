@@ -22,10 +22,8 @@ The paladin's class skills (and the key ability for each skill) are Concentratio
 **Skill Points at Each Additional Level:** 2 + Int modifier.
 
 <table>
+  <caption id="table-the-paladin">Table: The Paladin</caption>
   <thead>
-    <tr>
-      <th colspan=10>Table: The Paladin</th>
-    </tr>
     <tr>
       <th rowspan=2>Level</th>
       <th rowspan=2>Base Attack Bonus</th>
@@ -404,10 +402,8 @@ The ranger's class skills (and the key ability for each skill) are Climb (Str), 
 **Skill Points at Each Additional Level:** 6 + Int modifier.
 
 <table>
+  <caption id="table-the-ranger">Table: The Ranger</caption>
   <thead>
-    <tr>
-      <th colspan=10>Table: The Ranger</th>
-    </tr>
     <tr>
       <th rowspan=2>Level</th>
       <th rowspan=2>Base Attack Bonus</th>
@@ -681,10 +677,8 @@ At 5th level and every five levels thereafter (10th, 15th, and 20th level), the 
 If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype, as indicated on the table. If a specific creature falls into more than one category of favored enemy, the ranger's bonuses do not stack; he simply uses whichever bonus is higher.
 
 <table>
+  <caption id="table-ranger-favored-enemies">Table: Ranger Favored Enemies</caption>
   <thead>
-    <tr>
-      <th colspan=2>Table: Ranger Favored Enemies</th>
-    </tr>
     <tr>
       <th>Type (Subtype)</th>
       <th>Type (Subtype)</th>
@@ -829,10 +823,8 @@ The rogue's class skills (and the key ability for each skill) are Appraise (Int)
 **Skill Points at Each Additional Level:** 8 + Int modifier.
 
 <table>
+  <caption id="table-the-rogue">Table: The Rogue</caption>
   <thead>
-    <tr>
-      <th colspan=6>Table: The Rogue</th>
-    </tr>
     <tr>
       <th>Level</th>
       <th>Base Attack Bonus</th>
@@ -1079,10 +1071,8 @@ The sorcerer's class skills (and the key ability for each skill) are Bluff (Cha)
 **Skill Points at Each Additional Level:** 2 + Int modifier.
 
 <table>
+  <caption id="table-the-sorcerer">Table: The Sorcerer</caption>
   <thead>
-    <tr>
-      <th colspan=16>Table: The Sorcerer</th>
-    </tr>
     <tr>
       <th rowspan=2>Level</th>
       <th rowspan=2>Base Attack Bonus</th>
@@ -1470,10 +1460,8 @@ The sorcerer's class skills (and the key ability for each skill) are Bluff (Cha)
 </table>
 
 <table>
+  <caption id="table-sorcerer-spells-known">Table: Sorcerer Spells Known</caption>
   <thead>
-    <tr>
-      <th colspan=11>Table: Sorcerer Spells Known</th>
-    </tr>
     <tr>
       <th rowspan=2>Level</th>
       <th colspan=10>Spells Known</th>
@@ -1796,10 +1784,8 @@ The wizard's class skills (and the key ability for each skill) are Concentration
 **Skill Points at Each Additional Level:** 2 + Int modifier.
 
 <table>
+  <caption id="table-the-wizard">Table: The Wizard</caption>
   <thead>
-    <tr>
-      <th colspan=16>Table: The Wizard</th>
-    </tr>
     <tr>
       <th rowspan=2>Level</th>
       <th rowspan=2>Base Attack Bonus</th>
@@ -2192,7 +2178,7 @@ All of the following are class features of the wizard.
 
 **Weapon and Armor Proficiency:** Wizards are proficient with the club, dagger, heavy crossbow, light crossbow, and quarterstaff, but not with any type of armor or shield. Armor of any type interferes with a wizard's movements, which can cause her spells with somatic components to fail.
 
-**Spells:** A wizard casts arcane spells which are drawn from the sorcerer/ wizard spell list. A wizard must choose and prepare her spells ahead of time (see below).
+**Spells:** A wizard casts arcane spells which are drawn from the sorcerer/wizard spell list. A wizard must choose and prepare her spells ahead of time (see below).
 
 To learn, prepare, or cast a spell, the wizard must have an Intelligence score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against a wizard's spell is 10 + the spell level + the wizard's Intelligence modifier.
 

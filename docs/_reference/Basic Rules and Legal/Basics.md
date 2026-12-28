@@ -46,10 +46,8 @@ Each ability, after changes made because of race, has a modifier ranging from --
 The modifier is the number you apply to the die roll when your character tries to do something related to that ability. You also use the modifier with some numbers that aren't die rolls. A positive modifier is called a bonus, and a negative modifier is called a penalty.
 
 <table>
+  <caption id="table-ability-modifiers-and-bonus-spells">Table: Ability Modifiers and Bonus Spells</caption>
   <thead>
-    <tr>
-      <th colspan=12>Table: Ability Modifiers and Bonus Spells</th>
-    </tr>
     <tr>
       <th rowspan=2>Score</th>
       <th rowspan=2>Modifier</th>

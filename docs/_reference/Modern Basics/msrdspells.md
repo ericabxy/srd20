@@ -1604,7 +1604,7 @@ The caster can create the hemisphere so that it traps one or more creatures, tho
 
 ### Wall of Iron
 
-**Conjuration (Creation)**
+#### Conjuration (Creation)
 
 **Level:** Mage 5; **Components:** V, S, M; **Casting Time:** Attack action; **Range:** Medium (100 ft. + 10 ft./level); **Effect:** Iron wall whose area is up to one 5-ft. square/level (see text); **Duration:** Instantaneous; **Saving Throw:** See text; **Spell Resistance:** No
 

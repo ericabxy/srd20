@@ -431,47 +431,62 @@ Usually a harmful spell allows a target to make a saving throw to avoid some or 
 
 If an item is not carried or worn and is not magical, it does not get a saving throw. It simply is dealt the appropriate damage.
 
-+----------------------------------+----------------------------------+
-| ## Table: Items Affected        |                                  |
-|  by Magical Attacks |                                  |
-+----------------------------------+----------------------------------+
-|                                  |                                  |
-+----------------------------------+----------------------------------+
-| **Order                         | **Item**           |
-| ^[1^** |                                  |
-+----------------------------------+----------------------------------+
-| [1st                | [Shield             |
-+----------------------------------+----------------------------------+
-| [2nd                | [Armor              |
-+----------------------------------+----------------------------------+
-| [3rd                | [Magic helmet, hat, or           |
-|                                  | headband            |
-+----------------------------------+----------------------------------+
-| [4th                | [Item in hand (including weapon, |
-|                                  | wand, or the like)  |
-+----------------------------------+----------------------------------+
-| [5th                | [Magic cloak        |
-+----------------------------------+----------------------------------+
-| [6th                | [Stowed or sheathed              |
-|                                  | weapon              |
-+----------------------------------+----------------------------------+
-| [7th                | [Magic bracers      |
-+----------------------------------+----------------------------------+
-| [8th                | [Magic clothing     |
-+----------------------------------+----------------------------------+
-| [9th                | [Magic jewelry (including        |
-|                                  | rings)              |
-+----------------------------------+----------------------------------+
-| [10th               | [Anything else      |
-+----------------------------------+----------------------------------+
-|                                  |                                  |
-+----------------------------------+----------------------------------+
-| [1 In order of most likely to    |                                  |
-| least likely to be               |                                  |
-| affected.           |                                  |
-+----------------------------------+----------------------------------+
-|                                  |                                  |
-+----------------------------------+----------------------------------+
+<table>
+  <caption id="table-items-affected-by-magical-attacks">Table: Items Affected by Magical Attacks</caption>
+  <thead>
+    <tr>
+      <th>Order<sup>1</sup></th>
+      <th>Item</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>Shield</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>Armor</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>Magic helmet, hat, or headband</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>Item in hand (including weapon, wand, or the like)</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>Magic cloak</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>Stowed or sheathed weapon</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>Magic bracers</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>Magic clothing</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>Magic jewelry (including rings)</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>Anything else</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="2">1 In order of most likely to least likely to be affected.</td>
+    </tr>
+  </tfoot>
+</table>
 
 ### SPELL RESISTANCE
 
