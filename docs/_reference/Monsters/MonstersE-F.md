@@ -2656,8 +2656,9 @@ Despite her utter lack of physical activity, the queen can cast spells and use s
     </tr>
     <tr>
       <th>Initiative:</th>
-      <td>+4
+      <td>+4</td>
     </tr>
+    <tr>
       <th>Speed:</th>
       <td>30 ft. (6 squares), burrow 10 ft.</td>
     </tr>
@@ -2732,8 +2733,8 @@ Despite her utter lack of physical activity, the queen can cast spells and use s
     <tr>
       <th>Level Adjustment:</th>
       <td>—</td>
-    <tr>
-  <tbody>
+    </tr>
+  </tbody>
 </table>
 
 A frost worn cannot burrow through stone, but can manage ice and frozen earth. When moving through such hard materials it leaves behind a usable tunnel about 5 feet in diameter.

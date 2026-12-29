@@ -686,42 +686,23 @@ A merfolk's favored class is bard.
 | **Advancement:**          | 8--10 HD (Large); 11--21 HD (Huge)
 | **Level Adjustment:**     | ---
 
-A mimic can have almost any dimensions, but usually is not more than 10
-feet long. A typical mimic has a volume of 150 cubic feet (5 feet by 5
-feet by 6 feet) and weighs about 4,500 pounds. 
+A mimic can have almost any dimensions, but usually is not more than 10 feet long. A typical mimic has a volume of 150 cubic feet (5 feet by 5 feet by 6 feet) and weighs about 4,500 pounds.
 
 Mimics speak Common.
 
 ### COMBAT
 
-A mimic often surprises an unsuspecting adventurer, lashing out with a
-heavy pseudopod. The creature does not necessarily fight to the death if
-it can succeed in extorting treasure or food from a party.
+A mimic often surprises an unsuspecting adventurer, lashing out with a heavy pseudopod. The creature does not necessarily fight to the death if it can succeed in extorting treasure or food from a party.
 
-**Adhesive (Ex):** A mimic exudes a thick slime that acts
-as a powerful adhesive, holding fast any creatures or items that touch
-it. An adhesive-covered mimic automatically grapples any creature it
-hits with its slam attack. Opponents so grappled cannot get free while
-the mimic is alive without removing the adhesive first.
+**Adhesive (Ex):** A mimic exudes a thick slime that acts as a powerful adhesive, holding fast any creatures or items that touch it. An adhesive-covered mimic automatically grapples any creature it hits with its slam attack. Opponents so grappled cannot get free while the mimic is alive without removing the adhesive first.
 
-A weapon that strikes an adhesive-coated mimic is stuck fast unless the
-wielder succeeds on a DC 16 Reflex save. A successful DC 16 Strength
-check is needed to pry it off.
+A weapon that strikes an adhesive-coated mimic is stuck fast unless the wielder succeeds on a DC 16 Reflex save. A successful DC 16 Strength check is needed to pry it off.
 
-Strong alcohol dissolves the adhesive, but the mimic still can grapple
-normally. A mimic can dissolve its adhesive at will, and the substance
-breaks down 5 rounds after the creature dies.
+Strong alcohol dissolves the adhesive, but the mimic still can grapple normally. A mimic can dissolve its adhesive at will, and the substance breaks down 5 rounds after the creature dies.
 
 **Crush (Ex):** A mimic deals 1d8+4 points of damage with a successful grapple check.
 
-**Mimic Shape (Ex):** A mimic can assume the general
-shape of any object that fills roughly 150 cubic feet (5 feet by 5 feet
-by 6 feet), such as a massive chest, a stout bed, or a wide door frame.
-The creature cannot substantially alter its size, though. A mimic's body
-is hard and has a rough texture, no matter what appearance it might
-present. Anyone who examines the mimic can detect the ruse with a
-successful Spot check opposed by the mimic's Disguise check. Of course,
-by this time it is generally far too late.
+**Mimic Shape (Ex):** A mimic can assume the general shape of any object that fills roughly 150 cubic feet (5 feet by 5 feet by 6 feet), such as a massive chest, a stout bed, or a wide door frame. The creature cannot substantially alter its size, though. A mimic's body is hard and has a rough texture, no matter what appearance it might present. Anyone who examines the mimic can detect the ruse with a successful Spot check opposed by the mimic's Disguise check. Of course, by this time it is generally far too late.
 
 **Skills:** A mimic has a +8 racial bonus on Disguise checks.
 
@@ -758,16 +739,9 @@ Minotaurs speak Giant.
 
 Minotaurs prefer melee combat, where their great strength serves them well.
 
-**Powerful Charge (Ex):** A minotaur typically begins a
-battle by charging at an opponent, lowering its head to bring its mighty
-horns into play. In addition to the normal benefits and hazards of a
-charge, this allows the beast to make a single gore attack with a +9
-attack bonus that deals 4d6+6 points of damage.
+**Powerful Charge (Ex):** A minotaur typically begins a battle by charging at an opponent, lowering its head to bring its mighty horns into play. In addition to the normal benefits and hazards of a charge, this allows the beast to make a single gore attack with a +9 attack bonus that deals 4d6+6 points of damage.
 
-**Natural Cunning (Ex):** Although minotaurs are not
-especially intelligent, they possess innate cunning and logical ability.
-This gives them immunity to *maze* spells, prevents them from ever becoming lost, and enables them to track
-enemies. Further, they are never caught flat-footed.
+**Natural Cunning (Ex):** Although minotaurs are not especially intelligent, they possess innate cunning and logical ability. This gives them immunity to *maze* spells, prevents them from ever becoming lost, and enables them to track enemies. Further, they are never caught flat-footed.
 
 **Skills:** Minotaurs have a +4 racial bonus on Search, Spot, and Listen checks.
 
@@ -775,12 +749,9 @@ enemies. Further, they are never caught flat-footed.
 
 Minotaur characters possess the following racial traits.
 
---- +8 Strength, +4 Constitution, --4 Intelligence (minimum 3), --2
-Charisma.
+--- +8 Strength, +4 Constitution, --4 Intelligence (minimum 3), --2 Charisma.
 
----Large size. --1 penalty to Armor Class, --1 penalty on attack rolls,
---4 penalty on Hide checks, +4 bonus on grapple checks, lifting and
-carrying limits double those of Medium characters.
+---Large size. --1 penalty to Armor Class, --1 penalty on attack rolls, --4 penalty on Hide checks, +4 bonus on grapple checks, lifting and carrying limits double those of Medium characters.
 
 ---Space/Reach: 10 feet/10 feet.
 
@@ -788,20 +759,13 @@ carrying limits double those of Medium characters.
 
 ---Darkvision out to 60 feet.
 
----Racial Hit Dice: A minotaur begins with six levels of monstrous
-humanoid, which provide 6d8 Hit Dice, a base attack bonus of +6, and
-base saving throw bonuses of Fort +2, Ref +5, and Will +5. 
+---Racial Hit Dice: A minotaur begins with six levels of monstrous humanoid, which provide 6d8 Hit Dice, a base attack bonus of +6, and base saving throw bonuses of Fort +2, Ref +5, and Will +5.
 
----Racial Skills: A minotaur's monstrous humanoid levels give it skill
-points equal to 9 x (2 + Int modifier, minimum 1). Its class skills are
-Intimidate, Jump, Listen, Search, and Spot. Minotaurs have a +4 racial
-bonus on Search, Spot, and Listen checks.
+---Racial Skills: A minotaur's monstrous humanoid levels give it skill points equal to 9 x (2 + Int modifier, minimum 1). Its class skills are Intimidate, Jump, Listen, Search, and Spot. Minotaurs have a +4 racial bonus on Search, Spot, and Listen checks.
 
----Racial Feats: A minotaur's monstrous humanoid levels give it three
-feats.
+---Racial Feats: A minotaur's monstrous humanoid levels give it three feats.
 
----Weapon Proficiency: A minotaur is proficient with the greataxe and
-all simple weapons.
+---Weapon Proficiency: A minotaur is proficient with the greataxe and all simple weapons.
 
 --- +5 natural armor bonus.
 
@@ -811,8 +775,7 @@ all simple weapons.
 
 ---Special Qualities (see above): Natural cunning, scent.
 
----Automatic Languages: Common, Giant. Bonus Languages: Orc, Goblin,
-Terran.
+---Automatic Languages: Common, Giant. Bonus Languages: Orc, Goblin, Terran.
 
 ---Favored Class: Barbarian.
 
@@ -843,142 +806,136 @@ Terran.
 | **Advancement:**          | 15--21 HD (Medium); 22--28 HD (Large)
 | **Level Adjustment:**     | ---
 
-Mohrgs are the animated corpses of mass murderers or similar villains
-who died without atoning for their crimes. Most mohrgs are 5 to 6 feet
-tall and weigh about 120 pounds.
+Mohrgs are the animated corpses of mass murderers or similar villains who died without atoning for their crimes. Most mohrgs are 5 to 6 feet tall and weigh about 120 pounds.
 
 ### COMBAT
 
-Like zombies, mohrgs attack by slamming enemies with their fists. They
-often catch opponents flat-footed, for they move much faster than zombies.
+Like zombies, mohrgs attack by slamming enemies with their fists. They often catch opponents flat-footed, for they move much faster than zombies.
 
-**Improved Grab (Ex):** To use this ability, a mohrg must
-hit a creature of its size or smaller with its slam attack. It can then
-attempt to start a grapple as a free action without provoking an attack
-of opportunity.
+**Improved Grab (Ex):** To use this ability, a mohrg must hit a creature of its size or smaller with its slam attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
 
 **Paralyzing Touch (Su):** A mohrg lashes out with its tongue in combat. An opponent the tongue touches must succeed on a DC 17 Fortitude save or become paralyzed for 1d4 minutes. The save DC is Charisma-based. **Create Spawn (Su):** Creatures killed by a mohrg rise after 1d4 days as zombies under the morhg's control. They do not possess any of the abilities they had in life.
 
 ## MUMMY
 
-+----------------------+----------------------+----------------------+
-|                      | ########             | # [Mu                |
-|                      | | Mummy | mmy Lord, 10th-Level |
-|                      |                      |  Cleric |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      | [Medium              | [Medium              |
-|                      | Undead  | Undead  |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Hit               | [8d12+3 (55          | [8d12 plus 10d8 (97  |
-| Dice:** | hp)     | hp)     |
-+----------------------+----------------------+----------------------+
-| **Initia            | [+0     | [+5     |
-| tive:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **S                 | [20 ft. (4           | [15 ft. in           |
-| peed:** | s                    | half-plate armor (3  |
-|                      | quares) | squares); base speed |
-|                      |                      | 20 ft.  |
-+----------------------+----------------------+----------------------+
-| **Armor             | [20 (+10 natural),   | [30 (+1 Dex, +10     |
-| C                    | touch 10,            | natural, +9          |
-| lass:** | flat-footed          |* +2    |
-|                      | 20      | half-plate           |
-|                      |                      | ar                   |
-|                      |                      | mor*), |
-|                      |                      | touch 11,            |
-|                      |                      | flat-footed          |
-|                      |                      | 29      |
-+----------------------+----------------------+----------------------+
-| **Base              | [+4/+11 | [                    |
-| Attack/Gra           |                      | +11/+19 |
-| pple:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **At                | [Slam +11 melee      | [Slam +20 melee      |
-| tack:** | (1d6+10 plus mummy   | (1d6+12/19--20 plus  |
-|                      | rot)    | mummy                |
-|                      |                      | rot)    |
-+----------------------+----------------------+----------------------+
-| **Full              | [Slam +11 melee      | [Slam +20 melee      |
-| At                   | (1d6+10 plus mummy   | (1d6+12/19--20 plus  |
-| tack:** | rot)    | mummy                |
-|                      |                      | rot)    |
-+----------------------+----------------------+----------------------+
-| **Space/R           | [5 ft./5             | [5 ft./5             |
-| each:** | ft.     | ft.     |
-+----------------------+----------------------+----------------------+
-| **Special           | [Despair, mummy rot  | [Despair, mummy rot, |
-| Att                  |         | rebuke undead,       |
-| acks:** |                      | spells  |
-+----------------------+----------------------+----------------------+
-| **Special           | [Damage reduction    | [Damage reduction    |
-| Quali                | 5/--, darkvision 60  | 5/--, darkvision 60  |
-| ties:** | ft., undead traits,  | ft., resistance to   |
-|                      | vulnerability to     | fire 10, undead      |
-|                      | fire    | traits,              |
-|                      |                      | vulnerability to     |
-|                      |                      | fire    |
-+----------------------+----------------------+----------------------+
-| **S                 | [Fort +4, Ref +2,    | [Fort +13, Ref +8,   |
-| aves:** | Will +8 | Will                 |
-|                      |                      | +20     |
-+----------------------+----------------------+----------------------+
-| **Abili             | [Str 24, Dex 10, Con | [Str 26, Dex 12, Con |
-| ties:** | ---, Int 6, Wis 14,  | ---, Int 8, Wis 20,  |
-|                      | Cha 15  | Cha 17  |
-+----------------------+----------------------+----------------------+
-| **Sk                | [Hide +7, Listen +8, | [Concentration +8,   |
-| ills:** | Move Silently +7,    | Knowledge (religion) |
-|                      | Spot +8 | +4, Listen +18, Move |
-|                      |                      | Silently +5, Spot    |
-|                      |                      | +18     |
-+----------------------+----------------------+----------------------+
-| **F                 | [Alertness, Great    | [Alertness, Combat   |
-| eats:** | Fortitude,           | Casting, Great       |
-|                      | To                   | Fortitude, Improved  |
-|                      | ughness | Critical (slam),     |
-|                      |                      | Improved Initiative, |
-|                      |                      | Weapon Focus (slam)  |
-|                      |                      |         |
-+----------------------+----------------------+----------------------+
-| **Environ           | [Any    | [Any    |
-| ment:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Organiza          | [Solitary, warden    | [Solitary or tomb    |
-| tion:** | squad (2--4), or     | guard (1 mummy lord  |
-|                      | guardian detail      | and 6--10 mummies)   |
-|                      | (6--10) |         |
-+----------------------+----------------------+----------------------+
-| **Challenge         | [5      | [15     |
-| Ra                   |                      |                      |
-| ting:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Trea              | [S                   | [Standard plus       |
-| sure:** | tandard | possessions noted    |
-|                      |                      | below   |
-+----------------------+----------------------+----------------------+
-| **Align             | [Usually lawful      | [Usually lawful      |
-| ment:** | evil    | evil    |
-+----------------------+----------------------+----------------------+
-| **Advance           | [9--16 HD (Medium);  | [By character        |
-| ment:** | 17--24 HD            | class   |
-|                      | (Large) |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Level             | [---    | [---    |
-| Adjust               |                      |                      |
-| ment:** |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
+<table>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Mummy</th>
+      <th>Mummy Lord, 10th-Level Cleric</th>
+    </tr>
+    <tr>
+      <td>Medium Undead</td>
+      <td>Medium Undead</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>8d12+3 (55 hp)</td>
+      <td>8d12 plus 10d8 (97 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+0</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>20 ft. (4 squares)</td>
+      <td>15 ft. in half-plate armor (3 squares); base speed 20 ft.</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>20 (+10 natural), touch 10, flat-footed 20</td>
+      <td>30 (+1 Dex, +10 natural, +9 +2 half-plate armor), touch 11, flat-footed 29</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+4/+11</td>
+      <td>+11/+19</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Slam +11 melee (1d6+10 plus mummy rot)</td>
+      <td>Slam +20 melee (1d6+12/19–20 plus mummy rot)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>Slam +11 melee (1d6+10 plus mummy rot)</td>
+      <td>Slam +20 melee (1d6+12/19–20 plus mummy rot)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>5 ft./5 ft.</td>
+      <td>5 ft./5 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Despair, mummy rot</td>
+      <td>Despair, mummy rot, rebuke undead, spells</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Damage reduction 5/–, darkvision 60 ft., undead traits, vulnerability to fire</td>
+      <td>Damage reduction 5/–, darkvision 60 ft., resistance to fire 10, undead traits, vulnerability to fire</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +4, Ref +2, Will +8</td>
+      <td>Fort +13, Ref +8, Will +20</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 24, Dex 10, Con —, Int 6, Wis 14, Cha 15</td>
+      <td>Str 26, Dex 12, Con —, Int 8, Wis 20, Cha 17</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Hide +7, Listen +8, Move Silently +7, Spot +8</td>
+      <td>Concentration +8, Knowledge (religion) +4, Listen +18, Move Silently +5, Spot +18</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Alertness, Great Fortitude, Toughness</td>
+      <td>Alertness, Combat Casting, Great Fortitude, Improved Critical (slam), Improved Initiative, Weapon Focus (slam)</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>Any</td>
+      <td>Any</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary, warden squad (2–4), or guardian detail (6–10)</td>
+      <td>Solitary or tomb guard (1 mummy lord and 6–10 mummies)</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>5</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>Standard</td>
+      <td>Standard plus possessions noted below</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Usually lawful evil</td>
+      <td>Usually lawful evil</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>9–16 HD (Medium); 17–24 HD (Large)</td>
+      <td>By character class</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+</table>
 
-Mummies are preserved corpses animated through the auspices of dark
-desert gods best forgotten. 
+Mummies are preserved corpses animated through the auspices of dark desert gods best forgotten. 
 
 Most mummies are 5 to 6 feet tall and weigh about 120 pounds.
 
@@ -990,34 +947,19 @@ Mummies can speak Common, but seldom bother to do so.
 
 **Mummy Rot (Su):** Supernatural disease---slam, Fortitude DC 16, incubation period 1 minute; damage 1d6 Con and 1d6 Cha. The save DC is Charisma-based.
 
-Unlike normal diseases, mummy rot continues until the victim reaches
-Constitution 0 (and dies) or is cured as described below. 
+Unlike normal diseases, mummy rot continues until the victim reaches Constitution 0 (and dies) or is cured as described below.
 
-Mummy rot is a powerful curse, not a natural disease. A character
-attempting to cast any conjuration (healing) spell on a creature
-afflicted with mummy rot must succeed on a DC 20 caster level check, or
-the spell has no effect on the afflicted character.
+Mummy rot is a powerful curse, not a natural disease. A character attempting to cast any conjuration (healing) spell on a creature afflicted with mummy rot must succeed on a DC 20 caster level check, or the spell has no effect on the afflicted character.
 
 To eliminate mummy rot, the curse must first be broken with *break enchantment* or *remove curse* (requiring a DC 20 caster level check for either spell), after which a caster level check is no longer necessary to cast healing spells on the victim, and the mummy rot can be magically cured as any normal disease.
 
-An afflicted creature who dies of mummy rot shrivels away into sand and
-dust that blow away into nothing at the first wind.
+An afflicted creature who dies of mummy rot shrivels away into sand and dust that blow away into nothing at the first wind.
 
 ### MUMMY LORD
 
-Unusually powerful or evil individuals preserved as mummies sometimes
-rise as greater mummies after death. A mummy lord resembles its lesser
-fellows, but often wears or carries equipment it used in
-life.
+Unusually powerful or evil individuals preserved as mummies sometimes rise as greater mummies after death. A mummy lord resembles its lesser fellows, but often wears or carries equipment it used in life.
 
-Mummy lords are often potent spellcasters. They are found as guardians
-of the tombs of high lords, priests, and mages. Most are sworn to defend
-for eternity the resting place of those whom they served in life, but in
-some cases a mummy lord's unliving state is the result of a terrible
-curse or rite designed to punish treason, infidelity, or crimes of an
-even more abhorrent nature. A mummy lord of this sort is usually
-imprisoned in a tomb that is never meant to be opened
-again.
+Mummy lords are often potent spellcasters. They are found as guardians of the tombs of high lords, priests, and mages. Most are sworn to defend for eternity the resting place of those whom they served in life, but in some cases a mummy lord's unliving state is the result of a terrible curse or rite designed to punish treason, infidelity, or crimes of an even more abhorrent nature. A mummy lord of this sort is usually imprisoned in a tomb that is never meant to be opened again.
 
 **Despair (Su):** The save DC against this mummy lord's despair is 17.
 
@@ -1027,22 +969,15 @@ again.
 
 \*Domain Spell. Domains: Death and Protection.
 
-Possessions: +2 half-plate armor, cloak of resistance +2, ring of minor
-elemental resistance (fire), brooch of shielding. (Different mummy lords
-may have different possessions.)
+Possessions: +2 half-plate armor, cloak of resistance +2, ring of minor elemental resistance (fire), brooch of shielding. (Different mummy lords may have different possessions.)
 
 ## NAGA
 
-All nagas have long, snakelike bodies covered with glistening scales,
-and more or less human faces. They range in length from 10 to 20 feet
-and weigh from 200 to 500 pounds. The eyes of a naga are bright and
-intelligent, burning with an almost hypnotic inner light.
+All nagas have long, snakelike bodies covered with glistening scales, and more or less human faces. They range in length from 10 to 20 feet and weigh from 200 to 500 pounds. The eyes of a naga are bright and intelligent, burning with an almost hypnotic inner light.
 
 ### COMBAT
 
-Nagas favor spells over other forms of combat. Because they are almost
-always found in the lairs they guard and know well, they can arrange
-most encounters to suit their wishes.
+Nagas favor spells over other forms of combat. Because they are almost always found in the lairs they guard and know well, they can arrange most encounters to suit their wishes.
 
 ### DARK NAGA
 
@@ -1155,8 +1090,7 @@ Spirit nagas speak Abyssal and Common.
 
 #### Combat
 
-Spirit nagas meet foes boldly so as to use their gaze attacks to best
-effect. They quickly slither forward to bite foes that avert their eyes.
+Spirit nagas meet foes boldly so as to use their gaze attacks to best effect. They quickly slither forward to bite foes that avert their eyes.
 
 **Charming Gaze (Su):** As *charm person*, 30 feet, Will DC 19 negates. The save DC is Charisma-based.
 
@@ -1203,11 +1137,7 @@ Water nagas prefer to stay mostly concealed in a body of water while they launch
 
 *Typical Sorcerer Spells Known* (6/7/7/4; save DC 12 + spell level): 0---*acid splash, daze, detect magic, light, mage hand, open/close, read magic;* 1st---*expeditious retreat, magic missile, obscuring mist, shield, true strike;* 2nd---*invisibility, acid arrow, mirror image;* 3rd---*protection from energy, suggestion.*
 
-**Skills:** A water naga has a +8 racial bonus on any
-Swim check to perform some special action or avoid a hazard. It can
-always choose to take 10 on a Swim check, even if distracted or
-endangered. It can use the run action while swimming, provided it swims
-in a straight line.
+**Skills:** A water naga has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
 ## NIGHT HAG
 
@@ -1240,16 +1170,11 @@ Night hags speak Abyssal, Celestial, Common, and Infernal.
 
 ### COMBAT
 
-Night hags attack good creatures on sight if the odds of success seem
-favorable.
+Night hags attack good creatures on sight if the odds of success seem favorable.
 
-These creatures rip through armor and flesh with their deadly teeth.
-They love to use *sleep* and then strangle those who are overcome by it.
+These creatures rip through armor and flesh with their deadly teeth. They love to use *sleep* and then strangle those who are overcome by it.
 
-A night hag's natural weapons, as well as any weapons it wields, are
-treated as evil-aligned for the purpose of overcoming damage reduction.
-Its natural weapons are treated as magic weapons for the purpose of
-overcoming damage reduction.
+A night hag's natural weapons, as well as any weapons it wields, are treated as evil-aligned for the purpose of overcoming damage reduction. Its natural weapons are treated as magic weapons for the purpose of overcoming damage reduction.
 
 **Disease (Ex):** Demon fever---bite, Fortitude DC 18, incubation period 1 day, damage 1d6 Con. Each day after the first, on a failed save, an afflicted creature must immediately succeed on another DC 18 Fortitude save or take 1 point of Constitution drain. The save DC is Constitution based.
 
@@ -1263,185 +1188,160 @@ All night hags carry a periapt known as a *heartstone,* which instantly cures an
 
 ## NIGHTMARE
 
-+----------------------+----------------------+----------------------+
-|                      | **Nigh              | ## [Nightmare, Ca    |
-|                      | tmare** | uchemar |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      | [Large Outsider      | [Huge Outsider       |
-|                      | (Evil,               | (Evil,               |
-|                      | Extra                | Extra                |
-|                      | planar) | planar) |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Hit               | [6d8+18 (45          | [15d8+105 (172       |
-| Dice:** | hp)     | hp)     |
-+----------------------+----------------------+----------------------+
-| **Initia            | [+6     | [+6     |
-| tive:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **S                 | [40 ft. (8 squares), | [40 ft. (8 squares), |
-| peed:** | fly 90 ft.           | fly 90 ft.           |
-|                      | (good)  | (good)  |
-+----------------------+----------------------+----------------------+
-| **Armor             | [24 (--1 size, +2    | [26 (--2 size, +2    |
-| C                    | Dex, +13 natural),   | Dex, +16 natural),   |
-| lass:** | touch 11,            | touch 10,            |
-|                      | flat-footed          | flat-footed          |
-|                      | 22      | 24      |
-+----------------------+----------------------+----------------------+
-| **Base              | [+6/+14 | [                    |
-| Attack/Gra           |                      | +15/+33 |
-| pple:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **At                | [Hoof +9 melee       | [Hoof +23 melee      |
-| tack:** | (1d8+4 plus 1d4      | (2d6+10 plus 1d4     |
-|                      | fire)   | fire)   |
-+----------------------+----------------------+----------------------+
-| **Full              | [2 hooves +9 melee   | [2 hooves +23 melee  |
-| At                   | (1d8+4 plus 1d4      | (2d6+10 plus 1d4     |
-| tack:** | fire) and bite +4    | fire) and bite +18   |
-|                      | melee                | melee                |
-|                      | (1d8+2) | (2d6+5) |
-+----------------------+----------------------+----------------------+
-| **Space/R           | [10 ft./5            | [15 ft./10           |
-| each:** | ft.     | ft.     |
-+----------------------+----------------------+----------------------+
-| **Special           | [Flaming hooves,     | [Flaming hooves,     |
-| Att                  | smoke   | smoke   |
-| acks:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Special           | [Astral projection,  | [Astral projection,  |
-| Quali                | darkvision 60 ft.,   | darkvision 60 ft.,   |
-| ties:** | ether                | ether                |
-|                      | ealness | ealness |
-+----------------------+----------------------+----------------------+
-| **S                 | [Fort +8, Ref +7,    | [Fort +16, Ref +11,  |
-| aves:** | Will +6 | Will                 |
-|                      |                      | +10     |
-+----------------------+----------------------+----------------------+
-| **Abili             | [Str 18, Dex 15, Con | [Str 31, Dex 14, Con |
-| ties:** | 16, Int 13, Wis 13,  | 24, Int 16, Wis 12,  |
-|                      | Cha 12  | Cha 12  |
-+----------------------+----------------------+----------------------+
-| **Sk                | [Concentration +12,  | [Bluff +19,          |
-| ills:** | Diplomacy +3,        | Concentration +25,   |
-|                      | Intimidate +10,      | Diplomacy +5,        |
-|                      | Knowledge (the       | Disguise +1 (+3      |
-|                      | planes) +10, Listen  | acting), Intimidate  |
-|                      | +12, Move Silently   | +21, Knowledge       |
-|                      | +11, Search +10,     | (arcana) +21,        |
-|                      | Sense Motive +10,    | Knowledge (the       |
-|                      | Spot +12, Survival   | planes) +21, Listen  |
-|                      | +10 (+12 on other    | +21, Move Silently   |
-|                      | planes and following | +20, Search +21,     |
-|                      | tracks) | Sense Motive +19,    |
-|                      |                      | Spot +21, Survival   |
-|                      |                      | +19 (+21 on other    |
-|                      |                      | planes and following |
-|                      |                      | tracks) |
-+----------------------+----------------------+----------------------+
-| **F                 | [Alertness, Improved | [Alertness, Cleave,  |
-| eats:** | Initiative,          | Improved Initiative, |
-|                      | Run     | Power Attack, Run,   |
-|                      |                      | Track   |
-+----------------------+----------------------+----------------------+
-| **Environ           | [A evil-aligned      | [A neutral evil      |
-| ment:** | plane   | plane   |
-+----------------------+----------------------+----------------------+
-| **Organiza          | [Solitary            | [S                   |
-| tion:** | S                    | olitary |
-|                      | olitary |                      |
-+----------------------+----------------------+----------------------+
-| **Challenge         | [5      | [11     |
-| Ra                   |                      |                      |
-| ting:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Trea              | [None   | [None   |
-| sure:** |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Align             | [Always neutral      | [Always neutral      |
-| ment:** | evil    | evil    |
-+----------------------+----------------------+----------------------+
-| **Advance           | [7--10 HD (Large);   | [---    |
-| ment:** | 11--18 HD            |                      |
-|                      | (Huge)  |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Level             | [+4                  | [+4                  |
-| Adjust               | (                    | (                    |
-| ment:** | cohort) | cohort) |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
+<table>
+    <tr>
+      <td rowspan="2"></td>
+      <th>Nightmare</th>
+      <th>Nightmare, Cauchemar</th>
+    </tr>
+    <tr>
+      <td>Large Outsider (Evil, Extraplanar)</td>
+      <td>Huge Outsider (Evil, Extraplanar)</td>
+    </tr>
+    <tr>
+      <th>Hit Dice:</th>
+      <td>6d8+18 (45 hp)</td>
+      <td>15d8+105 (172 hp)</td>
+    </tr>
+    <tr>
+      <th>Initiative:</th>
+      <td>+6</td>
+      <td>+6</td>
+    </tr>
+    <tr>
+      <th>Speed:</th>
+      <td>40 ft. (8 squares), fly 90 ft. (good)</td>
+      <td>40 ft. (8 squares), fly 90 ft. (good)</td>
+    </tr>
+    <tr>
+      <th>Armor Class:</th>
+      <td>24 (–1 size, +2 Dex, +13 natural), touch 11, flat-footed 22</td>
+      <td>26 (–2 size, +2 Dex, +16 natural), touch 10, flat-footed 24</td>
+    </tr>
+    <tr>
+      <th>Base Attack/Grapple:</th>
+      <td>+6/+14</td>
+      <td>+15/+33</td>
+    </tr>
+    <tr>
+      <th>Attack:</th>
+      <td>Hoof +9 melee (1d8+4 plus 1d4 fire)</td>
+      <td>Hoof +23 melee (2d6+10 plus 1d4 fire)</td>
+    </tr>
+    <tr>
+      <th>Full Attack:</th>
+      <td>2 hooves +9 melee (1d8+4 plus 1d4 fire) and bite +4 melee (1d8+2)</td>
+      <td>2 hooves +23 melee (2d6+10 plus 1d4 fire) and bite +18 melee (2d6+5)</td>
+    </tr>
+    <tr>
+      <th>Space/Reach:</th>
+      <td>10 ft./5 ft.</td>
+      <td>15 ft./10 ft.</td>
+    </tr>
+    <tr>
+      <th>Special Attacks:</th>
+      <td>Flaming hooves, smoke</td>
+      <td>Flaming hooves, smoke</td>
+    </tr>
+    <tr>
+      <th>Special Qualities:</th>
+      <td>Astral projection, darkvision 60 ft., etherealness</td>
+      <td>Astral projection, darkvision 60 ft., etherealness</td>
+    </tr>
+    <tr>
+      <th>Saves:</th>
+      <td>Fort +8, Ref +7, Will +6</td>
+      <td>Fort +16, Ref +11, Will +10</td>
+    </tr>
+    <tr>
+      <th>Abilities:</th>
+      <td>Str 18, Dex 15, Con 16, Int 13, Wis 13, Cha 12</td>
+      <td>Str 31, Dex 14, Con 24, Int 16, Wis 12, Cha 12</td>
+    </tr>
+    <tr>
+      <th>Skills:</th>
+      <td>Concentration +12, Diplomacy +3, Intimidate +10, Knowledge (the planes) +10, Listen +12, Move Silently +11, Search +10, Sense Motive +10, Spot +12, Survival +10 (+12 on other planes and following tracks)</td>
+      <td>Bluff +19, Concentration +25, Diplomacy +5, Disguise +1 (+3 acting), Intimidate +21, Knowledge (arcana) +21, Knowledge (the planes) +21, Listen +21, Move Silently +20, Search +21, Sense Motive +19, Spot +21, Survival +19 (+21 on other planes and following tracks)</td>
+    </tr>
+    <tr>
+      <th>Feats:</th>
+      <td>Alertness, Improved Initiative, Run</td>
+      <td>Alertness, Cleave, Improved Initiative, Power Attack, Run, Track</td>
+    </tr>
+    <tr>
+      <th>Environment:</th>
+      <td>A evil-aligned plane</td>
+      <td>A neutral evil plane</td>
+    </tr>
+    <tr>
+      <th>Organization:</th>
+      <td>Solitary Solitary</td>
+      <td>Solitary</td>
+    </tr>
+    <tr>
+      <th>Challenge Rating:</th>
+      <td>5</td>
+      <td>11</td>
+    </tr>
+    <tr>
+      <th>Treasure:</th>
+      <td>None</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <th>Alignment:</th>
+      <td>Always neutral evil</td>
+      <td>Always neutral evil</td>
+    </tr>
+    <tr>
+      <th>Advancement:</th>
+      <td>7–10 HD (Large); 11–18 HD (Huge)</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <th>Level Adjustment:</th>
+      <td>+4 (cohort)</td>
+      <td>+4 (cohort)</td>
+    </tr>
+</table>
 
 A nightmare is about the size of a light war horse.
 
 ### COMBAT
 
-A nightmare can fight while carrying a rider, but the rider cannot also
-fight unless he or she succeeds on a Ride check.
+A nightmare can fight while carrying a rider, but the rider cannot also fight unless he or she succeeds on a Ride check.
 
-A nightmare's natural weapons, as well as any weapons it wields, are
-treated as evil-aligned for the purpose of overcoming damage
-reduction.
+A nightmare's natural weapons, as well as any weapons it wields, are treated as evil-aligned for the purpose of overcoming damage reduction.
 
-**Flaming Hooves (Su):** A blow from a nightmare's hooves
-sets combustible materials alight.
+**Flaming Hooves (Su):** A blow from a nightmare's hooves sets combustible materials alight.
 
-**Smoke (Su):** During the excitement of battle, a
-nightmare snorts and neighs with rage. This snorting fills a 15-foot
-cone with a hot, sulfurous smoke that chokes and blinds opponents.
-Anyone in the cone must succeed on a DC 16 Fortitude save or take a --2
-penalty on all attack and damage rolls until 1d6 minutes after leaving
-the cone. The cone lasts 1 round, and the nightmare uses it once as a
-free action during its turn each round. The save DC is
-Constitution-based.
+**Smoke (Su):** During the excitement of battle, a nightmare snorts and neighs with rage. This snorting fills a 15-foot cone with a hot, sulfurous smoke that chokes and blinds opponents. Anyone in the cone must succeed on a DC 16 Fortitude save or take a --2 penalty on all attack and damage rolls until 1d6 minutes after leaving the cone. The cone lasts 1 round, and the nightmare uses it once as a free action during its turn each round. The save DC is Constitution-based.
 
-Because of the smoke it gives off, a nightmare has concealment against
-creatures 5 feet away and total concealment against creatures 10 feet or
-farther away. The smoke does not obscure the nightmare's vision at
-all.
+Because of the smoke it gives off, a nightmare has concealment against creatures 5 feet away and total concealment against creatures 10 feet or farther away. The smoke does not obscure the nightmare's vision at all.
 
-**Astral Projection and Etherealness (Su):** These
-abilities function just like the spells of the same names (caster level
-20th); a nightmare can use either at will.
+**Astral Projection and Etherealness (Su):** These abilities function just like the spells of the same names (caster level 20th); a nightmare can use either at will.
 
-**Carrying Capacity:** A light load for a nightmare is up
-to 300 pounds; a medium load, 301--600 pounds; and a heavy load,
-601--900 pounds.
+**Carrying Capacity:** A light load for a nightmare is up to 300 pounds; a medium load, 301--600 pounds; and a heavy load, 601--900 pounds.
 
 ### CAUCHEMAR
 
-The cauchemar is a horrible, especially malevolent version of a
-nightmare. The sight of one of these great horrors bearing down is
-enough to shake the heart of the boldest champion.
+The cauchemar is a horrible, especially malevolent version of a nightmare. The sight of one of these great horrors bearing down is enough to shake the heart of the boldest champion.
 
 ### COMBAT
 
-The save DC for the cauchemar's smoke attack (DC 24) is adjusted for its
-greater number of Hit Dice and higher Constitution score.
+The save DC for the cauchemar's smoke attack (DC 24) is adjusted for its greater number of Hit Dice and higher Constitution score.
 
-Carrying Capacity: A light load for a cauchemar is up to 612 pounds; a
-medium load, 613--1,224 pounds; and a heavy load, 1,225--1,840 pounds.
+Carrying Capacity: A light load for a cauchemar is up to 612 pounds; a medium load, 613--1,224 pounds; and a heavy load, 1,225--1,840 pounds.
 
 ## NIGHTSHADE
 
-Nightshades are powerful undead composed of equal parts darkness and
-absolute evil.
+Nightshades are powerful undead composed of equal parts darkness and absolute evil.
 
-Nightshades can read and understand all forms of communication;
-however, they communicate with others by telepathy.
+Nightshades can read and understand all forms of communication; however, they communicate with others by telepathy.
 
 ### COMBAT
 
-Each of the three known varieties of nightshade is a terrible creature
-with unique powers and abilities. Their tactics vary according to their
-abilities, but they all make liberal use of
-*haste*.
+Each of the three known varieties of nightshade is a terrible creature with unique powers and abilities. Their tactics vary according to their abilities, but they all make liberal use of *haste*.
 
 #### Nightshade Abilities
 
@@ -1478,54 +1378,30 @@ A nightshade's desecrating aura cannot be dispelled except by a *dispel evil* sp
 | **Advancement:**          | 26--50 HD (Colossal)
 | **Level Adjustment:**     | ---
 
-A nightcrawler is a massive behemoth similar to a purple worm, though
-utterly black in color.
+A nightcrawler is a massive behemoth similar to a purple worm, though utterly black in color.
 
-A nightcrawler measures about 7 feet in diameter and is 100 feet long
-from its toothy maw to the tip of its stinging tail. It weighs about
-55,000 pounds.
+A nightcrawler measures about 7 feet in diameter and is 100 feet long from its toothy maw to the tip of its stinging tail. It weighs about 55,000 pounds.
 
 #### Combat
 
-A nightcrawler attacks by burrowing through the ground and emerging to
-strike.
+A nightcrawler attacks by burrowing through the ground and emerging to strike.
 
-A nightcrawler's natural weapons are treated as magic weapons for the
-purpose of overcoming damage reduction.
+A nightcrawler's natural weapons are treated as magic weapons for the purpose of overcoming damage reduction.
 
-**Energy Drain (Su):** Living creatures inside a
-nightcrawler's gizzard gain one negative level each round. The DC is 26
-for the Fortitude save to remove a negative level. The save DC is
+**Energy Drain (Su):** Living creatures inside a nightcrawler's gizzard gain one negative level each round. The DC is 26 for the Fortitude save to remove a negative level. The save DC is
 Charisma-based.
 
-For each such negative level bestowed, the nightcrawler gains 5
-temporary hit points. 
+For each such negative level bestowed, the nightcrawler gains 5 temporary hit points.
 
-**Improved Grab (Ex):** To use this ability, a
-nightcrawler must hit with its bite attack. It can then attempt to start
-a grapple as a free action without provoking an attack of opportunity.
-If it wins the grapple check, it establishes a hold and can try to
-swallow the opponent in the following round.
+**Improved Grab (Ex):** To use this ability, a nightcrawler must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can try to swallow the opponent in the following round.
 
 **Poison (Ex):** Injury, Fortitude DC 22, initial and secondary damage 2d6 Str. The save DC is Constitution-based.
 
 **Spell-Like Abilities:** At will---*contagion* (DC 18), *deeper darkness, detect magic, greater dispel magic, haste, invisibility, see invisibility, unholy blight* (DC 18); 3/day---*cone of cold* (DC 19), *confusion* (DC 18), *holdmonster* (DC 19); 1/day---*finger of death* (DC 21), *mass hold monster* (DC 23), *plane shift* (DC 21). Caster level 25th. The save DCs are Charisma-based.
 
-**Summon Undead (Su):** A nightcrawler can summon undead
-creatures once per night: 9--16 shadows, 3--6 greater shadows, or 2--4
-dread wraiths. The undead arrive in 1d10 rounds and serve for 1 hour or
-until released.
+**Summon Undead (Su):** A nightcrawler can summon undead creatures once per night: 9--16 shadows, 3--6 greater shadows, or 2--4 dread wraiths. The undead arrive in 1d10 rounds and serve for 1 hour or until released.
 
-**Swallow Whole (Ex):** A nightcrawler can try to swallow
-a grabbed opponent of Huge or smaller size by making a successful
-grapple check. Once inside, the opponent takes 2d8+12 points of
-bludgeoning damage plus 12 points of acid damage per round from the
-nightcrawler's gizzard and is subject to the creature's energy drain. A
-swallowed creature can cut its way out by using a light slashing or
-piercing weapon to deal 35 points of damage to the gizzard (AC 21). Once
-the creature exits, muscular action closes the hole; another swallowed
-opponent must cut its own way out. A nightcrawler's interior can hold 2
-Huge, 8 Large, 32 Medium, 128 Small, 512 Tiny or smaller opponents.
+**Swallow Whole (Ex):** A nightcrawler can try to swallow a grabbed opponent of Huge or smaller size by making a successful grapple check. Once inside, the opponent takes 2d8+12 points of bludgeoning damage plus 12 points of acid damage per round from the nightcrawler's gizzard and is subject to the creature's energy drain. A swallowed creature can cut its way out by using a light slashing or piercing weapon to deal 35 points of damage to the gizzard (AC 21). Once the creature exits, muscular action closes the hole; another swallowed opponent must cut its own way out. A nightcrawler's interior can hold 2 Huge, 8 Large, 32 Medium, 128 Small, 512 Tiny or smaller opponents.
 
 ### NIGHTWALKER
 
@@ -1558,25 +1434,13 @@ A nightwalker is about 20 feet tall and weighs about 12,000 pounds.
 
 #### Combat
 
-Nightwalkers lurk in dark areas where they can almost always surprise
-the unwary.
+Nightwalkers lurk in dark areas where they can almost always surprise the unwary.
 
-A nightwalker's natural weapons are treated as magic weapons for the
-purpose of overcoming damage reduction.
+A nightwalker's natural weapons are treated as magic weapons for the purpose of overcoming damage reduction.
 
-**Crush Item (Su):** A nightwalker can destroy any weapon
-or item of Large size or smaller (even magic ones, but not artifacts) by
-picking it up and crushing it between its hands. The nightwalker must
-make a successful disarm attempt to grab an item held by an opponent.
-The item is entitled to a DC 34 Fortitude save to resist destruction.
-The save DC is Strength-based. 
+**Crush Item (Su):** A nightwalker can destroy any weapon or item of Large size or smaller (even magic ones, but not artifacts) by picking it up and crushing it between its hands. The nightwalker must make a successful disarm attempt to grab an item held by an opponent. The item is entitled to a DC 34 Fortitude save to resist destruction. The save DC is Strength-based.
 
-**Evil Gaze (Su):** Fear, 30 feet. A creature that meets
-the nightwalker's gaze must succeed on a DC 24 Will save or be paralyzed
-with fear for 1d8 rounds. Whether or not the save is successful, that
-creature cannot be affected again by the same nightshade's gaze for 24
-hours. This is a mind-affecting fear effect. The save DC is
-Charisma-based.
+**Evil Gaze (Su):** Fear, 30 feet. A creature that meets the nightwalker's gaze must succeed on a DC 24 Will save or be paralyzed with fear for 1d8 rounds. Whether or not the save is successful, that creature cannot be affected again by the same nightshade's gaze for 24 hours. This is a mind-affecting fear effect. The save DC is Charisma-based.
 
 **Spell-Like Abilities:** At will---*contagion* (DC 18), *deeper darkness, detect magic, greater dispel magic, haste, see invisibility,* and *unholy blight* (DC 18); 3/day---*confusion* (DC 18), *hold monster* (DC 19), *invisibility;* 1/day---*cone of cold* (DC 19), *finger of death* (DC 21), *plane shift* (DC 21). Caster level 21st. The save DCs are Charisma-based.
 
@@ -1586,10 +1450,7 @@ Charisma-based.
 
 #### Tactics Round-by-Round
 
-The nightwalker is an exceedingly intelligent foe that makes the best
-use of all its abilities. It favors using its spell-like abilities to
-divide and disable its enemies, then closing to melee with opponents it
-has isolated from their allies.
+The nightwalker is an exceedingly intelligent foe that makes the best use of all its abilities. It favors using its spell-like abilities to divide and disable its enemies, then closing to melee with opponents it has isolated from their allies.
 
 *Prior to combat:* The nightwalker keeps its *see invisibility* power active most of the time. It uses *haste* and *invisibility* to prepare for battle.
 

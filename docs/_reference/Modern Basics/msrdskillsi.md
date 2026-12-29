@@ -261,16 +261,16 @@ The DC to write a program is 20; the time required is 1 hour.
 
 **Operate Remote Device:** Many devices are computer-operated via remote links. If the character has access to the computer that controls such systems, the character can either shut them off or change their operating parameters. The DC depends on the nature of the operation. If the character fails the check by 5 or more, the system immediately alerts its administrator that there has been an unauthorized use of the equipment. An alerted administrator may attempt to identify the character or cut off his or her access to the system.
 
-|  Type of Operation                                              |  DC    |  Time               |
-|-----------------------------------------------------------------|--------|---------------------|
-| Shut down passive remote (including cameras and door locks)     | 20     | 1 round per remote  |
-| Shut down active remote (including motion detectors and alarms) | 25     | 1 round per remote  |
-| Reset parameters                                                | 30     | 1 minute per remote |
-| Change passcodes                                                | 25     | 1 minute            |
-| Hide evidence of alteration                                     | +10    | 1 minute            |
-| Minimum security                                                | --5    | ---                 |
-| Exceptional security                                            | +10    | ---                 |
-| Maximum security                                                | +15    | ---                 |
+| Type of Operation                                               | DC  | Time
+| --------------------------------------------------------------- | --- | ----
+| Shut down passive remote (including cameras and door locks)     | 20  | 1 round per remote
+| Shut down active remote (including motion detectors and alarms) | 25  | 1 round per remote
+| Reset parameters                                                | 30  | 1 minute per remote
+| Change passcodes                                                | 25  | 1 minute
+| Hide evidence of alteration                                     | +10 | 1 minute
+| Minimum security                                                | --5 | ---
+| Exceptional security                                            | +10 | ---
+| Maximum security                                                | +15 | ---
 
 **Special:** A character can take 10 when using the Computer Use skill. A character can take 20 in some cases, but not in those that involve a penalty for failure. (A character cannot take 20 to defeat computer security or defend security.)
 
@@ -368,17 +368,14 @@ This skill allows a character to mix chemicals to create acids, bases, explosive
 <table>
   <thead>
     <tr>
-      <td></td>
-      <td></td>
-      <th colspan=2>Craft DCs</th>
-      <td></td>
+      <th rowspan="2">Type of Acid</th>
+      <th rowspan="2">Purchase DC</th>
+      <th colspan="2">Craft DCs</th>
+      <th rowspan="2">Time</th>
     </tr>
     <tr>
-      <th>Type of Acid</th>
-      <th>Purchase DC</th>
       <th>Acid</th>
       <th>Base</th>
-      <th>Time</th>
     </tr>
   </thead>
   <tbody>
