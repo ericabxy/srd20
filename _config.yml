@@ -52,6 +52,9 @@ collections:
   solarsystem:
     output: true
     permalink: /:title
+  unearthedarcana:
+    output: true
+    permalink: /:title
 # End of collections
 
 # Defaults
