@@ -8,8 +8,7 @@ group:      Psionics
 source:     SRD
 ---
 
-This material is Open Game Content, and is licensed for public use under
-the terms of the Open Game License v1.0a.
+This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
 # PSIONIC POWERS (A-C)
 
@@ -192,81 +191,58 @@ While you are traveling through the Astral Plane, those natives who happen to gl
 Depending on your knowledge of the planes, your journey through the subjective space that is the Astral Plane may take a longer or shorter period of time. For each 24 hours you travel, make a Knowledge (the planes) check. Unless a location is particularly hard to find and well guarded, or conversely easy to find and well advertised, the average DC for an *astral caravan* journey should be set at 20. You cannot take 20 on this check, though you can take 10. Each check may be modified by your degree of familiarity with the destination or by some connection you have with the place; see the tables below.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p><strong>Destination Knowledge (the planes)</strong></p></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><h3>Knowledge</h3></td>
-<td><h3>Check Modifier</h3></td>
-</tr>
-<tr class="even">
-<td><p>None*</p></td>
-<td><p>n/a</p></td>
-</tr>
-<tr class="odd">
-<td><p>Secondhand (you have heard of the destination)</p></td>
-<td><p>–10</p></td>
-</tr>
-<tr class="even">
-<td><p>Firsthand (you have visited before)</p></td>
-<td><p>+0</p></td>
-</tr>
-<tr class="odd">
-<td><p>Familiar (you have visited three or more times)</p></td>
-<td><p>+5</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>*If you have no direct knowledge of your destination, you must
-have some connection to it in order to travel there; see below.</p></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Knowledge (the planes)</strong></p></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Connection</strong></p></td>
-<td><h4>Check Modifier</h4></td>
-</tr>
-<tr class="even">
-<td><p>Likeness or picture of destination</p></td>
-<td><p>+2</p></td>
-</tr>
-<tr class="odd">
-<td><p>Object from destination</p></td>
-<td><p>+4</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Planar Cartographer’s map of destination</p></td>
-<td><p>+10</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <th colspan="2">Destination Knowledge (the planes)</th>
+    </tr>
+    <tr>
+      <th>Knowledge</th>
+      <th>Check Modifier</th>
+    </tr>
+    <tr>
+      <td>None*</td>
+      <td>n/a</td>
+    </tr>
+    <tr>
+      <td>Secondhand (you have heard of the destination)</td>
+      <td>–10</td>
+    </tr>
+    <tr>
+      <td>Firsthand (you have visited before)</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>Familiar (you have visited three or more times)</td>
+      <td>+5</td>
+    </tr>
+    <tr>
+      <td colspan="2">*If you have no direct knowledge of your destination, you must have some connection to it in order to travel there; see below.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <tbody>
+    <tr>
+      <th colspan="2">Knowledge (the planes)</th>
+    </tr>
+    <tr>
+      <th>Connection</th>
+      <th>Check Modifier</th>
+    </tr>
+    <tr>
+      <td>Likeness or picture of destination</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>Object from destination</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>Planar Cartographer’s map of destination</td>
+      <td>+10</td>
+    </tr>
+  </tbody>
 </table>
 
 Each successful check indicates that you are one step closer to your goal. To finally arrive at your location, you must succeed on six checks within a span of 12 days. (If you fail to make six successful checks within the first 12 days, you can continue to make one check per day until you get the requisite six successes within a span of 12 consecutive days). When you successfully make the requisite number of checks, the journey ends, and you appear on your chosen plane within 10–1,000 (1d% x 10) miles of your intended destination on that plane.
@@ -1090,79 +1066,79 @@ You can call or dismiss the claws as a swift action during the duration of the p
 
 <table>
 <tbody>
-<tr class="odd">
+<tr>
 <td><h3>Power Points</h3></td>
 <td><h3>Claw Damage</h3></td>
 <td></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td></td>
 <td></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr>
 <td></td>
 <td><h3>Small</h3></td>
 <td><h3>Medium</h3></td>
 <td><h3>Large</h3></td>
 </tr>
-<tr class="even">
+<tr>
 <td></td>
 <td></td>
 <td></td>
 <td></td>
 </tr>
-<tr class="odd">
+<tr>
 <td><p>1</p></td>
 <td><p>1d3</p></td>
 <td><p>1d4</p></td>
 <td><p>1d6</p></td>
 </tr>
-<tr class="even">
+<tr>
 <td><p>3</p></td>
 <td><p>1d4</p></td>
 <td><p>1d6</p></td>
 <td><p>1d8</p></td>
 </tr>
-<tr class="odd">
+<tr>
 <td><p>5</p></td>
 <td><p>1d6</p></td>
 <td><p>1d8</p></td>
 <td><p>2d6</p></td>
 </tr>
-<tr class="even">
+<tr>
 <td><p>7</p></td>
 <td><p>1d8</p></td>
 <td><p>2d6</p></td>
 <td><p>3d6</p></td>
 </tr>
-<tr class="odd">
+<tr>
 <td><p>11</p></td>
 <td><p>2d6</p></td>
 <td><p>3d6</p></td>
 <td><p>4d6</p></td>
 </tr>
-<tr class="even">
+<tr>
 <td><p>15</p></td>
 <td><p>3d6</p></td>
 <td><p>4d6</p></td>
 <td><p>5d6</p></td>
 </tr>
-<tr class="odd">
+<tr>
 <td></td>
 <td></td>
 <td></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr>
 <td><p>19</p></td>
 <td><p>4d6</p></td>
 <td><p>5d6</p></td>
 <td><p>6d6</p></td>
 </tr>
-<tr class="odd">
+<tr>
 <td></td>
 <td></td>
 <td></td>

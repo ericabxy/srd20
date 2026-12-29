@@ -1,17 +1,15 @@
 ---
 author:     asmith
-category:   Psionics
 company:    Wizards of the Coast
 date:       2004-04-07 11:07:00 -0800
 title:      Psionic Skills
-source:     SRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-### PSIONIC SKILLS
+# PSIONIC SKILLS
 
-##### SKILL DESCRIPTIONS
+## SKILL DESCRIPTIONS
 
 The skills below relate to the use of psionics. In addition to three new skills (Autohypnosis, Psicraft, and Use Psionic Device), a new category is provided for the Knowledge skill, and new uses are given for Concentration.
 
@@ -187,9 +185,9 @@ Once you are psionically focused, you remain focused until you expend your focus
 
 **Special:** You can use Concentration to manifest a power or use a psi-like ability defensively, so as to avoid attacks of opportunity altogether. The DC of the check is 15 + the power’s level. If the Concentration check succeeds, you can manifest normally without provoking any attacks of opportunity. If the Concentration check fails, the power also automatically fails and the power points are wasted, just as if your concentration had been disrupted by a distraction.
 
-A character with the Combat Manifestation feat gets a +4 bonus on Concentration checks made to manifest a power or use a psi-like ability while on the defensive or while grappling or pinned.
+A character with the [Combat Manifestation](/PsionicsFeats#combat-manifestation-general) feat gets a +4 bonus on Concentration checks made to manifest a power or use a psi-like ability while on the defensive or while grappling or pinned.
 
-**Synergy:** If you have 5 or more ranks in Concentration, you get a +2 bonus on Autohypnosis checks.
+**Synergy:** If you have 5 or more ranks in Concentration, you get a +2 bonus on [Autohypnosis](/#autohypnosis-wis-trained-only) checks.
 
 ### KNOWLEDGE (PSIONICS) (INT)
 
@@ -209,8 +207,8 @@ Use this skill to identify powers as they are manifest or powers already in plac
 
 **Check:** You can identify powers and psionic effects. The DCs for Psicraft checks relating to various tasks are summarized on the table below.
 
-| Psicraft DC      |   Task
-| ---------------- | ----------------------------------------------------------
+| Psicraft DC      | Task
+| ---------------- | ----
 | 15 + power level | Identify a power being manifested. (You must sense the power’s display, or see some visible effect, to identify a power.) No action required. No retry.
 | 15 + power level | When manifesting detect psionics, determine the discipline involved in the aura of a single item or creature you can see. (If the aura is not a power effect, the DC is 15 + 1/2 manifester level.) No action required.
 | 15 + power level | Address a power stone to figure out what power or powers it contains.
@@ -229,7 +227,7 @@ Additionally, certain powers allow you to gain information about psionic effects
 
 **Special:** A psion gains a +2 bonus on Psicraft checks when dealing with a power or effect from his discipline.
 
-If you have the Psionic Affinity feat, you get a +2 bonus on Psicraft checks.
+If you have the [Psionic Affinity](/PsionicsFeats#psionic-affinity-general) feat, you get a +2 bonus on Psicraft checks.
 
 **Synergy:** If you have 5 or more ranks in Psicraft, you get a +2 bonus on Use Psionic Device checks related to power stones.
 
@@ -245,16 +243,16 @@ You make Use Psionic Device checks each time you activate a device such as a dor
 
 You must consciously choose what to emulate. That is, you must know what you are trying to emulate when you make an emulation check. The DCs for various tasks involving Use Psionic Device are summarized on the table below.
 
-|   Use Psionic Device DC   |   Task                   |
-|---------------------------|--------------------------|
-| 25                        | Activate blindly         |
-| 25 + power level          | Address a power stone    |
-| See text                  | Emulate an ability score |
-| 30                        | Emulate an alignment     |
-| 20                        | Emulate a class feature  |
-| 25                        | Emulate a race           |
-| 20                        | Use a dorje              |
-| 20 + manifester level     | Use a power stone        |
+| Use Psionic Device DC | Task
+| --------------------- | ----
+| 25                    | Activate blindly
+| 25 + power level      | Address a power stone
+| See text              | Emulate an ability score
+| 30                    | Emulate an alignment
+| 20                    | Emulate a class feature
+| 25                    | Emulate a race
+| 20                    | Use a dorje
+| 20 + manifester level | Use a power stone
 
 *Activate Blindly:* Some psionic items are activated by special specific thoughts or conceptions. You can activate such items as if you were using the activation method, even if you’re not and even if you don’t know it. You do have to use something equivalent. You have to wave the item around or otherwise attempt to get it to activate. You get a special +2 bonus if you’ve activated the item at least once before.
 
@@ -284,7 +282,7 @@ If the class whose feature you are emulating has an alignment requirement, you m
 
 You can’t aid another on Use Psionic Device checks. Only the user of the item can attempt such a check.
 
-A character with the Psionic Affinity feat gets a +2 bonus on Use Psionic Device checks.
+A character with the [Psionic Affinity](/PsionicsFeats#psionic-affinity-general) feat gets a +2 bonus on Use Psionic Device checks.
 
 **Synergy:** If you have 5 or more ranks in Psicraft, you get a +2 bonus on Use Magic Device checks related to power stones.
 

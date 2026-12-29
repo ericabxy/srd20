@@ -29,57 +29,57 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 1ST-LEVEL PSION/WILDER POWERS
 
-**Astral Traveler:** Enable yourself or another to join an *astral caravan*-enabled trip.
+**[Astral Traveler](/PsionicPowersA-C#astral-traveler):** Enable yourself or another to join an *astral caravan*-enabled trip.
 
-**Attraction<sup>A</sup>:** Subject has an attraction you specify.
+**[Attraction](/PsionicPowersA-C#attraction)<sup>A</sup>:** Subject has an attraction you specify.
 
-**Bolt<sup>A</sup>:** You create a few enhanced short-lived bolts, arrows, or bullets.
+**[Bolt](/PsionicPowersA-C#bolt)<sup>A</sup>:** You create a few enhanced short-lived bolts, arrows, or bullets.
 
-**Call to Mind:** Gain additional Knowledge check with +4 competence bonus.
+**[Call to Mind](/PsionicPowersA-C#call-to-mind):** Gain additional Knowledge check with +4 competence bonus.
 
-**Catfall<sup>A</sup>:** Instantly save yourself from a fall.
+**[Catfall](/PsionicPowersA-C#catfall)<sup>A</sup>:** Instantly save yourself from a fall.
 
-**Conceal Thoughts:** You conceal your motives.
+**[Conceal Thoughts](/PsionicPowersA-C#conceal-thoughts):** You conceal your motives.
 
-**Control Flames<sup>A</sup>:** Take control of nearby open flame.
+**[Control Flames](/PsionicPowersA-C#control-flames)<sup>A</sup>:** Take control of nearby open flame.
 
-**Control Light:** Adjust ambient light levels.
+**[Control Light](/PsionicPowersA-C#control-light):** Adjust ambient light levels.
 
-**Create Sound:** Create the sound you desire.
+**[Create Sound](/PsionicPowersA-C#create-sound):** Create the sound you desire.
 
-**Crystal Shard<sup>A</sup>:** Ranged touch attack for 1d6 points of piercing damage.
+**[Crystal Shard](/PsionicPowersA-C#crystal-shard)<sup>A</sup>:** Ranged touch attack for 1d6 points of piercing damage.
 
-**Daze, Psionic<sup>A</sup>:** Humanoid creature of 4 HD or less loses next action.
+**[Daze, Psionic](/PsionicPowersD-F#daze-psionic)<sup>A</sup>:** Humanoid creature of 4 HD or less loses next action.
 
-**Deceleration<sup>A</sup>:** Target’s speed is halved.
+**[Deceleration](/PsionicPowersD-F#deceleration)<sup>A</sup>:** Target’s speed is halved.
 
-**Déjà Vu<sup>A</sup>:** Your target repeats his last action.
+**[Déjà Vu](/PsionicPowersD-F#déjà-vu)<sup>A</sup>:** Your target repeats his last action.
 
-**Demoralize<sup>A</sup>:** Enemies become shaken.
+**[Demoralize](/PsionicPowersD-F#demoralize)<sup>A</sup>:** Enemies become shaken.
 
-**Detect Psionics:** You detect the presence of psionics.
+**[Detect Psionics](/PsionicPowersD-F#detect-psionics):** You detect the presence of psionics.
 
-**Disable<sup>A</sup>:** Subjects incorrectly believe they are disabled.
+**[Disable](/PsionicPowersD-F#disable)<sup>A</sup>:** Subjects incorrectly believe they are disabled.
 
-**Dissipating Touch<sup>A</sup>:** Touch deals 1d6 damage.
+**[Dissipating Touch](/PsionicPowersD-F#dissipating-touch)<sup>A</sup>:** Touch deals 1d6 damage.
 
-**Distract:** Target gets –4 bonus on Listen, Search, Sense Motive, and Spot checks.
+**[Distract](/PsionicPowersD-F#distract):** Target gets –4 bonus on Listen, Search, Sense Motive, and Spot checks.
 
-**Ecto Protection<sup>A</sup>:** An astral construct gains bonus against *dismiss ectoplasm*.
+**[Ecto Protection](/PsionicPowersD-F#ecto-protection)<sup>A</sup>:** An astral construct gains bonus against *dismiss ectoplasm*.
 
-**Empathy<sup>A</sup>:** You know the subject’s surface emotions.
+**[Empathy](/PsionicPowersD-F#empathy)<sup>A</sup>:** You know the subject’s surface emotions.
 
-**Empty Mind<sup>A</sup>:** You gain +2 on Will saves until your next action.
+**[Empty Mind](/PsionicPowersD-F#empty-mind)<sup>A</sup>:** You gain +2 on Will saves until your next action.
 
-**Energy Ray<sup>A</sup>:** Deal 1d6 energy (cold, electricity, fire, or sonic) damage.
+**[Energy Ray](/PsionicPowersD-F#energy-ray)<sup>A</sup>:** Deal 1d6 energy (cold, electricity, fire, or sonic) damage.
 
-**Entangling Ectoplasm:** You entangle a foe in sticky goo.
+**[Entangling Ectoplasm](/PsionicPowersD-F#entangling-ectoplasm):** You entangle a foe in sticky goo.
 
-**Far Hand<sup>A</sup>:** Move small objects at a limited distance.
+**[Far Hand](/PsionicPowersD-F#far-hand)<sup>A</sup>:** Move small objects at a limited distance.
 
-**Float<sup>A</sup>:** You buoy yourself in water or other liquid.
+**[Float](/PsionicPowersD-F#float)<sup>A</sup>:** You buoy yourself in water or other liquid.
 
-**Force Screen<sup>A</sup>:** Invisible disc provides +4 shield bonus to AC.
+**[Force Screen](/PsionicPowersD-F#force-screen)<sup>A</sup>:** Invisible disc provides +4 shield bonus to AC.
 
 **Grease, Psionic:** Makes 10-ft. square or one object slippery.
 
@@ -115,33 +115,33 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 2ND-LEVEL PSION/WILDER POWERS
 
-**Bestow Power<sup>A</sup>:** Subject receives 2 power points.
+**[Bestow Power](/PsionicPowersA-C#bestow-power)<sup>A</sup>:** Subject receives 2 power points.
 
-**Biofeedback<sup>A</sup>:** Gain damage reduction 2/–.
+**[Biofeedback](/PsionicPowersA-C#biofeedback)<sup>A</sup>:** Gain damage reduction 2/–.
 
-**Body Equilibrium:** You can walk on nonsolid surfaces.
+**[Body Equilibrium](/PsionicPowersA-C#body-equilibrium):** You can walk on nonsolid surfaces.
 
-**Cloud Mind:** You erase knowledge of your presence from target’s mind.
+**[Cloud Mind](/PsionicPowersA-C#cloud-mind):** You erase knowledge of your presence from target’s mind.
 
-**Concealing Amorpha:** Quasi-real membrane grants you concealment.
+**[Concealing Amorpha](/PsionicPowersA-C#concealing-amorpha):** Quasi-real membrane grants you concealment.
 
-**Concussion Blast<sup>A</sup>:** Deal 1d6 force damage to target.
+**[Concussion Blast](/PsionicPowersA-C#concussion-blast)<sup>A</sup>:** Deal 1d6 force damage to target.
 
-**Control Sound:** Create very specific sounds.
+**[Control Sound](/PsionicPowersA-C#control-sound):** Create very specific sounds.
 
-**Detect Hostile Intent:** You can detect hostile creatures within 30 ft. of you.
+**[Detect Hostile Intent](/PsionicPowersD-F#detect-hostile-intent):** You can detect hostile creatures within 30 ft. of you.
 
-**Ego Whip<sup>A</sup>:** Deal 1d4 Cha damage and daze for 1 round.
+**[Ego Whip](/PsionicPowersD-F#ego-whip)<sup>A</sup>:** Deal 1d4 Cha damage and daze for 1 round.
 
-**Elfsight:** Gain low-light vision, +2 bonus on Search and Spot checks, and notice secret doors.
+**[Elfsight](/PsionicPowersD-F#elfsight):** Gain low-light vision, +2 bonus on Search and Spot checks, and notice secret doors.
 
-**Energy Adaptation, Specified<sup>A</sup>:** Gain resistance 10 against one energy type.
+**[Energy Adaptation, Specified](/PsionicPowersD-F#energy-adaptation-specified)<sup>A</sup>:** Gain resistance 10 against one energy type.
 
-**Energy Push<sup>A</sup>:** Deal 2d6 damage and knock subject back.
+**[Energy Push](/PsionicPowersD-F#energy-push)<sup>A</sup>:** Deal 2d6 damage and knock subject back.
 
-**Energy Stun<sup>A</sup>:** Deal 1d6 damage and stun target if it fails both saves.
+**[Energy Stun](/PsionicPowersD-F#energy-stun)<sup>A</sup>:** Deal 1d6 damage and stun target if it fails both saves.
 
-**Feat Leech<sup>A</sup>:** Borrow another’s psionic or metapsionic feats.
+**[Feat Leech](/PsionicPowersD-F#feat-leech)<sup>A</sup>:** Borrow another’s psionic or metapsionic feats.
 
 **Id Insinuation<sup>A</sup>:** Swift tendrils of thought disrupt and confuse your target.
 
@@ -175,27 +175,27 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 3RD-LEVEL PSION/WILDER POWERS
 
-**Body Adjustment<sup>A</sup>:** You heal 1d12 damage.
+**[Body Adjustment](/PsionicPowersA-C#body-adjustment)<sup>A</sup>:** You heal 1d12 damage.
 
-**Body Purification<sup>A</sup>:** You restore 2 points of ability damage.
+**[Body Purification](/PsionicPowersA-C#body-purification)<sup>A</sup>:** You restore 2 points of ability damage.
 
-**Danger Sense<sup>A</sup>:** You gain +4 bonus against traps.
+**[Danger Sense](/PsionicPowersD-F#danger-sense)<sup>A</sup>:** You gain +4 bonus against traps.
 
-**Darkvision, Psionic:** See 60 ft. in total darkness.
+**[Darkvision, Psionic](/PsionicPowersD-F#darkvision-psionic):** See 60 ft. in total darkness.
 
-**Dismiss Ectoplasm:** Dissipates ectoplasmic targets and effects.
+**[Dismiss Ectoplasm](/PsionicPowersD-F#dismiss-ectoplasm):** Dissipates ectoplasmic targets and effects.
 
-**Dispel Psionics<sup>A</sup>:** Cancels psionic powers and effects.
+**[Dispel Psionics](/PsionicPowersD-F#dispel-psionics)<sup>A</sup>:** Cancels psionic powers and effects.
 
-**Energy Bolt<sup>A</sup>:** Deal 5d6 energy damage in 120-ft. line.
+**[Energy Bolt](/PsionicPowersD-F#energy-bolt)<sup>A</sup>:** Deal 5d6 energy damage in 120-ft. line.
 
-**Energy Burst<sup>A</sup>:** Deal 5d6 energy damage in 40-ft. burst.
+**[Energy Burst](/PsionicPowersD-F#energy-burst)<sup>A</sup>:** Deal 5d6 energy damage in 40-ft. burst.
 
-**Energy Retort<sup>A</sup>:** Ectoburst of energy automatically targets your attacker for 4d6 damage once each round.
+**[Energy Retort](/PsionicPowersD-F#energy-retort)<sup>A</sup>:** Ectoburst of energy automatically targets your attacker for 4d6 damage once each round.
 
-**Energy Wall:** Create wall of your chosen energy type.
+**[Energy Wall](/PsionicPowersD-F#energy-wall):** Create wall of your chosen energy type.
 
-**Eradicate Invisibility<sup>A</sup>:** Negate invisibility in 50-ft. burst.
+**[Eradicate Invisibility](/PsionicPowersD-F#eradicate-invisibility)<sup>A</sup>:** Negate invisibility in 50-ft. burst.
 
 **Keen Edge, Psionic:** Doubles normal weapon’s threat range.
 
@@ -221,23 +221,23 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 4TH-LEVEL PSION/WILDER POWERS
 
-**Aura Sight<sup>A</sup>:** Reveals creatures, objects, powers, or spells of selected alignment axis.
+**[Aura Sight](/PsionicPowersA-C#aura-sight)<sup>A</sup>:** Reveals creatures, objects, powers, or spells of selected alignment axis.
 
-**Correspond:** Hold mental conversation with another creature at any distance.
+**[Correspond](/PsionicPowersA-C#correspond):** Hold mental conversation with another creature at any distance.
 
-**Death Urge<sup>A</sup>:** Implant a self-destructive compulsion.
+**[Death Urge](/PsionicPowersD-F#death-urge)<sup>A</sup>:** Implant a self-destructive compulsion.
 
-**Detect Remote Viewing:** You know when others spy on you remotely.
+**[Detect Remote Viewing](/PsionicPowersD-F#detect-remote-viewing):** You know when others spy on you remotely.
 
-**Dimension Door, Psionic:** Teleports you short distance.
+**[Dimension Door, Psionic](/PsionicPowersD-F#dimension-door-psionic):** Teleports you short distance.
 
-**Divination, Psionic:** Provides useful advice for specific proposed action.
+**[Divination, Psionic](/PsionicPowersD-F#divination-psionic):** Provides useful advice for specific proposed action.
 
-**Empathic Feedback<sup>A</sup>:** When you are hit in melee, your attacker takes damage.
+**[Empathic Feedback](/PsionicPowersD-F#empathic-feedback)<sup>A</sup>:** When you are hit in melee, your attacker takes damage.
 
-**Energy Adaptation<sup>A</sup>:** Your body converts energy to harmless light.
+**[Energy Adaptation](/PsionicPowersD-F#energy-adaptation)<sup>A</sup>:** Your body converts energy to harmless light.
 
-**Freedom of Movement, Psionic:** You cannot be held or otherwise rendered immobile.
+**[Freedom of Movement, Psionic](/PsionicPowersD-F#freedom-of-movement-psionic):** You cannot be held or otherwise rendered immobile.
 
 **Intellect Fortress<sup>A</sup>:** Those inside fortress take only half damage from all powers and psi-like abilities until your next action.
 
@@ -257,11 +257,11 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 5TH-LEVEL PSION/WILDER POWERS
 
-**Adapt Body:** Your body automatically adapts to hostile environments.
+**[Adapt Body](/PsionicPowersA-C#adapt-body):** Your body automatically adapts to hostile environments.
 
-**Catapsi<sup>A</sup>:** Psychic static inhibits power manifestation.
+**[Catapsi](/PsionicPowersA-C#catapsi)<sup>A</sup>:** Psychic static inhibits power manifestation.
 
-**Ectoplasmic Shambler:** Foglike predator deals 1 point of damage/two levels each round to an area.
+**[Ectoplasmic Shambler](/PsionicPowersD-F#ectoplasmic-shambler):** Foglike predator deals 1 point of damage/two levels each round to an area.
 
 **Incarnate<sup>X</sup>:** Make some powers permanent.
 
@@ -283,19 +283,19 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 6TH-LEVEL PSION/WILDER POWERS
 
-**Aura Alteration<sup>A</sup>:** Repairs psyche or makes subject seem to be something it is not.
+**[Aura Alteration](/PsionicPowersA-C#aura-alteration)<sup>A</sup>:** Repairs psyche or makes subject seem to be something it is not.
 
-**Breath of the Black Dragon<sup>A</sup>:** Breathe acid for 11d6 damage.
+**[Breath of the Black Dragon](/PsionicPowersA-C#breath-of-the-black-dragon)<sup>A</sup>:** Breathe acid for 11d6 damage.
 
-**Cloud Mind, Mass:** Erase knowledge of your presence from the minds of one creature/level.
+**[Cloud Mind, Mass](/PsionicPowersA-C#cloud-mind-mass):** Erase knowledge of your presence from the minds of one creature/level.
 
-**Contingency, Psionic<sup>X</sup>:** Sets trigger condition for another power.
+**[Contingency, Psionic](/PsionicPowersA-C#contingency-psionic)<sup>X</sup>:** Sets trigger condition for another power.
 
-**Co-opt Concentration:** Take control of foe’s concentration power.
+**[Co-opt Concentration](/PsionicPowersA-C#co-opt-concentration):** Take control of foe’s concentration power.
 
-**Disintegrate, Psionic<sup>A</sup>:** Turn one creature or object to dust.
+**[Disintegrate, Psionic](/PsionicPowersD-F#disintegrate-psionic)<sup>A</sup>:** Turn one creature or object to dust.
 
-**Fuse Flesh<sup>A</sup>:** Fuse subject’s flesh, creating a helpless mass.
+**[Fuse Flesh](/PsionicPowersD-F#fuse-flesh)<sup>A</sup>:** Fuse subject’s flesh, creating a helpless mass.
 
 **Overland Flight, Psionic:** You fly at a speed of 40 ft. and can hustle over long distances.
 
@@ -309,15 +309,15 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 7TH-LEVEL PSION/WILDER POWERS
 
-**Decerebrate:** Remove portion of subject’s brain stem.
+**[Decerebrate](/PsionicPowersD-F#decerebrate):** Remove portion of subject’s brain stem.
 
-**Divert Teleport:** Choose destination for another’s *teleport*.
+**[Divert Teleport](/PsionicPowersD-F#divert-teleport):** Choose destination for another’s *teleport*.
 
-**Energy Conversion:** Offensively channel energy you’ve absorbed.
+**[Energy Conversion](/PsionicPowersD-F#energy-conversion):** Offensively channel energy you’ve absorbed.
 
-**Energy Wave<sup>A</sup>:** Deal 13d4 damage of your chosen energy type in 120-ft. cone.
+**[Energy Wave](/PsionicPowersD-F#energy-wave)<sup>A</sup>:** Deal 13d4 damage of your chosen energy type in 120-ft. cone.
 
-**Evade Burst<sup>A</sup>:** You take no damage from a burst on a successful Reflex save.
+**[Evade Burst](/PsionicPowersD-F#evade-burst)<sup>A</sup>:** You take no damage from a burst on a successful Reflex save.
 
 **Insanity<sup>A</sup>:** Subject is permanently *confused.*
 
@@ -335,7 +335,7 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 8TH-LEVEL PSION/WILDER POWERS
 
-**Bend Reality<sup>X</sup>:** Alters reality within power limits.
+**[Bend Reality](/PsionicPowersA-C#bend-reality)<sup>X</sup>:** Alters reality within power limits.
 
 **Iron Body, Psionic:** Your body becomes living iron.
 
@@ -353,13 +353,13 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 9TH-LEVEL PSION/WILDER POWERS
 
-**Affinity Field:** Effects that affect you also affect others.
+**[Affinity Field](/PsionicPowersA-C#affinity-field):** Effects that affect you also affect others.
 
-**Apopsi<sup>X</sup>:** You delete target’s psionic powers.
+**[Apopsi](/PsionicPowersA-C#apopsi)<sup>X</sup>:** You delete target’s psionic powers.
 
-**Assimilate:** Incorporate creature into your own body.
+**[Assimilate](/PsionicPowersA-C#assimilate):** Incorporate creature into your own body.
 
-**Etherealness,** Psionic: Become ethereal for 1 min./level.
+**[Etherealness, Psionic](/PsionicPowersD-F#etherealness-psionic):** Become ethereal for 1 min./level.
 
 **Microcosm<sup>A</sup>:** Creature or creature lives forevermore in world of his own imagination.
 
@@ -373,13 +373,13 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 **1 Thicken Skin<sup>A</sup>:** Gain +1 enhancement bonus to your AC for 10 min./level.
 
-**2 Animal Affinity<sup>A</sup>:** Gain +4 enhancement to one ability.
+**2 [Animal Affinity](/PsionicPowersA-C#animal-affinity)<sup>A</sup>:** Gain +4 enhancement to one ability.
 
-**Chameleon:** Gain +10 enhancement bonus on Hide checks.
+**[Chameleon](/PsionicPowersA-C#chameleon):** Gain +10 enhancement bonus on Hide checks.
 
-**Empathic Transfer<sup>A</sup>:** Transfer another’s wounds to yourself.
+**[Empathic Transfer](/PsionicPowersD-F#empathic-transfer)<sup>A</sup>:** Transfer another’s wounds to yourself.
 
-**3 Ectoplasmic Form:** You gain benefits of being insubstantial and can fly slowly.
+**3 [Ectoplasmic Form](/PsionicPowersD-F#ectoplasmic-form):** You gain benefits of being insubstantial and can fly slowly.
 
 **Hustle:** Instantly gain a move action.
 
@@ -403,17 +403,17 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### KINETICIST (PSYCHOKINESIS) DISCIPLINE POWERS
 
-**1 Control Object:** Telekinetically animate a small object.
+**1 [Control Object](/PsionicPowersA-C#control-object):** Telekinetically animate a small object.
 
-**2 Control Air<sup>A</sup>:** You have control over wind speed and direction.
+**2 [Control Air](/PsionicPowersA-C#control-air)<sup>A</sup>:** You have control over wind speed and direction.
 
-**Energy Missile<sup>A</sup>:** Deal 3d6 energy damage to up to five subjects.
+**[Energy Missile](/PsionicPowersD-F#energy-missile)<sup>A</sup>:** Deal 3d6 energy damage to up to five subjects.
 
-**3 Energy Cone<sup>A</sup>:** Deal 5d6 energy damage in 60-ft. cone.
+**3 [Energy Cone](/PsionicPowersD-F#energy-cone)<sup>A</sup>:** Deal 5d6 energy damage in 60-ft. cone.
 
-**4 Control Body<sup>A</sup>:** Take rudimentary control of your foe’s limbs.
+**4 [Control Body](/PsionicPowersA-C#control-body)<sup>A</sup>:** Take rudimentary control of your foe’s limbs.
 
-**Energy Ball<sup>A</sup>:** Deal 7d6 energy damage in 20-ft. radius.
+**[Energy Ball](/PsionicPowersD-F#energy-ball)<sup>A</sup>:** Deal 7d6 energy damage in 20-ft. radius.
 
 **Inertial Barrier:** Gain DR 5/–.
 
@@ -433,33 +433,33 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### NOMAD (PSYCHOPORTATION) DISCIPLINE POWERS
 
-**1 Burst:** Gain +10 ft. to speed this round.
+**1 [Burst](/PsionicPowersA-C#burst):** Gain +10 ft. to speed this round.
 
-**Detect Teleportation<sup>A</sup>:** Know when teleportation powers are used in close range.
+**[Detect Teleportation](/PsionicPowersD-F#detect-teleportation)<sup>A</sup>:** Know when teleportation powers are used in close range.
 
-**2 Dimension Swap<sup>A</sup>:** You and ally or two allies switch positions.
+**2 [Dimension Swap](/PsionicPowersD-F#dimension-swap)<sup>A</sup>:** You and ally or two allies switch positions.
 
 **Levitate, Psionic:** Subject moves up and down, forward and back, at your direction.
 
-**3 Astral Caravan<sup>A</sup>:** You lead *astral traveler*-enabled group to a planar destination.
+**3 [Astral Caravan](/PsionicPowersA-C#astral-caravan)<sup>A</sup>:** You lead *astral traveler*-enabled group to a planar destination.
 
-**4 Dimensional Anchor, Psionic:** Bars extra dimensional movement.
+**4 [Dimensional Anchor, Psionic](/PsionicPowersD-F#dimensional-anchor-psionic):** Bars extra dimensional movement.
 
-**Dismissal, Psionic:** Forces a creature to return to its native plane.
+**[Dismissal, Psionic](/PsionicPowersD-F#dismissal-psionic):** Forces a creature to return to its native plane.
 
-**Fly, Psionic:** You fly at a speed of 60 ft.
+**[Fly, Psionic](/PsionicPowersD-F#fly-psionic):** You fly at a speed of 60 ft.
 
-**5 Baleful Teleport<sup>A</sup>:** Destructive teleport deals 9d6 damage.
+**5 [Baleful Teleport](/PsionicPowersA-C#baleful-teleport)<sup>A</sup>:** Destructive teleport deals 9d6 damage.
 
 **Teleport, Psionic:** Instantly transports you as far as 100 miles/level.
 
 **Teleport Trigger:** Predetermined event triggers *teleport.*
 
-**6 Banishment, Psionic<sup>A</sup>:** Banishes extraplanar creatures.
+**6 [Banishment, Psionic](/PsionicPowersA-C#banishment-psionic)<sup>A</sup>:** Banishes extraplanar creatures.
 
-**7 Dream Travel<sup>A</sup>:** Travel to other places through dreams.
+**7 [Dream Travel](/PsionicPowersD-F#dream-travel)<sup>A</sup>:** Travel to other places through dreams.
 
-**Ethereal Jaunt, Psionic:** Become ethereal for 1 round/level.
+**[Ethereal Jaunt, Psionic](/PsionicPowersD-F#ethereal-jaunt-psionic):** Become ethereal for 1 round/level.
 
 **8 Time Hop, Mass<sup>A</sup>:** Willing subjects hop forward in time.
 
@@ -469,31 +469,31 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### SEER (CLAIRSENTIENCE) DISCIPLINE POWERS
 
-**1 Destiny Dissonance:** Your dissonant touch sickens a foe.
+**1 [Destiny Dissonance](/PsionicPowersD-F#destiny-dissonance):** Your dissonant touch sickens a foe.
 
 **Precognition:** Gain +2 insight bonus to one roll.
 
-**2 Clairvoyant Sense:** See and hear a distant location.
+**2 [Clairvoyant Sense](/PsionicPowersA-C#clairvoyant-sense):** See and hear a distant location.
 
 **Object Reading<sup>A</sup>:** Learn details about an object’s previous owner.
 
 **Sensitivity to Psychic Impressions:** You can find out about an area’s past.
 
-**3 Escape Detection:** You become difficult to detect with clairsentience powers.
+**3 [Escape Detection](/PsionicPowersD-F#escape-detection):** You become difficult to detect with clairsentience powers.
 
-**Fate Link<sup>A</sup>:** You link the fates of two targets.
+**[Fate Link](/PsionicPowersD-F#fate-link)<sup>A</sup>:** You link the fates of two targets.
 
-**4 Anchored Navigation<sup>A</sup>:** Establish a mishap-free *teleport* beacon.
+**4 [Anchored Navigation](/PsionicPowersA-C#anchored-navigation)<sup>A</sup>:** Establish a mishap-free *teleport* beacon.
 
 **Remote Viewing<sup>X</sup>:** See, hear, and potentially interact with subjects at a distance.
 
-**5 Clairtangent Hand<sup>A</sup>:** Emulate *far hand* at a distance.
+**5 [Clairtangent Hand](/PsionicPowersA-C#clairtangent-hand)<sup>A</sup>:** Emulate *far hand* at a distance.
 
 **Second Chance<sup>X</sup>:** Gain a reroll.
 
 **6 Precognition, Greater:** Gain +4 insight bonus to one roll.
 
-**7 Fate of One:** Reroll any roll you just failed.
+**7 [Fate of One](/PsionicPowersD-F#fate-of-one):** Reroll any roll you just failed.
 
 **8 Hypercognition:** You can deduce almost anything.
 
@@ -503,29 +503,29 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### SHAPER (METACREATIVITY) DISCIPLINE POWERS
 
-**1 Astral Construct<sup>A</sup>:** Creates astral construct to fight for you.
+**1 [Astral Construct](/PsionicPowersA-C#astral-construct)<sup>A</sup>:** Creates astral construct to fight for you.
 
 **Minor Creation, Psionic:** Creates one cloth or wood object.
 
 **2 Psionic Repair Damage:** Repairs construct of 3d8 hit points +1 hp/level.
 
-**3 Concealing Amorpha, Greater:** Quasi-real membrane grants you total concealment.
+**3 [Concealing Amorpha, Greater](/PsionicPowersA-C#concealing-amorpha-greater):** Quasi-real membrane grants you total concealment.
 
-**Ectoplasmic Cocoon<sup>A</sup>:** You encapsulate a foe so it can’t move.
+**[Ectoplasmic Cocoon](/PsionicPowersD-F#ectoplasmic-cocoon)<sup>A</sup>:** You encapsulate a foe so it can’t move.
 
-**4 Fabricate, Psionic:** Transforms raw goods to finished items.
+**4 [Fabricate, Psionic](/PsionicPowersD-F#fabricate-psionic):** Transforms raw goods to finished items.
 
 **Quintessence:** You collapse a bit of time into a physical substance.
 
 **5 Hail of Crystals<sup>A</sup>**: A crystal explodes in an area, dealing 9d4 slashing damage.
 
-**6 Crystallize:** Turn subject permanently to crystal.
+**6 [Crystallize](/PsionicPowersA-C#crystallize):** Turn subject permanently to crystal.
 
-**Fabricate, Greater Psionic:** Transforms a lot of raw goods to finished items.
+**[Fabricate, Greater Psionic](/PsionicPowersD-F#fabricate-greater-psionic):** Transforms a lot of raw goods to finished items.
 
-**7 Ectoplasmic Cocoon, Mass:** You encapsulate all foes in a 20-ft. radius.
+**7 [Ectoplasmic Cocoon, Mass](/PsionicPowersD-F#ectoplasmic-cocoon-mass):** You encapsulate all foes in a 20-ft. radius.
 
-**8 Astral Seed:** You plant the seed of your rebirth from the Astral Plane.
+**8 [Astral Seed](/PsionicPowersA-C#astral-seed):** You plant the seed of your rebirth from the Astral Plane.
 
 **9 Genesis<sup>X</sup>:** You instigate a new demiplane on the Astral Plane.
 
@@ -533,25 +533,25 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### TELEPATH (TELEPATHY) DISCIPLINE POWERS
 
-**1 Charm, Psionic<sup>A</sup>:** Makes one person your friend.
+**1 [Charm, Psionic](/PsionicPowersA-C#charm-psionic)<sup>A</sup>:** Makes one person your friend.
 
 **Mindlink<sup>A</sup>:** You forge a limited mental bond with another creature.
 
-**2 Aversion<sup>A</sup>:** Subject has aversion you specify.
+**2 [Aversion](/PsionicPowersA-C#aversion)<sup>A</sup>:** Subject has aversion you specify.
 
-**Brain Lock<sup>A</sup>:** Subject cannot move or take any mental actions.
+**[Brain Lock](/PsionicPowersA-C#brain-lock)<sup>A</sup>:** Subject cannot move or take any mental actions.
 
 **Read Thoughts:** Detect surface thoughts of creatures in range.
 
 **Suggestion, Psionic:** Compels subject to follow stated course of action.
 
-**3 Crisis of Breath<sup>A</sup>**: Disrupt subject’s breathing.
+**3 [Crisis of Breath](/PsionicPowersA-C#crisis-of-breath)<sup>A</sup>**: Disrupt subject’s breathing.
 
-**Empathic Transfer, Hostile<sup>A</sup>:** Your touch transfers your hurt to another.
+**[Empathic Transfer, Hostile](/PsionicPowersD-F#empathic-transfer-hostile)<sup>A</sup>:** Your touch transfers your hurt to another.
 
-**False Sensory Input<sup>A</sup>:** Subject sees what isn’t there.
+**[False Sensory Input](/PsionicPowersD-F#false-sensory-input)<sup>A</sup>:** Subject sees what isn’t there.
 
-**4 Dominate, Psionic<sup>A</sup>:** Control target telepathically.
+**4 [Dominate, Psionic](/PsionicPowersD-F#dominate-psionic)<sup>A</sup>:** Control target telepathically.
 
 **Mindlink, Thieving<sup>A</sup>:** Borrow knowledge of a subject’s power.
 
@@ -565,7 +565,7 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 **6 Mind Switch<sup>A</sup>, <sup>X</sup>:** You switch minds with another.
 
-**7 Crisis of Life<sup>A</sup>**: Stop subject’s heart.
+**7 [Crisis of Life](/PsionicPowersA-C#crisis-of-life)<sup>A</sup>**: Stop subject’s heart.
 
 **8 Mind Seed<sup>X</sup>:** Subject slowly becomes you.
 
@@ -577,41 +577,41 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 1ST-LEVEL PSYCHIC WARRIOR POWERS
 
-**Astral Traveler:** Enable yourself or another to join an *astral caravan*-enabled trip.
+**[Astral Traveler](/PsionicPowersA-C#astral-traveler):** Enable yourself or another to join an *astral caravan*-enabled trip.
 
-**Biofeedback<sup>A</sup>:** Gain DR 2/–.
+**[Biofeedback](/PsionicPowersA-C#biofeedback)<sup>A</sup>:** Gain DR 2/–.
 
-**Bite of the Wolf:** Gain bite attack for 1d8 damage.
+**[Bite of the Wolf](/PsionicPowersA-C#bite-of-the-wolf):** Gain bite attack for 1d8 damage.
 
-**Burst:** Gain +10ft. to speed this round.
+**[Burst](/PsionicPowersA-C#burst):** Gain +10ft. to speed this round.
 
-**Call Weaponry<sup>A</sup>:** Create temporary weapon.
+**[Call Weaponry](/PsionicPowersA-C#call-weaponry)<sup>A</sup>:** Create temporary weapon.
 
-**Catfall<sup>A</sup>:** Instantly save yourself from a fall.
+**[Catfall](/PsionicPowersA-C#catfall)<sup>A</sup>:** Instantly save yourself from a fall.
 
-**Chameleon:** Gain +10 enhancement bonus on Hide checks.
+**[Chameleon](/PsionicPowersA-C#chameleon):** Gain +10 enhancement bonus on Hide checks.
 
-**Claws of the Beast<sup>A</sup>:** Your hands become deadly claws.
+**[Claws of the Beast](/PsionicPowersA-C#claws-of-the-beast)<sup>A</sup>:** Your hands become deadly claws.
 
-**Compression<sup>A</sup>:** You grow smaller.
+**[Compression](/PsionicPowersA-C#compression)<sup>A</sup>:** You grow smaller.
 
-**Conceal Thoughts:** You conceal your motives.
+**[Conceal Thoughts](/PsionicPowersA-C#conceal-thoughts):** You conceal your motives.
 
-**Detect Psionics:** You detect the presence of psionics.
+**[Detect Psionics](/PsionicPowersD-F#detect-psionics):** You detect the presence of psionics.
 
-**Dissipating Touch<sup>A</sup>:** Touch deals 1d6 damage.
+**[Dissipating Touch](/PsionicPowersD-F#dissipating-touch)<sup>A</sup>:** Touch deals 1d6 damage.
 
-**Distract:** Subject gets –4 on Listen, Search, Sense Motive, and Spot checks.
+**[Distract](/PsionicPowersD-F#distract):** Subject gets –4 on Listen, Search, Sense Motive, and Spot checks.
 
-**Elfsight:** Gain low-light vision, +2 bonus on Search and Spot checks, and notice secret doors.
+**[Elfsight](/PsionicPowersD-F#elfsight):** Gain low-light vision, +2 bonus on Search and Spot checks, and notice secret doors.
 
-**Empty Mind:** Gain +2 on Will saves until your next action.
+**[Empty Mind](/PsionicPowersD-F#empty-mind):** Gain +2 on Will saves until your next action.
 
-**Expansion<sup>A</sup>:** Become one size category larger.
+**[Expansion](/PsionicPowersD-F#expansion)<sup>A</sup>:** Become one size category larger.
 
-**Float<sup>A</sup>:** Buoy yourself in water or other liquid.
+**[Float](/PsionicPowersD-F#float)<sup>A</sup>:** Buoy yourself in water or other liquid.
 
-**Force Screen<sup>A</sup>:** Invisible disc provides +4 shield bonus to AC.
+**[Force Screen](/PsionicPowersD-F#force-screen)<sup>A</sup>:** Invisible disc provides +4 shield bonus to AC.
 
 **Grip of Iron<sup>A</sup>:** Your iron grip gives +4 bonus on grapple checks.
 
@@ -647,31 +647,31 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 2ND-LEVEL PSYCHIC WARRIOR POWERS
 
-**Animal Affinity<sup>A</sup>:** Gain +4 enhancement to one ability.
+**[Animal Affinity](/PsionicPowersA-C#animal-affinity)<sup>A</sup>:** Gain +4 enhancement to one ability.
 
-**Body Adjustment<sup>A</sup>:** Heal 1d12 damage.
+**[Body Adjustment](/PsionicPowersA-C#body-adjustment)<sup>A</sup>:** Heal 1d12 damage.
 
-**Body Equilibrium:** You can walk on nonsolid surfaces.
+**[Body Equilibrium](/PsionicPowersA-C#body-equilibrium):** You can walk on nonsolid surfaces.
 
-**Body Purification<sup>A</sup>:** Restore 2 points of ability damage.
+**[Body Purification](/PsionicPowersA-C#body-purification)<sup>A</sup>:** Restore 2 points of ability damage.
 
-**Concealing Amorpha:** Quasi-real membrane grants you concealment.
+**[Concealing Amorpha](/PsionicPowersA-C#concealing-amorpha):** Quasi-real membrane grants you concealment.
 
-**Darkvision, Psionic:** See 60 ft. in total darkness.
+**[Darkvision, Psionic](/PsionicPowersD-F#darkvision-psionic):** See 60 ft. in total darkness.
 
-**Detect Hostile Intent:** You can detect hostile creatures within 30 ft. of you.
+**[Detect Hostile Intent](/PsionicPowersD-F#detect-hostile-intent):** You can detect hostile creatures within 30 ft. of you.
 
-**Dimension Swap<sup>A</sup>:** You and an ally switch positions.
+**[Dimension Swap](/PsionicPowersD-F#dimension-swap)<sup>A</sup>:** You and an ally switch positions.
 
-**Dissolving Touch<sup>A</sup>:** Your touch deals 4d6 acid damage.
+**[Dissolving Touch](/PsionicPowersD-F#dissolving-touch)<sup>A</sup>:** Your touch deals 4d6 acid damage.
 
-**Dissolving Weapon<sup>A</sup>:** Your weapon deals 4d6 acid damage.
+**[Dissolving Weapon](/PsionicPowersD-F#dissolving-weapon)<sup>A</sup>:** Your weapon deals 4d6 acid damage.
 
-**Empathic Transfer<sup>A</sup>:** Transfer another’s wounds to yourself.
+**[Empathic Transfer](/PsionicPowersD-F#empathic-transfer)<sup>A</sup>:** Transfer another’s wounds to yourself.
 
-**Energy Adaptation, Specified<sup>A</sup>:** Gain resistance 10 to one energy type.
+**[Energy Adaptation, Specified](/PsionicPowersD-F#energy-adaptation-specified)<sup>A</sup>:** Gain resistance 10 to one energy type.
 
-**Feat Leech<sup>A</sup>:** Borrow another’s psionic or metapsionic feats.
+**[Feat Leech](/PsionicPowersD-F#feat-leech)<sup>A</sup>:** Borrow another’s psionic or metapsionic feats.
 
 **Hustle:** Instantly gain a move action.
 
@@ -695,27 +695,27 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 3RD-LEVEL PSYCHIC WARRIOR POWERS
 
-**Claws of the Vampire:** Heal half of your claw’s base damage.
+**[Claws of the Vampire](/PsionicPowersA-C#claws-of-the-vampire):** Heal half of your claw’s base damage.
 
-**Concealing Amorpha, Greater:** Quasi-real membrane grants you total concealment.
+**[Concealing Amorpha, Greater](/PsionicPowersA-C#concealing-amorpha-greater):** Quasi-real membrane grants you total concealment.
 
-**Danger Sense:** Gain +4 bonus against traps.
+**[Danger Sense](/PsionicPowersD-F#danger-sense):** Gain +4 bonus against traps.
 
-**Dimension Slide<sup>A</sup>:** Teleports you very short distance.
+**[Dimension Slide](/PsionicPowersD-F#dimension-slide)<sup>A</sup>:** Teleports you very short distance.
 
-**Duodimensional Claw:** Increases your natural weapon’s threat range.
+**[Duodimensional Claw](/PsionicPowersD-F#duodimensional-claw):** Increases your natural weapon’s threat range.
 
-**Ectoplasmic Form:** You gain benefits of being insubstantial and can fly slowly.
+**[Ectoplasmic Form](/PsionicPowersD-F#ectoplasmic-form):** You gain benefits of being insubstantial and can fly slowly.
 
-**Empathic Feedback<sup>A</sup>:** When you are hit in melee, your attacker takes damage.
+**[Empathic Feedback](/PsionicPowersD-F#empathic-feedback)<sup>A</sup>:** When you are hit in melee, your attacker takes damage.
 
-**Empathic Transfer, Hostile<sup>A</sup>:** Your touch transfers your hurt to another.
+**[Empathic Transfer, Hostile](/PsionicPowersD-F#empathic-transfer-hostile)<sup>A</sup>:** Your touch transfers your hurt to another.
 
-**Escape Detection:** You become difficult to detect with clairsentience powers.
+**[Escape Detection](/PsionicPowersD-F#escape-detection):** You become difficult to detect with clairsentience powers.
 
-**Evade Burst<sup>A</sup>:** You take no damage from a burst on a successful Reflex save.
+**[Evade Burst](/PsionicPowersD-F#evade-burst)<sup>A</sup>:** You take no damage from a burst on a successful Reflex save.
 
-**Exhalation of the Black Dragon<sup>A</sup>:** Your acid breath deals 3d6 damage to a close target.
+**[Exhalation of the Black Dragon](/PsionicPowersD-F#exhalation-of-the-black-dragon)<sup>A</sup>:** Your acid breath deals 3d6 damage to a close target.
 
 **Graft Weapon:** Your hand is replaced seamlessly by your weapon.
 
@@ -729,13 +729,13 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ### 4TH-LEVEL PSYCHIC WARRIOR POWERS
 
-**Claw of Energy:** Your claws deal additional energy damage.
+**[Claw of Energy](/PsionicPowersA-C#claw-of-energy):** Your claws deal additional energy damage.
 
-**Dimension Door, Psionic:** Teleports you short distance.
+**[Dimension Door, Psionic](/PsionicPowersD-F#dimension-door-psionic):** Teleports you short distance.
 
-**Energy Adaptation<sup>A</sup>:** Your body converts energy to harmless light.
+**[Energy Adaptation](/PsionicPowersD-F#energy-adaptation)<sup>A</sup>:** Your body converts energy to harmless light.
 
-**Freedom of Movement, Psionic:** You cannot be held or otherwise rendered immobile.
+**[Freedom of Movement, Psionic](/PsionicPowersD-F#freedom-of-movement-psionic):** You cannot be held or otherwise rendered immobile.
 
 **Immovability:** You are almost impossible to move and gain DR 15/–.
 
@@ -753,9 +753,9 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ##### 5TH-LEVEL PSYCHIC WARRIOR POWERS
 
-**Adapt Body:** Your body automatically adapts to hostile environments.
+**[Adapt Body](/PsionicPowersA-C#adapt-body):** Your body automatically adapts to hostile environments.
 
-**Catapsi<sup>A</sup>:** Psychic static inhibits power manifestation.
+**[Catapsi](/PsionicPowersA-C#catapsi)<sup>A</sup>:** Psychic static inhibits power manifestation.
 
 **Metaconcert<sup>A</sup>:** Mental concert of two or more increases the total power of the participants.
 
@@ -765,11 +765,11 @@ Many powers can be augmented in more than one way. When the Augment section cont
 
 ##### 6TH-LEVEL PSYCHIC WARRIOR POWERS
 
-**Breath of the Black Dragon<sup>A</sup>:** Breathe acid for 11d6 damage.
+**[Breath of the Black Dragon](/PsionicPowersA-C#breath-of-the-black-dragon)<sup>A</sup>:** Breathe acid for 11d6 damage.
 
-**Dispelling Buffer:** You are buffered from one *dispel psionics* effect.
+**[Dispelling Buffer](/PsionicPowersD-F#dispelling-buffer):** You are buffered from one *dispel psionics* effect.
 
-**Form of Doom<sup>A</sup>:** You transform into a frightening tentacled beast.
+**[Form of Doom](/PsionicPowersD-F#form-of-doom)<sup>A</sup>:** You transform into a frightening tentacled beast.
 
 **Mind Blank, Personal:** You are immune to scrying and mental effects.
 

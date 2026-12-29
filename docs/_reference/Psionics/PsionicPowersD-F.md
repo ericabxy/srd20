@@ -3,15 +3,13 @@ author:     asmith
 company:    Wizards of the Coast
 date:       2004-04-07 11:08:00 -0800
 title:      Psionic Powers (D-F)
-group:      Psionics
-source:     SRD
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-## PSIONIC POWERS (D-F)
+# PSIONIC POWERS (D-F)
 
-### Danger Sense
+## Danger Sense
 
 Clairsentience
 
@@ -33,7 +31,7 @@ You can sense the presence of danger before your senses would normally allow it.
 
 **Augment:** If you spend 3 additional power points, this power also gives you the uncanny dodge ability; if you spend 6 additional power points, this power gives you the improved uncanny dodge ability as well.
 
-### Darkvision, Psionic
+## Darkvision, Psionic
 
 Clairsentience
 
@@ -53,7 +51,7 @@ Clairsentience
 
 As the *darkvision* spell, except as noted here.
 
-### Daze, Psionic
+## Daze, Psionic
 
 Telepathy (Compulsion) \[Mind-Affecting\]
 
@@ -79,7 +77,7 @@ As the *daze* spell, except as noted here.
 
 **Augment:** For every additional power point you spend, this power can affect a target that has Hit Dice equal to 4 + the additional points.
 
-### Death Urge
+## Death Urge
 
 Telepathy (Compulsion) \[Mind-Affecting\]
 
@@ -109,7 +107,7 @@ If the subject is unarmed and no enemy is nearby, the subject simply does nothin
 
 **Augment:** For every 4 additional power points you spend, this power's save DC increases by 2 and its duration increases by 1 round.
 
-### Deceleration
+## Deceleration
 
 Psychoportation
 
@@ -135,7 +133,7 @@ You warp space around an individual, hindering the subject's ability to move. Th
 
 **Augment:** For every 2 additional power points you spend, this power can affect a target one size category larger.
 
-### Decerebrate
+## Decerebrate
 
 Psychoportation \[Teleportation\]
 
@@ -159,7 +157,7 @@ Psychoportation \[Teleportation\]
 
 With *decerebrate*, you selectively remove a portion of the subject's brain stem. The creature loses all cerebral function, vision, hearing, and other sensory abilities, and all voluntary motor activity. The subject becomes limp and unresponsive. Without extreme measures, such as *greater restoration* or some other suitable effect of 7th level or higher, the creature perishes in 1d4 days.
 
-### Déjà Vu
+## Déjà Vu
 
 Telepathy \[Mind-Affecting\]
 
@@ -185,7 +183,7 @@ Your mental impulse forces the subject to repeat the actions it took on its prev
 
 **Augment:** For every 2 additional power points you spend, this power's save DC increases by 1.
 
-### Demoralize
+## Demoralize
 
 Telepathy \[Mind-Affecting\]
 
@@ -211,7 +209,7 @@ You fill your enemies with self-doubt. Any enemy in the area that fails its save
 
 **Augment:** For every 2 additional power points you spend, this power's range and the radius of its area both increase by 5 feet, and the power's save DC increases by 1.
 
-### Destiny Dissonance
+## Destiny Dissonance
 
 Clairsentience
 
@@ -235,7 +233,7 @@ Clairsentience
 
 Your mere touch grants your foe an imperfect, unfocused glimpse of the many possible futures in store. Unaccustomed to and unable to process the information, the subject becomes sickened for 1 round per level of the manifester.
 
-### Detect Hostile Intent
+## Detect Hostile Intent
 
 Telepathy \[Mind-Affecting\]
 
@@ -263,7 +261,7 @@ While under the effect of this power, you can make Sense Motive checks as a free
 
 The power can penetrate barriers, but 3 feet of stone, 3 inches of common metal, 1 inch of lead, or 6 feet of wood or dirt blocks it.
 
-#### Detect Psionics
+## Detect Psionics
 
 Clairsentience
 
@@ -297,53 +295,50 @@ Psionically charged locations, multiple disciplines, or strong local psionic ema
 
 *Aura Strength:* A psionic aura's strength depends on a functioning power's level or an item's manifester level. If an aura falls into more than one category, *detect psionics* indicates the stronger of the two. Detection of an overwhelming aura (see the accompanying table) dazes you for 1 round and the power ends.
 
-+-------------+-------------+-------------+------------+-------------+
-| **Detect    |             |             |            |             |
-| Psionics**  |             |             |            |             |
-+-------------+-------------+-------------+------------+-------------+
-|             |             |             |            |             |
-+-------------+-------------+-------------+------------+-------------+
-|             | **-------   |             |            |             |
-|             | ----------- |             |            |             |
-|             | Aura        |             |            |             |
-|             | Strength    |             |            |             |
-|             | ---------   |             |            |             |
-|             | ---------** |             |            |             |
-+-------------+-------------+-------------+------------+-------------+
-|             |             |             |            |             |
-+-------------+-------------+-------------+------------+-------------+
-| ### Po      | ### Faint   | #           | ### Strong | ### O       |
-| wer or Item |             | ## Moderate |            | verwhelming |
-+-------------+-------------+-------------+------------+-------------+
-| Functioning | 3rd or      | 4th--6th    | 7th--9th   | 10th+       |
-| power       | lower       |             |            |             |
-|             |             |             |            | (d          |
-| (power      |             |             |            | eity-level) |
-| level)      |             |             |            |             |
-+-------------+-------------+-------------+------------+-------------+
-|             |             |             |            |             |
-+-------------+-------------+-------------+------------+-------------+
-| Psionic     | 5th or      | 6th--11th   | 12th--20th | 21st+       |
-| item        | lower       |             |            |             |
-|             |             |             |            | (artifact)  |
-| (manifester |             |             |            |             |
-| level)      |             |             |            |             |
-+-------------+-------------+-------------+------------+-------------+
-|             |             |             |            |             |
-+-------------+-------------+-------------+------------+-------------+
+<table>
+  <caption>Detect Psionics</caption>
+  <thead>
+    <tr>
+      <th rowspan="2">Power or Item</th>
+      <th>—————— Aura Strength ——————</th>
+    </tr>
+    <tr>
+      <th>Faint</th>
+      <th>Moderate</th>
+      <th>Strong</th>
+      <th>Overwhelming</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Functioning power (power level)</td>
+      <td>3rd or lower</td>
+      <td>4th–6th</td>
+      <td>7th–9th</td>
+      <td>10th+ (deity-level)</td>
+    </tr>
+    <tr>
+      <td>Psionic item (manifester level)</td>
+      <td>5th or lower</td>
+      <td>6th–11th</td>
+      <td>12th–20th</td>
+      <td>21st+ (artifact)</td>
+    </tr>
+  </tbody>
+</table>
 
 *Lingering Aura:* A psionic aura lingers after its original source dissipates (in the case of a power) or is destroyed (in the case of a psionic item). If *detect psionics* is manifested and directed at such a location, the power indicates an aura of dim (even weaker than a faint aura). How long the aura lingers at this dim level depends on its original strength:
 
-|   Original Strength   |   Duration
-| --------------------- | ------------------
-| Faint                 | 1d6 minutes
-| Moderate              | 1d6 x 10 minutes
-| Strong                | 1d6 hours
-| Overwhelming          | 1d6 days
+| Original Strength | Duration
+| ----------------- | --------
+| Faint             | 1d6 minutes
+| Moderate          | 1d6 x 10 minutes
+| Strong            | 1d6 hours
+| Overwhelming      | 1d6 days
 
 Each round, you can turn to detect psionics in a new area. You can tell the difference between magical and psionic auras. The power can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
-### Detect Remote Viewing
+## Detect Remote Viewing
 
 Clairsentience
 
@@ -369,7 +364,7 @@ You immediately become aware of any attempt to observe you by means of a clairse
 
 If the viewing attempt originates within the area, you also know the viewer's location. Otherwise, you and the remote viewer immediately make opposed manifester level checks (1d20 + manifester level, or viewer's caster level as appropriate). If you at least match the remote viewer's result, you get a visual image of the remote viewer and an accurate sense of the remote viewer's direction and distance from you.
 
-### Detect Teleportation
+## Detect Teleportation
 
 Clairsentience
 
@@ -395,7 +390,7 @@ You sense the use of any effects of the teleportation subdiscipline within the a
 
 **Augment:** If you spend 2 additional power points, this power's range increases to Medium (100 ft. + 10 ft./level).
 
-### Dimension Door, Psionic
+## Dimension Door, Psionic
 
 Psychoportation (Teleportation)
 
@@ -421,7 +416,7 @@ As the *dimension door* spell, except as noted here.
 
 **Augment:** If you spend 6 additional power points, you can manifest this power as a move action.
 
-### Dimension Slide
+## Dimension Slide
 
 Psychoportation (Teleportation)
 
@@ -445,7 +440,7 @@ If you somehow attempt to transfer yourself to a location occupied by a solid bo
 
 **Augment:** If you spend 4 additional power points, you can manifest this power as a move action.
 
-### Dimension Swap
+## Dimension Swap
 
 Psychoportation (Teleportation)
 
@@ -473,7 +468,7 @@ You instantly swap positions between your current position and that of a designa
 
 **Augment:** For every 2 additional power points you spend, this power can affect a target one size category larger.
 
-### Dimensional Anchor, Psionic
+## Dimensional Anchor, Psionic
 
 Psychoportation
 
@@ -497,7 +492,7 @@ Psychoportation
 
 As the *dimensional anchor* spell, except as noted here.
 
-### Disable
+## Disable
 
 Telepathy (Compulsion) \[Mind-Affecting\]
 
@@ -529,7 +524,7 @@ Any creature that attempts to take a standard action immediately breaks the comp
 
 In addition, for every additional power point you spend to increase the range and the save DC, this power can affect targets that have Hit Dice equal to 4 + the number of additional points.
 
-### Disintegrate, Psionic
+## Disintegrate, Psionic
 
 Psychoportation
 
@@ -561,7 +556,7 @@ Only the first creature or object struck can be affected; that is, the ray affec
 
 **Augment:** For every additional power point you spend, the damage this power deals to a subject that fails its saving throw increases by 2d6 points. Augmenting this power does not change the amount of damage the target takes if it succeeds on its saving throw.
 
-# Dismissal, Psionic
+## Dismissal, Psionic
 
 Psychoportation
 
@@ -585,7 +580,7 @@ Psychoportation
 
 As the *dismissal* spell, except as noted here.
 
-### Dismiss Ectoplasm
+## Dismiss Ectoplasm
 
 Metacreativity
 
@@ -615,7 +610,7 @@ A creature under the effect of the *ectoplasmic form* power that fails its savin
 
 Other ongoing powers that create ectoplasmic objects or effects, such as *ectoplasmic cocoon,* are dismissed if you succeed on a manifester level check (1d20 + your manifester level, maximum +10) against a DC of 11 + the power's manifester level.
 
-### Dispel Psionics
+## Dispel Psionics
 
 Psychokinesis
 
@@ -661,7 +656,7 @@ If an object or creature that is the effect of an ongoing power is in the area, 
 
 **Augment:** For every additional power point you spend, the bonus on your dispel check increases by 2 (to a maximum bonus of +20 for a 5-point expenditure).
 
-### Dispelling Buffer
+## Dispelling Buffer
 
 Psychokinesis
 
@@ -689,7 +684,7 @@ You create a psychokinetic shield around the subject that improves the chance th
 
 **Special:** When a psychic warrior manifests this power, the range is personal and the target is the manifester.
 
-### Dissipating Touch
+## Dissipating Touch
 
 Psychoportation (Teleportation)
 
@@ -715,7 +710,7 @@ Your mere touch can disperse the surface material of a foe or object, sending a 
 
 **Augment:** For every additional power point you spend, this power's damage increases by 1d6 points.
 
-### Dissolving Touch
+## Dissolving Touch
 
 Psychometabolism \[Acid\]
 
@@ -741,7 +736,7 @@ Your touch, claw, or bite is corrosive, and sizzling moisture visibly oozes from
 
 **Augment:** For every 2 additional power points you spend, this power's damage increases by 1d6 points.
 
-### Dissolving Weapon
+## Dissolving Weapon
 
 Psychometabolism \[Acid\]
 
@@ -765,7 +760,7 @@ Psychometabolism \[Acid\]
 
 As *dissolving touch*, except your weapon is charged with acid until you make a successful attack.
 
-### Distract
+## Distract
 
 Telepathy \[Mind-Affecting\]
 
@@ -789,7 +784,7 @@ Telepathy \[Mind-Affecting\]
 
 You cause your subject's mind to wander, distracting her. Subjects under the effect of *distract* make all Listen, Spot, Search, and Sense Motive checks at a --4 penalty.
 
-### Divert Teleport
+## Divert Teleport
 
 Psychoportation (Teleportation)
 
@@ -819,7 +814,7 @@ You can divert the destination of both incoming and outgoing teleportations, psi
 
 For the purpose of this power, "divert" means you choose the actual destination of any teleportation attempt you can affect, as if you yourself were teleporting to that location, regardless of the teleportation range of the effect you are diverting. The destination you choose must be a location with which you are very familiar or that you have studied carefully.
 
-### Divination, Psionic
+## Divination, Psionic
 
 Clairsentience
 
@@ -839,7 +834,7 @@ Clairsentience
 
 As the *divination* spell, except as noted here.
 
-### Dominate, Psionic
+## Dominate, Psionic
 
 Telepathy (Compulsion) \[Mind-Affecting\]
 
@@ -873,7 +868,7 @@ As the *dominate person* spell, except as noted here.
 
 In addition, for every 2 additional power points you spend to achieve any of these effects, this power's save DC increases by 1.
 
-### Dream Travel
+## Dream Travel
 
 Psychoportation
 
@@ -905,7 +900,7 @@ Any creatures that come along when *dream travel* is manifested also make the tr
 
 **Augment:** For every 2 additional power points you spend, this power's save DC increases by 1.
 
-### Duodimensional Claw
+## Duodimensional Claw
 
 Psychometabolism
 
@@ -927,7 +922,7 @@ If you have a claw attack (either from an actual natural weapon or from an effec
 
 The third spatial component of your hand still exists but is temporarily shunted into the Ethereal Plane, so against ethereal or incorporeal targets this power is ineffective.
 
-### Ecto Protection
+## Ecto Protection
 
 Metacreativity
 
@@ -953,7 +948,7 @@ This power reinforces an astral construct created by the *astral construct* powe
 
 **Augment:** For every 2 additional power points you spend, your bonus on manifester level checks to protect your astral construct increases by 1, and your astral construct's bonus on its saving throw to resist *dismiss ectoplasm* increases by 1.
 
-### Ectoplasmic Cocoon
+## Ectoplasmic Cocoon
 
 Metacreativity
 
@@ -989,7 +984,7 @@ A creature that is cocooned while aloft begins to fall immediately, and a creatu
 
 2\. For every 2 additional power points you spend, this power can affect a target one size category larger.
 
-### Ectoplasmic Cocoon, Mass
+## Ectoplasmic Cocoon, Mass
 
 Metacreativity
 
@@ -1011,7 +1006,7 @@ As *ectoplasmic cocoon*, except you can cocoon several creatures (or a single bi
 
 **Augment:** For every 2 additional power points you spend, the radius of this power's area increases by 5 feet.
 
-### Ectoplasmic Form
+## Ectoplasmic Form
 
 Psychometabolism
 
@@ -1035,7 +1030,7 @@ You can manifest powers while in *ectoplasmic form*, but you must make a Concent
 
 You cannot physically attack, you lose supernatural abilities (if any), and you can't speak while in *ectoplasmic form*. You can't run, but you can fly at a speed of 20 feet (perfect). You can pass through small holes or narrow openings, even mere cracks, with all you were wearing or holding in your hands. You are subject to the effects of wind, and you can't enter water or other liquid. You also can't manipulate objects or activate items, even those carried along with you. Continuously active items remain active, though in some cases their effects may be moot (such as items that provide armor or natural armor bonuses).
 
-### Ectoplasmic Shambler
+## Ectoplasmic Shambler
 
 Metacreativity (Creation)
 
@@ -1063,7 +1058,7 @@ Creatures enveloped by the shambler, regardless of Armor Class, take 1 point of 
 
 A wind stronger than 20 miles per hour that blows against the shambler reduces its speed to 0 feet during the first round, and in subsequent rounds moves it in the direction of the wind at a speed of 5 feet. A wind stronger than 20 miles per hour that blows in the direction the shambler travels increases its speed to 15 feet.
 
-### Ego Whip
+## Ego Whip
 
 Telepathy \[Mind-Affecting\]
 
@@ -1089,7 +1084,7 @@ Your rapid mental lashings assault the ego of your enemy, debilitating its confi
 
 **Augment:** For every 4 additional power points you spend, this power's Charisma damage increases by 1d4 points and its save DC increases by 2.
 
-### Elfsight
+## Elfsight
 
 Psychometabolism
 
@@ -1113,7 +1108,7 @@ In addition, you gain the ability to notice secret or concealed doors by merely 
 
 If *elfsight* is used in conjunction with *my light*, the cone of light extends out to 40 feet instead of 20 feet.
 
-### Empathic Feedback
+## Empathic Feedback
 
 Telepathy \[Mind-Affecting\]
 
@@ -1135,7 +1130,7 @@ You empathically share your pain and suffering with your attacker. Each time a c
 
 **Augment:** For every additional power point you spend, this power's damage potential increases by 1 point.
 
-### Empathic Transfer
+## Empathic Transfer
 
 Psychometabolism
 
@@ -1161,7 +1156,7 @@ Finally, you can use this power to transfer up to 1 point of ability damage per 
 
 **Augment:** For every additional power point you spend, you can heal an additional 2d10 points of damage (to a maximum of 10d10 points per manifestation).
 
-### Empathic Transfer, Hostile
+## Empathic Transfer, Hostile
 
 Telepathy \[Mind-Affecting\]
 
@@ -1195,7 +1190,7 @@ The damage transferred by this power has no type, so even if the subject has imm
 
 2\. If you spend 6 additional power points, this power affects all creatures in a 20-foot-radius spread centered on you.
 
-### Empathy
+## Empathy
 
 Telepathy \[Mind-Affecting\]
 
@@ -1227,7 +1222,7 @@ You gain a +2 insight bonus on any Bluff, Diplomacy, Intimidate, or Sense Motive
 
 2\. If you spend 2 additional power points, this power's maximum duration increases to 1 hour/level.
 
-### Empty Mind
+## Empty Mind
 
 Telepathy \[Mind-Affecting\]
 
@@ -1251,7 +1246,7 @@ You can manifest this power instantly, quickly enough to gain its benefit in an 
 
 **Augment:** For every 2 additional power points you spend, the bonus on your Will saves increases by 1.
 
-### Energy Adaptation
+## Energy Adaptation
 
 Psychometabolism \[see text\]
 
@@ -1281,7 +1276,7 @@ This power's subtype is the same as the type of damage it protects against.
 
 **Augment:** If you spend 4 additional power points, you can manifest this power as an immediate action.
 
-### Energy Adaptation, Specified
+## Energy Adaptation, Specified
 
 Psychometabolism \[see text\]
 
@@ -1295,7 +1290,7 @@ This power's subtype is the same as the type of damage it protects against.
 
 **Augment:** If you spend 4 additional power points, you can manifest this power as an immediate action.
 
-### Energy Ball
+## Energy Ball
 
 Psychokinesis \[see text\]
 
@@ -1325,14 +1320,13 @@ Upon manifesting this power, you choose cold, electricity, fire, or sonic. You c
 
 *Fire:* A ball of this energy type deals +1 point of damage per die.
 
-*Sonic:* A ball of this energy type deals --1 point of damage per die
-and ignores an object's hardness.
+*Sonic:* A ball of this energy type deals --1 point of damage per die and ignores an object's hardness.
 
 This power's subtype is the same as the type of energy you manifest.
 
 **Augment:** For every additional power point you spend, this power's damage increases by one die (d6). For each extra two dice of damage, this power's save DC increases by 1.
 
-### Energy Bolt
+## Energy Bolt
 
 Psychokinesis \[see text\]
 
@@ -1368,7 +1362,7 @@ This power's subtype is the same as the type of energy you manifest.
 
 **Augment:** For every additional power point you spend, this power's damage increases by one die (d6). For each extra two dice of damage, this power's save DC increases by 1.
 
-### Energy Burst
+## Energy Burst
 
 Psychokinesis \[see text\]
 
@@ -1404,7 +1398,7 @@ This power's subtype is the same as the type of energy you manifest.
 
 **Augment:** For every additional power point you spend, this power's damage increases by one die (d6). For each extra two dice of damage, this power's save DC increases by 1.
 
-### Energy Cone
+## Energy Cone
 
 Psychokinesis \[see text\]
 
@@ -1440,7 +1434,7 @@ This power's subtype is the same as the type of energy you manifest.
 
 **Augment:** For every additional power point you spend, this power's damage increases by one die (d6). For each extra two dice of damage, this power's save DC increases by 1.
 
-### Energy Conversion
+## Energy Conversion
 
 Psychometabolism \[see text\]
 
@@ -1466,7 +1460,7 @@ As *energy adaptation*, except that instead of radiating away energy as light, y
 
 This power's subtype is the same as the type of energy you discharge in a ray; thus, its subtype can change during the course of the power's duration.
 
-### Energy Current
+## Energy Current
 
 Psychokinesis \[see text\]
 
@@ -1510,7 +1504,7 @@ This power's subtype is the same as the type of energy you manifest.
 
 2\. For every 4 additional power points you spend, this power can affect an additional secondary target. Any additional secondary target cannot be more than 15 feet from another target of the power.
 
-### Energy Missile
+## Energy Missile
 
 Psychokinesis \[see text\]
 
@@ -1546,7 +1540,7 @@ This power's subtype is the same as the type of energy you manifest.
 
 **Augment:** For every additional power point you spend, this power's damage increases by one die (d6) and its save DC increases by 1.
 
-### Energy Push
+## Energy Push
 
 Psychokinetic \[see text\]
 
@@ -1582,7 +1576,7 @@ This power's subtype is the same as the type of energy you manifest.
 
 **Augment:** For every 2 additional power points you spend, this power's damage increases by one die (d6) and its save DC increases by 1. The damage increase applies to both the initial blast and any damage from impact with an object.
 
-### Energy Ray
+## Energy Ray
 
 Psychokinesis \[see text\]
 
@@ -1618,7 +1612,7 @@ This power's subtype is the same as the type of energy you manifest.
 
 **Augment:** For every additional power point you spend, this power's damage increases by one die (d6).
 
-### Energy Retort
+## Energy Retort
 
 Psychokinesis \[see text\]
 
@@ -1654,7 +1648,7 @@ This power's subtype is the same as the type of energy you manifest.
 
 **Augment:** For every additional power point you spend, this power's duration increases by 1 minute.
 
-### Energy Stun
+## Energy Stun
 
 Psychokinesis \[see text\]
 
@@ -1690,7 +1684,7 @@ This power's subtype is the same as the type of energy you manifest.
 
 **Augment:** For every additional power point you spend, this power's damage increases by one die (d6) and its save DC increases by 1.
 
-### Energy Wall
+## Energy Wall
 
 Metacreativity (Creation) \[see text\]
 
@@ -1702,8 +1696,7 @@ Metacreativity (Creation) \[see text\]
 
 **Range:** Medium (100 ft. + 10 ft./ level)
 
-**Area:** An opaque sheet of energy up to 20 ft. long/level or a ring of
-energy with a radius of up to 5 ft./2 levels
+**Area:** An opaque sheet of energy up to 20 ft. long/level or a ring of energy with a radius of up to 5 ft./2 levels
 
 **Duration:** Concentration + 1 round/ level
 
@@ -1729,7 +1722,7 @@ If you manifest this power in the form of a ring of energy, you choose whether t
 
 This power's subtype is the same as the type of energy you manifest.
 
-### Energy Wave
+## Energy Wave
 
 Psychokinesis \[see text\]
 
@@ -1765,7 +1758,7 @@ This power's subtype is the same as the type of energy you manifest.
 
 **Augment:** For every additional power point you spend, this power's damage increases by one die (d6). For each extra two dice of damage, this power's save DC increases by 1.
 
-### Entangling Ectoplasm
+## Entangling Ectoplasm
 
 Metacreativity (Creation)
 
@@ -1791,7 +1784,7 @@ You draw forth a glob of ectoplasmic goo from the Astral Plane and immediately t
 
 **Augment:** For every 2 additional power points you spend, this power can affect a target one size category larger.
 
-### Eradicate Invisibility
+## Eradicate Invisibility
 
 Psychokinesis
 
@@ -1803,8 +1796,7 @@ Psychokinesis
 
 **Range:** 50 ft.
 
-**Targets:** You and all invisible creatures and objects in a
-50-ft.-radius burst centered on you
+**Targets:** You and all invisible creatures and objects in a 50-ft.-radius burst centered on you
 
 **Duration:** Instantaneous
 
@@ -1820,7 +1812,7 @@ Creatures that are naturally invisible, such as an invisible stalker, are reveal
 
 **Augment:** For every additional power point you spend, this power's range and the radius of the burst in which it functions both increase by 5 feet.
 
-### Escape Detection
+## Escape Detection
 
 Clairsentience
 
@@ -1840,7 +1832,7 @@ Clairsentience
 
 You (plus all your gear and any objects you carry) become difficult to detect by clairsentience powers such as *clairvoyant sense*, *remote viewing*, and *psionic true seeing*. If a clairsentience power or similar effect is attempted against you, the manifester of the power must succeed on a manifester level check (1d20 + manifester level, or caster level if the opponent is not a manifester) against a DC of 13 + your manifester level (maximum +10).
 
-### Ethereal Jaunt, Psionic
+## Ethereal Jaunt, Psionic
 
 Psychoportation
 
@@ -1860,7 +1852,7 @@ Psychoportation
 
 As the *ethereal jaunt* spell, except as noted here.
 
-### Etherealness, Psionic
+## Etherealness, Psionic
 
 Psychoportation
 
@@ -1882,7 +1874,7 @@ Psychoportation
 
 As the *etherealness* spell, except as noted here.
 
-### Evade Burst
+## Evade Burst
 
 Psychometabolism
 
@@ -1906,7 +1898,7 @@ You can manifest this power with an instant thought, quickly enough to save your
 
 **Augment:** If you spend 4 additional power points, you take only half damage on a failed Reflex save.
 
-### Exhalation of the Black Dragon
+## Exhalation of the Black Dragon
 
 Psychometabolism \[Acid\]
 
@@ -1932,7 +1924,7 @@ You spit forth vitriolic acid, originating from your mouth, at your target. If y
 
 **Augment:** For every 2 additional power points you spend, this power's damage increases by 1d6 points.
 
-### Expansion
+## Expansion
 
 Psychometabolism
 
@@ -1967,7 +1959,7 @@ Other psionic or magical properties are not affected by this power. Any affected
 
 3\. If you spend 2 additional power points, this power's duration is 1 minute per level rather than 1 round per level.
 
-### Fabricate, Psionic
+## Fabricate, Psionic
 
 Metacreativity (Creation)
 
@@ -1991,7 +1983,7 @@ Metacreativity (Creation)
 
 As the *fabricate* spell, except as noted here.
 
-### Fabricate, Greater Psionic
+## Fabricate, Greater Psionic
 
 Metacreativity (Creation)
 
@@ -2003,7 +1995,7 @@ Metacreativity (Creation)
 
 As *psionic fabricate*, except ten times as much material is affected by the power.
 
-### False Sensory Input
+## False Sensory Input
 
 Telepathy \[Mind-Affecting\]
 
@@ -2033,7 +2025,7 @@ Because you override a victim's senses, you can fool a victim who is using *true
 
 **Augment:** For every 2 additional power points you spend, this power can affect an additional target. Any additional target cannot be more than 15 feet from another target of the power.
 
-### Far Hand
+## Far Hand
 
 Psychokinesis
 
@@ -2063,7 +2055,7 @@ You can mentally lift and move an object at will from a distance. As a move acti
 
 2\. For every additional power point you spend, the weight limit of the target increases by 2 pounds.
 
-### Fate Link
+## Fate Link
 
 Clairsentience
 
@@ -2091,7 +2083,7 @@ No other effects are transferred by the *fate link.*
 
 **Augment:** For every 2 additional power points you spend, this power's save DC increases by 1.
 
-### Fate of One
+## Fate of One
 
 Clairsentience
 
@@ -2113,7 +2105,7 @@ Your limited omniscience allows you to reroll a saving throw, attack roll, or sk
 
 You can manifest this power instantly, quickly enough to gain its benefits in an emergency. Manifesting this power is an immediate action, like manifesting a quickened power, and it counts toward the normal limit of one quickened power per round. If you use the power to reroll a saving throw, you can manifest this power even when it is not your turn.
 
-### Feat Leech
+## Feat Leech
 
 Clairsentience
 
@@ -2145,7 +2137,7 @@ You cannot steal a feat for which you do not meet the prerequisites, if any. How
 
 **Augment:** For every 2 additional power points you spend, this power's save DC increases by 1.
 
-### Fiery Discorporation
+## Fiery Discorporation
 
 Psychokinesis \[Fire\]
 
@@ -2163,18 +2155,13 @@ Psychokinesis \[Fire\]
 
 **Power Points:** 9
 
-You use your mastery of energy to cheat death. If you are within 30 feet
-of an open flame, you can use this power. Any damage that would reduce
-you to 0 hit points or lower instead has a chance to discorporate you.
-You attempt a Will save (DC 5 + damage dealt); if it succeeds, you
-simply break apart into dozens of flitting tongues of flame and vanish,
-along with all your gear and anything you are holding or carrying.
+You use your mastery of energy to cheat death. If you are within 30 feet of an open flame, you can use this power. Any damage that would reduce you to 0 hit points or lower instead has a chance to discorporate you. You attempt a Will save (DC 5 + damage dealt); if it succeeds, you simply break apart into dozens of flitting tongues of flame and vanish, along with all your gear and anything you are holding or carrying.
 
 One day later, you reappear adjacent to an open flame nearest to the place where you discorporated, seeming to materialize from the fire (you choose where you appear along the perimeter of that open flame). While discorporated, you do not exist---you can do nothing, nor can any of your enemies do anything to you.
 
 **Augment:** For every 3 additional power points you spend, you gain a +1 bonus on your Will save to determine whether you discorporate.
 
-### Fission
+## Fission
 
 Psychometabolism
 
@@ -2202,7 +2189,7 @@ You can have only one *fissioned* duplicate in existence at one time; your dupli
 
 All powers affecting a *fissioned* creature, either the original or the duplicate, end when the *fission* ends. All damage, including hit point damage, ability damage, ability drain, and ability burn damage, is added together.
 
-### Float
+## Float
 
 Psychoportation
 
@@ -2242,7 +2229,7 @@ Psychoportation
 
 As the *fly* spell, except as noted here.
 
-### Force Screen
+## Force Screen
 
 Psychokinesis \[Force\]
 
@@ -2264,7 +2251,7 @@ You create an invisible mobile disk of force that hovers in front of you. The *f
 
 **Augment:** For every 4 additional power points you spend, the shield bonus to Armor Class improves by 1.
 
-### Form of Doom
+## Form of Doom
 
 Psychometabolism
 
@@ -2286,7 +2273,7 @@ You wrench from your subconscious a terrifying visage of deadly hunger and becom
 
 You gain the frightful presence extraordinary ability, which takes effect automatically when you charge a foe. Opponents within 30 feet of you that have fewer Hit Dice or levels than you and that witness your charge become shaken for 5d6 rounds if they fail a Will save (DC 16 + your Cha modifier). An opponent that succeeds on the saving throw is immune to your frightful presence for 24 hours. Frightful presence is a mind-affecting fear effect.
 
-Your horrific form grants you a natural armor bonus of +5, damage reduction 5/--, and a +4 bonus to your Strength score. In addition, you gain +10 feet to your land speed as well as a +10 bonus on Climb and Jump checks.
+Your horrific form grants you a natural armor bonus of +5, damage reduction 5/--, and a +4 bonus to your Strength score. In addition, you gain +10 feet to your land speed as well as a +10 bonus on [Climb](/SkillsI#climb-str-armor-check-penalty) and [Jump](/SkillsII#jump-str-armor-check-penalty) checks.
 
 A nest of violently flailing black tentacles sprout from your hair and back. You can make up to four additional attacks with these tentacles in addition to your regular melee attacks in each round that you take a full attack action. You can make tentacle attacks within the space you normally threaten. If you make your tentacle attacks in addition to you regular melee attacks, each tentacle attacks at your highest base attack bonus with a --5 penalty. If you forgo all your other attacks, making only tentacle attacks, you make your tentacle attacks at your highest base attack bonus with no penalty. These tentacles deal 2d8 points of damage plus one-half your Strength bonus on each successful strike.
 
@@ -2294,7 +2281,7 @@ This power functions only while you inhabit your base form (for instance, you ca
 
 **Augment:** For every additional power point you spend, this power's duration increases by 2 rounds.
 
-### Freedom of Movement, Psionic
+## Freedom of Movement, Psionic
 
 Psychoportation
 
@@ -2314,7 +2301,7 @@ Psychoportation
 
 As the *freedom of movement* spell, except as noted here.
 
-### Fuse Flesh
+## Fuse Flesh
 
 Psychometabolism
 
@@ -2344,7 +2331,7 @@ Incorporeal or gaseous creatures and creatures not composed of flesh are immune 
 
 **Augment:** For every 2 additional power points you spend, this power's save DC increases by 1.
 
-### Fusion
+## Fusion
 
 Psychometabolism
 
