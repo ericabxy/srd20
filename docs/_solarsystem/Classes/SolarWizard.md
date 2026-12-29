@@ -25,7 +25,7 @@ As they gain experience, wizards continue developing their art, researching occu
 
 ### Class Skills
 
-The wizard’s class skills (and the key ability for each skill) are [Concentration (Con)](/ConcentrationArcane), [Craft (Int)](/Craft), [Decipher Script (Int)](/DecipherScript), Knowledge (all skills, taken individually) (Int), [Profession (Wis)](/Profession), and [Spellcraft (Int)](/Spellcraft).
+The wizard’s class skills (and the key ability for each skill) are [Concentration](/ConcentrationSpellcaster) (Con), [Craft](/Craft) (Int), [Decipher Script](/DecipherScript) (Int), [Knowledge](/Knowledge) (all skills, taken individually) (Int), [Profession](/Profession) (Wis), and [Spellcraft](/Spellcraft) (Int).
 
 {% include skills-known.html %}
 
@@ -33,7 +33,7 @@ The wizard’s class skills (and the key ability for each skill) are [Concentrat
 
 All of the following are class features of the wizard.
 
-__Weapon and Armor Proficiency:__ Wizards are proficient with the [baton](/Club), [knife](/Knife), [bowrifle](/Bowrifle), [bowpistol](/Bowpistol), and [quarterstaff](/Quarterstaff), but not with any type of armor or shield.
+__Weapon and Armor Proficiency:__ Wizards are proficient with the [baton](/Club), [knife](/Knife), [bowrifle](/Bowrifle), and [quarterstaff](/Quarterstaff), but not with any type of armor or shield.
 
 Armor interferes with the gestures that a wizard must make to cast an arcane spell that has a somatic component. A wizard who casts an arcane spell while wearing armor must usually make an arcane spell failure roll. If the spell lacks a somatic component, however, it can be cast with no chance of arcane spell failure.
 
@@ -60,6 +60,7 @@ This ability can only be used with spells that have a "Diminished Effect" or "He
 ## References
 
 - [The Wizard](/ClassesII#wizard)
+- [The Mage](/msrdadvancedclassesII#mage)
 - [The Magister](/Magister)
 
 ## Copyright Notice

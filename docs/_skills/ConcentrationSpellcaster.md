@@ -1,11 +1,11 @@
 ---
-title:          Concentration (arcane)
+title:          Concentration (spellcaster)
 keyability:     Constitution
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-# Concentration (arcane)
+# Concentration (spellcaster)
 
 {% include skill-stats.html %}
 

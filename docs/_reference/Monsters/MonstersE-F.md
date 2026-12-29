@@ -2762,6 +2762,7 @@ They begin an attack with a trill and then set upon helpless prey with their bit
 <table>
   <tbody>
     <tr>
+      <td rowspan="2"></td>
       <th>Shrieker</th>
       <th>Violet Fungus</th>
     </tr>
@@ -2772,100 +2773,104 @@ They begin an attack with a trill and then set upon helpless prey with their bit
     <tr>
       <th>Hit Dice:</th>
       <td>2d8+2 (11 hp)</td>
-      <td>2d8+6 (15 hp)                                                              |
+      <td>2d8+6 (15 hp)</td>
     </tr>
+    <tr>
       <th>Initiative:</th>
       <td>–5</td>
       <td>–1</td>
     </tr>
-    </tr>
+    <tr>
       <th>Speed:</th>
       <td>0 ft.</td>
       <td>10 ft. (2 squares)</td>
     </tr>
-    </tr>
+    <tr>
       <th>Armor Class:</th>
-      <td>8 (–5 Dex, +3 natural), touch 5, flat-footed 8 | 13 (–1 Dex, +4 natural), touch 9, flat-footed 13</td>
+      <td>8 (–5 Dex, +3 natural), touch 5, flat-footed 8</td>
+      <td>13 (–1 Dex, +4 natural), touch 9, flat-footed 13</td>
     </tr>
-    </tr>
+    <tr>
       <th>Base Attack/Grapple:</th>
       <td>+1/–4</td>
       <td>+1/+3</td>
     </tr>
-    </tr>
+    <tr>
       <th>Attack:</th>
       <td>—</td>
       <td>Tentacle +3 melee (1d6+2 plus poison)</td>
     </tr>
-    </tr>
+    <tr>
       <th>Full Attack:</th>
       <td>—</td>
       <td>4 tentacles +3 melee (1d6+2 plus poison)</td>
     </tr>
-    </tr>
+    <tr>
       <th>Space/Reach:</th>
       <td>5 ft./0 ft.</td>
       <td>5 ft./10 ft.</td>
     </tr>
-    </tr>
+    <tr>
       <th>Special Attacks:</th>
       <td>Shriek</td>
-      <td>Poison                                                                     |
+      <td>Poison</td>
     </tr>
+    <tr>
       <th>Special Qualities:</th>
       <td>Low-light vision, plant traits</td>
       <td>Low-light vision, plant traits</td>
     </tr>
-    </tr>
+    <tr>
       <th>Saves:</th>
       <td>Fort +4, Ref —, Will –4</td>
       <td>Fort +6, Ref –1, Will +0</td>
     </tr>
-    </tr>
+    <tr>
       <th>Abilities:</th>
       <td>Str —, Dex —, Con 13, Int —, Wis 2, Cha 1</td>
       <td>Str 14, Dex 8, Con 16, Int —, Wis 11, Cha 9</td>
     </tr>
-    </tr>
+    <tr>
       <th>Skills:</th>
       <td>—</td>
       <td>—</td>
     </tr>
-    </tr>
+    <tr>
       <th>Feats:</th>
       <td>—</td>
       <td>—</td>
     </tr>
-    </tr>
+    <tr>
       <th>Environment:</th>
       <td>Underground</td>
       <td>Underground</td>
     </tr>
-    </tr>
+    <tr>
       <th>Organization:</th>
       <td>Solitary or patch (3–5)</td>
-      <td>Solitary, patch (2–4), or mixed patch (2–4 violet fungi and 3–5 shriekers) |
+      <td>Solitary, patch (2–4), or mixed patch (2–4 violet fungi and 3–5 shriekers)</td>
     </tr>
+    <tr>
       <th>Challenge Rating:</th>
       <td>1</td>
       <td>3</td>
     </tr>
-    </tr>
+    <tr>
       <th>Treasure:</th>
       <td>None</td>
       <td>None</td>
     </tr>
-    </tr>
+    <tr>
       <th>Alignment:</th>
       <td>Always neutral</td>
       <td>Always neutral</td>
     </tr>
-    </tr>
+    <tr>
       <th>Advancement:</th>
       <td>3 HD (Medium)</td>
       <td>3–6 HD (Medium)</td>
     </tr>
-    </tr>
+    <tr>
       <th>Level Adjustment:</th>
       <td>—</td>
       <td>—</td>

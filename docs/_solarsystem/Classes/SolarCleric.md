@@ -28,7 +28,7 @@ __Negative and Positive Energy:__ Some powers common to all clerics are derived 
 
 ### Class Skills
 
-The cleric’s class skills (and the key ability for each skill) are Concentration (Con), Craft (structural, visual arts, writing) (Int), [Diplomacy (Cha)](/Diplomacy), Knowledge (behavioral sciences, earth and life sciences, theology and philosophy) (Int), [Listen (Wis)](/Listen), [Profession (Wis)](/Profession), Read/Write Language (none), [Sense Motive (Wis)](/SenseMotive), Speak Language (none), [Spellcraft (Int)](/Spellcraft), [Treat Injury (Wis)](/TreatInjury).
+The cleric’s class skills (and the key ability for each skill) are [Concentration](/ConcentrationSpellcaster) (Con), Craft (structural, visual arts, writing) (Int), [Diplomacy](/Diplomacy) (Cha), Knowledge (behavioral sciences, earth and life sciences, theology and philosophy) (Int), [Listen](/Listen) (Wis), [Profession](/Profession) (Wis), Read/Write Language (none), [Sense Motive (Wis)](/SenseMotive), Speak Language (none), [Spellcraft](/Spellcraft) (Int), [Treat Injury](/TreatInjury) (Wis).
 
 {% include skills-known.html %}
 

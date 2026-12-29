@@ -2,9 +2,9 @@
 title:            Bowrifle
 Category:         Simple
 Damage:           1d10
-Critical:         19-20
+Critical:         19–20
 Damage Type:      Piercing
-Range Increment:  60 ft.
+Range Increment:  40 ft.
 Rate of Fire:     1
 Magazine:         1 int.
 Size:             Med
@@ -19,7 +19,9 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 {% include weapon-stats.html %}
 
+The bowrifle is a projectile weapon that propels a heavy dart (or _bolt_) to its target by way of a set of spring-loaded arms (or _bows_).
 
+A bowrifle requires two hands to use. Pulling a lever draws the bow. Loading a bowrifle is a move action that provokes attacks of opportunity.
 
 ## Copyright Notice
 

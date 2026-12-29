@@ -1,60 +1,28 @@
-<center>
-  <p>
-    <strong>
-      {% if page.Category %}
-        {{ page.Category }}
-      {% endif %}
-    </strong>
-  </p>
-</center>
-
 <table>
-{% if page["Damage"] %}
-  <tr>
-    <th>Damage:</th>
-    <td>{{ page["Damage"] }}</td>
-  </tr>
-{% endif %}
-{% if page["Critical"] %}
-  <tr>
-    <th>Critical:</th>
-    <td>{{ page["Critical"] }}</td>
-  </tr>
-{% endif %}
-{% if page["Damage Type"] %}
-  <tr>
-    <th>Damage Type:</th>
-    <td>{{ page["Damage Type"] }}</td>
-  </tr>
-{% endif %}
-{% if page["Range Increment"] %}
-  <tr>
-    <th>Range Increment:</th>
-    <td>{{ page["Range Increment"] }}</td>
-  </tr>
-{% endif %}
-{% if page["Size"] %}
-  <tr>
-    <th>Size:</th>
-    <td>{{ page["Size"] }}</td>
-  </tr>
-{% endif %}
-{% if page["Weight"] %}
-  <tr>
-    <th>Weight:</th>
-    <td>{{ page["Weight"] }}</td>
-  </tr>
-{% endif %}
-{% if page["Purchase DC"] %}
-  <tr>
-    <th>Purchase DC:</th>
-    <td>{{ page["Purchase DC"] }}</td>
-  </tr>
-{% endif %}
-{% if page["Restriction"] %}
-  <tr>
-    <th>Restriction:</th>
-    <td>{{ page["Restriction"] }}</td>
-  </tr>
-{% endif %}
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Damage</th>
+      <th>Critical</th>
+      <th>Damage Type</th>
+      <th>Range Increment</th>
+      <th>Size</th>
+      <th>Weight</th>
+      <th>Purchase DC</th>
+      <th>Restriction</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+{% if page["Category"] %}<td>{{ page["Category"] }} Weapon</td>{% endif %}
+{% if page["Damage"] %}<td>{{ page["Damage"] }}</td>{% endif %}
+{% if page["Critical"] %}<td>{{ page["Critical"] }}</td>{% endif %}
+{% if page["Damage Type"] %}<td>{{ page["Damage Type"] }}</td>{% endif %}
+{% if page["Range Increment"] %}<td>{{ page["Range Increment"] }}</td>{% endif %}
+{% if page["Size"] %}<td>{{ page["Size"] }}</td>{% endif %}
+{% if page["Weight"] %}<td>{{ page["Weight"] }}</td>{% endif %}
+{% if page["Purchase DC"] %}<td>{{ page["Purchase DC"] }}</td>{% endif %}
+{% if page["Restriction"] %}<td>{{ page["Restriction"] }}</td>{% endif %}
+    </tr>
+  </tbody>
 </table>

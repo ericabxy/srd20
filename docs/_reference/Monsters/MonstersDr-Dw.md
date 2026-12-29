@@ -4462,33 +4462,96 @@ Driders seldom pass up an opportunity to attack other creatures, especially from
 
 ## DRYAD
 
-|                                 |                                                                                                                                                                            |
-|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                 | Medium Fey                                                                                                                                                          |
-|                                 |                                                                                                                                                                            |
-| **Hit Dice:**            | 4d6 (14 hp)                                                                                                                                                         |
-| **Initiative:**          | +4                                                                                                                                                                  |
-| **Speed:**               | 30 ft. (6 squares)                                                                                                                                                  |
-| **Armor Class:**         | 17 (+4 Dex, +3 natural), touch 14, flat-footed 13                                                                                                                   |
-| **Base Attack/Grapple:** | +2/+2                                                                                                                                                               |
-| **Attack:**              | Dagger +6 melee (1d4/19–20) or masterwork longbow +7 ranged (1d8/x3)                                                                                                |
-| **Full Attack:**         | Dagger +6 melee (1d4/19–20) or masterwork longbow +7 ranged (1d8/x3)                                                                                                |
-| **Space/Reach:**         | 5 ft./5 ft.                                                                                                                                                         |
-| **Special Attacks:**     | Spell-like abilities                                                                                                                                                |
-| **Special Qualities:**   | Damage reduction 5/cold iron, tree dependent, wild empathy                                                                                                          |
-| **Saves:**               | Fort +3, Ref +8, Will +6                                                                                                                                            |
-| **Abilities:**           | Str 10, Dex 19, Con 11, Int 14, Wis 15, Cha 18                                                                                                                      |
-| **Skills:**              | Escape Artist +11, Handle Animal +11, Hide +11, Knowledge (nature) +11, Listen +9, Move Silently +11, Ride +6, Spot +9, Survival +9, Use Rope +4 (+6 with bindings) |
-| **Feats:**               | Great Fortitude, Weapon Finesse                                                                                                                                     |
-| **Environment:**         | Temperate forests                                                                                                                                                   |
-| **Organization:**        | Solitary or grove (4–7)                                                                                                                                             |
-| **Challenge Rating:**    | 3                                                                                                                                                                   |
-| **Treasure:**            | Standard                                                                                                                                                            |
-| **Alignment:**           | Usually chaotic good                                                                                                                                                |
-| **Advancement:**         | By character class                                                                                                                                                  |
-|                                 |                                                                                                                                                                            |
-| **Level Adjustment:**    | —                                                                                                                                                                   |
-|                                 |                                                                                                                                                                            |
+<table>
+  <tr>
+    <td></td>
+    <td>Medium Fey</td>
+  </tr>
+  <tr>
+    <th>Hit Dice:</th>
+    <td>4d6 (14 hp)</td>
+  </tr>
+  <tr>
+    <th>Initiative:</th>
+    <td>+4</td>
+  </tr>
+  <tr>
+    <th>Speed:</th>
+    <td>30 ft. (6 squares)</td>
+  </tr>
+  <tr>
+    <th>Armor Class:</th>
+    <td>17 (+4 Dex, +3 natural), touch 14, flat-footed 13</td>
+  </tr>
+  <tr>
+    <th>Base Attack/Grapple:</th>
+    <td>+2/+2</td>
+  </tr>
+  <tr>
+    <th>Attack:</th>
+    <td>Dagger +6 melee (1d4/19–20) or masterwork longbow +7 ranged (1d8/x3)</td>
+  </tr>
+  <tr>
+    <th>Full Attack:</th>
+    <td>Dagger +6 melee (1d4/19–20) or masterwork longbow +7 ranged (1d8/x3)</td>
+  </tr>
+  <tr>
+    <th>Space/Reach:</th>
+    <td>5 ft./5 ft.</td>
+  </tr>
+  <tr>
+    <th>Special Attacks:</th>
+    <td>Spell-like abilities</td>
+  </tr>
+  <tr>
+    <th>Special Qualities:</th>
+    <td>Damage reduction 5/cold iron, tree dependent, wild empathy</td>
+  </tr>
+  <tr>
+    <th>Saves:</th>
+    <td>Fort +3, Ref +8, Will +6</td>
+  </tr>
+  <tr>
+    <th>Abilities:</th>
+    <td>Str 10, Dex 19, Con 11, Int 14, Wis 15, Cha 18</td>
+  </tr>
+  <tr>
+    <th>Skills:</th>
+    <td>Escape Artist +11, Handle Animal +11, Hide +11, Knowledge (nature) +11, Listen +9, Move Silently +11, Ride +6, Spot +9, Survival +9, Use Rope +4 (+6 with bindings)</td>
+  </tr>
+  <tr>
+    <th>Feats:</th>
+    <td>Great Fortitude, Weapon Finesse</td>
+  </tr>
+  <tr>
+    <th>Environment:</th>
+    <td>Temperate forests</td>
+  </tr>
+  <tr>
+    <th>Organization:</th>
+    <td>Solitary or grove (4–7)</td>
+  </tr>
+  <tr>
+    <th>Challenge Rating:</th>
+    <td>3</td>
+  </tr>
+  <tr>
+    <th>Treasure:</th>
+    <td>Standard</td>
+  </tr>
+  <tr>
+    <th>Alignment:</th>
+    <td>Usually chaotic good</td>
+  </tr>
+  <tr>
+    <th>Advancement:</th>
+    <td>By character class</td>
+  </tr>
+  <tr>
+    <th>Level Adjustment:</th>
+    <td>—</td>
+  </tr>
+</table>
 
 A dryad’s delicate features are much like a female elf’s, though her flesh is like bark or fine wood, and her hair is like a canopy of leaves that changes color with the seasons. 
 
