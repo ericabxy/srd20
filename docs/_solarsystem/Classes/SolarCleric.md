@@ -14,7 +14,13 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Cleric
 
-Clerics are divine spellcasters who channel their power from the positive or negative energy plane.
+Clerics are divine spellcasters who derive their power from faith and supplication to an intangible concept of deity or divine purpose.
+
+__Divine Magic:__ Divinity is a subjective concept deeply rooted in a person's lived experience and beliefs. A cleric fervently believes in one or more divine personas or personifications, and the metaphysical energies of the [Planes](/Planes) respond in a way the cleric can channel into practical effects. This practice is sometimes referred to as [_theurgy_](https://en.wikipedia.org/wiki/Theurgy).
+
+__Power and Authority:__ Clerics devote much of their lives to worship and supplication to their deities or deified concepts. Their powers are always derived from the concept of a _higher authority_ for which the cleric is a representative. The cleric who devotes his life to studying and understanding an enormous Earth-shaping apparatus acts as an extension of the machine's "will". A cleric who ministers the laws of his community's deified founders defers to the authority of the institution he serves and their interpretation of the spirit and letter of law. The cleric who banishes undead or outsider creatures is channeling the authority of his deity over the right of those creatures to exist in its domain.
+
+__Negative and Positive Energy:__ Some powers common to all clerics are derived from an ability to channel energy from the [Positive Energy Plane](/Planes#positive-energy-plane) or the [Negative Energy Plane](/Planes#negative-energy-plane).
 
 ## Game Rule Information
 
