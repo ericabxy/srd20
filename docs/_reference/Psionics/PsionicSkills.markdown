@@ -110,7 +110,7 @@ You are particularly good at focusing your mind.
 
 The following are additional uses for the concentration skill.
 
-**Check:** You must make a Concentration check whenever you might potentially be distracted (by taking damage, by harsh weather, and so on) while engaged in some action that requires your full attention. Such actions include manifesting a power, concentrating on an active power, directing a power, or using a psi-like ability.
+**Check:** You must make a [Concentration](/SkillsI#concentration-con) check whenever you might potentially be distracted (by taking damage, by harsh weather, and so on) while engaged in some action that requires your full attention. Such actions include manifesting a power, concentrating on an active power, directing a power, or using a psi-like ability.
 
 If the Concentration check succeeds, you can continue with the action as normal. If the check fails, the action automatically fails and is wasted. If you were in the process of manifesting a power, the power points are lost. If you were concentrating on an active power, the power ends as if you had ceased concentrating on it. If you were directing a power, the direction fails but the power remains active. If you were using a psi-like ability, that use of the ability is lost.
 
@@ -191,7 +191,7 @@ A character with the [Combat Manifestation](/PsionicsFeats#combat-manifestation-
 
 ### KNOWLEDGE (PSIONICS) (INT)
 
-Like the Craft and Profession skills, Knowledge actually encompasses a number of unrelated skills. This entry specifically relates to the body of lore dealing with the phenomena of psionics in all its many manifestations.
+Like the Craft and Profession skills, [Knowledge](/SkillsII#knowledge-int-trained-only) actually encompasses a number of unrelated skills. This entry specifically relates to the body of lore dealing with the phenomena of psionics in all its many manifestations.
 
 Knowledge (psionics) covers ancient mysteries, psionic traditions, psychic symbols, cryptic phrases, astral constructs, and psionic races. You can use this skill to identify psionic monsters and their special powers or vulnerabilities.
 

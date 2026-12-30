@@ -1087,14 +1087,69 @@ To determine how much a loaded magazine weighs, look it up on the table, roundin
 
 Shotgun shells are a little heavier; use the weight value for one damage step higher.
 
-|            |   Weight per Number of Rounds   |        |        |        |        |         |
-|   Damage   |   10                            |   20   |   30   |   40   |   50   |   100   |
-|------------|---------------------------------|--------|--------|--------|--------|---------|
-| 2d4        | 0.5lb                           | 0.5lb  | 0.5lb  | 0.5lb  | 1.0lb  | 1.5lb   |
-| 2d6        | 0.5lb                           | 0.5lb  | 0.5lb  | 1.0lb  | 1.0lb  | 2.0lb   |
-| 2d8        | 0.5lb                           | 0.5lb  | 0.5lb  | 1.0lb  | 1.0lb  | 2.0lb   |
-| 2d10       | 0.5lb                           | 1.0lb  | 1.0lb  | 1.5lb  | 1.5lb  | 3.0lb   |
-| 2d12       | 1.0lb                           | 2.0lb  | 3.0lb  | 4.0lb  | 5.0lb  | 10.0lb  |
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Damage</th>
+      <th colspan="6">Weight per Number of Rounds</th>
+    </tr>
+    <tr>
+      <th>10</th>
+      <th>20</th>
+      <th>30</th>
+      <th>40</th>
+      <th>50</th>
+      <th>100</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2d4</td>
+      <td>0.5lb</td>
+      <td>0.5lb</td>
+      <td>0.5lb</td>
+      <td>0.5lb</td>
+      <td>1.0lb</td>
+      <td>1.5lb</td>
+    </tr>
+    <tr>
+      <td>2d6</td>
+      <td>0.5lb</td>
+      <td>0.5lb</td>
+      <td>0.5lb</td>
+      <td>1.0lb</td>
+      <td>1.0lb</td>
+      <td>2.0lb</td>
+    </tr>
+    <tr>
+      <td>2d8</td>
+      <td>0.5lb</td>
+      <td>0.5lb</td>
+      <td>0.5lb</td>
+      <td>1.0lb</td>
+      <td>1.0lb</td>
+      <td>2.0lb</td>
+    </tr>
+    <tr>
+      <td>2d10</td>
+      <td>0.5lb</td>
+      <td>1.0lb</td>
+      <td>1.0lb</td>
+      <td>1.5lb</td>
+      <td>1.5lb</td>
+      <td>3.0lb</td>
+    </tr>
+    <tr>
+      <td>2d12</td>
+      <td>1.0lb</td>
+      <td>2.0lb</td>
+      <td>3.0lb</td>
+      <td>4.0lb</td>
+      <td>5.0lb</td>
+      <td>10.0lb</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Explosives and Splash Weapons
 
@@ -1275,7 +1330,7 @@ A Small or smaller weapon is considered a light weapon. It can be used one-hande
       <td>Mil (+3)</td>
     </tr>
     <tr>
-      <th>Splash Weapons</th>
+      <th colspan="11">Splash Weapons</th>
     </tr>
     <tr>
       <th>Weapon</th>
@@ -1317,10 +1372,10 @@ A Small or smaller weapon is considered a light weapon. It can be used one-hande
       <td></td>
     </tr>
     <tr>
-      <td>1 This weapon cannot be purchased as an item; the purchase DC given is for the weapon’s components.</td>
+      <td colspan="11">1 This weapon cannot be purchased as an item; the purchase DC given is for the weapon’s components.</td>
     </tr>
     <tr>
-      <td>2 Threat range applies to direct hits only; splash damage does not threaten a critical hit.</td>
+      <td colspan="11">2 Threat range applies to direct hits only; splash damage does not threaten a critical hit.</td>
     </tr>
   </tbody>
 </table>
