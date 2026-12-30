@@ -23,11 +23,8 @@ These creatures operate on instinct, driven by simple needs such as food and rep
 
 ## GIANT ANT
 
-|                                 |                                                           |                                                      |                                                                  |
-|---------------------------------|-----------------------------------------------------------|------------------------------------------------------|------------------------------------------------------------------|
-|                                 | **Giant Ant, Worker**                              | **Giant Ant, Soldier**                        | **Giant Ant, Queen**                                      |
-|                                 |                                                           |                                                      |                                                                  |
-|                                 | Medium Vermin                                      | Medium Vermin                                 | Large Vermin                                              |
+|                          | **Giant Ant, Worker**                              | **Giant Ant, Soldier**                        | **Giant Ant, Queen**                                      |
+|                          | Medium Vermin                                      | Medium Vermin                                 | Large Vermin                                              |
 | **Hit Dice:**            | 2d8 (9 hp)                                         | 2d8+2 (11 hp)                                 | 4d8+4 (22 hp)                                             |
 | **Initiative:**          | +0                                                 | +0                                            | –1                                                        |
 | **Speed:**               | 50 ft. (10 squares), climb 20 ft.                  | 50 ft. (10 squares), climb 20 ft.             | 40 ft. (8 squares)                                        |
@@ -47,9 +44,7 @@ These creatures operate on instinct, driven by simple needs such as food and rep
 | **Challenge Rating:**    | 1                                                  | 2                                             | 2                                                         |
 | **Treasure:**            | None                                               | None                                          | 1/10 coins; 50% goods; 50% items                          |
 | **Advancement:**         | 3–4 HD (Medium); 5–6 HD (Large)                    | 3–4 HD (Medium); 5–6 HD (Large)               | 5–6 HD (Large); 7–8 HD (Huge)                             |
-|                                 |                                                           |                                                      |                                                                  |
 | **Level Adjustment:**    | —                                                  | —                                             | —                                                         |
-|                                 |                                                           |                                                      |                                                                  |
 
 Giant ants are among the hardiest and most adaptable vermin. Soldiers and workers are about 6 feet long, while queens can grow to a length of 9 feet.
 
@@ -61,10 +56,7 @@ Giant ants are among the hardiest and most adaptable vermin. Soldiers and worker
 
 ## GIANT BEE
 
-|                                 |                                                          |
-|---------------------------------|----------------------------------------------------------|
-|                                 | Medium Vermin                                     |
-|                                 |                                                          |
+|                          | Medium Vermin                                     |
 | **Hit Dice:**            | 3d8 (13 hp)                                       |
 | **Initiative:**          | +2                                                |
 | **Speed:**               | 20 ft. (4 squares), fly 80 ft. (good)             |
@@ -84,9 +76,7 @@ Giant ants are among the hardiest and most adaptable vermin. Soldiers and worker
 | **Challenge Rating:**    | 1                                                 |
 | **Treasure:**            | No coins; 1/4 goods (honey only); no items        |
 | **Advancement:**         | 4–6 HD (Medium); 7–9 HD (Large)                   |
-|                                 |                                                          |
 | **Level Adjustment:**    | —                                                 |
-|                                 |                                                          |
 
 Although many times larger, growing to a length of about 5 feet, giant bees behave generally the same as their smaller cousins. Giant bees are usually not aggressive except when defending themselves or their hive.
 
@@ -123,10 +113,7 @@ These creatures feed primarily on carrion and offal, gathering heaps of the stuf
 
 ## GIANT FIRE BEETLE
 
-|                                 |                                                           |
-|---------------------------------|-----------------------------------------------------------|
-|                                 | Small Vermin                                       |
-|                                 |                                                           |
+|                          | Small Vermin                                       |
 | **Hit Dice:**            | 1d8 (4 hp)                                         |
 | **Initiative:**          | +0                                                 |
 | **Speed:**               | 30 ft. (6 squares)                                 |
@@ -145,9 +132,7 @@ These creatures feed primarily on carrion and offal, gathering heaps of the stuf
 | **Organization:**        | Cluster (2–5) or colony (6–11)                     |
 | **Challenge Rating:**    | 1/3                                                |
 | **Advancement:**         | 2–3 HD (Small)                                     |
-|                                 |                                                           |
 | **Level Adjustment:**    | —                                                  |
-|                                 |                                                           |
 
 These luminous nocturnal insects are prized by miners and adventurers. They have two glands, one above each eye, that produce a red glow. The glands’ luminosity persists for 1d6 days after removal from the beetle, illuminating a roughly circular area with a 10-foot radius. Giant fire beetles are about 2 feet long.
 
@@ -272,10 +257,7 @@ This patient carnivore remains completely still as it waits for prey to come nea
 
 ## GIANT WASP
 
-|                                 |                                                                   |
-|---------------------------------|-------------------------------------------------------------------|
-|                                 | Large Vermin                                               |
-|                                 |                                                                   |
+|                          | Large Vermin                                               |
 | **Hit Dice:**            | 5d8+10 (32 hp)                                             |
 | **Initiative:**          | +1                                                         |
 | **Speed:**               | 20 ft. (4 squares), fly 60 ft. (good)                      |
@@ -304,11 +286,8 @@ Giant wasps attack when hungry or threatened, stinging their prey to death. They
 
 ## MONSTROUS CENTIPEDE
 
-|                                 |                                                                   |                                                                   |                                                          |
-|---------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|----------------------------------------------------------|
-|                                 | **Monstrous Centipede, Tiny**                              | **Monstrous Centipede, Small**                             | **Monstrous Centipede, Medium**                   |
-|                                 |                                                                   |                                                                   |                                                          |
-|                                 | Tiny Vermin                                                | Small Vermin                                               | Medium Vermin                                     |
+|                          | **Monstrous Centipede, Tiny**                              | **Monstrous Centipede, Small**                             | **Monstrous Centipede, Medium**                   |
+|                          | Tiny Vermin                                                | Small Vermin                                               | Medium Vermin                                     |
 | **Hit Dice:**            | 1/4 d8 (1 hp)                                              | 1/2 d8 (2 hp)                                              | 1d8 (4 hp)                                        |
 | **Initiative:**          | +2                                                         | +2                                                         | +2                                                |
 | **Speed:**               | 20 ft. (4 squares), climb 20 ft.                           | 30 ft. (6 squares), climb 30 ft.                           | 40 ft. (8 squares), climb 40 ft.                  |
@@ -327,12 +306,9 @@ Giant wasps attack when hungry or threatened, stinging their prey to death. They
 | **Organization:**        | Colony (8–16)                                              | Colony (2–5) or swarm (6–11)                               | Solitary or colony (2–5)                          |
 | **Challenge Rating:**    | 1/8                                                        | 1/4                                                        | 1/2                                               |
 | **Advancement:**         | —                                                          | —                                                          | —                                                 |
-|                                 |                                                                   |                                                                   |                                                          |
 | **Level Adjustment:**    | —                                                          | —                                                          | —                                                 |
-|                                 |                                                                   |                                                                   |                                                          |
-|                                 | **Monstrous Centipede, Large**                             | **Monstrous Centipede, Huge**                              |                                                          |
-|                                 |                                                                   |                                                                   |                                                          |
-|                                 | Large Vermin                                               | Huge Vermin                                                |                                                          |
+|                          | **Monstrous Centipede, Large**                             | **Monstrous Centipede, Huge**                              |                                                          |
+|                          | Large Vermin                                               | Huge Vermin                                                |                                                          |
 | **Hit Dice:**            | 3d8 (13 hp)                                                | 6d8+6 (33 hp)                                              |                                                          |
 | **Initiative:**          | +2                                                         | +2                                                         |                                                          |
 | **Speed:**               | 40 ft. (8 squares), climb 40 ft.                           | 40 ft. (8 squares), climb 40 ft.                           |                                                          |
@@ -351,12 +327,9 @@ Giant wasps attack when hungry or threatened, stinging their prey to death. They
 | **Organization:**        | Solitary or colony (2–5)                                   | Solitary or colony (2–5)                                   |                                                          |
 | **Challenge Rating:**    | 1                                                          | 2                                                          |                                                          |
 | **Advancement:**         | 4–5 HD (Large)                                             | 7–11 HD (Huge)                                             |                                                          |
-|                                 |                                                                   |                                                                   |                                                          |
 | **Level Adjustment:**    | —                                                          | —                                                          |                                                          |
-|                                 |                                                                   |                                                                   |                                                          |
-|                                 | **Monstrous Centipede, Gargantuan**                        | **Monstrous Centipede, Colossal**                          |                                                          |
-|                                 |                                                                   |                                                                   |                                                          |
-|                                 | Gargantuan Vermin                                          | Colossal Vermin                                            |                                                          |
+|                          | **Monstrous Centipede, Gargantuan**                        | **Monstrous Centipede, Colossal**                          |                                                          |
+|                          | Gargantuan Vermin                                          | Colossal Vermin                                            |                                                          |
 | **Hit Dice:**            | 12d8+12 (66 hp)                                            | 24d8+24 (132 hp)                                           |                                                          |
 | **Initiative:**          | +2                                                         | +1                                                         |                                                          |
 | **Speed:**               | 40 ft. (8 squares), climb 40 ft.                           | 40 ft. (8 squares), climb 40 ft.                           |                                                          |
@@ -375,18 +348,16 @@ Giant wasps attack when hungry or threatened, stinging their prey to death. They
 | **Organization:**        | Solitary                                                   | Solitary                                                   |                                                          |
 | **Challenge Rating:**    | 6                                                          | 9                                                          |                                                          |
 | **Advancement:**         | 17–23 HD (Gargantuan)                                      | 25–48 HD (Colossal)                                        |                                                          |
-|                                 |                                                                   |                                                                   |                                                          |
 | **Level Adjustment:**    | —                                                          | —                                                          |                                                          |
-|                                 |                                                                   |                                                                   |                                                          |
 
 Monstrous centipedes tend to attack anything that resembles food, biting with their jaws and injecting their poison.
 
-|   Size   |   Fort DC   |   Damage   |   Size     |   Fort DC   |   Damage   |
-|----------|-------------|------------|------------|-------------|------------|
-| Tiny     | 10          | 1 Dex      | Huge       | 14          | 1d6 Dex    |
-| Small    | 10          | 1d2 Dex    | Gargantuan | 17          | 1d8 Dex    |
-| Medium   | 10          | 1d3 Dex    | Colossal   | 23          | 2d6 Dex    |
-| Large    | 11          | 1d4 Dex    |            |             |            |
+| Size   | Fort DC | Damage  | Size       | Fort DC | Damage  |
+| ------ | ------- | ------- | ---------- | ------- | ------- |
+| Tiny   | 10      | 1 Dex   | Huge       | 14      | 1d6 Dex |
+| Small  | 10      | 1d2 Dex | Gargantuan | 17      | 1d8 Dex |
+| Medium | 10      | 1d3 Dex | Colossal   | 23      | 2d6 Dex |
+| Large  | 11      | 1d4 Dex |            |         |         |
 
 **Poison (Ex):** A monstrous centipede has a poisonous bite. The details vary by the centipede’s size, as shown on the table above. The save DCs are Constitution-based. The indicated damage is both initial and secondary damage.
 
@@ -394,11 +365,8 @@ Monstrous centipedes tend to attack anything that resembles food, biting with th
 
 ## MONSTROUS SCORPION
 
-|                                 |                                                                           |                                                                           |                                                                      |
-|---------------------------------|---------------------------------------------------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------|
-|                                 | **Monstrous Scorpion, Tiny**                                       | **Monstrous Scorpion, Small**                                      | **Monstrous Scorpion, Medium**                                |
-|                                 |                                                                           |                                                                           |                                                                      |
-|                                 | Tiny Vermin                                                        | Small Vermin                                                       | Medium Vermin                                                 |
+|                          | **Monstrous Scorpion, Tiny**                                       | **Monstrous Scorpion, Small**                                      | **Monstrous Scorpion, Medium**                                |
+|                          | Tiny Vermin                                                        | Small Vermin                                                       | Medium Vermin                                                 |
 | **Hit Dice:**            | 1/2 d8+2 (4 hp)                                                    | 1d8+2 (6 hp)                                                       | 2d8+4 (13 hp)                                                 |
 | **Initiative:**          | +0                                                                 | +0                                                                 | +0                                                            |
 | **Speed:**               | 20 ft. (4 squares)                                                 | 30 ft. (6 squares)                                                 | 40 ft. (8 squares)                                            |
@@ -418,12 +386,9 @@ Monstrous centipedes tend to attack anything that resembles food, biting with th
 | **Challenge Rating:**    | 1/4                                                                | 1/2                                                                | 1                                                             |
 | **Alignment:**           | Always neutral                                                     | Always neutral                                                     | Always neutral                                                |
 | **Advancement:**         | —                                                                  | —                                                                  | 3–4 HD (Medium)                                               |
-|                                 |                                                                           |                                                                           |                                                                      |
 | **Level Adjustment:**    | —                                                                  | —                                                                  | —                                                             |
-|                                 |                                                                           |                                                                           |                                                                      |
-|                                 | **Monstrous Scorpion, Large**                                      | **Monstrous Scorpion, Huge**                                       |                                                                      |
-|                                 |                                                                           |                                                                           |                                                                      |
-|                                 | Large Vermin                                                       | Huge Vermin                                                        |                                                                      |
+|                          | **Monstrous Scorpion, Large**                                      | **Monstrous Scorpion, Huge**                                       |                                                                      |
+|                          | Large Vermin                                                       | Huge Vermin                                                        |                                                                      |
 | **Hit Dice:**            | 5d8+10 (32 hp)                                                     | 10d8+30 (75 hp)                                                    |                                                                      |
 | **Initiative:**          | +0                                                                 | +0                                                                 |                                                                      |
 | **Speed:**               | 50 ft. (10 squares)                                                | 50 ft. (10 squares)                                                |                                                                      |
@@ -443,12 +408,9 @@ Monstrous centipedes tend to attack anything that resembles food, biting with th
 | **Challenge Rating:**    | 3                                                                  | 7                                                                  |                                                                      |
 | **Treasure:**            | 1/10 coins; 50% goods; 50% items                                   | 1/10 coins; 50% goods; 50% items                                   |                                                                      |
 | **Advancement:**         | 6–9 HD (Large)                                                     | 11–19 HD (Huge)                                                    |                                                                      |
-|                                 |                                                                           |                                                                           |                                                                      |
 | **Level Adjustment:**    | —                                                                  | —                                                                  |                                                                      |
-|                                 |                                                                           |                                                                           |                                                                      |
-|                                 | **Monstrous Scorpion, Gargantuan**                                 | **Monstrous Scorpion, Colossal**                                   |                                                                      |
-|                                 |                                                                           |                                                                           |                                                                      |
-|                                 | Gargantuan Vermin                                                  | Colossal Vermin                                                    |                                                                      |
+|                          | **Monstrous Scorpion, Gargantuan**                                 | **Monstrous Scorpion, Colossal**                                   |                                                                      |
+|                          | Gargantuan Vermin                                                  | Colossal Vermin                                                    |                                                                      |
 | **Hit Dice:**            | 20d8+60 (150 hp)                                                   | 40d8+120 (300 hp)                                                  |                                                                      |
 | **Initiative:**          | +0                                                                 | –1                                                                 |                                                                      |
 | **Speed:**               | 50 ft. (10 squares)                                                | 50 ft. (10 squares)                                                |                                                                      |
@@ -468,9 +430,7 @@ Monstrous centipedes tend to attack anything that resembles food, biting with th
 | **Challenge Rating:**    | 10                                                                 | 12                                                                 |                                                                      |
 | **Treasure:**            | 1/10 coins; 50% goods; 50% items                                   | 1/10 coins; 50% goods; 50% items                                   |                                                                      |
 | **Advancement:**         | 21–39 HD (Gargantuan)                                              | 41–60 HD (Colossal)                                                |                                                                      |
-|                                 |                                                                           |                                                                           |                                                                      |
 | **Level Adjustment:**    | —                                                                  | —                                                                  |                                                                      |
-|                                 |                                                                           |                                                                           |                                                                      |
 
 Monstrous scorpions are likely to attack any creature that approaches, and they usually charge when attacking prey.
 
@@ -481,83 +441,56 @@ Monstrous scorpions are likely to attack any creature that approaches, and they 
 **Poison (Ex):** A monstrous scorpion has a poisonous sting. The details vary by the scorpion’s size, as follows. The save DCs are Constitution- based. The indicated damage is initial and secondary damage.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><p class="heading">Size</p></td>
-<td><p class="heading">Fort DC</p></td>
-<td><p class="heading">Damage</p></td>
-<td><p class="heading">Size</p></td>
-<td><p class="heading">Fort DC</p></td>
-<td><p class="heading">Damage</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Tiny</p></td>
-<td><p>12</p></td>
-<td><p>1 Con</p></td>
-<td><p>Huge</p></td>
-<td><p>18</p></td>
-<td><p>1d6 Con</p></td>
-</tr>
-<tr class="even">
-<td><p>Small</p></td>
-<td><p>12</p></td>
-<td><p>1d2 Con</p></td>
-<td><p>Gargantuan</p></td>
-<td><p>23</p></td>
-<td><p>1d8 Con</p></td>
-</tr>
-<tr class="odd">
-<td><p>Medium</p></td>
-<td><p>13</p></td>
-<td><p>1d3 Con</p></td>
-<td><p>Colossal</p></td>
-<td><p>33</p></td>
-<td><p>1d10 Con</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>Large</p></td>
-<td><p>14</p></td>
-<td><p>1d4 Con</p></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <th>Size</th>
+      <th>Fort DC</th>
+      <th>Damage</th>
+      <th>Size</th>
+      <th>Fort DC</th>
+      <th>Damage</th>
+    </tr>
+    <tr>
+      <td>Tiny</td>
+      <td>12</td>
+      <td>1 Con</td>
+      <td>Huge</td>
+      <td>18</td>
+      <td>1d6 Con</td>
+    </tr>
+    <tr>
+      <td>Small</td>
+      <td>12</td>
+      <td>1d2 Con</td>
+      <td>Gargantuan</td>
+      <td>23</td>
+      <td>1d8 Con</td>
+    </tr>
+    <tr>
+      <td>Medium</td>
+      <td>13</td>
+      <td>1d3 Con</td>
+      <td>Colossal</td>
+      <td>33</td>
+      <td>1d10 Con</td>
+    </tr>
+    <tr>
+      <td>Large</td>
+      <td>14</td>
+      <td>1d4 Con</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    </tr>
+  </tbody>
 </table>
 
 **Skills:** A monstrous scorpion has a +4 racial bonus on Climb, Hide, and Spot checks.
 
 ## MONSTROUS SPIDER
 
-|                                 |                                                                   |                                                                   |                                                             |
-|---------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------|
-|                                 | **Monstrous Spider, Tiny**                                 | **Monstrous Spider, Small**                                | **Monstrous Spider, Medium**                         |
-|                                 |                                                                   |                                                                   |                                                             |
-|                                 | Tiny Vermin                                                | Small Vermin                                               | Medium Vermin                                        |
+|                          | **Monstrous Spider, Tiny**                                 | **Monstrous Spider, Small**                                | **Monstrous Spider, Medium**                         |
+|                          | Tiny Vermin                                                | Small Vermin                                               | Medium Vermin                                        |
 | **Hit Dice:**            | 1/2 d8 (2 hp)                                              | 1d8 (4 hp)                                                 | 2d8+2 (11 hp)                                        |
 | **Initiative:**          | +3                                                         | +3                                                         | +3                                                   |
 | **Speed:**               | 20 ft. (4 squares), climb 10 ft.                           | 30 ft. (6 squares), climb 20 ft.                           | 30 ft. (6 squares), climb 20 ft.                     |
@@ -577,12 +510,9 @@ Monstrous scorpions are likely to attack any creature that approaches, and they 
 | **Challenge Rating:**    | 1/4                                                        | 1/2                                                        | 1                                                    |
 | **Treasure:**            | None                                                       | None                                                       | 1/10 coins; 50% goods; 50% items                     |
 | **Advancement:**         | —                                                          | —                                                          | 3 HD (Medium)                                        |
-|                                 |                                                                   |                                                                   |                                                             |
 | **Level Adjustment:**    | —                                                          | —                                                          | —                                                    |
-|                                 |                                                                   |                                                                   |                                                             |
-|                                 | **Monstrous Spider, Large**                                | **Monstrous Spider, Huge**                                 |                                                             |
-|                                 |                                                                   |                                                                   |                                                             |
-|                                 | Large Vermin                                               | Huge Vermin                                                |                                                             |
+|                          | **Monstrous Spider, Large**                                | **Monstrous Spider, Huge**                                 |                                                             |
+|                          | Large Vermin                                               | Huge Vermin                                                |                                                             |
 | **Hit Dice:**            | 4d8+4 (22 hp)                                              | 8d8+16 (52 hp)                                             |                                                             |
 | **Initiative:**          | +3                                                         | +3                                                         |                                                             |
 | **Speed:**               | 30 ft. (6 squares), climb 20 ft.                           | 30 ft. (6 squares), climb 20 ft.                           |                                                             |
@@ -602,12 +532,9 @@ Monstrous scorpions are likely to attack any creature that approaches, and they 
 | **Challenge Rating:**    | 2                                                          | 5                                                          |                                                             |
 | **Treasure:**            | 1/10 coins; 50% goods; 50% items                           | 1/10 coins; 50% goods; 50% items                           |                                                             |
 | **Advancement:**         | 5–7 HD (Large)                                             | 9–15 HD (Huge)                                             |                                                             |
-|                                 |                                                                   |                                                                   |                                                             |
 | **Level Adjustment:**    | —                                                          | —                                                          |                                                             |
-|                                 |                                                                   |                                                                   |                                                             |
-|                                 | **Monstrous Spider, Gargantuan**                           | **Monstrous Spider, Colossal**                             |                                                             |
-|                                 |                                                                   |                                                                   |                                                             |
-|                                 | Gargantuan Vermin                                          | Colossal Vermin                                            |                                                             |
+|                          | **Monstrous Spider, Gargantuan**                           | **Monstrous Spider, Colossal**                             |                                                             |
+|                          | Gargantuan Vermin                                          | Colossal Vermin                                            |                                                             |
 | **Hit Dice:**            | 16d8+32 (104 hp)                                           | 32d8+64 (208 hp)                                           |                                                             |
 | **Initiative:**          | +3                                                         | +2                                                         |                                                             |
 | **Speed:**               | 30 ft. (6 squares), climb 20 ft.                           | 30 ft. (6 squares), climb 20 ft.                           |                                                             |
@@ -627,9 +554,7 @@ Monstrous scorpions are likely to attack any creature that approaches, and they 
 | **Challenge Rating:**    | 8                                                          | 11                                                         |                                                             |
 | **Treasure:**            | 1/10 coins; 50% goods; 50% items                           | 1/10 coins; 50% goods; 50% items                           |                                                             |
 | **Advancement:**         | 17–31 HD (Gargantuan)                                      | 33–60 HD (Colossal)                                        |                                                             |
-|                                 |                                                                   |                                                                   |                                                             |
 | **Level Adjustment:**    | —                                                          | —                                                          |                                                             |
-|                                 |                                                                   |                                                                   |                                                             |
 
 All monstrous spiders are aggressive predators that use their poisonous bites to subdue or kill prey.
 

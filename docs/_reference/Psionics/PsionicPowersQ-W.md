@@ -9,9 +9,9 @@ title:      Psionic Powers (Q-W)
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-## PSIONIC POWERS (Q-W)
+# PSIONIC POWERS (Q-W)
 
-### Quintessence
+## Quintessence
 
 Metacreativity (Creation)
 
@@ -41,7 +41,7 @@ Quintessence can be manually scraped away from a protected object, freeing it to
 
 Large quantities of quintessence could theoretically be gathered to preserve large items or structures (or even a complete living creature; if completely immersed, a living creature would not take the damage associated with partial contact). However, psionic characters and creatures are generally loath to do so because accumulations of quintessence weighing 1 pound or more hinder psionic activity within a 5-foot radius of the accumulation: Powers require twice as many power points to manifest, unless the manifester makes a successful Will save each time he or she attempts to manifest a power. Also in these circumstances, manifesting a psi-like ability that is usable at will is a full-round action rather than a standard action.
 
-### Read Thoughts
+## Read Thoughts
 
 Telepathy \[Mind-Affecting\]
 
@@ -69,7 +69,7 @@ Creatures of animal intelligence have simple, instinctual thoughts that you can 
 
 Each round, you can turn to use this power in a new area. The power can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
 
-### Reality Revision
+## Reality Revision
 
 Clairsentience
 
@@ -81,7 +81,7 @@ Clairsentience
 
 **Power Points:** 17, XP
 
-As *bend reality*, but with more farreaching effects. A *reality revision* can produce any one of the following effects.
+As [*bend reality*](/PsionicPowersQ-W#PsionicPowersA-C#bend-reality), but with more farreaching effects. A *reality revision* can produce any one of the following effects.
 
 • Duplicate any psion power of 8th level or lower, provided the power is not prohibited to you.
 
@@ -111,11 +111,9 @@ You can try to use *reality revision* to produce more powerful effects than thes
 
 Duplicated powers allow saves and power resistance as normal (but save DCs are calculated as though the power is 9th level).
 
-*XP Cost:* The minimum XP cost for manifesting *reality revision* is 5,000
+*XP Cost:* The minimum XP cost for manifesting *reality revision* is 5,000 XP. When a manifestation duplicates a power that has an XP cost, you must pay 5,000 XP or that cost, whichever is more. When a manifestation creates or improves a psionic item, you must pay twice the normal XP cost for crafting or improving the item, plus an additional 5,000 XP.
 
-XP. When a manifestation duplicates a power that has an XP cost, you must pay 5,000 XP or that cost, whichever is more. When a manifestation creates or improves a psionic item, you must pay twice the normal XP cost for crafting or improving the item, plus an additional 5,000 XP.
-
-### Recall Agony
+## Recall Agony
 
 Clairsentience \[Mind-Affecting\]
 
@@ -141,7 +139,7 @@ The fabric of time parts to your will, revealing wounds your foe has received in
 
 **Augment:** For every additional power point you spend, this power's damage increases by 1d6 points. For each extra 2d6 points of damage, this power's save DC increases by 1.
 
-### Recall Death
+## Recall Death
 
 Clairsentience \[Death, Mind-Affecting\]
 
@@ -151,9 +149,9 @@ Clairsentience \[Death, Mind-Affecting\]
 
 **Power Points:** 15
 
-As *recall agony*, except the wounds revealed by folding the fourth dimension are potentially fatal. If the target fails its Will save. it dies. If the save succeeds, the target instead takes 5d6 points of damage.
+As [*recall agony*](#recall-agony), except the wounds revealed by folding the fourth dimension are potentially fatal. If the target fails its Will save. it dies. If the save succeeds, the target instead takes 5d6 points of damage.
 
-# Reddopsi
+## Reddopsi
 
 Psychokinesis
 
@@ -175,7 +173,7 @@ When you manifest *reddopsi,* powers targeted against you rebound to affect the 
 
 Should you rebound a power back against a manifester who also is protected by *reddopsi*, the power rebounds once more upon you.
 
-### Remote View Trap
+## Remote View Trap
 
 Clairsentience \[Electricity\]
 
@@ -199,7 +197,7 @@ Clairsentience \[Electricity\]
 
 When others use *clairvoyant sense*, *remote viewing*, or other means of scrying you from afar, your prepared trap gives them a nasty surprise. If the scryer fails its saving throw, you are undetected. Moreover, the would-be observer takes 8d6 points of electricity damage. If the scryer makes its saving throw, it takes only 4d6 points of electricity damage and is able to observe you normally. Either way, you are aware of the attempt to view you, but not of the viewer or the viewer's location. It is possible that you might recognize the quasireal viewpoint of someone using the *remote viewing* power if you could pierce its *invisibility* (which is true for *remote viewing* whether or not you use this power).
 
-### Remote Viewing
+## Remote Viewing
 
 Clairsentience (Scrying; see text)
 
@@ -223,44 +221,21 @@ Clairsentience (Scrying; see text)
 
 You send your mind across space and dimensions, forming it into a quasireal viewpoint from which you can see and hear some creature located at any distance from you, even if planar boundaries separate you. If the subject succeeds on a Will save, the *remote viewing* attempt fails, and you can't attempt to view that creature again for at least 24 hours. The difficulty of the save depends on how well you know the subject and what sort of physical connection (if any) you have to that creature. Furthermore, if the subject is on another plane, it gets a +5 bonus on its Will save.
 
-+-------------------------------------------+-------------------------+
-| **Knowledge**                             | #### Will Save Modifier |
-+-------------------------------------------+-------------------------+
-|                                           |                         |
-+-------------------------------------------+-------------------------+
-| None\*                                    | +10                     |
-+-------------------------------------------+-------------------------+
-| Secondhand (you have heard of the         | +5                      |
-| subject)                                  |                         |
-+-------------------------------------------+-------------------------+
-| Firsthand (you have met the subject)      | +0                      |
-+-------------------------------------------+-------------------------+
-| Familiar (you know the subject well)      | --5                     |
-+-------------------------------------------+-------------------------+
-|                                           |                         |
-+-------------------------------------------+-------------------------+
-| \*You must have some sort of connection   |                         |
-| to a creature you have no knowledge of.   |                         |
-+-------------------------------------------+-------------------------+
-|                                           |                         |
-+-------------------------------------------+-------------------------+
-| ### Connection                            | ### Will Save Modifier  |
-+-------------------------------------------+-------------------------+
-|                                           |                         |
-+-------------------------------------------+-------------------------+
-| Likeness or picture                       | --2                     |
-+-------------------------------------------+-------------------------+
-| Possession or garment                     | --4                     |
-+-------------------------------------------+-------------------------+
-| Body part, lock of hair, bit of nail,     | --10                    |
-| etc.                                      |                         |
-+-------------------------------------------+-------------------------+
-|                                           |                         |
-+-------------------------------------------+-------------------------+
-| Subject on another plane                  | +5                      |
-+-------------------------------------------+-------------------------+
-|                                           |                         |
-+-------------------------------------------+-------------------------+
+| Knowledge                                  | Will Save Modifier
+| ------------------------------------------ | ------------------
+| None\*                                     | +10
+| Secondhand (you have heard of the subject) | +5
+| Firsthand (you have met the subject)       | +0
+| Familiar (you know the subject well)       | --5
+
+| \*You must have some sort of connection to a creature you have no knowledge of.
+
+| Connection                                 | Will Save Modifier
+| ------------------------------------------ | ------------------
+| Likeness or picture                        | --2
+| Possession or garment                      | --4
+| Body part, lock of hair, bit of nail, etc. | --10
+| Subject on another plane                   | +5
 
 If the subject fails its Will save, your mind coalesces a quasi-real viewpoint near enough to the subject to see and hear the subject and its immediate surroundings (up 30 feet in all directions away from the subject).
 
@@ -274,7 +249,7 @@ Furthermore, all powers from your quasi-real viewpoint cost twice the usual numb
 
 *XP Cost:* 20 XP.
 
-### Restoration, Psionic
+## Restoration, Psionic
 
 Psychometabolism (Healing)
 
@@ -300,7 +275,7 @@ This power cures all ability damage, and it restores all points drained from a s
 
 *Restoration* can remove negative levels. It can also restore one level to a creature who has had a level drained, if the number of days since the creature lost the level is equal to or less than your manifester level. In such a case, *restoration* brings the creature up to the minimum number of experience points necessary to advance it to the next higher level, gaining it an additional Hit Die and level benefits accordingly.
 
-### Restore Extremity
+## Restore Extremity
 
 Psychometabolism (Healing)
 
@@ -324,7 +299,7 @@ Psychometabolism (Healing)
 
 You restore a severed extremity to a creature that has lost a digit, hand, arm, leg, or even its head. This power does not restore life, but it returns a lost extremity to a living or dead creature if the creature is otherwise mostly intact. The original extremity need not be present when this power is manifested; a new extremity is created by the power. If a head is restored to a body, the original head (if not already destroyed) loses all spark of identity, and can be considered so much dead tissue.
 
-### Retrieve
+## Retrieve
 
 Psychoportation (Teleportation)
 
@@ -350,7 +325,7 @@ You automatically teleport an item you can see within range directly to your han
 
 **Augment:** For every additional power point you spend, the weight limit of the target increases by 10 pounds.
 
-### Schism
+## Schism
 
 Telepathy \[Mind-Affecting\]
 
@@ -378,7 +353,7 @@ Both your minds communicate with each other telepathically. If you are subject t
 
 Your second mind does not gain any advantages if you are subject to a *haste* effect, although you gain the overall standard benefits.
 
-### Second Chance
+## Second Chance
 
 Clairsentience
 
@@ -398,7 +373,7 @@ Clairsentience
 
 You take a hand in influencing the probable outcomes of your immediate environment. You see the many alternative branches that reality could take in the next few seconds, and with this foreknowledge you gain the ability to reroll one attack roll, one saving throw, one ability check, or one skill check each round. You must take the result of the reroll, even if it's worse than the original roll. You do not have to make another roll if satisfied with your original roll.
 
-### Sense Link
+## Sense Link
 
 Telepathy \[Mind-Affecting\]
 
@@ -430,7 +405,7 @@ The strength of the subject's linked sense could be enhanced by other powers or 
 
 2\. If you spend 4 additional power points, you can link to a second sense of the same subject.
 
-### Sense Link, Forced
+## Sense Link, Forced
 
 Telepathy \[Mind-Affecting\]
 
@@ -442,9 +417,9 @@ Telepathy \[Mind-Affecting\]
 
 **Power Points:** 3
 
-As *sense link,* except you can use this power on any creature (willing or unwilling), and this power can't be augmented.
+As [*sense link,*](#sense-link) except you can use this power on any creature (willing or unwilling), and this power can't be augmented.
 
-### Sensitivity to Psychic Impressions
+## Sensitivity to Psychic Impressions
 
 Clairsentience
 
@@ -474,7 +449,7 @@ The vision of the event is dreamlike and shadowy. You do not gain special knowle
 
 Beginning with the most recent significant event at a location and working backward in time, you can sense one distinct event for every 10 minutes you maintain concentration, if any such events exist to be sensed. Your sensitivity extends into the past a maximum number of years equal to 100 &times; your manifester level.
 
-### Sequester, Psionic
+## Sequester, Psionic
 
 Clairsentience
 
@@ -496,11 +471,11 @@ Clairsentience
 
 **Power Points:** 13, XP
 
-As the *sequester* spell, except as noted here.
+As the [*sequester*](/SpellsS#sequester) spell, except as noted here.
 
 *XP Cost:* 75 XP.
 
-### Shadow Body
+## Shadow Body
 
 Psychometabolism
 
@@ -530,7 +505,7 @@ While affected by this power, you can be detected by powers that read thoughts, 
 
 You cannot harm anyone physically or manipulate any objects, but you can use your powers normally. Doing so may attract notice, but if you remain in a shadowed area, you get a +15 bonus on your Hide check to remain unnoticed.
 
-### Share Pain
+## Share Pain
 
 Psychometabolism
 
@@ -554,7 +529,7 @@ If you and the subject move farther away from each other than close range, the p
 
 You can manifest this power on two willing subjects, one of which you designate to share its damage with the other.
 
-### Share Pain, Forced
+## Share Pain, Forced
 
 Psychometabolism
 
@@ -572,13 +547,13 @@ Psychometabolism
 
 **Power Points:** 5
 
-As *share pain*, except as noted here.
+As [*share pain*](#share-pain), except as noted here.
 
 You attempt to force the sharing of your wounds with an unwilling creature, and for less time. If you are immune to the type of damage dealt, or if you convert lethal damage into nonlethal damage, the target takes no damage.
 
 **Augment:** For every 2 additional power points you spend, this power's save DC increases by 1.
 
-### Shatter Mind Blank
+## Shatter Mind Blank
 
 Telepathy
 
@@ -602,7 +577,7 @@ Telepathy
 
 This power can negate a *psionic mind blank* or a *personal mind blank* affecting the target. If the target fails its save and does not overcome your attempt with its power resistance, you can shatter the mind blank by making a successful check (1d20 + your manifester level, maximum +20) against a DC equal to 11 + the manifester level of the creator of the *mind blank* effect. If you succeed, the *psionic mind blank* or *personal mind blank* ends, allowing you to affect the target thereafter with mind-affecting powers.
 
-### Skate
+## Skate
 
 Psychoportation
 
@@ -630,7 +605,7 @@ The subject can skate up or down any incline or decline she could normally walk 
 
 If you manifest *skate* on an object, treat the object as having only one-tenth of its normal weight for the purpose of dragging it along the ground.
 
-### Solicit Psicrystal
+## Solicit Psicrystal
 
 Telepathy
 
@@ -652,15 +627,13 @@ Telepathy
 
 **Power Points:** 5
 
-Your psicrystal takes over the responsibility of maintaining concentration on any single power you
-
-have manifested and are concentrating on. While maintaining this concentration, the psicrystal is limited to move actions in each round, as normal. When the duration of *solicit psicrysta* expires, the power you transferred to the psicrystal ends (even if this would mean that the power ends earlier than normal). If necessary, the psicrystal makes Concentration checks using your Concentration modifier.
+Your psicrystal takes over the responsibility of maintaining concentration on any single power you have manifested and are concentrating on. While maintaining this concentration, the psicrystal is limited to move actions in each round, as normal. When the duration of *solicit psicrystal* expires, the power you transferred to the psicrystal ends (even if this would mean that the power ends earlier than normal). If necessary, the psicrystal makes Concentration checks using your Concentration modifier.
 
 You can manifest this power (and transfer the responsibility) with an instant thought, quickly enough to gain the benefit of the power before you take any other actions in a round. Manifesting the power is a swift action, like manifesting a quickened power, and it counts toward the normal limit of one quickened power per round. You cannot manifest this power when it isn't your turn.
 
 **Augment:** For every additional power point you spend, this power's maximum duration increases by 1 round.
 
-### Steadfast Perception
+## Steadfast Perception
 
 Clairsentience
 
@@ -680,7 +653,7 @@ Clairsentience
 
 Your vision cannot be distracted or misled, granting you immunity to all figments and glamers (such as *invisibility*). Moreover, your Spot and Search checks receive a +6 enhancement bonus for the duration of this power. This power also grants you another saving throw against someone using *false sensory input* on you, but you must realize that that power has been used in order to know enough to manifest *steadfast perception*.
 
-### Stomp
+## Stomp
 
 Psychokinesis
 
@@ -706,7 +679,7 @@ Your foot stomp precipitates a psychokinetic shock wave that travels along the g
 
 **Augment:** For every additional power point you spend, this power's nonlethal damage increases by 1d4 points.
 
-### Strength of My Enemy
+## Strength of My Enemy
 
 Psychometabolism
 
@@ -732,7 +705,7 @@ You gain the ability to siphon away your enemy's strength for your own use. One 
 
 2\. If you spend 6 additional power points, you can manifest this power as a swift action.
 
-### Suggestion, Psionic
+## Suggestion, Psionic
 
 Telepathy (Compulsion) \[Mind-Affecting, Language-Dependent\]
 
@@ -754,11 +727,11 @@ Telepathy (Compulsion) \[Mind-Affecting, Language-Dependent\]
 
 **Power Points:** 3
 
-As the *suggestion* spell, except as noted here.
+As the [*suggestion*](/SpellsS#suggestion) spell, except as noted here.
 
 **Augment:** For every 2 additional power points you spend, this power can affect an additional target. Any additional target cannot be more than 15 feet from another target of the power.
 
-### Suspend Life
+## Suspend Life
 
 Psychometabolism
 
@@ -782,7 +755,7 @@ While you are suspended, you are aware of your surroundings. You feel the passag
 
 If you take any damage, you come out of your trance 4 rounds later. The trance can also be ended by a successful use of *dispel psionics.* If you choose to dismiss the power, your trance ends 10 rounds later.
 
-### Sustenance
+## Sustenance
 
 Psychometabolism
 
@@ -800,9 +773,9 @@ Psychometabolism
 
 **Power Points:** 3
 
-You can go without food and water for one day. Each time you manifest this power, your body manufactures suffi- cient solid and liquid nourishment to satisfy your needs for that time.
+You can go without food and water for one day. Each time you manifest this power, your body manufactures sufficient solid and liquid nourishment to satisfy your needs for that time.
 
-### Swarm of Crystals
+## Swarm of Crystals
 
 Metacreativity (Creation)
 
@@ -828,7 +801,7 @@ Thousands of tiny crystal shards spray forth in an arc from your hand. These raz
 
 **Augment:** For every additional power point you spend, this power's damage increases by 1d4 points.
 
-### Synesthete
+## Synesthete
 
 Psychometabolism
 
@@ -858,7 +831,7 @@ Psionic or magical displacement effects, invisibility effects, illusions, and ot
 
 You can also use this power to see sound if you are deafened, or hear light if you are blinded, thus removing all penalties associated with either condition (though you gain no bonuses for using the power in this way if you are not deafened or blinded).
 
-### Telekinetic Force
+## Telekinetic Force
 
 Psychokinesis \[Force\]
 
@@ -888,7 +861,7 @@ If you spend at least 5 rounds concentrating on an unattended object, you can at
 
 **Augment:** For every additional power point you spend, the weight limit of the target increases by 25 pounds.
 
-### Telekinetic Maneuver
+## Telekinetic Maneuver
 
 Psychokinesis \[Force\]
 
@@ -914,7 +887,7 @@ You can affect a foe by concentrating your mind upon its current status and the 
 
 **Augment:** For every 2 additional power points you spend, this power grants a +1 bonus on your checks involving bull rush, disarm, grapple, or trip attempts.
 
-### Telekinetic Sphere, Psionic
+## Telekinetic Sphere, Psionic
 
 Psychokinesis \[Force\]
 
@@ -936,9 +909,9 @@ Psychokinesis \[Force\]
 
 **Power Points:** 15
 
-As the *telekinetic sphere* spell, except as noted here.
+As the [*telekinetic sphere*](/SpellsT-Z#telekinetic-sphere) spell, except as noted here.
 
-### Telekinetic Thrust
+## Telekinetic Thrust
 
 Psychokinesis
 
@@ -970,7 +943,7 @@ If you use this power to hurl a creature against a solid surface, it takes damag
 
 **Augment:** For every additional power point you spend, the weight limit of the target or targets increases by 25 pounds.
 
-### Telempathic Projection
+## Telempathic Projection
 
 Telepathy (Charm) \[Mind-Affecting\]
 
@@ -994,7 +967,7 @@ Telepathy (Charm) \[Mind-Affecting\]
 
 You alter the subject's mood, adjusting its attitude toward you by one step in a positive direction. For instance, an unfriendly creature can be made indifferent, or a hostile creature unfriendly. You can grant a +4 bonus on your own (or others') Bluff, Diplomacy, Intimidate, Perform, or Sense Motive checks involving the affected creature.
 
-### Teleport, Psionic
+## Teleport, Psionic
 
 Psychoportation (Teleportation)
 
@@ -1016,9 +989,9 @@ Psychoportation (Teleportation)
 
 **Power Points:** 9
 
-As the *teleport* spell, except as noted here.
+As the [*teleport*](/SpellsT-Z#teleport) spell, except as noted here.
 
-### Teleport, Psionic Greater
+## Teleport, Psionic Greater
 
 Psychoportation (Teleportation)
 
@@ -1026,9 +999,9 @@ Psychoportation (Teleportation)
 
 **Power Points:** 15
 
-As the *greater teleport* spell, except as noted here.
+As the [*greater teleport*](/SpellsF-G#greater-teleport) spell, except as noted here.
 
-### Teleportation Circle, Psionic
+## Teleportation Circle, Psionic
 
 Psychoportation (Teleportation)
 
@@ -1050,9 +1023,9 @@ Psychoportation (Teleportation)
 
 **Power Points:** 17
 
-As the *teleportation circle* spell, except as noted here.
+As the [*teleportation circle*](/SpellsT-Z#teleportation-circle) spell, except as noted here.
 
-### Teleport Trigger
+## Teleport Trigger
 
 Psychoportation (Teleportation)
 
@@ -1074,7 +1047,7 @@ You specify a situation that triggers your automatic manifestation of a *psionic
 
 The *teleport trigger* goes off on the initiative count immediately after the specified situation occurs, even if you are flat-footed or you have already taken your turn in the current round. The specified situation can be described in general terms or specific terms.
 
-### Temporal Acceleration
+## Temporal Acceleration
 
 Psychoportation
 
@@ -1108,7 +1081,7 @@ Manifesting this power is a swift action, like manifesting a quickened power, an
 
 **Augment:** For every 4 additional power points you spend, this power's duration (in apparent time) increases by 1 round.
 
-### Thicken Skin
+## Thicken Skin
 
 Psychometabolism
 
@@ -1134,7 +1107,7 @@ Your skin or natural armor thickens and spreads across your body, providing a +1
 
 2\. If you spend 6 additional power points, you can manifest this power as a swift action.
 
-### Thought Shield
+## Thought Shield
 
 Telepathy \[Mind-Affecting\]
 
@@ -1158,7 +1131,7 @@ You can manifest this power instantly, quickly enough to gain its benefits in an
 
 **Augment:** For every additional power point you spend, this power's duration increases by 1 round, and the power resistance it provides increases by 1 point.
 
-### Time Hop
+## Time Hop
 
 Psychoportation
 
@@ -1192,7 +1165,7 @@ If the space from which the subject departed is occupied upon his return to the 
 
 2\. For every 2 additional power points you spend, this power can affect an additional target. Any additional target cannot be more than 15 feet from another target of the power.
 
-### Time Hop, Mass
+## Time Hop, Mass
 
 Psychoportation
 
@@ -1214,7 +1187,7 @@ As *time hop*, except you can affect any number of willing subjects in range, in
 
 **Augment:** If you spend 6 additional power points, you can manifest this power as an immediate action.
 
-### Time Regression
+## Time Regression
 
 Psychoportation
 
@@ -1236,7 +1209,7 @@ You can regress apparent time 1 round into the past. In effect, you "replay" the
 
 *XP Cost:* 1,000 XP.
 
-### Timeless Body
+## Timeless Body
 
 Psychoportation
 
@@ -1258,7 +1231,7 @@ Your body ignores all harmful (and helpful) effects, beginning when you finish m
 
 This power cannot be quickened.
 
-### Tongues, Psionic
+## Tongues, Psionic
 
 Telepathy \[Mind-Affecting\]
 
@@ -1276,9 +1249,9 @@ Telepathy \[Mind-Affecting\]
 
 **Power Points:** 3
 
-As the *tongues* spell, except as noted here. This power does not enable you to speak with creatures immune to mind-affecting powers.
+As the [*tongues*](/SpellsT-Z#tongues) spell, except as noted here. This power does not enable you to speak with creatures immune to mind-affecting powers.
 
-### Tornado Blast
+## Tornado Blast
 
 Psychokinesis
 
@@ -1310,7 +1283,7 @@ After being dashed about, each creature that was affected finds itself situated 
 
 **Augment:** For every additional power point you spend, this power's area damage (not the damage from direct contact dealt to a specific creature) increases by 1d6 points (to a maximum of 24d6 points). For each extra 2d6 points of damage, this power's save DC increases by 1.
 
-### Touchsight
+## Touchsight
 
 Psychometabolism
 
@@ -1332,7 +1305,7 @@ You generate a subtle telekinetic field of mental contact, allowing you to "feel
 
 **Augment:** For every 2 additional power points you spend, the radius of your *touchsight* field increases by 10 feet.
 
-### Tower of Iron Will
+## Tower of Iron Will
 
 Telepathy \[Mind-Affecting\]
 
@@ -1362,7 +1335,7 @@ You can use this power even when it is not your turn.
 
 **Augment:** For every additional power point you spend, this power's duration increases by 1 round and the power resistance it provides increases by 1 point.
 
-### Trace Teleport
+## Trace Teleport
 
 Clairsentience
 
@@ -1390,7 +1363,7 @@ You know the direction and distance the individuals traveled and could teleport 
 
 **Augment:** If you spend 2 additional power points, this power's range increases to Medium (100 ft. + 10 ft./level).
 
-### True Creation
+## True Creation
 
 Metacreativity (Creation)
 
@@ -1404,7 +1377,7 @@ As *psionic major creation*, except items created are enduring and cannot be neg
 
 *XP Cost:* 1/5 of the item's gold piece value, or a minimum of 1 XP.
 
-### True Metabolism
+## True Metabolism
 
 Psychometabolism
 
@@ -1426,7 +1399,7 @@ You are difficult to kill while this power persists. You automatically heal dama
 
 This power is not effective against damage from starvation, thirst, or suffocation. Also, attack forms that don't deal hit point damage (for example, most poisons) ignore *true metabolism*. You can also use this power to regrow lost portions of your body and to reattach severed limbs or body parts, if you do nothing but concentrate on regrowing the lost body part or reattaching the severed limb for the duration of the power. You do not gain the benefits described earlier when you manifest *true metabolism* for this purpose. You must have a Constitution score to gain any of this power's benefits.
 
-### True Seeing, Psionic
+## True Seeing, Psionic
 
 Clairsentience
 
@@ -1446,7 +1419,7 @@ Clairsentience
 
 As the *true seeing* power, except as noted here.
 
-### Truevenom
+## Truevenom
 
 Psychometabolism
 
@@ -1468,7 +1441,7 @@ Psychometabolism
 
 If you have a claw attack (either from an actual natural weapon or from an effect such as *claws of the beast*), you can use this power to produce a horrible poison that coats one of your claws. On your next successful melee attack with the claw during the power's duration, the poison deals 1d8 points of Constitution damage immediately and another 1d8 points of Constitution damage 1 minute later. The target of your attack can negate each instance of damage with a Fortitude save.
 
-### Truevenom Weapon
+## Truevenom Weapon
 
 Psychometabolism (Creation)
 
@@ -1482,7 +1455,7 @@ Psychometabolism (Creation)
 
 As *truevenom*, except your weapon gains the poison coating as long as it remains in your grip, until the effect is discharged, or until the duration expires, whichever occurs first.
 
-### Ubiquitous Vision
+## Ubiquitous Vision
 
 Clairsentience
 
@@ -1502,7 +1475,7 @@ Clairsentience
 
 You have metaphoric "eyes in the back of your head," and on the sides and top as well, granting you benefits in specific situations. In effect, you have a 360-degree sphere of sight, allowing you a perfect view of creatures that might otherwise flank you. Thus, flanking opponents gain no bonus on their attack rolls, and rogues are denied their sneak attack ability because you do not lose your Dexterity bonus (but they may still sneak attack you if you are caught flat-footed). Your Spot and Search checks gain a +4 enhancement bonus. Concurrently, you take a --4 penalty on saves against all gaze attacks during the power's duration.
 
-### Ultrablast
+## Ultrablast
 
 Telepathy \[Mind-Affecting\]
 
@@ -1528,7 +1501,7 @@ You "grumble" psychically (which both psionic and nonpsionic creatures can detec
 
 **Augment:** For every additional power point you spend, this power's damage increases by 1d6 points.
 
-### Vampiric Blade
+## Vampiric Blade
 
 Psychometabolism
 
@@ -1548,7 +1521,7 @@ Psychometabolism
 
 As *claws of the vampire*, except your weapon is affected as long as it remains in your grip or until this power's duration expires.
 
-### Vigor
+## Vigor
 
 Psychometabolism
 
@@ -1570,7 +1543,7 @@ You suffuse yourself with power, gaining 5 temporary hit points. Using this powe
 
 **Augment:** For every additional power point you spend, the number of temporary hit points you gain increases by 5.
 
-### Wall of Ectoplasm
+## Wall of Ectoplasm
 
 Metacreativity (Creation)
 
@@ -1600,7 +1573,7 @@ You can form the wall into a flat, vertical plane whose area is up to one 10-foo
 
 The *wall of ectoplasm* must be continuous and unbroken when manifested. If its surface is interrupted by any object or creature, the power fails.
 
-### Wall Walker
+## Wall Walker
 
 Psychoportation
 
@@ -1622,7 +1595,7 @@ You can walk on vertical surfaces or even traverse ceilings (you need not make C
 
 You retain your Dexterity bonus to Armor Class, if any, and opponents gain no special bonuses against you.
 
-### Weapon of Energy
+## Weapon of Energy
 
 Psychokinesis \[see text\]
 

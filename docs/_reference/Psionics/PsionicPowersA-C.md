@@ -495,8 +495,7 @@ Psychoportation
 
 **Range:** Close (25 ft. + 5 ft./2 levels)
 
-**Targets:** One or more extraplanar creatures, no two of which can be
-more than 30 ft. apart
+**Targets:** One or more extraplanar creatures, no two of which can be more than 30 ft. apart
 
 **Duration:** Instantaneous
 
@@ -506,7 +505,7 @@ more than 30 ft. apart
 
 **Power Points:** 11
 
-As the *banishment* spell, except as noted here.
+As the [*banishment*](/SpellsA-B#banishment) spell, except as noted here.
 
 Psions gain no benefit from presenting objects or substances that the target hates, fears, or otherwise opposes.
 
@@ -946,7 +945,7 @@ Telepathy (Charm) \[Mind-Affecting\]
 
 **Power Points:** 1
 
-As the *charm person* spell, except as noted here.
+As the [*charm person*](/SpellsC#charm-person) spell, except as noted here.
 
 **Augment:** You can augment this power in one or more of the following ways.
 
@@ -1265,7 +1264,7 @@ Telepathy \[Mind-Affecting\]
 
 **Power Points:** 1
 
-You protect the subject’s thoughts from analysis. While the duration lasts, the subject gains a +10 circumstance bonus on Bluff checks against those attempting to discern its true intentions with Sense Motive. It also gains a +4 bonus on its saving throw against any power or spell used to read its mind (such as *read thoughts* or *mind probe*).
+You protect the subject’s thoughts from analysis. While the duration lasts, the subject gains a +10 circumstance bonus on [Bluff](/SkillsI#bluff-cha) checks against those attempting to discern its true intentions with Sense Motive. It also gains a +4 bonus on its saving throw against any power or spell used to read its mind (such as *read thoughts* or *mind probe*).
 
 ## Concealing Amorpha
 

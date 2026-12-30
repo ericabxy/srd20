@@ -8,9 +8,9 @@ title: Spells (F-G)
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-## SPELLS (F-G)
+# SPELLS (F-G)
 
-### Fabricate
+## Fabricate
 
 Transmutation
 
@@ -38,7 +38,7 @@ Casting requires 1 round per 10 cubic feet (or 1 cubic foot) of material to be a
 
 *Material Component:* The original material, which costs the same amount as the raw materials required to craft the item to be created.
 
-### Faerie Fire
+## Faerie Fire
 
 Evocation \[Light\]
 
@@ -60,7 +60,7 @@ Evocation \[Light\]
 
 A pale glow surrounds and outlines the subjects. Outlined subjects shed light as candles. Outlined creatures do not benefit from the concealment normally provided by darkness (though a 2nd-level or higher magical *darkness* effect functions normally), *blur*, displacement, invisibility, or similar effects. The light is too dim to have any special effect on undead or dark-dwelling creatures vulnerable to light. The *faerie fire* can be blue, green, or violet, according to your choice at the time of casting. The *faerie fire* does not cause any harm to the objects or creatures thus outlined.
 
-### False Life
+## False Life
 
 Necromancy
 
@@ -80,7 +80,7 @@ You harness the power of unlife to grant yourself a limited ability to avoid dea
 
 *Material Component:* A small amount of alcohol or distilled spirits, which you use to trace certain sigils on your body during casting. These sigils cannot be seen once the alcohol or spirits evaporate.
 
-### False Vision
+## False Vision
 
 Illusion (Glamer)
 
@@ -104,7 +104,7 @@ Any divination (scrying) spell used to view anything within the area of this spe
 
 *Arcane Material Component:* The ground dust of a piece of jade worth at least 250 gp, which is sprinkled into the air when the spell is cast.
 
-### Fear
+## Fear
 
 Necromancy \[Fear, Mind-Affecting\]
 
@@ -128,7 +128,7 @@ An invisible cone of terror causes each living creature in the area to become pa
 
 *Material Component:* Either the heart of a hen or a white feather.
 
-### Feather Fall
+## Feather Fall
 
 Transmutation
 
@@ -159,7 +159,7 @@ This spell has no special effect on ranged weapons unless they are falling quite
 
 *Feather fall* works only upon free-falling objects. It does not affect a sword blow or a charging or flying creature.
 
-### Feeblemind
+## Feeblemind
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -183,7 +183,7 @@ If the target creature fails a Will saving throw, its Intelligence and Charisma 
 
 *Material Component:* A handful of clay, crystal, glass, or mineral spheres.
 
-### Find the Path
+## Find the Path
 
 Divination
 
@@ -211,7 +211,7 @@ This divination is keyed to the recipient, not its companions, and its effect do
 
 *Focus:* A set of divination counters of the sort you favor.
 
-### Find Traps
+## Find Traps
 
 Divination
 
@@ -231,7 +231,7 @@ You gain intuitive insight into the workings of traps. You can use the Search sk
 
 Note that *find traps* grants no ability to disable the traps that you may find.
 
-### Finger of Death
+## Finger of Death
 
 Necromancy \[Death\]
 
@@ -255,7 +255,7 @@ You can slay any one living creature within range. The target is entitled to a F
 
 The subject might die from damage even if it succeeds on its saving throw.
 
-### Fire Seeds
+## Fire Seeds
 
 Conjuration (Creation) \[Fire\]
 
@@ -285,7 +285,7 @@ Each acorn explodes upon striking any hard surface. In addition to its regular f
 
 *Material Component:* The acorns or holly berries.
 
-### Fire Shield
+## Fire Shield
 
 Evocation \[Fire or Cold\]
 
@@ -313,7 +313,7 @@ When casting this spell, you appear to immolate yourself, but the flames are thi
 
 *Arcane Material Component:* A bit of phosphorus for the *warm shield;* a live firefly or glowworm or the tail portions of four dead ones for the *chill shield*.
 
-### Fire Storm
+## Fire Storm
 
 Evocation \[Fire\]
 
@@ -335,7 +335,7 @@ Evocation \[Fire\]
 
 When a *fire storm* spell is cast, the whole area is shot through with sheets of roaring flame. The raging flames do not harm natural vegetation, ground cover, and any plant creatures in the area that you wish to exclude from damage. Any other creature within the area takes 1d6 points of fire damage per caster level (maximum 20d6).
 
-### Fire Trap
+## Fire Trap
 
 Abjuration \[Fire\]
 
@@ -371,7 +371,7 @@ You can use the *fire trapped* object without discharging it, as can any individ
 
 *Material Component:* A half-pound of gold dust (cost 25 gp) sprinkled on the warded object.
 
-### Fireball
+## Fireball
 
 Evocation \[Fire\]
 
@@ -399,7 +399,7 @@ The *fireball* sets fire to combustibles and damages objects in the area. It can
 
 *Material Component:* A tiny ball of bat guano and sulfur.
 
-### Flame Arrow
+## Flame Arrow
 
 Transmutation \[Fire\]
 
@@ -423,7 +423,7 @@ You turn ammunition (such as arrows, bolts, shuriken, and stones) into fiery pro
 
 *Material Component:* A drop of oil and a small piece of flint.
 
-### Flame Blade
+## Flame Blade
 
 Evocation \[Fire\]
 
@@ -447,7 +447,7 @@ A 3-foot-long, blazing beam of red-hot fire springs forth from your hand. You wi
 
 The spell does not function underwater.
 
-### Flame Strike
+## Flame Strike
 
 Evocation \[Fire\]
 
@@ -469,7 +469,7 @@ Evocation \[Fire\]
 
 A *flame strike* produces a vertical column of divine fire roaring downward. The spell deals 1d6 points of damage per caster level (maximum 15d6). Half the damage is fire damage, but the other half results directly from divine power and is therefore not subject to being reduced by resistance to fire-based attacks.
 
-### Flaming Sphere
+## Flaming Sphere
 
 Evocation \[Fire\]
 
@@ -495,7 +495,7 @@ The sphere moves as long as you actively direct it (a move action for you); othe
 
 *Arcane Material Component:* A bit of tallow, a pinch of brimstone, and a dusting of powdered iron.
 
-### Flare
+## Flare
 
 Evocation \[Light\]
 
@@ -517,7 +517,7 @@ Evocation \[Light\]
 
 This cantrip creates a burst of light. If you cause the light to burst directly in front of a single creature, that creature is dazzled for 1 minute unless it makes a successful Fortitude save. Sightless creatures, as well as creatures already dazzled, are not affected by *flare*.
 
-### Flesh to Stone
+## Flesh to Stone
 
 Transmutation
 
@@ -543,7 +543,7 @@ Only creatures made of flesh are affected by this spell.
 
 *Material Component:* Lime, water, and earth.
 
-### Fly
+## Fly
 
 Transmutation
 
@@ -569,7 +569,7 @@ Should the spell duration expire while the subject is still aloft, the magic fai
 
 *Arcane Focus:* A wing feather from any bird.
 
-### Floating Disk
+## Floating Disk
 
 Evocation \[Force\]
 
@@ -593,7 +593,7 @@ You create a slightly concave, circular plane of force that follows you about an
 
 *Material Component:* A drop of mercury.
 
-### Fog Cloud
+## Fog Cloud
 
 Conjuration (Creation)
 
@@ -619,7 +619,7 @@ A moderate wind (11+ mph) disperses the fog in 4 rounds; a strong wind (21+ mph)
 
 The spell does not function underwater.
 
-### Forbiddance
+## Forbiddance
 
 Abjuration
 
@@ -657,7 +657,7 @@ You can’t have multiple overlapping *forbiddance* effects. In such a case, the
 
 *Material Component:* A sprinkling of holy water and rare incenses worth at least 1,500 gp, plus 1,500 gp per 60-foot cube. If a password is desired, this requires the burning of additional rare incenses worth at least 1,000 gp, plus 1,000 gp per 60-foot cube.
 
-### Forcecage
+## Forcecage
 
 Evocation \[Force\]
 
@@ -689,7 +689,7 @@ Like a *wall of force* spell, a *forcecage* resists *dispel magic,* but it is vu
 
 *Material Component:* Ruby dust worth 1,500 gp, which is tossed into the air and disappears when you cast the spell.
 
-### Forceful Hand
+## Forceful Hand
 
 Evocation \[Force\]
 
@@ -703,7 +703,7 @@ A very strong creature could not push the hand out of its way because the latter
 
 *Focus:* A sturdy glove made of leather or heavy cloth.
 
-### Foresight
+## Foresight
 
 Divination
 
@@ -729,7 +729,7 @@ When another creature is the subject of the spell, you receive warnings about th
 
 *Arcane Material Component:* A hummingbird’s feather.
 
-### Fox’s Cunning
+## Fox’s Cunning
 
 Transmutation
 
@@ -753,7 +753,7 @@ The transmuted creature becomes smarter. The spell grants a +4 enhancement bonus
 
 *Arcane Material Component:* A few hairs, or a pinch of dung, from a fox.
 
-### Fox’s Cunning, Mass
+## Fox’s Cunning, Mass
 
 Transmutation
 
@@ -765,7 +765,7 @@ Transmutation
 
 This spell functions like *fox’s cunning*, except that it affects multiple creatures.
 
-### Freedom
+## Freedom
 
 Abjuration
 
@@ -787,7 +787,7 @@ Abjuration
 
 The subject is freed from spells and effects that restrict its movement, including *binding*, *entangle*, grappling, *imprisonment*, *maze*, paralysis, *petrification*, pinning, *sleep*, *slow*, stunning, *temporal stasis*, and *web*. To free a creature from *imprisonment* or *maze,* you must know its name and background, and you must cast this spell at the spot where it was entombed or banished into the *maze*.
 
-### Freedom of Movement
+## Freedom of Movement
 
 Abjuration
 
@@ -813,7 +813,7 @@ The spell also allows the subject to move and attack normally while underwater, 
 
 *Material Component:* A leather thong, bound around the arm or a similar appendage.
 
-### Freezing Sphere
+## Freezing Sphere
 
 Evocation \[Cold\]
 
@@ -841,7 +841,7 @@ You can refrain from firing the globe after completing the spell, if you wish. T
 
 *Focus:* A small crystal sphere.
 
-### Gaseous Form
+## Gaseous Form
 
 Transmutation
 
@@ -867,7 +867,7 @@ A gaseous creature can’t run, but it can fly at a speed of 10 feet (maneuverab
 
 *Arcane Material Component:* A bit of gauze and a wisp of smoke.
 
-### Gate
+## Gate
 
 Conjuration (Creation or Calling)
 
@@ -914,7 +914,7 @@ Failure to fulfill the promise to the letter results in your being subjected to 
 
 *XP Cost:* 1,000 XP (only for the *calling creatures* function).
 
-### Geas/Quest
+## Geas/Quest
 
 Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]
 
@@ -934,7 +934,7 @@ A *remove curse* spell ends a *geas/quest* spell only if its caster level is at 
 
 Bards, sorcerers, and wizards usually refer to this spell as *geas,* while clerics call the same spell *quest*.
 
-### Geas, Lesser
+## Geas, Lesser
 
 Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]
 
@@ -964,7 +964,7 @@ If the subject is prevented from obeying the *lesser geas* for 24 hours, it take
 
 A *lesser geas* (and all ability score penalties) can be ended by *break enchantment*, *limited wish*, *remove curse*, *miracle*, or *wish*. *Dispel magic* does not affect a *lesser geas*.
 
-### Gentle Repose
+## Gentle Repose
 
 Necromancy
 
@@ -990,7 +990,7 @@ The spell also works on severed body parts and the like.
 
 *Arcane Material Component:* A pinch of salt, and a copper piece for each eye the corpse has (or had).
 
-### Ghost Sound
+## Ghost Sound
 
 Illusion (Figment)
 
@@ -1020,7 +1020,7 @@ The volume of sound created depends on your level. You can produce as much noise
 
 *Material Component:* A bit of wool or a small lump of wax.
 
-### Ghoul Touch
+## Ghoul Touch
 
 Necromancy
 
@@ -1046,7 +1046,7 @@ Additionally, the paralyzed subject exudes a carrion stench that causes all livi
 
 *Material Component:* A small scrap of cloth taken from clothing worn by a ghoul, or a pinch of earth from a ghoul’s lair.
 
-### Giant Vermin
+## Giant Vermin
 
 Transmutation
 
@@ -1071,47 +1071,35 @@ You turn three normal-sized centipedes, two normal-sized spiders, or a single no
 Any giant vermin created by this spell do not attempt to harm you, but your control of such creatures is limited to simple commands (“Attack,” “Defend,” “Stop,” and so forth). Orders to attack a certain creature when it appears or guard against a particular occurrence are too complex for the vermin to understand. Unless commanded to do otherwise, the giant vermin attack whoever or whatever is near them.
 
 <table>
-<tbody>
-<tr class="odd">
-<td><h2>Caster Level</h2></td>
-<td><h2>Vermin Size</h2></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><p>9th or lower</p></td>
-<td><p>Medium</p></td>
-</tr>
-<tr class="even">
-<td><p>10th–13th</p></td>
-<td><p>Large</p></td>
-</tr>
-<tr class="odd">
-<td><p>14th–17th</p></td>
-<td><p>Huge</p></td>
-</tr>
-<tr class="even">
-<td><p>18th–19th</p></td>
-<td><p>Gargantuan</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td><p>20th or higher</p></td>
-<td><p>Colossal</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <th>Caster Level</th>
+      <th>Vermin Size</th>
+    </tr>
+    <tr>
+      <td>9th or lower</td>
+      <td>Medium</td>
+    </tr>
+    <tr>
+      <td>10th–13th</td>
+      <td>Large</td>
+    </tr>
+    <tr>
+      <td>14th–17th</td>
+      <td>Huge</td>
+    </tr>
+    <tr>
+      <td>18th–19th</td>
+      <td>Gargantuan</td>
+    </tr>
+    <tr>
+      <td>20th or higher</td>
+      <td>Colossal</td>
+    </tr>
+  </tbody>
 </table>
 
-### Glibness
+## Glibness
 
 Transmutation
 
@@ -1131,7 +1119,7 @@ Your speech becomes fluent and more believable. You gain a +30 bonus on Bluff ch
 
 If a magical effect is used against you that would detect your lies or force you to speak the truth the user of the effect must succeed on a caster level check (1d20 + caster level) against a DC of 15 + your caster level to succeed. Failure means the effect does not detect your lies or force you to speak only the truth.
 
-### Glitterdust
+## Glitterdust
 
 Conjuration (Creation)
 
@@ -1157,7 +1145,7 @@ Any creature covered by the dust takes a –40 penalty on Hide checks.
 
 *Material Component:* Ground mica.
 
-### Globe of Invulnerability
+## Globe of Invulnerability
 
 Abjuration
 
@@ -1165,7 +1153,7 @@ Abjuration
 
 This spell functions like *lesser globe of invulnerability,* except that it also excludes 4th-level spells and spell-like effects.
 
-### Globe of Invulnerability, Lesser
+## Globe of Invulnerability, Lesser
 
 Abjuration
 
@@ -1193,7 +1181,7 @@ If a given spell has more than one level depending on which character class is c
 
 *Material Component:* A glass or crystal bead that shatters at the expiration of the spell.
 
-### Glyph of Warding
+## Glyph of Warding
 
 Abjuration
 
@@ -1231,7 +1219,7 @@ Depending on the version selected, a *glyph* either blasts the intruder or activ
 
 *Material Component:* You trace the *glyph* with incense, which must first be sprinkled with powdered diamond worth at least 200 gp.
 
-### Glyph of Warding, Greater
+## Glyph of Warding, Greater
 
 Abjuration
 
@@ -1241,7 +1229,7 @@ This spell functions like *glyph of warding,* except that a *greater blast glyph
 
 *Material Component:* You trace the *glyph* with incense, which must first be sprinkled with powdered diamond worth at least 400 gp.
 
-### Goodberry
+## Goodberry
 
 Transmutation
 
@@ -1263,7 +1251,7 @@ Transmutation
 
 Casting *goodberry* upon a handful of freshly picked berries makes 2d4 of them magical. You (as well as any other druid of 3rd or higher level) can immediately discern which berries are affected. Each transmuted berry provides nourishment as if it were a normal meal for a Medium creature. The berry also cures 1 point of damage when eaten, subject to a maximum of 8 points of such curing in any 24-hour period.
 
-### Good Hope
+## Good Hope
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -1287,7 +1275,7 @@ This spell instills powerful hope in the subjects. Each affected creature gains 
 
 *Good hope* counters and dispels *crushing despair*.
 
-### Grasping Hand
+## Grasping Hand
 
 Evocation \[Force\]
 
@@ -1307,7 +1295,7 @@ Clerics who cast this spell name it for their deities.
 
 *Arcane Focus:* A leather glove.
 
-### Grease
+## Grease
 
 Conjuration (Creation)
 
@@ -1333,11 +1321,11 @@ The spell can also be used to create a greasy coating on an item. Material objec
 
 *Material Component:* A bit of pork rind or butter.
 
-### Greater (Spell Name)
+## Greater (Spell Name)
 
 Any spell whose name begins with *greater* is alphabetized in this chapter according to the second word of the spell name. Thus, the description of a *greater* spell appears near the description of the spell on which it is based. Spell chains that have *greater* spells in them include those based on the spells *arcane sight, command, dispel magic, glyph of warding, invisibility, magic fang, magic weapon, planar ally, planar binding, prying eyes, restoration, scrying, shadow conjuration, shadow evocation, shout,* and *teleport.*
 
-### Guards and Wards
+## Guards and Wards
 
 Abjuration
 
@@ -1387,7 +1375,7 @@ The whole warded area radiates strong magic of the abjuration school. A *dispel 
 
 *Focus:* A small silver rod.
 
-### Guidance
+## Guidance
 
 Divination
 
@@ -1409,7 +1397,7 @@ Divination
 
 This spell imbues the subject with a touch of divine guidance. The creature gets a +1 competence bonus on a single attack roll, saving throw, or skill check. It must choose to use the bonus before making the roll to which it applies.
 
-### Gust of Wind
+## Gust of Wind
 
 Evocation \[Air\]
 
@@ -1421,8 +1409,7 @@ Evocation \[Air\]
 
 **Range:** 60 ft.
 
-**Effect:** Line-shaped gust of severe wind emanating out from you to
-the extreme of the range
+**Effect:** Line-shaped gust of severe wind emanating out from you to the extreme of the range
 
 **Duration:** 1 round
 
@@ -1430,37 +1417,22 @@ the extreme of the range
 
 **Spell Resistance:** Yes
 
-This spell creates a severe blast of air (approximately 50 mph) that
-originates from you, affecting all creatures in its path.
+This spell creates a severe blast of air (approximately 50 mph) that originates from you, affecting all creatures in its path.
 
-A Tiny or smaller creature on the ground is knocked down and rolled
-1d4x10 feet, taking 1d4 points of nonlethal damage per 10 feet. If
-flying, a Tiny or smaller creature is blown back 2d6x10 feet and takes
-2d6 points of nonlethal damage due to battering and buffeting.
+A Tiny or smaller creature on the ground is knocked down and rolled 1d4&times;10 feet, taking 1d4 points of nonlethal damage per 10 feet. If flying, a Tiny or smaller creature is blown back 2d6&times;10 feet and takes 2d6 points of nonlethal damage due to battering and buffeting.
 
-Small creatures are knocked prone by the force of the wind, or if flying
-are blown back 1d6x10 feet.
+Small creatures are knocked prone by the force of the wind, or if flying are blown back 1d6&times;10 feet.
 
-Medium creatures are unable to move forward against the force of the
-wind, or if flying are blown back 1d6x5 feet.
+Medium creatures are unable to move forward against the force of the wind, or if flying are blown back 1d6&times;5 feet.
 
-Large or larger creatures may move normally within a *gust of wind
-*effect.
+Large or larger creatures may move normally within a *gust of wind* effect.
 
-A *gust of wind *can’t move a creature beyond the limit of its range.
+A *gust of wind* can’t move a creature beyond the limit of its range.
 
-Any creature, regardless of size, takes a –4 penalty on ranged attacks
-and Listen checks in the area of a *gust of wind*.
+Any creature, regardless of size, takes a –4 penalty on ranged attacks and Listen checks in the area of a *gust of wind*.
 
-The force of the *gust *automatically extinguishes candles, torches, and
-similar unprotected flames. It causes protected flames, such as those of
-lanterns, to dance wildly and has a 50% chance to extinguish those
-lights.
+The force of the *gust* automatically extinguishes candles, torches, and similar unprotected flames. It causes protected flames, such as those of lanterns, to dance wildly and has a 50% chance to extinguish those lights.
 
-In addition to the effects noted, a *gust of wind *can do anything that
-a sudden blast of wind would be expected to do. It can create a stinging
-spray of sand or dust, fan a large fire, overturn delicate awnings or
-hangings, heel over a small boat, and blow gases or vapors to the edge
-of its range.
+In addition to the effects noted, a *gust of wind* can do anything that a sudden blast of wind would be expected to do. It can create a stinging spray of sand or dust, fan a large fire, overturn delicate awnings or hangings, heel over a small boat, and blow gases or vapors to the edge of its range.
 
-*Gust of wind *can be made permanent with a *permanency *spell.
+*Gust of wind* can be made permanent with a *permanency* spell.

@@ -49,7 +49,7 @@ Clairsentience
 
 **Power Points:** Psion/wilder 5, psychic warrior 3
 
-As the *darkvision* spell, except as noted here.
+As the [*darkvision*](/SpellsD-E#darkvision) spell, except as noted here.
 
 ## Daze, Psionic
 
@@ -73,7 +73,7 @@ Telepathy (Compulsion) \[Mind-Affecting\]
 
 **Power Points:** 1
 
-As the *daze* spell, except as noted here.
+As the [*daze*](/SpellsD-E#daze) spell, except as noted here.
 
 **Augment:** For every additional power point you spend, this power can affect a target that has Hit Dice equal to 4 + the additional points.
 
@@ -412,7 +412,7 @@ Psychoportation (Teleportation)
 
 **Power Points:** 7
 
-As the *dimension door* spell, except as noted here.
+As the [*dimension door*](/SpellsD-E#dimension-door) spell, except as noted here.
 
 **Augment:** If you spend 6 additional power points, you can manifest this power as a move action.
 
@@ -490,7 +490,7 @@ Psychoportation
 
 **Power Points:** 7
 
-As the *dimensional anchor* spell, except as noted here.
+As the [*dimensional anchor*](/SpellsD-E#dimensional-anchor) spell, except as noted here.
 
 ## Disable
 
@@ -578,7 +578,7 @@ Psychoportation
 
 **Power Points:** 7
 
-As the *dismissal* spell, except as noted here.
+As the [*dismissal*](/SpellsD-E#dismissal) spell, except as noted here.
 
 ## Dismiss Ectoplasm
 
@@ -678,7 +678,7 @@ Psychokinesis
 
 **Power Points:** 11
 
-You create a psychokinetic shield around the subject that improves the chance that any powers affecting the subject will resist a *dispel psionics* power (or a *dispel magic* spell) or a negation effect that targets a specific power (such as *shatter mind blank*). When *dispelling buffer* is manifested on a creature or object, add +5 to the DC of the dispel check for each ongoing effect that is subject to being dispelled.
+You create a psychokinetic shield around the subject that improves the chance that any powers affecting the subject will resist a *dispel psionics* power (or a [*dispel magic*](/SpellsD-E#dispel-magic) spell) or a negation effect that targets a specific power (such as *shatter mind blank*). When *dispelling buffer* is manifested on a creature or object, add +5 to the DC of the dispel check for each ongoing effect that is subject to being dispelled.
 
 *Dispel psionics* can negate *dispelling buffer*, but against a targeted dispel, *dispelling buffer* is always checked last (with the same +5 bonus). Against an area dispel, *dispelling buffer* is checked in the order according to its level (with the same +5 bonus).
 
@@ -758,7 +758,7 @@ Psychometabolism \[Acid\]
 
 **Power Points:** 3
 
-As *dissolving touch*, except your weapon is charged with acid until you make a successful attack.
+As [*dissolving touch*](#dissolving-touch), except your weapon is charged with acid until you make a successful attack.
 
 ## Distract
 
@@ -832,7 +832,7 @@ Clairsentience
 
 **Power Points:** 7
 
-As the *divination* spell, except as noted here.
+As the [*divination*](/SpellsD-E#divination) spell, except as noted here.
 
 ## Dominate, Psionic
 
@@ -856,7 +856,7 @@ Telepathy (Compulsion) \[Mind-Affecting\]
 
 **Power Points:** 7
 
-As the *dominate person* spell, except as noted here.
+As the [*dominate person*](/SpellsD-E#dominate-person) spell, except as noted here.
 
 **Augment:** You can augment this power in one or more of the following ways.
 
@@ -1850,7 +1850,7 @@ Psychoportation
 
 **Power Points:** 13
 
-As the *ethereal jaunt* spell, except as noted here.
+As the [*ethereal jaunt*](/SpellsD-E#ethereal-jaunt) spell, except as noted here.
 
 ## Etherealness, Psionic
 
@@ -1872,7 +1872,7 @@ Psychoportation
 
 **Power Points:** 17
 
-As the *etherealness* spell, except as noted here.
+As the [*etherealness*](/SpellsD-E#etherealness) spell, except as noted here.
 
 ## Evade Burst
 
@@ -1981,7 +1981,7 @@ Metacreativity (Creation)
 
 **Power Points:** 7
 
-As the *fabricate* spell, except as noted here.
+As the [*fabricate*](/SpellsF-G#fabricate) spell, except as noted here.
 
 ## Fabricate, Greater Psionic
 
@@ -2227,7 +2227,7 @@ Psychoportation
 
 **Power Points:** 7
 
-As the *fly* spell, except as noted here.
+As the [*fly*](/SpellsF-G#fly) spell, except as noted here.
 
 ## Force Screen
 
@@ -2299,7 +2299,7 @@ Psychoportation
 
 **Power Points:** 7
 
-As the *freedom of movement* spell, except as noted here.
+As the [*freedom of movement*](/SpellsF-G#freedom-of-movement) spell, except as noted here.
 
 ## Fuse Flesh
 
