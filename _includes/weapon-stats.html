@@ -1,28 +1,31 @@
-<table>
-  <thead>
-    <tr>
-      <th>Category</th>
-      <th>Damage</th>
-      <th>Critical</th>
-      <th>Damage Type</th>
-      <th>Range Increment</th>
-      <th>Size</th>
-      <th>Weight</th>
-      <th>Purchase DC</th>
-      <th>Restriction</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-{% if page["Category"] %}<td>{{ page["Category"] }} Weapon</td>{% endif %}
-{% if page["Damage"] %}<td>{{ page["Damage"] }}</td>{% endif %}
-{% if page["Critical"] %}<td>{{ page["Critical"] }}</td>{% endif %}
-{% if page["Damage Type"] %}<td>{{ page["Damage Type"] }}</td>{% endif %}
-{% if page["Range Increment"] %}<td>{{ page["Range Increment"] }}</td>{% endif %}
-{% if page["Size"] %}<td>{{ page["Size"] }}</td>{% endif %}
-{% if page["Weight"] %}<td>{{ page["Weight"] }}</td>{% endif %}
-{% if page["Purchase DC"] %}<td>{{ page["Purchase DC"] }}</td>{% endif %}
-{% if page["Restriction"] %}<td>{{ page["Restriction"] }}</td>{% endif %}
-    </tr>
-  </tbody>
-</table>
+{% if page["Damage"] %}
+  <p><strong>Damage:</strong> {{ page["Damage"] }}</p>
+{% endif %}
+
+{% if page["Critical"] %}
+  <p><strong>Critical:</strong> {{ page["Critical"] }}</p>
+{% endif %}
+
+{% if page["Damage Type"] %}
+  <p><strong>Damage Type:</strong> {{ page["Damage Type"] }}</p>
+{% endif %}
+
+{% if page["Range Increment"] %}
+  <p><strong>Range Increment:</strong> {{ page["Range Increment"] }}</p>
+{% endif %}
+
+{% if page["Size"] %}
+  <p><strong>Size:</strong> {{ page["Size"] }}</p>
+{% endif %}
+
+{% if page["Weight"] %}
+  <p><strong>Weight:</strong> {{ page["Weight"] }}</p>
+{% endif %}
+
+{% if page["Purchase DC"] %}
+  <p><strong>Purchase DC:</strong> {{ page["Purchase DC"] }}</p>
+{% endif %}
+
+{% if page["Restriction"] %}
+  <p><strong>Restriction:</strong> {{ page["Restriction"] }}</p>
+{% endif %}

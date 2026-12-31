@@ -1,0 +1,4 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign primary = include.first | default: "7th" %}
+
+<p><strong>Parry Ranged Attacks (Ex):</strong> A {{ first }}-level or higher {{ classname }} can choose to add his Intelligence modifier to his Armor Class against a single foe who is using ranged attacks against him in a given round. Parry ranged attacks works only against ranged attacks and cannot be used in the same round as a normal parry. It works only against attacks the {{ classname }} is aware of&mdash;he can’t parry an invisible opponent&mdash;and only against physical attacks (not spells or spell-like abilities) that the DM deems the {{ classname }} could knock away with his weapon. For example, a human unfettered could not parry a boulder rolling down a hill or fired from a catapult.</p>

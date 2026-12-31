@@ -1,0 +1,7 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign first = include.first | default: "4th" %}
+{% assign stride = include.stride | default: "four" %}
+
+<p><strong>Sneak Attack (Ex):</strong> Starting at {{ first }} level, any time the {{ classname }}’s target would be denied a Dexterity bonus to Armor Class (whether the target actually has a Dexterity bonus or not), or when the {{ classname }} flanks the target, the {{ classname }}’s attack deals extra damage. The extra damage is +1d6 at {{ first }} level and an additional 1d6 every {{ stride }} levels thereafter. Should the character score a critical hit with a sneak attack, do not multiply this extra damage.</p>
+
+<p>The {{ classname }} can make sneak attacks with ranged weapons, but only up to a range of 30 feet.</p>

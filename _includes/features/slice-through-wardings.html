@@ -1,0 +1,4 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign primary = include.first | default: "11th" %}
+
+<p><strong>Slice Through Wardings (Su):</strong> Once per day per class level, starting at {{ primary }} level, the {{ classname }} can ignore all magic-based protections (Armor Class bonuses, <a href="/spells/defensive-field"><em>defensive field</em></a>, and so on) on a foe in a single attack made with her athame. The {{ classname }} cannot use this ability to ignore spells or effects that take effect when a foe is attacked, like <a href="/spells/feedback-strike"><em>feedback strike</em></a>. The character must declare her use of this ability before making the attack.</p>

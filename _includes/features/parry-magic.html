@@ -1,0 +1,4 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign first = include.first | default: "13th" %}
+
+<p><strong>Parry Magic (Ex):</strong> At {{ first }} level, the {{ classname }} gains the ability to avoid spells in a limited manner. He must have a magic weapon in hand to parry a spell. Only spells targeting the {{ classname }} alone can be parried&mdash;not area spells or spells targeted elsewhere. Spells that do not allow a saving throw cannot be parried. The {{ classname }} makes an attack roll opposed by the caster’s caster power check. If the {{ classname }}’s roll is higher, he gains a +4 competence bonus on the saving throw against the spell. The {{ classname }} can parry only spells he is aware of; spells from invisible casters or mental-action only spells cannot be parried. He cannot parry a spell in the same round as he uses either parry ranged attacks or a standard parry, and he cannot parry more than one spell in a round.</p>

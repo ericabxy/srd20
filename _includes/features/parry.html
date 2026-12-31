@@ -1,0 +1,4 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign first = include.first | default: "1st" %}
+
+<p><strong>Parry (Ex):</strong> At {{ first }} level an armed {{ classname }} uses his skill and training to judge the timing of an opponent’s incoming strike and how to block it. The {{ classname }} can choose to add his Intelligence modifier to his Armor Class against a single opponent in a given round, although this bonus can never exceed half the {{ classname }}’s class level (minimum 1). The parry ability works only against melee attacks, and only against attacks the {{ classname }} is aware of; he cannot parry an invisible opponent.</p>

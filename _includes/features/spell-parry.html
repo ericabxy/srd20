@@ -1,0 +1,4 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign first = include.first | default: "16th" %}
+
+<p><strong>Spell Parry (Su):</strong> A {{ first }}-level and higher {{ classname }} gains the ability to parry spells. The {{ classname }} must have her athame in hand to parry a spell. Only spells targeting the {{ classname }} alone can be parried&mdash;not area spells or spells targeted elsewhere. The {{ classname }} makes an attack roll opposed by the caster’s caster power check. If the {{ classname }}’s roll is higher, the spell fails to affect her at all. The {{ classname }} can parry only spells she is aware of; spells from invisible casters or those casting mental-action only spells cannot be parried. No more than one spell can be parried in a round.</p>

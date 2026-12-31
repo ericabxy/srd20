@@ -1,0 +1,4 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign primary = include.first | default: "4th" %}
+
+<p><strong>Shimmering Shield (Sp):</strong> The {{ primary }}-level and higher {{ classname }} can call a magical shield to surround her like a shimmering aura. This shield provides a +2 deflection bonus to Armor Class per four class levels and does not require the {{ classname }} to wield it as a shield (she keeps both hands free). The shimmering shied can be called upon, as a standard action, once per day for 1 round per level.</p>

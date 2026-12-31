@@ -1,0 +1,5 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign first = include.first | default: "1st" %}
+{% assign stride = include.stride | default: "three" %}
+
+<p><strong>Armor Class Bonus (Ex):</strong> When wearing Light armor or no armor, the {{ first }}-level {{ classname }} gains a +1 dodge bonus to Armor Class that increases every {{ stride }} levels by another +1. {{ classname }} are trained to move quickly and dodge blows with astounding speed.</p>

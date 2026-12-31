@@ -1,8 +1,10 @@
 Appraise: /SkillsI#appraise-int
+Autohypnosis: /PsionicSkills#autohypnosis-wis-trained-only
 Balance: /SkillsI#balance-dex-armor-check-penalty
 Bluff: /SkillsI#bluff-cha
 Climb: /SkillsI#climb-str-armor-check-penalty
 Concentration: /SkillsI#concentration-con
+Concentration (psionic): /PsionicSkills#concentration-con
 Craft: /SkillsI#craft-int
 Decipher Script: /SkillsI#decipher-script-int-trained-only
 Diplomacy: /SkillsI#diplomacy-cha
@@ -17,11 +19,22 @@ Hide: /SkillsII#hide-dex-armor-check-penalty
 Intimidate: /SkillsII#intimidate-cha
 Jump: /SkillsII#jump-str-armor-check-penalty
 Knowledge: /SkillsII#knowledge-int-trained-only
+Knowledge (arcana): /PsionicSkills#knowledge-psionics-int
+Knowledge (dungeoneering): /PsionicSkills#knowledge-psionics-int
+Knowledge (geography): /PsionicSkills#knowledge-psionics-int
+Knowledge (history): /PsionicSkills#knowledge-psionics-int
+Knowledge (local): /PsionicSkills#knowledge-psionics-int
+Knowledge (nature): /PsionicSkills#knowledge-psionics-int
+Knowledge (nobility and royalty): /PsionicSkills#knowledge-psionics-int
+Knowledge (psionics): /PsionicSkills#knowledge-psionics-int
+Knowledge (religion): /PsionicSkills#knowledge-psionics-int
+Knowledge (the planes): /PsionicSkills#knowledge-psionics-int
 Listen: /SkillsII#listen-wis
 Move Silently: /SkillsII#move-silently-dex-armor-check-penalty
 Open Lock: /SkillsII#open-lock-dex-trained-only
 Perform: /SkillsII#perform-cha
-Profession: /SkillsII#profession-wis
+Profession: /SkillsII#profession-wis-trained-only
+Psicraft: /PsionicSkills#psicraft-int-trained-only
 Ride: /SkillsII#ride-dex
 Search: /SkillsII#search-int
 Sense Motive: /SkillsII#sense-motive-wis
@@ -33,4 +46,5 @@ Survival: /SkillsII#survival-wis
 Swim: /SkillsII#swim-str-armor-check-penalty
 Tumble: /SkillsII#tumble-dex-trained-only-armor-check-penalty
 Use Magic Device: /SkillsII#use-magic-device-cha-trained-only
+Use Psionic Device: /PsionicSkills#use-psionic-device-cha-trained-only
 Use Rope: /SkillsII#use-rope-dex

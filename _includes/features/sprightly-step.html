@@ -1,0 +1,4 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign primary = include.first | default: "7th" %}
+
+<p><strong>Sprightly Step (Ex):</strong> The {{ primary }}-level and higher {{ classname }} gains proficiency with Medium armor but retains her normal movement rate while wearing it.</p>

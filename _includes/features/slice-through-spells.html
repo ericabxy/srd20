@@ -1,0 +1,4 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign first = include.first | default: "18th" %}
+
+<p><strong>Slice Through Spells (Su):</strong> Once per day, beginning at {{ first }} level, the {{ classname }} can strike a non-instantaneous spell effect or creation (a summoned monster, an <a href="/spells/eldritch-wall-lesser"><em>eldritch wall</em></a>, an illusion, an area of <a href="/spells/obscuring-mist"><em>obscuring mist</em></a>, and so on) with her athame and dispel it as if she had cast <a href="/spells/dispel-magic"><em>dispel magic</em></a> using her class level as the caster level. A {{ classname }} cannot dispel effects on a creature (like <em>dominate</em> or <a href="/spells/sorcerous-guise"><em>sorcerous guise</em></a>), only “stand-alone” effects. Even spells not normally subject to <em>dispel magic</em> can be affected.</p>
