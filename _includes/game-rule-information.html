@@ -23,34 +23,12 @@
 {% endif %}
 
 <p>
-  <strong>Fortitude Save Bonus:</strong>
-{% if page.fort == "Good" %}
-  2 + (Class level &times; &frac12;) (Good)
-{% elsif page.fort == "Average" %}
-  Class level &times; &frac12; (Average)
-{% else %}
-  Class level &times; &frac13; (Poor)
-{% endif %}
-</p>
-
-<p>
-  <strong>Reflex Save Bonus:</strong>
-{% if page.ref == "Good" %}
-  2 + (Class level &times; &frac12;) (Good)
-{% elsif page.ref == "Average" %}
-  Class level &times; &frac12; (Average)
-{% else %}
-  Class level &times; &frac13; (Poor)
-{% endif %}
-</p>
-
-<p>
-  <strong>Will Save Bonus:</strong>
-{% if page.will == "Good" %}
-  2 + (Class level &times; &frac12;) (Good)
-{% elsif page.will == "Average" %}
-  Class level &times; &frac12; (Average)
-{% else %}
-  Class level &times; &frac13; (Poor)
-{% endif %}
+  <strong>Good Saving Throws:</strong>
+{% if page.goodsaves %}
+  {% for save in page.goodsaves %}
+    {% if forloop.last %}
+      {% unless forloop.first %}and {% endunless %}
+    {% endif %}{{ save }}{% unless forloop.last %}, {% else %}.{% endunless %}
+  {% endfor %}
+{% else %}None.{% endif %}
 </p>

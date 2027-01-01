@@ -12,11 +12,9 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Fighter Mage
 
-The fighter mage combines the talents of a sorcerer with the martial training of a fighter.
+The fighter mage combines the talents of a sorcerer with the martial training of a fighter. Similar to the way bards cast spells by way of sonic performance, the fighter mage weaves spell components into their swordplay by way of an enchanted blade.
 
 ## Game Rule Information
-
-Fighter mages have the following game statistics.
 
 {% include game-rule-information.html %}
 
@@ -25,7 +23,7 @@ Fighter mages have the following game statistics.
 {% assign skills = site.data.class-skills.fighter | concat: site.data.class-skills.wizard | sort %}
 
 <p>
-The fighter mage's class skills (and the key ability for each skill) are
+  The fighter mage's class skills (and the key ability for each skill) are
 {% for name in skills %}
   {% assign url = site.data.skills[name] %}
   {% assign ability = site.data.key-abilities[name] %}
@@ -37,13 +35,9 @@ The fighter mage's class skills (and the key ability for each skill) are
 
 ### Class Features
 
-All of the following are class features of the fighter mage.
+{% include class-features.html %}
 
-{% assign it = "he" %}
-{% assign its = "his" %}
-{% assign name = page.title | downcase %}
-
-__Weapon and Armor Proficiency:__ A {{ name }} is proficient with all simple and martial weapons and light armor and shields.
+__Weapon and Armor Proficiency:__ A fighter mage is proficient with all simple and martial weapons and light armor and shields.
 
 {% include features/bard-spells.html %}
 
@@ -51,7 +45,7 @@ __Weapon and Armor Proficiency:__ A {{ name }} is proficient with all simple and
 
 {% include features/shimmering-shield.html %}
 
-__Bonus Feats:__ At 5th level, the {{ name }} gets a bonus feat. The {{ name }} gains an additional bonus feat at 10th level, and another at 15th and 20th. Draw these bonus feats from the list of fighter bonus feats or metamagic feats.
+__Bonus Feats:__ At 5th level, the fighter mage gets a bonus feat. The fighter mage gains an additional bonus feat at 10th level, and another at 15th and 20th. Draw these bonus feats from the list of fighter bonus feats or metamagic feats.
 
 _Fighter Bonus Feats:_ {% include fighter-bonus-feats.html %}.
 

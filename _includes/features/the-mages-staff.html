@@ -1,0 +1,14 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign he = page.pronouns[0] | default: "he" %}
+{% assign him = page.pronouns[1] | default: "him" %}
+{% assign himself = page.pronouns[2] | default: "himself" %}
+{% assign his = page.pronouns[3] | default: "his" %}
+{% assign his = page.pronouns[4] | default: "his" %}
+
+<p><strong>The Mage's Staff:</strong> The {{ name }} crafts a staff specifically attuned to {{ him }}. Regardless of its construction or composition, it has a hardness of 12, 50 hit points, and a break DC of 30. The staff’s hit points increase at a rate of 2 per {{ name }} level, and the hardness and break Difficulty Class increase at a rate of
+1 point per three {{ name }} levels.</p>
+
+<p>If a {{ name }}’s staff breaks, {{ he }} is stunned for 1d4 rounds. It takes a month and 1,000 gp in materials to create a new one. A
+{{ name }} can only have one staff attuned to {{ him }} at a time. If the {{ name }} finds a new staff {{ he }} would rather become attuned to, switching requires no money, just a week of meditation.</p>
+
+<p>Should the {{ name }} die or take on a new staff, the old staff becomes normal (unless it had been given other magical properties, in which case they remain). A slain {{ name }} who comes back from the dead can immediately and automatically re-attune to {{ his }} old staff as a free action.</p>

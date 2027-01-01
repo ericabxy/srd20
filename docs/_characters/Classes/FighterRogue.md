@@ -1,8 +1,32 @@
 ---
 title:    Fighter Rogue
 hitdie:   8
-skills:   4
+attack:   Good
 ref:      Good
+skills:   4
+list:
+- Balance
+- Bluff
+- Climb
+- Craft
+- Diplomacy
+- Disguise
+- Escape Artist
+- Forgery
+- Gather Information
+- Intimidate
+- Jump
+- Knowledge (nobility and royalty)
+- Move Silently
+- Open Lock
+- Perform
+- Search
+- Sense Motive
+- Sleight of Hand
+- Spot
+- Swim
+- Tumble
+- Use Rope
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
@@ -15,9 +39,13 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 ### Class Skills
 
+{% include class-skills.html %}
+
+{% include skills-known.html %}
+
 ### Class Features
 
-All of the following are class features of the fighter rogue.
+{% include class-features.html %}
 
 __Weapon and Armor Proficiency:__ The unfettered is proficient with all simple and martial weapons, Light armor, and shields.
 

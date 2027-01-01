@@ -1,4 +1,6 @@
-{% assign classname = page.classname | default: page.title | downcase %}
-{% assign primary = include.first | default: "12th" %}
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign nth = include.first | default: "6th" %}
+{% assign oth = include.first | default: "12th" %}
+{% assign he = page.pronouns[0] | default: "he" %}
 
-<p><strong>Familiarity With Magic (Ex):</strong> The {{ primary }}-level and higher {{ classname }} gains a +2 competence bonus to all saving throws against spells and spell-like and supernatural abilities (including magic items). Further, she gains a +2 competence bonus to Armor Class against spells requiring attack rolls.</p>
+<p><strong>Familiarity With Magic (Ex):</strong> The {{ nth }}-level and higher {{ name }} gains a +2 competence bonus to all saving throws against spells and spell-like and supernatural abilities (including magic items). Further, {{ he }} gains a +2 competence bonus to Armor Class against spells requiring attack rolls.</p>

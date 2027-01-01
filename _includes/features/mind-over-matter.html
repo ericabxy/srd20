@@ -1,0 +1,9 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign he = page.pronouns[0] | default: "he" %}
+{% assign him = page.pronouns[1] | default: "him" %}
+{% assign himself = page.pronouns[2] | default: "himself" %}
+{% assign his = page.pronouns[3] | default: "his" %}
+{% assign his = page.pronouns[4] | default: "his" %}
+{% assign nth = include.nth | default: "14th" %}
+
+<p><strong>Mind Over Matter (Ex):</strong> At {{ nth }} level and beyond, a {{ name }} can use {{ his }} uncanny intellect, coupled with secrets learned while studying magic, to gain an advantage in situations that usually demand brute force. In situations requiring a Strength check, {{ he }} can make an Intelligence check instead. For example, when {{ he }} must force open a stuck door, the {{ name }} can make an Intelligence check to best position {{ himself }} for leverage and recall some secret knowledge about the magic stored within the wood of the door to get it open. This ability never affects attack or damage rolls, except that, when making an opposed grapple check to avoid being grappled, the {{ name }} can use {{ his }} Intelligence modifier rather than {{ his }} Strength modifier.</p>
