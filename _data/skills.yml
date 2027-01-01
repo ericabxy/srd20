@@ -19,16 +19,16 @@ Hide: /SkillsII#hide-dex-armor-check-penalty
 Intimidate: /SkillsII#intimidate-cha
 Jump: /SkillsII#jump-str-armor-check-penalty
 Knowledge: /SkillsII#knowledge-int-trained-only
-Knowledge (arcana): /PsionicSkills#knowledge-psionics-int
-Knowledge (dungeoneering): /PsionicSkills#knowledge-psionics-int
-Knowledge (geography): /PsionicSkills#knowledge-psionics-int
-Knowledge (history): /PsionicSkills#knowledge-psionics-int
-Knowledge (local): /PsionicSkills#knowledge-psionics-int
-Knowledge (nature): /PsionicSkills#knowledge-psionics-int
-Knowledge (nobility and royalty): /PsionicSkills#knowledge-psionics-int
+Knowledge (arcana): /SkillsII#knowledge-int-trained-only
+Knowledge (dungeoneering): /SkillsII#knowledge-int-trained-only
+Knowledge (geography): /SkillsII#knowledge-int-trained-only
+Knowledge (history): /SkillsII#knowledge-int-trained-only
+Knowledge (local): /SkillsII#knowledge-int-trained-only
+Knowledge (nature): /SkillsII#knowledge-int-trained-only
+Knowledge (nobility and royalty): /SkillsII#knowledge-int-trained-only
 Knowledge (psionics): /PsionicSkills#knowledge-psionics-int
-Knowledge (religion): /PsionicSkills#knowledge-psionics-int
-Knowledge (the planes): /PsionicSkills#knowledge-psionics-int
+Knowledge (religion): /SkillsII#knowledge-int-trained-only
+Knowledge (the planes): /SkillsII#knowledge-int-trained-only
 Listen: /SkillsII#listen-wis
 Move Silently: /SkillsII#move-silently-dex-armor-check-penalty
 Open Lock: /SkillsII#open-lock-dex-trained-only

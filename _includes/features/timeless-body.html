@@ -1,0 +1,9 @@
+{% assign druid = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.first | default: "15th" %}
+{% assign oth = include.first | default: "17th" %}
+
+<p><strong>Timeless Body (Ex):</strong> After attaining {{ nth }} level, a {{ druid }} no longer takes ability score penalties for aging and cannot be magically aged. Any penalties {{ she }} may have already incurred, however, remain in place.</p>
+
+<p>Bonuses still accrue, and the {{ druid }} still dies of old age when {{ her }} time is up.</p>

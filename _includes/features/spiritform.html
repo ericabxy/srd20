@@ -1,0 +1,8 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign he = page.pronouns[0] | default: "he" %}
+{% assign him = page.pronouns[1] | default: "him" %}
+{% assign himself = page.pronouns[2] | default: "himself" %}
+{% assign his = page.pronouns[3] | default: "his" %}
+{% assign his = page.pronouns[4] | default: "his" %}
+
+<p><strong>Spiritform (Sp):</strong> At 17th level, the {{ name }} can make {{ his }} body into a spiritform for up to one minute per level. Spiritform allows the {{ name }} to become incorporeal for the ability’s duration.</p>

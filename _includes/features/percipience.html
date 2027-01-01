@@ -1,0 +1,8 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign he = page.pronouns[0] | default: "he" %}
+{% assign him = page.pronouns[1] | default: "him" %}
+{% assign himself = page.pronouns[2] | default: "himself" %}
+{% assign his = page.pronouns[3] | default: "his" %}
+{% assign his = page.pronouns[4] | default: "his" %}
+
+<p><strong>Percipience (Su):</strong> Starting at 6th level, {{ name }}s can see and hear nature spirits otherwise imperceptible to mortals (unless a spirit wishes to show itself). The character finds this ability disconcerting at first, because it makes {{ him }} realize how pervasive spirits are: They are everywhere, all the time&mdash;although only rarely do they pay attention to the actions of mortals. {{ name | capitalize }}s sometimes become alerted to danger when the nature spirits of an area are upset or absent.</p>

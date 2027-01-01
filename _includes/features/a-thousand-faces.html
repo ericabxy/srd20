@@ -1,0 +1,6 @@
+{% assign druid = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.first | default: "13th" %}
+
+<p><strong>A Thousand Faces (Su):</strong> At {{ nth }} level, a {{ druid }} gains the ability to change {{ her }} appearance at will, as if using the <a href="/SpellsA-B#alter-self">alter self</a> spell, but only while in {{ her }} normal form.</p>

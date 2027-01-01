@@ -1,0 +1,10 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign he = page.pronouns[0] | default: "he" %}
+{% assign him = page.pronouns[1] | default: "him" %}
+{% assign himself = page.pronouns[2] | default: "himself" %}
+{% assign his = page.pronouns[3] | default: "his" %}
+{% assign his = page.pronouns[4] | default: "his" %}
+
+<p><strong>Infuse With Life (Sp):</strong> A {{ name }} can call upon the positive energy of life and bestow that energy upon {{ himself }} or another creature. With a touch, {{ he }} can heal 1d8 hit points + {{ his }} level a number of times per day equal to {{ his }} Wisdom bonus; {{ name }}s with no bonus can use this ability once per week.</p>
+
+<p>At 4th level, the amount of healing increases to 2d8 points + the {{ name }}’s level and continues to increase every three levels thereafter: 7th level: 3d8 + level, 10th level: 4d8 + level, 13th level: 6d8 + level, 16th level: 8d8 + level, 19th level: 10d8 + level. These changes increase the amount of healing, not the number of times used. For example, if a {{ name }} has a Wisdom bonus of +3, when {{ he }} is 1st level, {{ he }} can infuse someone with life three times per day, each time healing 1d8+1 points. At 4th level, {{ he }} can still heal only three times per day, but each time now heals 2d8+4 points of damage.</p>

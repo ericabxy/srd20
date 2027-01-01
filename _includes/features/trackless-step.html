@@ -1,0 +1,6 @@
+{% assign classname = page.classname | default: page.title | downcase %}
+{% assign first = include.first | default: "3rd" %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+
+<p><strong>Trackless Step (Ex):</strong> Starting at {{ first }} level, a {{ classname }} leaves no trail in natural surroundings and cannot be tracked. {{ she | capitalize }} may choose to leave a trail if so desired.</p>

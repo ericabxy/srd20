@@ -1,0 +1,3 @@
+{% assign name = page.classname | default: page.title | downcase %}
+
+<p>The {{ name }}’s class skills (and the key ability for each skill) are {% for skill in page.list %}{% if forloop.last %}and {% endif %}<a href="{{ site.data.skills[skill] }}">{{ skill }}</a> ({{ site.data.key-abilities[skill] }}){% unless forloop.last %}, {% else %}.{% endunless %}{% endfor %}</p>

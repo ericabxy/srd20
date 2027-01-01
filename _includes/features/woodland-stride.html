@@ -1,0 +1,7 @@
+{% assign druid = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.first | default: "2nd" %}
+{% assign mth = include.first | default: "7th" %}
+
+<p><strong>Woodland Stride (Ex):</strong> Starting at {{ nth }} level, a {{ druid }} may move through any sort of undergrowth (such as natural thorns, briars, overgrown areas, and similar terrain) at {{ her }} normal speed and without taking damage or suffering any other impairment. However, thorns, briars, and overgrown areas that have been magically manipulated to impede motion still affect {{ her }}.</p>

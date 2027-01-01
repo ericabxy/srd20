@@ -1,0 +1,4 @@
+{% assign druid = page.classname | default: page.title | downcase %}
+{% assign nth = include.first | default: "9th" %}
+
+<p><strong>Venom Immunity (Ex):</strong> At {{ nth }} level, a {{ druid }} gains immunity to all poisons.</p>

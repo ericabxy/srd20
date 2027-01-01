@@ -1,0 +1,4 @@
+{% assign druid = page.classname | default: page.title | downcase %}
+{% assign nth = include.first | default: "4th" %}
+
+<p><strong>Resist Nature's Lure (Ex):</strong> Starting at {{ nth }} level, a {{ druid }} gains a +4 bonus on saving throws against the spell-like abilities of fey.</p>

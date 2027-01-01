@@ -1,0 +1,43 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign he = page.pronouns[0] | default: "he" %}
+{% assign him = page.pronouns[1] | default: "him" %}
+{% assign himself = page.pronouns[2] | default: "himself" %}
+{% assign his = page.pronouns[3] | default: "his" %}
+{% assign his = page.pronouns[4] | default: "his" %}
+
+<p><strong>Speak With Spirits (Su):</strong> The 8th-level and higher {{ name }} can speak with the spirit of a tree, a brook, the air, or any other part of nature that {{ he }} touches. Once per day {{ he }} can ask a spirit a question with a one-word answer. Generally, only natural things have spirits&mdash;wood made into a door or water in a fountain usually has lost its spirit. The spirit is not omniscient. It knows all observable facts about its surroundings, and can answer any such question with 100 percent accuracy. For example, if a {{ name }} asked the spirit of a river if any people on horseback had crossed it in the last three days, it would be able to answer the question. A spirit’s surroundings are never more than a 100-yard radius, however&mdash;a river miles long has many spirits. A spirit has a 75 percent chance, plus 1 percent per level of the {{ name }}, to know the answer to a question about things farther afield, such as, “Is the dragon still over the next hill?” It never knows the answer to a question pertaining to the future or to the thoughts of another: “Can I defeat the dragon in battle?” or “Does the dragon know I’m here?”</p>
+
+<p>To convince the spirit to give an answer, the {{ name }} must make a Diplomacy check. A failed check might result in no answer, or it might result in a lie (DM’s discretion). The check’s Difficulty Class depends on the type of spirit:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Spirit</th>
+      <th>DC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Water spirit</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>Wood spirit</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>Air spirit</td>
+      <td>18</td>
+    </tr>
+    <tr>
+      <td>Animal spirit</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>Stone spirit</td>
+      <td>30</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>At 14th level, a {{ name }} can ask a question that requires an answer of up to one word per {{ name }} level or a series of yes/no questions&mdash;one per {{ name }} level.</p>
