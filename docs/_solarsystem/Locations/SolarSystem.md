@@ -6,28 +6,28 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # The Solar System
 
-The Solar System is a region of outer space dominated by a star named _the Sun_ or _Sol_, more than a dozen planets and dwarf planets, and thousands of natural satellites and minor planets. For countless millennia the peoples of the Solar System have inhabited and stewarded its worlds.
+The Solar System is a region of outer space dominated by a star named _the Sun_ or _Sol_, around which orbits more than a dozen planets and dwarf planets, and thousands of natural satellites or minor planets. For countless millennia the peoples of the Solar System have inhabited and stewarded its worlds.
 
-## People of the Solar System
+## Peoples of the Solar System
 
-Countless species and cultures evolved on the worlds of Sol. The following "races" are some of the most commonly found on any world.
+Countless species and cultures evolved on the worlds of Sol. While local 
 
-[_Blue:_](/Blue) A simian goblinoid with a fine coat of fur and a bat-like face. Some few hundred years ago a variant with predominantly silver fur returned from a long migration to the Kuiper Belt, eventually integrating with the inner goblinoid populations and developing fur of various hues. On some worlds blues are commonly known as excellent starship pilots.
+[_Blue:_](/Blue) Several species of simian goblinoids with fine coats of fur and a talent for climbing.
 
-[_Dromite:_](/Dromite) A small insectoid adapted to the low gravity and thin air of the smallest moons and planetoids.
+[_Dromite:_](/Dromite) Small arachnoids adapted to the low gravity and thin air of the smallest moons and planetoids.
 
-[_Duergar:_](/Duergar) A variety of medium-size humanoids with stout, sturdy bodies adapted to high-gravity and high-pressure environments.
+[_Duergar:_](/Duergar) Medium-size humanoids with stout, sturdy bodies adapted to high-gravity and high-pressure environments.
 
-[_Elan:_](/Elan) Humanoids possessing an ethereal beauty and psionic powers brought on by exposure to astral energies and cosmic rays. Their genetics usually express as bright, pale, or dark skin in various hues such as blue, green, violet, and red.
+[_Elan:_](/Elan) Humanoids possessing an ethereal beauty and psionic powers brought on by exposure to astral energies and cosmic rays.
 
-[_Half-giant:_](/Half-giant) A humanoid of imposing size and stature, thought to have descended from an ancient race of progenitor giants. They tend to have a reputation as diplomats, craftsmen, and keepers of oral tradition.
+[_Half-giant:_](/Half-giant) A humanoid of imposing size and stature, thought to have descended from an ancient race of progenitor giants.
 
-[_Maenad:_](/Maenad) Average-size humanoids.
+[_Maenad:_](/Maenad) An adaptable humanoid of average strength and build, sometimes with genetic adaptations specific to the local environment.
 
 [_Xeph:_](/Xeph) Humanoids with typically lean, agile body builds.
 
-## Copying
+### Classes
 
-Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+Solar System culture is made up of workers, artisans, experts, administrators, and all manner of people needed to maintain a society. However, your character is meant to also be capable of exciting adventures. The following classes are occupations and disciplines that will prepare your character to successfully confront dangerous or important challenges.
 
-The Srd20 Project Copyright 2026, Eric Abides
+[Astral Psion](/AstralPsion) &bull; [Astral Wilder](/AstralWilder) &bull; [Fighter](/FighterSolarian) &bull; [Psychic Warrior](/PsychicWarrior) &bull; [Wizard](/WizardSolarian)

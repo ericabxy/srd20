@@ -1,27 +1,23 @@
 ---
-title:            Bowrifle
-Category:         Simple
-Damage:           1d10
-Critical:         19–20
+title:            Spear
+Category:         Archaic
+Damage:           1d8
+Critical:         20
 Damage Type:      Piercing
-Range Increment:  40 ft.
-Rate of Fire:     1
-Magazine:         1 int.
-Size:             Med
-Weight:           7 lb.
-Purchase DC:      9
+Range Increment:  —
+Size:             Large
+Weight:           9 lb.
+Purchase DC:      6
 Restriction:      —
 ---
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-# Bowrifle
+# Spear
 
 {% include weapon-stats.html %}
 
-The bowrifle is a projectile weapon that propels a heavy dart (or _bolt_) to its target by way of a set of spring-loaded arms (or _bows_).
-
-A bowrifle requires two hands to use. Pulling a lever draws the bow. Loading a bowrifle is a move action that provokes attacks of opportunity.
+This primitive device is a reach weapon. A character can strike opponents 10 feet away with it, but can’t use it against an adjacent foe.
 
 ## Copyright Notice
 

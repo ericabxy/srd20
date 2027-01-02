@@ -2,7 +2,7 @@
 title:            Knife
 Category:         Simple
 Damage:           1d4
-Critical:         19-20
+Critical:         19–20
 Damage Type:      Piercing
 Range Increment:  10 ft.
 Size:             Tiny
@@ -15,9 +15,9 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Knife
 
-{% include weapon-stats.html %}
-
 This category of weapon includes hunting knives, butterfly or “balisong” knives, switchblades, and bayonets (when not attached to rifles). A character can select the Weapon Finesse feat to apply his or her Dexterity modifier instead of Strength modifier to attack rolls with a knife.
+
+{% include weapon-stats.html %}
 
 ## Copyright Notice
 

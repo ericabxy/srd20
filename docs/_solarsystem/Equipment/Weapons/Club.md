@@ -15,9 +15,9 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Baton
 
-{% include weapon-stats.html %}
-
 Almost anything can be used as a club. The baton represents the wooden nightsticks sometimes carried by law enforcement.
+
+{% include weapon-stats.html %}
 
 ## Copyright Notice
 

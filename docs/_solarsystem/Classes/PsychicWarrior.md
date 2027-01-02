@@ -13,15 +13,13 @@ This material is Open Game Content, and is licensed for public use under the ter
 
 # Psychic Warrior
 
-The psychic warrior does not manifest any spells, instead focusing on the art of martial combat augmented by psionic techniques.
-
 ## Game Rule Information
 
 {% include game-rule-information.html %}
 
 ### Class Skills
 
-The psychic warrior’s class skills (and the key ability for each skill) are [Autohypnosis (Wis)](/Autohypnosis), [Climb (Str)](/Climb), [Concentration (Con)](/ConcentrationPsionic), [Craft (Int)](/Craft), [Jump (Str)](/Jump), [Knowledge (psionics) (Int)](/KnowledgePsionics), [Profession (Wis)](/Profession), [Ride (Dex)](/Ride), [Search (Int)](/Search), and [Swim (Str)](/Swim).
+The psychic warrior’s class skills (and the key ability for each skill) are [Autohypnosis](/Autohypnosis) (Wis), [Climb](/Climb) (Str), [Concentration](/ConcentrationPsionic) (Con), [Craft](/Craft) (Int), [Jump](/Jump) (Str), [Knowledge (psionics)](/KnowledgePsionics) (Int), [Profession](/Profession) (Wis), [Ride](/Ride) (Dex), [Search](/Search) (Int), and [Swim](/Swim) (Str).
 
 {% include skills-known.html %}
 
@@ -38,6 +36,38 @@ __Fighter Bonus Feats:__ {% include fighter-bonus-feats.html %}
 __Psionic Bonus Feats:__ {% include psionic-bonus-feats.html %}
 
 These bonus feats are in addition to the feats that a character of any class gains every three levels. A psychic warrior is not limited to fighter bonus feats and psionic feats when choosing these other feats.
+
+## Spell Slots per Day
+
+|      | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th
+| ---- | :-: | :-: | :-: | :-: | :-: | :-: | :-:
+| 1st  |  0  | --- | --- | --- | --- | --- | ---
+| 2nd  |  1  | --- | --- | --- | --- | --- | ---
+| 3rd  |  2  | --- | --- | --- | --- | --- | ---
+| 4th  |  2  |  0  | --- | --- | --- | --- | ---
+| 5th  |  2  |  1  | --- | --- | --- | --- | ---
+| 6th  |  2  |  2  | --- | --- | --- | --- | ---
+| 7th  |  3  |  2  |  0  | --- | --- | --- | ---
+| 8th  |  3  |  2  |  1  | --- | --- | --- | ---
+| 9th  |  3  |  2  |  2  | --- | --- | --- | ---
+| 10th |  3  |  3  |  2  |  0  | --- | --- | ---
+| 11th |  4  |  3  |  2  |  1  | --- | --- | ---
+| 12th |  4  |  3  |  2  |  2  | --- | --- | ---
+| 13th |  4  |  3  |  3  |  2  |  0  | --- | ---
+| 14th |  4  |  4  |  3  |  2  |  1  | --- | ---
+| 15th |  4  |  4  |  3  |  2  |  2  | --- | ---
+| 16th |  4  |  4  |  3  |  3  |  2  |  0  | ---
+| 17th |  4  |  4  |  4  |  3  |  2  |  1  | ---
+| 18th |  4  |  4  |  4  |  3  |  2  |  2  | ---
+| 19th |  4  |  4  |  4  |  3  |  3  |  2  |  0
+| 20th |  4  |  4  |  4  |  4  |  3  |  2  |  1
+       
+## Spells Known
+
+## References
+
+- [The Psychic Warrior](/PsionicClasses#psychic-warrior)
+- [The Mage Blade](/MageBlade)
 
 ## Copyright Notice
 

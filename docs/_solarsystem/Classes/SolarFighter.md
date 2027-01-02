@@ -1,5 +1,5 @@
 ---
-title:    Fighter
+title:    Fighter, Solarian
 hitdie:   10
 attack:   Good
 fort:     Good
@@ -10,7 +10,7 @@ wealth:   6d4
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-# Fighter
+# Fighter, Solarian
 
 Fighters are expert or veteran [warriors](https://en.wikipedia.org/wiki/Warrior), usually with professional training as guards, soldiers, or mercenaries.
 
