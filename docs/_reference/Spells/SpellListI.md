@@ -24,7 +24,7 @@ character levels equal to their Hit Dice.
 
 ## BARD SPELLS
 
-0-LEVEL BARD SPELLS (CANTRIPS)
+### 0-LEVEL BARD SPELLS (CANTRIPS)
 
 **Dancing Lights:** Creates torches or other lights.
 
@@ -140,13 +140,13 @@ character levels equal to their Hit Dice.
 
 **Eagle’s Splendor:** Subject gains +4 to Cha for 1 min./level.
 
-**Enthrall:** Captivates all within 100 ft. + 10 ft./level.
+[**Enthrall:**](/SpellsD-E#enthrall) Captivates all within 100 ft. + 10 ft./level.
 
 **Fox’s Cunning:** Subject gains +4 to Int for 1 min./level.
 
 **Glitterdust:** Blinds creatures, outlines invisible creatures.
 
-**Heroism:** Gives +2 on attack rolls, saves, skill checks.
+[**Heroism:**](/SpellsH-L#heroism) Gives +2 on attack rolls, saves, skill checks.
 
 **Hold Person:** Paralyzes one humanoid for 1 round/level.
 
@@ -174,7 +174,7 @@ character levels equal to their Hit Dice.
 
 **Sound Burst:** Deals 1d8 sonic damage to subjects; may stun them.
 
-**Suggestion:** Compels subject to follow stated course of action.
+[**Suggestion:**](/SpellsS#suggestion) Compels subject to follow stated course of action.
 
 **Summon Monster II:** Calls extraplanar creature to fight for you.
 
@@ -212,7 +212,7 @@ character levels equal to their Hit Dice.
 
 **Geas, Lesser:** Commands subject of 7 HD or less.
 
-**Glibness:** You gain +30 bonus on Bluff checks, and your lies can escape magical discernment.
+[**Glibness:**](/SpellsF-G#glibness) You gain +30 bonus on Bluff checks, and your lies can escape magical discernment.
 
 **Good Hope:** Subjects gain +2 on attack rolls, damage rolls, saves, and checks.
 
@@ -378,7 +378,7 @@ character levels equal to their Hit Dice.
 
 **Detect Poison:** Detects poison in one creature or object.
 
-**Guidance:** +1 on one attack roll, saving throw, or skill check.
+[**Guidance:**](/SpellsF-G#guidance) +1 on one attack roll, saving throw, or skill check.
 
 **Inflict Minor Wounds:** Touch attack, 1 point of damage.
 
@@ -390,7 +390,7 @@ character levels equal to their Hit Dice.
 
 **Read Magic:** Read scrolls and spellbooks.
 
-**Resistance:** Subject gains +1 on saving throws.
+[**Resistance:**](/SpellsP-R#resistance) Subject gains +1 on saving throws.
 
 **Virtue:** Subject gains 1 temporary hp.
 
@@ -404,7 +404,7 @@ character levels equal to their Hit Dice.
 
 **Cause Fear:** One creature of 5 HD or less flees for 1d4 rounds.
 
-**Command:** One subject obeys selected command for 1 round.
+[**Command:**](/SpellsC#command) One subject obeys selected command for 1 round.
 
 **Comprehend Languages:** You understand all spoken and written languages.
 
@@ -424,7 +424,7 @@ character levels equal to their Hit Dice.
 
 **Endure Elements:** Exist comfortably in hot or cold environments.
 
-**Entropic Shield:** Ranged attacks against you have 20% miss chance.
+[**Entropic Shield:**](/SpellsD-E#entropic-shield) Ranged attacks against you have 20% miss chance.
 
 **Hide from Undead:** Undead can’t perceive one subject/level.
 
@@ -440,7 +440,7 @@ character levels equal to their Hit Dice.
 
 **Remove Fear:** Suppresses fear or gives +4 on saves against fear for one subject + one per four levels.
 
-**Sanctuary:** Opponents can’t attack you, and you can’t attack.
+[**Sanctuary:**](/SpellsS#sanctuary) Opponents can’t attack you, and you can’t attack.
 
 **Shield of Faith:** Aura grants +2 or higher deflection bonus.
 
@@ -458,7 +458,7 @@ character levels equal to their Hit Dice.
 
 **Bull’s Strength:** Subject gains +4 to Str for 1 min./level.
 
-**Calm Emotions:** Calms creatures, negating emotion effects.
+[**Calm Emotions:**](/SpellsC#calm-emotions) Calms creatures, negating emotion effects.
 
 **Consecrate <sup>M</sup>:** Fills area with positive energy, making undead weaker.
 
@@ -466,7 +466,7 @@ character levels equal to their Hit Dice.
 
 **Darkness:** 20-ft. radius of supernatural shadow.
 
-**Death Knell:** Kills dying creature; you gain 1d8 temporary hp, +2 to Str, and +1 level.
+[**Death Knell:**](/SpellsD-E#death-knell) Kills dying creature; you gain 1d8 temporary hp, +2 to Str, and +1 level.
 
 **Delay Poison:** Stops poison from harming subject for 1 hour/level.
 
@@ -590,7 +590,7 @@ character levels equal to their Hit Dice.
 
 **Discern Lies:** Reveals deliberate falsehoods.
 
-**Dismissal:** Forces a creature to return to native plane.
+[**Dismissal:**](/SpellsD-E#dismissal) Forces a creature to return to native plane.
 
 **Divination <sup>M</sup>:** Provides useful advice for specific proposed actions.
 
@@ -600,7 +600,7 @@ character levels equal to their Hit Dice.
 
 **Giant Vermin:** Turns centipedes, scorpions, or spiders into giant vermin.
 
-**Imbue with Spell Ability:** Transfer spells to subject.
+[**Imbue with Spell Ability:**](/SpellsH-L#imbue-with-spell-ability) Transfer spells to subject.
 
 **Inflict Critical Wounds:** Touch attack, 4d8 damage +1/level (max +20).
 
@@ -608,7 +608,7 @@ character levels equal to their Hit Dice.
 
 **Neutralize Poison:** Immunizes subject against poison, detoxifies venom in or on subject.
 
-**Planar Ally, Lesser <sup>X</sup>:** Exchange services with a 6 HD extraplanar creature.
+[**Planar Ally, Lesser <sup>X</sup>:**](/SpellsP-R#planar-ally-lesser) Exchange services with a 6 HD extraplanar creature.
 
 **Poison:** Touch deals 1d10 Con damage, repeats in 1 min.
 
@@ -632,7 +632,7 @@ character levels equal to their Hit Dice.
 
 **Command, Greater:** As *command,* but affects one subject/level.
 
-**Commune <sup>X</sup>:** Deity answers one yes-or-no question/level.
+[**Commune <sup>X</sup>:**](/SpellsC#commune) Deity answers one yes-or-no question/level.
 
 **Cure Light Wounds, Mass:** Cures 1d8 damage +1/level for many creatures.
 
@@ -642,13 +642,13 @@ character levels equal to their Hit Dice.
 
 **Flame Strike:** Smite foes with divine fire (1d6/level damage).
 
-**Hallow <sup>M</sup>:** Designates location as holy.
+[**Hallow <sup>M</sup>:**](/SpellsH-L#hallow) Designates location as holy.
 
 **Inflict Light Wounds, Mass:** Deals 1d8 damage +1/level to many creatures.
 
 **Insect Plague:** Locust swarms attack creatures.
 
-**Mark of Justice:** Designates action that will trigger *curse *on subject.
+[**Mark of Justice:**](/SpellsM-O#mark-of-justice) Designates action that will trigger *curse* on subject.
 
 **Plane Shift <sup>F</sup>:** As many as eight subjects travel to another plane.
 

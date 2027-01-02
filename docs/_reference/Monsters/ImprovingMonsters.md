@@ -50,130 +50,128 @@ As its Hit Dice increase, a creature’s attack bonuses and saving throw modifie
 Note that if a creature acquires a character class, it improves according to its class, not its type.
 
 <table>
-  <tr>
-    <th colspan=5>Table: Creature Improvement by Type</th>
-  </tr>
-  <tr>
-    <td></td>
-    <th>Hit Die</th>
-    <th>Attack Bonus</th>
-    <th>Good Saving Throws</th>
-    <th>Skill Points*</th>
-  </tr>
-  <tr>
-    <td>Aberration</td>
-    <td>d8</td>
-    <td>HD x3/4 (as cleric)</td>
-    <td>Will</td>
-    <td>2 + Int mod per HD</td>
-  </tr>
-  <tr>
-    <td>Animal</td>
-    <td>d8</td>
-    <td>HD x3/4 (as cleric)</td>
-    <td>Fort, Ref (and sometimes Will)</td>
-    <td>2 + Int mod per HD</td>
-  </tr>
-  <tr>
-    <td>Construct</td>
-    <td>d10</td>
-    <td>HD x3/4 (as cleric)</td>
-    <td>—</td>
-    <td>2 + Int mod per HD**</td>
-  </tr>
-  <tr>
-    <td>Dragon</td>
-    <td>d12</td>
-    <td>HD (as fighter)</td>
-    <td>Fort, Ref, Will</td>
-    <td>6 + Int mod per HD</td>
-  </tr>
-  <tr>
-    <td>Elemental</td>
-    <td>d8</td>
-    <td>HD x3/4 (as cleric)</td>
-    <td>Ref (Air, Fire), or Fort (Earth, Water)</td>
-    <td>2 + Int mod per HD</td>
-  </tr>
-  <tr>
-    <td>Fey</td>
-    <td>d6</td>
-    <td>HD x1/2 (as wizard)</td>
-    <td>Ref, Will</td>
-    <td>6 + Int mod per HD</td>
-  </tr>
-  <tr>
-    <td>Giant</td>
-    <td>d8</td>
-    <td>HD x3/4 (as cleric)</td>
-    <td>Fort</td>
-    <td>2 + Int mod per HD</td>
-  </tr>
-  <tr>
-    <td>Humanoid</td>
-    <td>d8</td>
-    <td>HD x3/4 (as cleric)</td>
-    <td>Varies (any one)</td>
-    <td>2 + Int mod per HD</td>
-  </tr>
-  <tr>
-    <td>Magical beast</td>
-    <td>d10</td>
-    <td>HD (as fighter)</td>
-    <td>Fort, Ref</td>
-    <td>2 + Int mod per HD</td>
-  </tr>
-  <tr>
-    <td>Monstrous humanoid</td>
-    <td>d8</td>
-    <td>HD (as fighter)</td>
-    <td>Ref, Will</td>
-    <td>2 + Int mod per HD</td>
-  </tr>
-  <tr>
-    <td>Ooze</td>
-    <td>d10</td>
-    <td>HD x3/4 (as cleric)</td>
-    <td>—</td>
-    <td>2 + Int mod per HD**</td>
-  </tr>
-  <tr>
-    <td>Outsider</td>
-    <td>d8</td>
-    <td>HD (as fighter)</td>
-    <td>Fort, Ref, Will</td>
-    <td>8 + Int mod per HD</td>
-  </tr>
-  <tr>
-    <td>Plant</td>
-    <td>d8</td>
-    <td>HD x3/4 (as cleric)</td>
-    <td>Fort</td>
-    <td>2 + Int mod per HD**</td>
-  </tr>
-  <tr>
-    <td>Undead</td>
-    <td>d12</td>
-    <td>HD x1/2 (as wizard)</td>
-    <td>Will</td>
-    <td>4 + Int mod per HD**</td>
-  </tr>
-  <tr>
-    <td>Vermin</td>
-    <td>d8</td>
-    <td>HD x3/4 (as cleric)</td>
-    <td>Fort</td>
-    <td>2 + Int mod per HD**</td>
-  </tr>
-  <tr>
-    <td colspan=5>All types have a number of feats equal to 1 + 1 per 3 Hit Dice.</td>
-  </tr>
-  <tr>
-    <td colspan=5>* As long as a creature has an Intelligence of at least 1, it gains a minimum of 1 skill point per Hit Die.</td>
-  </tr>
-  <tr>
-    <td colspan=5>** Creatures with an Intelligence score of “—” gain no skill points or feats.</td>
-  </tr>
+  <caption id="table-creature-improvement-by-type">Table: Creature Improvement by Type</caption>
+    <tr>
+      <td></td>
+      <th>Hit Die</th>
+      <th>Attack Bonus</th>
+      <th>Good Saving Throws</th>
+      <th>Skill Points*</th>
+    </tr>
+    <tr>
+      <td>Aberration</td>
+      <td>d8</td>
+      <td>HD x3/4 (as cleric)</td>
+      <td>Will</td>
+      <td>2 + Int mod per HD</td>
+    </tr>
+    <tr>
+      <td>Animal</td>
+      <td>d8</td>
+      <td>HD x3/4 (as cleric)</td>
+      <td>Fort, Ref (and sometimes Will)</td>
+      <td>2 + Int mod per HD</td>
+    </tr>
+    <tr>
+      <td>Construct</td>
+      <td>d10</td>
+      <td>HD x3/4 (as cleric)</td>
+      <td>—</td>
+      <td>2 + Int mod per HD**</td>
+    </tr>
+    <tr>
+      <td>Dragon</td>
+      <td>d12</td>
+      <td>HD (as fighter)</td>
+      <td>Fort, Ref, Will</td>
+      <td>6 + Int mod per HD</td>
+    </tr>
+    <tr>
+      <td>Elemental</td>
+      <td>d8</td>
+      <td>HD x3/4 (as cleric)</td>
+      <td>Ref (Air, Fire), or Fort (Earth, Water)</td>
+      <td>2 + Int mod per HD</td>
+    </tr>
+    <tr>
+      <td>Fey</td>
+      <td>d6</td>
+      <td>HD x1/2 (as wizard)</td>
+      <td>Ref, Will</td>
+      <td>6 + Int mod per HD</td>
+    </tr>
+    <tr>
+      <td>Giant</td>
+      <td>d8</td>
+      <td>HD x3/4 (as cleric)</td>
+      <td>Fort</td>
+      <td>2 + Int mod per HD</td>
+    </tr>
+    <tr>
+      <td>Humanoid</td>
+      <td>d8</td>
+      <td>HD x3/4 (as cleric)</td>
+      <td>Varies (any one)</td>
+      <td>2 + Int mod per HD</td>
+    </tr>
+    <tr>
+      <td>Magical beast</td>
+      <td>d10</td>
+      <td>HD (as fighter)</td>
+      <td>Fort, Ref</td>
+      <td>2 + Int mod per HD</td>
+    </tr>
+    <tr>
+      <td>Monstrous humanoid</td>
+      <td>d8</td>
+      <td>HD (as fighter)</td>
+      <td>Ref, Will</td>
+      <td>2 + Int mod per HD</td>
+    </tr>
+    <tr>
+      <td>Ooze</td>
+      <td>d10</td>
+      <td>HD x3/4 (as cleric)</td>
+      <td>—</td>
+      <td>2 + Int mod per HD**</td>
+    </tr>
+    <tr>
+      <td>Outsider</td>
+      <td>d8</td>
+      <td>HD (as fighter)</td>
+      <td>Fort, Ref, Will</td>
+      <td>8 + Int mod per HD</td>
+    </tr>
+    <tr>
+      <td>Plant</td>
+      <td>d8</td>
+      <td>HD x3/4 (as cleric)</td>
+      <td>Fort</td>
+      <td>2 + Int mod per HD**</td>
+    </tr>
+    <tr>
+      <td>Undead</td>
+      <td>d12</td>
+      <td>HD x1/2 (as wizard)</td>
+      <td>Will</td>
+      <td>4 + Int mod per HD**</td>
+    </tr>
+    <tr>
+      <td>Vermin</td>
+      <td>d8</td>
+      <td>HD x3/4 (as cleric)</td>
+      <td>Fort</td>
+      <td>2 + Int mod per HD**</td>
+    </tr>
+    <tr>
+      <td colspan=5>All types have a number of feats equal to 1 + 1 per 3 Hit Dice.</td>
+    </tr>
+    <tr>
+      <td colspan=5>* As long as a creature has an Intelligence of at least 1, it gains a minimum of 1 skill point per Hit Die.</td>
+    </tr>
+    <tr>
+      <td colspan=5>** Creatures with an Intelligence score of “—” gain no skill points or feats.</td>
+    </tr>
 </table>
 
 ### SIZE INCREASES
@@ -183,138 +181,134 @@ A creature may become larger when its Hit Dice are increased (the new size is no
 A size increase affects any special ability the creature has that is affected by size. Increased size also affects a creature’s ability scores, AC, attack bonuses, and damage values as indicated on the tables below.
 
 <table>
-  <tr>
-    <th colspan=7>Table: Changes to Statistics by Size</th>
-  </tr>
-  <tr>
-    <th>Old Size*</th>
-    <th>New Size</th>
-    <th>Str</th>
-    <th>Dex</th>
-    <th>Con</th>
-    <th>Natural Armor</th>
-    <th>AC/ Attack</th>
-  </tr>
-  <tr>
-    <td>Fine</td>
-    <td>Diminutive</td>
-    <td>Same</td>
-    <td>–2</td>
-    <td>Same</td>
-    <td>Same</td>
-    <td>–4</td>
-  </tr>
-  <tr>
-    <td>Diminutive</td>
-    <td>Tiny</td>
-    <td>2</td>
-    <td>–2</td>
-    <td>Same</td>
-    <td>Same</td>
-    <td>–2</td>
-  </tr>
-  <tr>
-    <td>Tiny</td>
-    <td>Small</td>
-    <td>4</td>
-    <td>–2</td>
-    <td>Same</td>
-    <td>Same</td>
-    <td>–1</td>
-  </tr>
-  <tr>
-    <td>Small</td>
-    <td>Medium</td>
-    <td>4</td>
-    <td>–2</td>
-    <td>2</td>
-    <td>Same</td>
-    <td>–1</td>
-  </tr>
-  <tr>
-    <td>Medium</td>
-    <td>Large</td>
-    <td>8</td>
-    <td>–2</td>
-    <td>4</td>
-    <td>2</td>
-    <td>–1</td>
-  </tr>
-  <tr>
-    <td>Large</td>
-    <td>Huge</td>
-    <td>8</td>
-    <td>–2</td>
-    <td>4</td>
-    <td>3</td>
-    <td>–1</td>
-  </tr>
-  <tr>
-    <td>Huge</td>
-    <td>Gargantuan</td>
-    <td>8</td>
-    <td>Same</td>
-    <td>4</td>
-    <td>4</td>
-    <td>–2</td>
-  </tr>
-  <tr>
-    <td>Gargantuan</td>
-    <td>Colossal</td>
-    <td>8</td>
-    <td>Same</td>
-    <td>4</td>
-    <td>5</td>
-    <td>–4</td>
-  </tr>
-  <tr>
-    <td colspan=7>* Repeat the adjustment if the creature moves up more than one size.</td>
-  </tr>
+  <caption id="table-changes-to-statistics-by-size">Table: Changes to Statistics by Size</caption>
+    <tr>
+      <th>Old Size*</th>
+      <th>New Size</th>
+      <th>Str</th>
+      <th>Dex</th>
+      <th>Con</th>
+      <th>Natural Armor</th>
+      <th>AC/ Attack</th>
+    </tr>
+    <tr>
+      <td>Fine</td>
+      <td>Diminutive</td>
+      <td>Same</td>
+      <td>–2</td>
+      <td>Same</td>
+      <td>Same</td>
+      <td>–4</td>
+    </tr>
+    <tr>
+      <td>Diminutive</td>
+      <td>Tiny</td>
+      <td>2</td>
+      <td>–2</td>
+      <td>Same</td>
+      <td>Same</td>
+      <td>–2</td>
+    </tr>
+    <tr>
+      <td>Tiny</td>
+      <td>Small</td>
+      <td>4</td>
+      <td>–2</td>
+      <td>Same</td>
+      <td>Same</td>
+      <td>–1</td>
+    </tr>
+    <tr>
+      <td>Small</td>
+      <td>Medium</td>
+      <td>4</td>
+      <td>–2</td>
+      <td>2</td>
+      <td>Same</td>
+      <td>–1</td>
+    </tr>
+    <tr>
+      <td>Medium</td>
+      <td>Large</td>
+      <td>8</td>
+      <td>–2</td>
+      <td>4</td>
+      <td>2</td>
+      <td>–1</td>
+    </tr>
+    <tr>
+      <td>Large</td>
+      <td>Huge</td>
+      <td>8</td>
+      <td>–2</td>
+      <td>4</td>
+      <td>3</td>
+      <td>–1</td>
+    </tr>
+    <tr>
+      <td>Huge</td>
+      <td>Gargantuan</td>
+      <td>8</td>
+      <td>Same</td>
+      <td>4</td>
+      <td>4</td>
+      <td>–2</td>
+    </tr>
+    <tr>
+      <td>Gargantuan</td>
+      <td>Colossal</td>
+      <td>8</td>
+      <td>Same</td>
+      <td>4</td>
+      <td>5</td>
+      <td>–4</td>
+    </tr>
+    <tr>
+      <td colspan=7>* Repeat the adjustment if the creature moves up more than one size.</td>
+    </tr>
 </table>
 
 <table>
-  <tr>
-    <th colspan=2>Table: Increased Damage By Size</th>
-  </tr>
-  <tr>
-    <th>Old Damage (Each)*</th>
-    <th>New Damage</th>
-  </tr>
-  <tr>
-    <td>1d2</td>
-    <td>1d3</td>
-  </tr>
-  <tr>
-    <td>1d3</td>
-    <td>1d4</td>
-  </tr>
-  <tr>
-    <td>1d4</td>
-    <td>1d6</td>
-  </tr>
-  <tr>
-    <td>1d6</td>
-    <td>1d8</td>
-  </tr>
-  <tr>
-    <td>1d8</td>
-    <td>2d6</td>
-  </tr>
-  <tr>
-    <td>1d10</td>
-    <td>2d8</td>
-  </tr>
-  <tr>
-    <td>2d6</td>
-    <td>3d6</td>
-  </tr>
-  <tr>
-    <td>2d8</td>
-    <td>3d8</td>
-  </tr>
-  <tr>
-    <td colspan=2>* Repeat the adjustment if the creature moves up more than one size category.</td>
-  </tr>
+  <caption id="table-increased-damage-by-size">Table: Increased Damage By Size</caption>
+    <tr>
+      <th>Old Damage (Each)*</th>
+      <th>New Damage</th>
+    </tr>
+    <tr>
+      <td>1d2</td>
+      <td>1d3</td>
+    </tr>
+    <tr>
+      <td>1d3</td>
+      <td>1d4</td>
+    </tr>
+    <tr>
+      <td>1d4</td>
+      <td>1d6</td>
+    </tr>
+    <tr>
+      <td>1d6</td>
+      <td>1d8</td>
+    </tr>
+    <tr>
+      <td>1d8</td>
+      <td>2d6</td>
+    </tr>
+    <tr>
+      <td>1d10</td>
+      <td>2d8</td>
+    </tr>
+    <tr>
+      <td>2d6</td>
+      <td>3d6</td>
+    </tr>
+    <tr>
+      <td>2d8</td>
+      <td>3d8</td>
+    </tr>
+    <tr>
+      <td colspan=2>* Repeat the adjustment if the creature moves up more than one size category.</td>
+    </tr>
 </table>
 
 ## TEMPLATES
@@ -420,56 +414,54 @@ Levels in NPC classes are always treated as nonassociated.
 When you improve a monster by adding Hit Dice, use Table: Improved Monster CR Increase to determine the effect on the creature’s CR. Keep in mind that many monsters that advance by adding Hit Dice also increase in size. Do not stack this CR increase with any increase from class levels. In general, once you’ve doubled a creature’s CR, you should closely watch any additional increases in its abilities. Adding Hit Dice to a creature improves several of its abilities, and radical increases might not follow this progression indefinitely. Compare the monster’s improved attack bonus, saving throw bonuses, and any DCs of its special abilities from the HD increase to typical characters of the appropriate level and adjust the CR accordingly.
 
 <table>
-  <tr>
-    <th colspan=2>Table: Improved Monster CR Increase</th>
-  </tr>
-  <tr>
-    <th>Creature’s Original Type</th>
-    <th>CR Increase</th>
-  </tr>
-  <tr>
-    <td>Aberration, construct, elemental, fey, giant, humanoid, ooze, plant, undead, vermin</td>
-    <td>+1 per 4 HD added</td>
-  </tr>
-  <tr>
-    <td>Animal, magical beast, monstrous humanoid</td>
-    <td>+1 per 3 HD added</td>
-  </tr>
-  <tr>
-    <td>Dragon, outsider, nonassociated class levels</td>
-    <td>+1 per 2 HD or 2 levels added</td>
-  </tr>
-  <tr>
-    <td>Directly associated class levels</td>
-    <td>+1 per level added</td>
-  </tr>
-  <tr>
-    <th>Other Modifiers:</th>
-    <th>CR Increase</th>
-  </tr>
-  <tr>
-    <td>Size increased to Large or larger</td>
-    <td>+1 to CR</td>
-  </tr>
-  <tr>
-    <td>Monster’s ability scores based on elite array*</td>
-    <td>+1 to CR</td>
-  </tr>
-  <tr>
-    <td>Monster possesses special attacks or qualities that significantly improve combat effectiveness</td>
-    <td>+2 to CR</td>
-  </tr>
-  <tr>
-    <td>Monster possesses special attacks or qualities that improve combat effectiveness in a minor way</td>
-    <td>+1 to CR</td>
-  </tr>
-  <tr>
-    <td>Template added</td>
-    <td>+ template CR modifier</td>
-  </tr>
-  <tr>
-    <td colspan=2>* Do not apply this increase if you advance a monster by class levels. (Monsters advanced by class levels are assumed to use the elite array.)</td>
-  </tr>
+  <caption id="table-improved-monster-cr-increase">Table: Improved Monster CR Increase</caption>
+    <tr>
+      <th>Creature’s Original Type</th>
+      <th>CR Increase</th>
+    </tr>
+    <tr>
+      <td>Aberration, construct, elemental, fey, giant, humanoid, ooze, plant, undead, vermin</td>
+      <td>+1 per 4 HD added</td>
+    </tr>
+    <tr>
+      <td>Animal, magical beast, monstrous humanoid</td>
+      <td>+1 per 3 HD added</td>
+    </tr>
+    <tr>
+      <td>Dragon, outsider, nonassociated class levels</td>
+      <td>+1 per 2 HD or 2 levels added</td>
+    </tr>
+    <tr>
+      <td>Directly associated class levels</td>
+      <td>+1 per level added</td>
+    </tr>
+    <tr>
+      <th>Other Modifiers:</th>
+      <th>CR Increase</th>
+    </tr>
+    <tr>
+      <td>Size increased to Large or larger</td>
+      <td>+1 to CR</td>
+    </tr>
+    <tr>
+      <td>Monster’s ability scores based on elite array*</td>
+      <td>+1 to CR</td>
+    </tr>
+    <tr>
+      <td>Monster possesses special attacks or qualities that significantly improve combat effectiveness</td>
+      <td>+2 to CR</td>
+    </tr>
+    <tr>
+      <td>Monster possesses special attacks or qualities that improve combat effectiveness in a minor way</td>
+      <td>+1 to CR</td>
+    </tr>
+    <tr>
+      <td>Template added</td>
+      <td>+ template CR modifier</td>
+    </tr>
+    <tr>
+      <td colspan=2>* Do not apply this increase if you advance a monster by class levels. (Monsters advanced by class levels are assumed to use the elite array.)</td>
+    </tr>
 </table>
 
 ### INCREASING SIZE

@@ -48,9 +48,7 @@ To make a skill check, roll 1d20 and add your character's skill modifier for tha
 Some checks are made against a Difficulty Class (DC). The DC is a number (set using the skill rules as a guideline) that you must score as a result on your skill check in order to succeed.
 
 <table>
-  <tr>
-    <th colspan=2>Table: Difficulty Class Examples</th>
-  </tr>
+  <caption id="table-difficulty-class-examples">Table: Difficulty Class Examples</caption>
   <tr>
     <th>Difficulty (DC)</th>
     <th>Example (Skill Used)</th>
@@ -94,10 +92,8 @@ Some checks are made against a Difficulty Class (DC). The DC is a number (set us
 An opposed check is a check whose success or failure is determined by comparing the check result to another character's check result. In an opposed check, the higher result succeeds, while the lower result fails. In case of a tie, the higher skill modifier wins. If these scores are the same, roll again to break the tie.
 
 <table>
+  <caption id="table-example-opposed-checks">Table: Example Opposed Checks</caption>
   <thead>
-    <tr>
-      <th colspan=3>Table: Example Opposed Checks</th>
-    </tr>
     <tr>
       <th>Task</th>
       <th>Skill (Key Ability)</th>

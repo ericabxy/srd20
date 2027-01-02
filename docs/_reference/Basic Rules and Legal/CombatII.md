@@ -21,91 +21,73 @@ Your speed is determined by your race and your armor (see Table: Tactical Speed)
 
 **Encumbrance:** A character encumbered by carrying a large amount of gear, treasure, or fallen comrades may move slower than normal.
 
-**Hampered Movement:** Difficult terrain, obstacles, or poor visibility
-can hamper movement.
+**Hampered Movement:** Difficult terrain, obstacles, or poor visibility can hamper movement.
 
-**Movement in Combat:** Generally, you can move your speed in a round
-and still do something (take a move action and a standard action).
+**Movement in Combat:** Generally, you can move your speed in a round and still do something (take a move action and a standard action).
 
-If you do nothing but move (that is, if you use both of your actions in
-a round to move your speed), you can move double your speed.
+If you do nothing but move (that is, if you use both of your actions in a round to move your speed), you can move double your speed.
 
-If you spend the entire round running, you can move quadruple your
-speed. If you do something that requires a full round you can only take
-a 5-foot step.
+If you spend the entire round running, you can move quadruple your speed. If you do something that requires a full round you can only take a 5-foot step.
 
-**Bonuses to Speed:** A barbarian has a +10 foot bonus to his speed
-(unless he's wearing heavy armor). Experienced monks also have higher
-speed (unless they're wearing armor of any sort). In addition, many
-spells and magic items can affect a character's speed. Always apply any
-modifiers to a character's speed before adjusting the character's speed
-based on armor or encumbrance, and remember that multiple bonuses of the
-same type to a character's speed don't stack.
+**Bonuses to Speed:** A barbarian has a +10 foot bonus to his speed (unless he's wearing heavy armor). Experienced monks also have higher speed (unless they're wearing armor of any sort). In addition, many spells and magic items can affect a character's speed. Always apply any modifiers to a character's speed before adjusting the character's speed based on armor or encumbrance, and remember that multiple bonuses of the same type to a character's speed don't stack.
 
-  ---------------------------------------------- --------------------------------------------------------- -------------------------------------------------------
-  **Table: Tactical Speed**                                                                  
-                                                                                                           
-  **Race **                        **No Armor or [Light Armor**   **Medium or[ Heavy Armor**
-  [Human, elf, half-elf, half-orc   [30 ft.(6 squares)                           [20 ft.(4 squares)
-  [Dwarf                            [20 ft.(4 squares)                           [20 ft.(4 squares)
-                                                                                                           
-  [Halfling, gnome                  [20 ft.(4 squares)                           [15 ft.(3 squares)
-                                                                                                           
-  ---------------------------------------------- --------------------------------------------------------- -------------------------------------------------------
+<table>
+  <caption id="table-tactical-speed">Table: Tactical Speed</caption>
+  <thead>
+    <tr>
+      <th>Race</th>
+      <th>No Armor or Light Armor</th>
+      <th>Medium or Heavy Armor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Human, elf, half-elf, half-orc</td>
+      <td>30 ft.(6 squares)</td>
+      <td>20 ft.(4 squares)</td>
+    </tr>
+    <tr>
+      <td>Dwarf</td>
+      <td>20 ft.(4 squares)</td>
+      <td>20 ft.(4 squares)</td>
+    </tr>
+    <tr>
+      <td>Halfling, gnome</td>
+      <td>20 ft.(4 squares)</td>
+      <td>15 ft.(3 squares)</td>
+    </tr>
+  </tbody>
+</table>
 
 #### Measuring Distance
 
-**Diagonals:** When measuring distance, the first diagonal counts as 1
-square, the second counts as 2 squares, the third counts as 1, the
-fourth as 2, and so on.
+**Diagonals:** When measuring distance, the first diagonal counts as 1 square, the second counts as 2 squares, the third counts as 1, the fourth as 2, and so on.
 
-You can't move diagonally past a corner (even by taking a 5-foot step).
-You can move diagonally past a creature, even an opponent.
+You can't move diagonally past a corner (even by taking a 5-foot step). You can move diagonally past a creature, even an opponent.
 
-You can also move diagonally past other impassable obstacles, such as
-pits.
+You can also move diagonally past other impassable obstacles, such as pits.
 
-**Closest Creature:** When it's important to determine the closest
-square or creature to a location, if two squares or creatures are
-equally close, randomly determine which one counts as closest by rolling
-a die.
+**Closest Creature:** When it's important to determine the closest square or creature to a location, if two squares or creatures are equally close, randomly determine which one counts as closest by rolling a die.
 
 #### Moving through a Square
 
-**Friend:** You can move through a square occupied by a friendly
-character, unless you are charging. When you move through a square
-occupied by a friendly character, that character doesn't provide you
-with cover.
+**Friend:** You can move through a square occupied by a friendly character, unless you are charging. When you move through a square occupied by a friendly character, that character doesn't provide you with cover.
 
-**Opponent:** You can't move through a square occupied by an opponent,
-unless the opponent is helpless. You can move through a square occupied
-by a helpless opponent without penalty. (Some creatures, particularly
-very large ones, may present an obstacle even when helpless. In such
-cases, each square you move through counts as 2 squares.)
+**Opponent:** You can't move through a square occupied by an opponent, unless the opponent is helpless. You can move through a square occupied by a helpless opponent without penalty. (Some creatures, particularly very large ones, may present an obstacle even when helpless. In such cases, each square you move through counts as 2 squares.)
 
-**Ending Your Movement:** You can't end your movement in the same square
-as another creature unless it is helpless.
+**Ending Your Movement:** You can't end your movement in the same square as another creature unless it is helpless.
 
-**Overrun:** During your movement you can attempt to move through a
-square occupied by an opponent.
+**Overrun:** During your movement you can attempt to move through a square occupied by an opponent.
 
-**Tumbling:** A trained character can attempt to tumble through a square
-occupied by an opponent (see the Tumble skill).
+**Tumbling:** A trained character can attempt to tumble through a square occupied by an opponent (see the Tumble skill).
 
-**Very Small Creature:** A Fine, Diminutive, or Tiny creature can move
-into or through an occupied square. The creature provokes attacks of
-opportunity when doing so.
+**Very Small Creature:** A Fine, Diminutive, or Tiny creature can move into or through an occupied square. The creature provokes attacks of opportunity when doing so.
 
-**Square Occupied by Creature Three Sizes Larger or Smaller:** Any
-creature can move through a square occupied by a creature three size
-categories larger than it is.
+**Square Occupied by Creature Three Sizes Larger or Smaller:** Any creature can move through a square occupied by a creature three size categories larger than it is.
 
-A big creature can move through a square occupied by a creature three
-size categories smaller than it is.
+A big creature can move through a square occupied by a creature three size categories smaller than it is.
 
-**Designated Exceptions:** Some creatures break the above rules. A
-creature that completely fills the squares it occupies cannot be moved
-past, even with the Tumble skill or similar special abilities.
+**Designated Exceptions:** Some creatures break the above rules. A creature that completely fills the squares it occupies cannot be moved past, even with the Tumble skill or similar special abilities.
 
 #### Terrain and Obstacles
 
@@ -133,434 +115,389 @@ To squeeze through or into a space less than half your space's width, you must u
 
 These rules cover special movement situations.
 
-**Accidentally Ending Movement in an Illegal Space:** Sometimes a
-character ends its movement while moving through a space where it's not
-allowed to stop. When that happens, put your miniature in the last legal
-position you occupied, or the closest legal position, if there's a legal
-position that's closer.
+**Accidentally Ending Movement in an Illegal Space:** Sometimes a character ends its movement while moving through a space where it's not allowed to stop. When that happens, put your miniature in the last legal position you occupied, or the closest legal position, if there's a legal position that's closer.
 
-**Double Movement Cost:** When your movement is hampered in some way,
-your movement usually costs double. For example, each square of movement
-through difficult terrain counts as 2 squares, and each diagonal move
-through such terrain counts as 3 squares (just as two diagonal moves
-normally do).
+**Double Movement Cost:** When your movement is hampered in some way, your movement usually costs double. For example, each square of movement through difficult terrain counts as 2 squares, and each diagonal move through such terrain counts as 3 squares (just as two diagonal moves normally do).
 
-If movement cost is doubled twice, then each square counts as 4 squares
-(or as 6 squares if moving diagonally). If movement cost is doubled
-three times, then each square counts as 8 squares (12 if diagonal) and
-so on. This is an exception to the general rule that two doublings are
-equivalent to a tripling.
+If movement cost is doubled twice, then each square counts as 4 squares (or as 6 squares if moving diagonally). If movement cost is doubled three times, then each square counts as 8 squares (12 if diagonal) and so on. This is an exception to the general rule that two doublings are equivalent to a tripling.
 
-**Minimum Movement:** Despite penalties to movement, you can take a
-full-round action to move 5 feet (1 square) in any direction, even
-diagonally. (This rule doesn't allow you to move through impassable
-terrain or to move when all movement is prohibited.) Such movement
-provokes attacks of opportunity as normal (despite the distance covered,
-this move isn't a 5-foot step).
+**Minimum Movement:** Despite penalties to movement, you can take a full-round action to move 5 feet (1 square) in any direction, even diagonally. (This rule doesn't allow you to move through impassable terrain or to move when all movement is prohibited.) Such movement provokes attacks of opportunity as normal (despite the distance covered, this move isn't a 5-foot step).
 
 ### BIG AND LITTLE CREATURES IN COMBAT
 
-Creatures smaller than Small or larger than Medium have special rules
-relating to position.
+Creatures smaller than Small or larger than Medium have special rules relating to position.
 
-**Tiny, Diminutive, and Fine Creatures:** Very small creatures take up
-less than 1 square of space. This means that more than one such creature
-can fit into a single square. A Tiny creature typically occupies a space
-only 2-1/2 feet across, so four can fit into a single square.
-Twenty-five Diminutive creatures or 100 Fine creatures can fit into a
-single square. Creatures that take up less than 1 square of space
-typically have a natural reach of 0 feet, meaning they can't reach into
-adjacent squares. They must enter an opponent's square to attack in
-melee. This provokes an attack of opportunity from the opponent. You can
-attack into your own square if you need to, so you can attack such
-creatures normally. Since they have no natural reach, they do not
-threaten the squares around them. You can move past them without
-provoking attacks of opportunity. They also can't flank an enemy.
+**Tiny, Diminutive, and Fine Creatures:** Very small creatures take up less than 1 square of space. This means that more than one such creature can fit into a single square. A Tiny creature typically occupies a space only 2-1/2 feet across, so four can fit into a single square. Twenty-five Diminutive creatures or 100 Fine creatures can fit into a single square. Creatures that take up less than 1 square of space typically have a natural reach of 0 feet, meaning they can't reach into adjacent squares. They must enter an opponent's square to attack in melee. This provokes an attack of opportunity from the opponent. You can attack into your own square if you need to, so you can attack such creatures normally. Since they have no natural reach, they do not threaten the squares around them. You can move past them without provoking attacks of opportunity. They also can't flank an enemy.
 
-**Large, Huge, Gargantuan, and Colossal Creatures:** Very large
-creatures take up more than 1 square.
+**Large, Huge, Gargantuan, and Colossal Creatures:** Very large creatures take up more than 1 square.
 
-Creatures that take up more than 1 square typically have a natural reach
-of 10 feet or more, meaning that they can reach targets even if they
-aren't in adjacent squares.
+Creatures that take up more than 1 square typically have a natural reach of 10 feet or more, meaning that they can reach targets even if they aren't in adjacent squares.
 
-Unlike when someone uses a reach weapon, a creature with greater than
-normal natural reach (more than 5 feet) still threatens squares adjacent
-to it. A creature with greater than normal natural reach usually gets an
-attack of opportunity against you if you approach it, because you must
-enter and move within the range of its reach before you can attack it.
-(This attack of opportunity is not provoked if you take a 5-foot step.)
+Unlike when someone uses a reach weapon, a creature with greater than normal natural reach (more than 5 feet) still threatens squares adjacent to it. A creature with greater than normal natural reach usually gets an attack of opportunity against you if you approach it, because you must enter and move within the range of its reach before you can attack it. (This attack of opportunity is not provoked if you take a 5-foot step.)
 
-Large or larger creatures using reach weapons can strike up to double
-their natural reach but can't strike at their natural reach or less.
+Large or larger creatures using reach weapons can strike up to double their natural reach but can't strike at their natural reach or less.
 
-  ------------------------------------------------------------------------------------------------------ ------------------------------------------ --------------------------------------------------
-  **Table: Creature Size and Scale**                                                                                                  
-                                                                                                                                                    
-  **Creature Size**                                                                        **Space^[1^**   **Natural Reach^[1^**
-  [Fine                                                                                     [1/2 ft.                      [0
-  [Diminutive                                                                               [1 ft.                        [0
-  [Tiny                                                                                     [2-1/2 ft.                    [0
-  [Small                                                                                    [5 ft.                        [5 ft.
-  [Medium                                                                                   [5 ft.                        [5 ft.
-  [Large (tall)                                                                             [10 ft.                       [10 ft.
-  [Large (long)                                                                             [10 ft.                       [5 ft.
-  [Huge (tall)                                                                              [15 ft.                       [15 ft.
-  [Huge (long)                                                                              [15 ft.                       [10 ft.
-  [Gargantuan (tall)                                                                        [20 ft.                       [20 ft.
-  [Gargantuan (long)                                                                        [20 ft.                       [15 ft.
-  [Colossal (tall)                                                                          [30 ft.                       [30 ft.
-  [Colossal (long)                                                                          [30 ft.                       [20 ft.
-                                                                                                                                                    
-  [1 These values are typical for creatures of the indicated size. Some exceptions exist.                                              
-                                                                                                                                                    
-  ------------------------------------------------------------------------------------------------------ ------------------------------------------ --------------------------------------------------
+<table>
+  <caption id="table-creature-size-and-scale">Table: Creature Size and Scale</caption>
+  <thead>
+    <tr>
+      <th>Creature Size</th>
+      <th>Space<strong><sup>1</sup></strong></th>
+      <th>Natural Reach<strong><sup>1</sup></strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fine</td>
+      <td>1/2 ft.</td>
+      <td>0</td>
+    <tr>
+    </tr>
+      <td>Diminutive</td>
+      <td>1 ft.</td>
+      <td>0</td>
+    <tr>
+    </tr>
+      <td>Tiny</td>
+      <td>2-1/2 ft.</td>
+      <td>0</td>
+    <tr>
+    </tr>
+      <td>Small</td>
+      <td>5 ft.</td>
+      <td>5 ft.</td>
+    <tr>
+    </tr>
+      <td>Medium</td>
+      <td>5 ft.</td>
+      <td>5 ft.</td>
+    <tr>
+    </tr>
+      <td>Large (tall)</td>
+      <td>10 ft.</td>
+      <td>10 ft.</td>
+    <tr>
+    </tr>
+      <td>Large (long)</td>
+      <td>10 ft.</td>
+      <td>5 ft.</td>
+    <tr>
+    </tr>
+      <td>Huge (tall)</td>
+      <td>15 ft.</td>
+      <td>15 ft.</td>
+    <tr>
+    </tr>
+      <td>Huge (long)</td>
+      <td>15 ft.</td>
+      <td>10 ft.</td>
+    <tr>
+    </tr>
+      <td>Gargantuan (tall)</td>
+      <td>20 ft.</td>
+      <td>20 ft.</td>
+    <tr>
+    </tr>
+      <td>Gargantuan (long)</td>
+      <td>20 ft.</td>
+      <td>15 ft.</td>
+    <tr>
+    </tr>
+      <td>Colossal (tall)</td>
+      <td>30 ft.</td>
+      <td>30 ft.</td>
+    <tr>
+    </tr>
+      <td>Colossal (long)</td>
+      <td>30 ft.</td>
+      <td>20 ft.</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="3">1 These values are typical for creatures of the indicated size. Some exceptions exist.</td>
+    </tr>
+  </tfoot>
+</table>
 
 ## COMBAT MODIFIERS
 
 ### FAVORABLE AND UNFAVORABLE CONDITIONS
 
-+----------------------+----------------------+----------------------+
-| #### T              |                      |                      |
-| able: Attack Roll Mo |                      |                      |
-| difiers |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Attacker is . .   | #####                | **Ranged**           |
-| .**     |  [Melee |                      |
-+----------------------+----------------------+----------------------+
-| [                    | [--1    | [--1    |
-| Dazzled |                      |                      |
-+----------------------+----------------------+----------------------+
-| [En                  | [--2*   | [--2*   |
-| tangled | *^[1^** | *^[1^** |
-+----------------------+----------------------+----------------------+
-| [Flanking            | [+2     | [---    |
-| d                    |                      |                      |
-| efender |                      |                      |
-+----------------------+----------------------+----------------------+
-| [In                  | [+2*    | [+2*    |
-| visible | *^[2^** | *^[2^** |
-+----------------------+----------------------+----------------------+
-| [On higher           | [+1     | [+0     |
-| ground  |                      |                      |
-+----------------------+----------------------+----------------------+
-| [Prone  | [--4    | [---*   |
-|                      |                      | *^[3^** |
-+----------------------+----------------------+----------------------+
-| [Shaken or           | [--2    | [--2    |
-| fri                  |                      |                      |
-| ghtened |                      |                      |
-+----------------------+----------------------+----------------------+
-| [Squeezing through a | [--4    | [--4    |
-| space   |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| [1 An entangled      |                      |                      |
-| character also takes |                      |                      |
-| a --4 penalty to     |                      |                      |
-| Dexterity, which may |                      |                      |
-| affect his attack    |                      |                      |
-| roll.   |                      |                      |
-+----------------------+----------------------+----------------------+
-| [2 The defender      |                      |                      |
-| loses any Dexterity  |                      |                      |
-| bonus to AC. This    |                      |                      |
-| bonus doesn't apply  |                      |                      |
-| if the target is     |                      |                      |
-| b                    |                      |                      |
-| linded. |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| [3 Most ranged       |                      |                      |
-| weapons can't be     |                      |                      |
-| used while the       |                      |                      |
-| attacker is prone,   |                      |                      |
-| but you can use a    |                      |                      |
-| crossbow or shuriken |                      |                      |
-| while prone at no    |                      |                      |
-| p                    |                      |                      |
-| enalty. |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| **Table: Armor      |                      |                      |
-| Class                |                      |                      |
-| Modi                 |                      |                      |
-| fiers** |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| #### Defender i     | ####                 | ####                 |
-| s . . . |  [Melee | [Ranged |
-+----------------------+----------------------+----------------------+
-| [Behind              | [+4     | [+4     |
-| cover   |                      |                      |
-+----------------------+----------------------+----------------------+
-| [                    | [--2*   | [--2*   |
-| Blinded | *^[1^** | *^[1^** |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| [Concealed or        | [--- See Concealment |                      |
-| in                   | ---     |                      |
-| visible |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| [C                   | [--2*   | [--2*   |
-| owering | *^[1^** | *^[1^** |
-+----------------------+----------------------+----------------------+
-| [En                  | [+0*    | [+0*    |
-| tangled | *^[2^** | *^[2^** |
-+----------------------+----------------------+----------------------+
-| [Flat-footed (such   | [+0*    | [+0*    |
-| as surprised,        | *^[1^** | *^[1^** |
-| balancing,           |                      |                      |
-| cl                   |                      |                      |
-| imbing) |                      |                      |
-+----------------------+----------------------+----------------------+
-| [Grappling (but      | [+0*    | [                    |
-| attacker is          | *^[1^** | +0**^[1 |
-| not)    |                      | ,\ 3^** |
-+----------------------+----------------------+----------------------+
-| [Helpless (such as   | [--4*   | [+0*    |
-| paralyzed, sleeping, | *^[4^** | *^[4^** |
-| or                   |                      |                      |
-| bound)  |                      |                      |
-+----------------------+----------------------+----------------------+
-| [Kneeling or         | [--2    | [+2     |
-| sitting |                      |                      |
-+----------------------+----------------------+----------------------+
-| [Pinned | [--4*   | [+0*    |
-|                      | *^[4^** | *^[4^** |
-+----------------------+----------------------+----------------------+
-| [Prone  | [--4    | [+4     |
-+----------------------+----------------------+----------------------+
-| [Squeezing through a | [--4    | [--4    |
-| space   |                      |                      |
-+----------------------+----------------------+----------------------+
-| [                    | [--2*   | [--2*   |
-| Stunned | *^[1^** | *^[1^** |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| [1 The defender      |                      |                      |
-| loses any Dexterity  |                      |                      |
-| bonus to             |                      |                      |
-| AC.     |                      |                      |
-+----------------------+----------------------+----------------------+
-| [2 An entangled      |                      |                      |
-| character takes a    |                      |                      |
-| --4 penalty to       |                      |                      |
-| Dex                  |                      |                      |
-| terity. |                      |                      |
-+----------------------+----------------------+----------------------+
-| [3 Roll randomly to  |                      |                      |
-| see which grappling  |                      |                      |
-| combatant you        |                      |                      |
-| strike. That         |                      |                      |
-| defender loses any   |                      |                      |
-| Dexterity bonus to   |                      |                      |
-| AC.     |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
-| [4 Treat the         |                      |                      |
-| defender's Dexterity |                      |                      |
-| as 0 (--5 modifier). |                      |                      |
-| Rogues can sneak     |                      |                      |
-| attack helpless or   |                      |                      |
-| pinned               |                      |                      |
-| def                  |                      |                      |
-| enders. |                      |                      |
-+----------------------+----------------------+----------------------+
-|                      |                      |                      |
-+----------------------+----------------------+----------------------+
+<table>
+  <caption id="table-attack-roll-modifiers">Table: Attack Roll Modifiers</caption>
+    <tr>
+      <th>Attacker is . . .</th>
+      <th>Melee</th>
+      <th>Ranged</th>
+    </tr>
+    <tr>
+      <td>Dazzled</td>
+      <td>–1</td>
+      <td>–1</td>
+    </tr>
+    <tr>
+      <td>Entangled</td>
+      <td>–2<strong><sup>1</sup></strong></td>
+      <td>–2<strong><sup>1</sup></strong></td>
+    </tr>
+    <tr>
+      <td>Flanking defender</td>
+      <td>+2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Invisible</td>
+      <td>+2<strong><sup>2</sup></strong></td>
+      <td>+2<strong><sup>2</sup></strong></td>
+    </tr>
+    <tr>
+      <td>On higher ground</td>
+      <td>+1</td>
+      <td>+0</td>
+    </tr>
+    <tr>
+      <td>Prone</td>
+      <td>–4</td>
+      <td>—<strong><sup>3</sup></strong></td>
+    </tr>
+    <tr>
+      <td>Shaken or frightened</td>
+      <td>–2</td>
+      <td>–2</td>
+    </tr>
+    <tr>
+      <td>Squeezing through a space</td>
+      <td>–4</td>
+      <td>–4</td>
+    </tr>
+    <tr>
+      <td colspan="3">1 An entangled character also takes a –4 penalty to Dexterity, which may affect his attack roll.</td>
+    </tr>
+    <tr>
+      <td colspan="3">2 The defender loses any Dexterity bonus to AC. This bonus doesn’t apply if the target is blinded.</td>
+    </tr>
+    <tr>
+      <td colspan="3">3 Most ranged weapons can’t be used while the attacker is prone, but you can use a crossbow or shuriken while prone at no penalty.</td>
+    </tr>
+</table>
+
+<table>
+  <caption id="table-armor-class-modifiers">Table: Armor Class Modifiers</caption>
+    <tr>
+      <th>Defender is . . .</th>
+      <th>Melee</th>
+      <th>Ranged</th>
+    </tr>
+    <tr>
+      <td>Behind cover</td>
+      <td>+4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>Blinded</td>
+      <td>–2<strong><sup>1</sup></strong></td>
+      <td>–2<strong><sup>1</sup></strong></td>
+    </tr>
+    <tr>
+      <td>Concealed or invisible</td>
+      <td colspan="2">— See Concealment —</td>
+    </tr>
+    <tr>
+      <td>Cowering</td>
+      <td>–2<strong><sup>1</sup></strong></td>
+      <td>–2<strong><sup>1</sup></strong></td>
+    </tr>
+    <tr>
+      <td>Entangled</td>
+      <td>+0<strong><sup>2</sup></strong></td>
+      <td>+0<strong><sup>2</sup></strong></td>
+    </tr>
+    <tr>
+      <td>Flat-footed (such as surprised, balancing, climbing)</td>
+      <td>+0<strong><sup>1</sup></strong></td>
+      <td>+0<strong><sup>1</sup></strong></td>
+    </tr>
+    <tr>
+      <td>Grappling (but attacker is not)</td>
+      <td>+0<strong><sup>1</sup></strong></td>
+      <td>+0<strong><sup>1, 3</sup></strong></td>
+    </tr>
+    <tr>
+      <td>Helpless (such as paralyzed, sleeping, or bound)</td>
+      <td>–4<strong><sup>4</sup></strong></td>
+      <td>+0<strong><sup>4</sup></strong></td>
+    </tr>
+    <tr>
+      <td>Kneeling or sitting</td>
+      <td>–2</td>
+      <td>+2</td>
+    </tr>
+    <tr>
+      <td>Pinned</td>
+      <td>–4<strong><sup>4</sup></strong></td>
+      <td>+0<strong><sup>4</sup></strong></td>
+    </tr>
+    <tr>
+      <td>Prone</td>
+      <td>–4</td>
+      <td>+4</td>
+    </tr>
+    <tr>
+      <td>Squeezing through a space</td>
+      <td>–4</td>
+      <td>–4</td>
+    </tr>
+    <tr>
+      <td>Stunned</td>
+      <td>–2<strong><sup>1</sup></strong></td>
+      <td>–2<strong><sup>1</sup></strong></td>
+    </tr>
+    <tr>
+      <td colspan="3">1 The defender loses any Dexterity bonus to AC.</td>
+    </tr>
+    <tr>
+      <td colspan="3">2 An entangled character takes a –4 penalty to Dexterity.</td>
+    </tr>
+    <tr>
+      <td colspan="3">3 Roll randomly to see which grappling combatant you strike. That defender loses any Dexterity bonus to AC.</td>
+    </tr>
+    <tr>
+      <td colspan="3">4 Treat the defender’s Dexterity as 0 (–5 modifier). Rogues can sneak attack helpless or pinned defenders.</td>
+    </tr>
+</table>
 
 ### COVER
 
-To determine whether your target has cover from your ranged attack,
-choose a corner of your square. If any line from this corner to any
-corner of the target's square passes through a square or border that
-blocks line of effect or provides cover, or through a square occupied by
-a creature, the target has cover (+4 to AC).
+To determine whether your target has cover from your ranged attack, choose a corner of your square. If any line from this corner to any corner of the target's square passes through a square or border that blocks line of effect or provides cover, or through a square occupied by a creature, the target has cover (+4 to AC).
 
-When making a melee attack against an adjacent target, your target has
-cover if any line from your square to the target's square goes through a
-wall (including a low wall). When making a melee attack against a target
-that isn't adjacent to you (such as with a reach weapon), use the rules
-for determining cover from ranged attacks.
+When making a melee attack against an adjacent target, your target has cover if any line from your square to the target's square goes through a wall (including a low wall). When making a melee attack against a target that isn't adjacent to you (such as with a reach weapon), use the rules for determining cover from ranged attacks.
 
-**Low Obstacles and Cover:** A low obstacle (such as a
-wall no higher than half your height) provides cover, but only to
-creatures within 30 feet (6 squares) of it. The attacker can ignore the
-cover if he's closer to the obstacle than his target.
+**Low Obstacles and Cover:** A low obstacle (such as a wall no higher than half your height) provides cover, but only to creatures within 30 feet (6 squares) of it. The attacker can ignore the cover if he's closer to the obstacle than his target.
 
-**Cover and Attacks of Opportunity:** You can't execute
-an attack of opportunity against an opponent with cover relative to
-you.
+**Cover and Attacks of Opportunity:** You can't execute an attack of opportunity against an opponent with cover relative to you.
 
-**Cover and Reflex Saves:** Cover grants you a +2 bonus
-on Reflex saves against attacks that originate or burst out from a point
-on the other side of the cover from you. Note that spread effects can
-extend around corners and thus negate this cover bonus.
+**Cover and Reflex Saves:** Cover grants you a +2 bonus on Reflex saves against attacks that originate or burst out from a point on the other side of the cover from you. Note that spread effects can extend around corners and thus negate this cover bonus.
 
-**Cover and Hide Checks:** You can use cover to make a
-Hide check. Without cover, you usually need concealment (see below) to
-make a Hide check.
+**Cover and Hide Checks:** You can use cover to make a Hide check. Without cover, you usually need concealment (see below) to make a Hide check.
 
-**Soft Cover:** Creatures, even your enemies, can provide
-you with cover against ranged attacks, giving you a +4 bonus to AC.
-However, such soft cover provides no bonus on Reflex saves, nor does
-soft cover allow you to make a Hide check.
+**Soft Cover:** Creatures, even your enemies, can provide you with cover against ranged attacks, giving you a +4 bonus to AC. However, such soft cover provides no bonus on Reflex saves, nor does soft cover allow you to make a Hide check.
 
-**Big Creatures and Cover:** Any creature with a space
-larger than 5 feet (1 square) determines cover against melee attacks
-slightly differently than smaller creatures do. Such a creature can
-choose any square that it occupies to determine if an opponent has cover
-against its melee attacks. Similarly, when making a melee attack against
-such a creature, you can pick any of the squares it occupies to
-determine if it has cover against you.
+**Big Creatures and Cover:** Any creature with a space larger than 5 feet (1 square) determines cover against melee attacks slightly differently than smaller creatures do. Such a creature can choose any square that it occupies to determine if an opponent has cover against its melee attacks. Similarly, when making a melee attack against such a creature, you can pick any of the squares it occupies to determine if it has cover against you.
 
-**Total Cover:** If you don't have line of effect to your
-target he is considered to have total cover from you. You can't make an
-attack against a target that has total cover.
+**Total Cover:** If you don't have line of effect to your target he is considered to have total cover from you. You can't make an attack against a target that has total cover.
 
-**Varying Degrees of Cover:** In some cases, cover may
-provide a greater bonus to AC and Reflex saves. In such situations the
-normal cover bonuses to AC and Reflex saves can be doubled (to +8 and
-+4, respectively). A creature with this improved cover effectively gains
-improved evasion against any attack to which the Reflex save bonus
-applies. Furthermore, improved cover provides a +10 bonus on Hide
-checks.
+**Varying Degrees of Cover:** In some cases, cover may provide a greater bonus to AC and Reflex saves. In such situations the normal cover bonuses to AC and Reflex saves can be doubled (to +8 and +4, respectively). A creature with this improved cover effectively gains improved evasion against any attack to which the Reflex save bonus applies. Furthermore, improved cover provides a +10 bonus on Hide checks.
 
 ### CONCEALMENT
 
-To determine whether your target has concealment from your ranged
-attack, choose a corner of your square. If any line from this corner to
-any corner of the target's square passes through a square or border that
-provides concealment, the target has concealment.
+To determine whether your target has concealment from your ranged attack, choose a corner of your square. If any line from this corner to any corner of the target's square passes through a square or border that provides concealment, the target has concealment.
 
-When making a melee attack against an adjacent target, your target has
-concealment if his space is entirely within an effect that grants
-concealment. When making a melee attack against a target that isn't
-adjacent to you use the rules for determining concealment from ranged
-attacks.
+When making a melee attack against an adjacent target, your target has concealment if his space is entirely within an effect that grants concealment. When making a melee attack against a target that isn't adjacent to you use the rules for determining concealment from ranged attacks.
 
-In addition, some magical effects provide concealment against all
-attacks, regardless of whether any intervening concealment exists.
+In addition, some magical effects provide concealment against all attacks, regardless of whether any intervening concealment exists.
 
-**Concealment Miss Chance: **Concealment gives the subject of a
-successful attack a 20% chance that the attacker missed because of the
-concealment. If the attacker hits, the defender must make a miss chance
-percentile roll to avoid being struck. Multiple concealment conditions
-do not stack.
+**Concealment Miss Chance:** Concealment gives the subject of a successful attack a 20% chance that the attacker missed because of the concealment. If the attacker hits, the defender must make a miss chance percentile roll to avoid being struck. Multiple concealment conditions do not stack.
 
-**Concealment and Hide Checks:** You can use concealment to make a Hide
-check. Without concealment, you usually need cover to make a Hide check.
+**Concealment and Hide Checks:** You can use concealment to make a Hide check. Without concealment, you usually need cover to make a Hide check.
 
-**Total Concealment:** If you have line of effect to a target but not
-line of sight he is considered to have total concealment from you. You
-can't attack an opponent that has total concealment, though you can
-attack into a square that you think he occupies. A successful attack
-into a square occupied by an enemy with total concealment has a 50% miss
-chance (instead of the normal 20% miss chance for an opponent with
-concealment).
+**Total Concealment:** If you have line of effect to a target but not line of sight he is considered to have total concealment from you. You can't attack an opponent that has total concealment, though you can attack into a square that you think he occupies. A successful attack into a square occupied by an enemy with total concealment has a 50% miss chance (instead of the normal 20% miss chance for an opponent with concealment).
 
-You can't execute an attack of opportunity against an opponent with
-total concealment, even if you know what square or squares the opponent
-occupies.
+You can't execute an attack of opportunity against an opponent with total concealment, even if you know what square or squares the opponent occupies.
 
-**Ignoring Concealment:** Concealment isn't always effective. A shadowy
-area or darkness doesn't provide any concealment against an opponent
-with darkvision. Characters with low-light vision can see clearly for a
-greater distance with the same light source than other characters.
-Although invisibility provides total concealment, sighted opponents may
-still make Spot checks to notice the location of an invisible character.
-An invisible character gains a +20 bonus on Hide checks if moving, or a
-+40 bonus on Hide checks when not moving (even though opponents can't
-see you, they might be able to figure out where you are from other
-visual clues).
+**Ignoring Concealment:** Concealment isn't always effective. A shadowy area or darkness doesn't provide any concealment against an opponent with darkvision. Characters with low-light vision can see clearly for a greater distance with the same light source than other characters. Although invisibility provides total concealment, sighted opponents may still make Spot checks to notice the location of an invisible character. An invisible character gains a +20 bonus on Hide checks if moving, or a +40 bonus on Hide checks when not moving (even though opponents can't see you, they might be able to figure out where you are from other visual clues).
 
-**Varying Degrees of Concealment:** Certain situations may provide more
-or less than typical concealment, and modify the miss chance
-accordingly.
+**Varying Degrees of Concealment:** Certain situations may provide more or less than typical concealment, and modify the miss chance accordingly.
 
 ### FLANKING
 
-When making a melee attack, you get a +2 flanking bonus if your opponent
-is threatened by a character or creature friendly to you on the
-opponent's opposite border or opposite corner.
+When making a melee attack, you get a +2 flanking bonus if your opponent is threatened by a character or creature friendly to you on the opponent's opposite border or opposite corner.
 
-When in doubt about whether two friendly characters flank an opponent in
-the middle, trace an imaginary line between the two friendly characters'
-centers. If the line passes through opposite borders of the opponent's
-space (including corners of those borders), then the opponent is
-flanked.
+When in doubt about whether two friendly characters flank an opponent in the middle, trace an imaginary line between the two friendly characters' centers. If the line passes through opposite borders of the opponent's space (including corners of those borders), then the opponent is flanked.
 
-*Exception: *If a flanker takes up more than 1 square, it gets the
-flanking bonus if any square it occupies counts for flanking.
+*Exception:* If a flanker takes up more than 1 square, it gets the flanking bonus if any square it occupies counts for flanking.
 
-Only a creature or character that threatens the defender can help an
-attacker get a flanking bonus.
+Only a creature or character that threatens the defender can help an attacker get a flanking bonus.
 
 Creatures with a reach of 0 feet can't flank an opponent.
 
 ### HELPLESS DEFENDERS
 
-A helpless opponent is someone who is bound, sleeping, paralyzed,
-unconscious, or otherwise at your mercy.
+A helpless opponent is someone who is bound, sleeping, paralyzed, unconscious, or otherwise at your mercy.
 
-**Regular Attack:** A helpless character takes a --4 penalty to AC
-against melee attacks, but no penalty to AC against ranged attacks.
+**Regular Attack:** A helpless character takes a --4 penalty to AC against melee attacks, but no penalty to AC against ranged attacks.
 
-A helpless defender can't use any Dexterity bonus to AC. In fact, his
-Dexterity score is treated as if it were 0 and his Dexterity modifier to
-AC as if it were --5 (and a rogue can sneak attack him).
+A helpless defender can't use any Dexterity bonus to AC. In fact, his Dexterity score is treated as if it were 0 and his Dexterity modifier to AC as if it were --5 (and a rogue can sneak attack him).
 
-**Coup de Grace:** As a full-round action, you can use a melee weapon to
-deliver a coup de grace to a helpless opponent. You can also use a bow
-or crossbow, provided you are adjacent to the target.
+**Coup de Grace:** As a full-round action, you can use a melee weapon to deliver a coup de grace to a helpless opponent. You can also use a bow or crossbow, provided you are adjacent to the target.
 
-You automatically hit and score a critical hit. If the defender survives
-the damage, he must make a Fortitude save (DC 10 + damage dealt) or die.
-A rogue also gets her extra sneak attack damage against a helpless
-opponent when delivering a coup de grace.
+You automatically hit and score a critical hit. If the defender survives the damage, he must make a Fortitude save (DC 10 + damage dealt) or die. A rogue also gets her extra sneak attack damage against a helpless opponent when delivering a coup de grace.
 
-Delivering a coup de grace provokes attacks of opportunity from
-threatening opponents.
+Delivering a coup de grace provokes attacks of opportunity from threatening opponents.
 
-You can't deliver a coup de grace against a creature that is immune to
-critical hits. You can deliver a coup de grace against a creature with
-total concealment, but doing this requires two consecutive full-round
-actions (one to "find" the creature once you've determined what square
-it's in, and one to deliver the coup de grace).
+You can't deliver a coup de grace against a creature that is immune to critical hits. You can deliver a coup de grace against a creature with total concealment, but doing this requires two consecutive full-round actions (one to "find" the creature once you've determined what square it's in, and one to deliver the coup de grace).
 
 ## SPECIAL ATTACKS
 
-  ------------------------------------------ ----------------------------------------------------------------------------------
-  **Table: Special Attacks**   
-                                             
-  **Special Attack **          **Brief Description**
-  [Aid another                  [Grant an ally a +2 bonus on attacks or AC
-  [Bull rush                    [Push an opponent back 5 feet or more
-  [Charge                       [Move up to twice your speed and attack with +2 bonus
-  [Disarm                       [Knock a weapon from your opponent's hands
-  [Feint                        [Negate your opponent's Dex bonus to AC
-  [Grapple                      [Wrestle with an opponent
-  [Overrun                      [Plow past or over an opponent as you move
-  [Sunder                       [Strike an opponent's weapon or shield
-  [Throw splash weapon          [Throw container of dangerous liquid at target
-  [Trip                         [Trip an opponent
-  [Turn (rebuke) undead         [Channel positive (or negative) energy to turn away (or awe) undead
-                                             
-  [Two-weapon fighting          [Fight with a weapon in each hand
-                                             
-  ------------------------------------------ ----------------------------------------------------------------------------------
+<table>
+  <caption id="table-special-attacks">Table: Special Attacks</caption>
+  <thead>
+    <tr>
+      <th>Special Attack</th>
+      <th>Brief Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Aid another</td>
+      <td>Grant an ally a +2 bonus on attacks or AC</td>
+    </tr>
+    <tr>
+      <td>Bull rush</td>
+      <td>Push an opponent back 5 feet or more</td>
+    </tr>
+    <tr>
+      <td>Charge</td>
+      <td>Move up to twice your speed and attack with +2 bonus</td>
+    </tr>
+    <tr>
+      <td>Disarm</td>
+      <td>Knock a weapon from your opponent's hands</td>
+    </tr>
+    <tr>
+      <td>Feint</td>
+      <td>Negate your opponent's Dex bonus to AC</td>
+    </tr>
+    <tr>
+      <td>Grapple</td>
+      <td>Wrestle with an opponent</td>
+    </tr>
+    <tr>
+      <td>Overrun</td>
+      <td>Plow past or over an opponent as you move</td>
+    </tr>
+    <tr>
+      <td>Sunder</td>
+      <td>Strike an opponent's weapon or shield</td>
+    </tr>
+    <tr>
+      <td>Throw splash weapon</td>
+      <td>Throw container of dangerous liquid at target</td>
+    </tr>
+    <tr>
+      <td>Trip</td>
+      <td>Trip an opponent</td>
+    </tr>
+    <tr>
+      <td>Turn (rebuke) undead</td>
+      <td>Channel positive (or negative) energy to turn away (or awe) undead</td>
+    </tr>
+    <tr>
+      <td>Two-weapon fighting</td>
+      <td>Fight with a weapon in each hand</td>
+    </tr>
+  </tbody>
+</table>
 
 ### AID ANOTHER
 
@@ -784,101 +721,99 @@ If you're attempting to overrun an opponent, follow these steps.
 
 You can use a melee attack with a slashing or bludgeoning weapon to strike a weapon or shield that your opponent is holding. If you're attempting to sunder a weapon or shield, follow the steps outlined here. (Attacking held objects other than weapons or shields is covered below.)
 
-  <table>
-<tr>
-  <th colspan=3>Table: Common Armor, Weapon, and Shield Hardness and Hit Points</th>
-</tr>
-<tr>
-  <th>Weapon or Shield</th>
-  <th>Hardness</th>
-  <th>HP<sup>1</sup></th>
-</tr>
-<tr>
-  <td>Light blade</td>
-  <td>10</td>
-  <td>2</td>
-</tr>
-<tr>
-  <td>One-handed blade</td>
-  <td>10</td>
-  <td>5</td>
-</tr>
-<tr>
-  <td>Two-handed blade</td>
-  <td>10</td>
-  <td>10</td>
-</tr>
-<tr>
-  <td>Light metal-hafted weapon</td>
-  <td>10</td>
-  <td>10</td>
-</tr>
-<tr>
-  <td>One-handed metal-hafted weapon</td>
-  <td>10</td>
-  <td>20</td>
-</tr>
-<tr>
-  <td>Light hafted weapon</td>
-  <td>5</td>
-  <td>2</td>
-</tr>
-<tr>
-  <td>One-handed hafted weapon</td>
-  <td>5</td>
-  <td>5</td>
-</tr>
-<tr>
-  <td>Two-handed hafted weapon</td>
-  <td>5</td>
-  <td>10</td>
-</tr>
-<tr>
-  <td>Projectile weapon</td>
-  <td>5</td>
-  <td>5</td>
-</tr>
-<tr>
-  <td>Armor</td>
-  <td>special<sup>2</sup></td>
-  <td>armor bonus &times; 5</td>
-</tr>
-<tr>
-  <td>Buckler</td>
-  <td>10</td>
-  <td>5</td>
-</tr>
-<tr>
-  <td>Light wooden shield</td>
-  <td>5</td>
-  <td>7</td>
-</tr>
-<tr>
-  <td>Heavy wooden shield</td>
-  <td>5</td>
-  <td>15</td>
-</tr>
-<tr>
-  <td>Light steel shield</td>
-  <td>10</td>
-  <td>10</td>
-</tr>
-<tr>
-  <td>Heavy steel shield</td>
-  <td>10</td>
-  <td>20</td>
-</tr>
-<tr>
-  <td>Tower shield</td>
-  <td>5</td>
-  <td>20</td>
-</tr>
-<tr>
-  <td colspan=3>1 The hp value given is for Medium armor, weapons, and shields. Divide by 2 for each size category of the item smaller than Medium, or multiply it by 2 for each size category larger than Medium.</td>
-</tr>
-<tr>
-  <td colspan=3>2 Varies by material.</td>
-</tr>
+<table>
+  <caption id="table-common-armor-weapon-and-shield-hardness-and-hit-points">Table: Common Armor, Weapon, and Shield Hardness and Hit Points</caption>
+    <tr>
+      <th>Weapon or Shield</th>
+      <th>Hardness</th>
+      <th>HP<sup>1</sup></th>
+    </tr>
+    <tr>
+      <td>Light blade</td>
+      <td>10</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>One-handed blade</td>
+      <td>10</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>Two-handed blade</td>
+      <td>10</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>Light metal-hafted weapon</td>
+      <td>10</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>One-handed metal-hafted weapon</td>
+      <td>10</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>Light hafted weapon</td>
+      <td>5</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>One-handed hafted weapon</td>
+      <td>5</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>Two-handed hafted weapon</td>
+      <td>5</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>Projectile weapon</td>
+      <td>5</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>Armor</td>
+      <td>special<sup>2</sup></td>
+      <td>armor bonus &times; 5</td>
+    </tr>
+    <tr>
+      <td>Buckler</td>
+      <td>10</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>Light wooden shield</td>
+      <td>5</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>Heavy wooden shield</td>
+      <td>5</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>Light steel shield</td>
+      <td>10</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>Heavy steel shield</td>
+      <td>10</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>Tower shield</td>
+      <td>5</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td colspan=3>1 The hp value given is for Medium armor, weapons, and shields. Divide by 2 for each size category of the item smaller than Medium, or multiply it by 2 for each size category larger than Medium.</td>
+    </tr>
+    <tr>
+      <td colspan=3>2 Varies by material.</td>
+    </tr>
 </table>
 
 **Step 1:** Attack of Opportunity. You provoke an attack of opportunity from the target whose weapon or shield you are trying to sunder. (If you have the Improved Sunder feat, you don't incur an attack of opportunity for making the attempt.)
@@ -950,49 +885,47 @@ You may skip over already turned undead that are still within range, so that you
 **Destroying Undead:** If you have twice as many levels (or more) as the undead have Hit Dice, you destroy any that you would normally turn.
 
 <table>
-<tr>
-<th colspan=2>Table: Turning Undead</th>
-</tr>
-<tr>
-<th>Turning Check Result</th>
-<th>Most Powerful Undead Affected (Maximum Hit Dice)</th>
-</tr>
-<tr>
-<td>0 or lower</td>
-<td>Cleric's level – 4</td>
-</tr>
-<tr>
-<td>1–3</td>
-<td>Cleric's level – 3</td>
-</tr>
-<tr>
-<td>4–6</td>
-<td>Cleric's level – 2</td>
-</tr>
-<tr>
-<td>7–9</td>
-<td>Cleric's level – 1</td>
-</tr>
-<tr>
-<td>10–12</td>
-<td>Cleric's level</td>
-</tr>
-<tr>
-<td>13–15</td>
-<td>Cleric's level + 1</td>
-</tr>
-<tr>
-<td>16–18</td>
-<td>Cleric's level + 2</td>
-</tr>
-<tr>
-<td>19–21</td>
-<td>Cleric's level + 3</td>
-</tr>
-<tr>
-<td>22 or higher</td>
-<td>Cleric's level + 4</td>
-</tr>
+  <caption id="table-turning-undead">Table: Turning Undead</caption>
+    <tr>
+      <th>Turning Check Result</th>
+      <th>Most Powerful Undead Affected (Maximum Hit Dice)</th>
+    </tr>
+    <tr>
+      <td>0 or lower</td>
+      <td>Cleric's level – 4</td>
+    </tr>
+    <tr>
+      <td>1–3</td>
+      <td>Cleric's level – 3</td>
+    </tr>
+    <tr>
+      <td>4–6</td>
+      <td>Cleric's level – 2</td>
+    </tr>
+    <tr>
+      <td>7–9</td>
+      <td>Cleric's level – 1</td>
+    </tr>
+    <tr>
+      <td>10–12</td>
+      <td>Cleric's level</td>
+    </tr>
+    <tr>
+      <td>13–15</td>
+      <td>Cleric's level + 1</td>
+    </tr>
+    <tr>
+      <td>16–18</td>
+      <td>Cleric's level + 2</td>
+    </tr>
+    <tr>
+      <td>19–21</td>
+      <td>Cleric's level + 3</td>
+    </tr>
+    <tr>
+      <td>22 or higher</td>
+      <td>Cleric's level + 4</td>
+    </tr>
 </table>
 
 #### Evil Clerics and Undead
@@ -1034,34 +967,32 @@ If you wield a second weapon in your off hand, you can get one extra attack per 
 Table: Two-Weapon Fighting Penalties summarizes the interaction of all these factors.
 
 <table>
-<tr>
-<th colspan=3>Table: Two-Weapon Fighting Penalties</th>
-</tr>
-<tr>
-<th>Circumstances</th>
-<th>Primary Hand</th>
-<th>Off Hand</th>
-</tr>
-<tr>
-<td>Normal penalties</td>
-<td>–6</td>
-<td>–10</td>
-</tr>
-<tr>
-<td>Off-hand weapon is light</td>
-<td>–4</td>
-<td>–8</td>
-</tr>
-<tr>
-<td>Two-Weapon Fighting feat</td>
-<td>–4</td>
-<td>–4</td>
-</tr>
-<tr>
-<td>Off-hand weapon is light and Two-Weapon Fighting feat</td>
-<td>–2</td>
-<td>–2</td>
-</tr>
+  <caption id="table-two-weapon-fighting-penalties">Table: Two-Weapon Fighting Penalties</caption>
+    <tr>
+      <th>Circumstances</th>
+      <th>Primary Hand</th>
+      <th>Off Hand</th>
+    </tr>
+    <tr>
+      <td>Normal penalties</td>
+      <td>–6</td>
+      <td>–10</td>
+    </tr>
+    <tr>
+      <td>Off-hand weapon is light</td>
+      <td>–4</td>
+      <td>–8</td>
+    </tr>
+    <tr>
+      <td>Two-Weapon Fighting feat</td>
+      <td>–4</td>
+      <td>–4</td>
+    </tr>
+    <tr>
+      <td>Off-hand weapon is light and Two-Weapon Fighting feat</td>
+      <td>–2</td>
+      <td>–2</td>
+    </tr>
 </table>
 
 **Double Weapons**: You can use a double weapon to make an extra attack with the off-hand end of the weapon as if you were fighting with two weapons. The penalties apply as if the off-hand end of the weapon were a light weapon.

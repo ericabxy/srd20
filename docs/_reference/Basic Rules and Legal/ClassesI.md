@@ -249,10 +249,8 @@ The bard's class skills (and the key ability for each skill) are Appraise (Int),
 **Skill Points at Each Additional Level:** 6 + Int modifier.
 
 <table>
+  <caption id="table-the-bard">Table: The Bard</caption>
   <thead>
-    <tr>
-      <th colspan=13>Table: The Bard</th>
-    </tr>
     <tr>
       <th rowspan=2>Level</th>
       <th rowspan=2>Base Attack Bonus</th>
@@ -577,225 +575,229 @@ The bard's class skills (and the key ability for each skill) are Appraise (Int),
 </table>
 
 <table>
-  <tr>
-    <th colspan=8>Table: Bard Spells Known</th>
-  </tr>
-  <tr>
-    <th rowspan=2>Level</th>
-    <th colspan=7>Spells Known</th>
-  </tr>
-  <tr>
-    <th>0</th>
-    <th>1st</th>
-    <th>2nd</th>
-    <th>3rd</th>
-    <th>4th</th>
-    <th>5th</th>
-    <th>6th</th>
-  </tr>
-  <tr>
-    <td>1st</td>
-    <td>4</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>2nd</td>
-    <td>5</td>
-    <td>2<sup>1</sup></td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>3rd</td>
-    <td>6</td>
-    <td>3</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>4th</td>
-    <td>6</td>
-    <td>3</td>
-    <td>2<sup>1</sup></td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>5th</td>
-    <td>6</td>
-    <td>4</td>
-    <td>3</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>6th</td>
-    <td>6</td>
-    <td>4</td>
-    <td>3</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>7th</td>
-    <td>6</td>
-    <td>4</td>
-    <td>4</td>
-    <td>2<sup>1</sup></td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>8th</td>
-    <td>6</td>
-    <td>4</td>
-    <td>4</td>
-    <td>3</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>9th</td>
-    <td>6</td>
-    <td>4</td>
-    <td>4</td>
-    <td>3</td>
-    <td>—</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>10th</td>
-    <td>6</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>2<sup>1</sup></td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>11th</td>
-    <td>6</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>3</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>12th</td>
-    <td>6</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>3</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>13th</td>
-    <td>6</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>2<sup>1</sup></td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>14th</td>
-    <td>6</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>3</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>15th</td>
-    <td>6</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>3</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>16th</td>
-    <td>6</td>
-    <td>5</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>2<sup>1</sup></td>
-  </tr>
-  <tr>
-    <td>17th</td>
-    <td>6</td>
-    <td>5</td>
-    <td>5</td>
-    <td>4</td>
-    <td>4</td>
-    <td>4</td>
-    <td>3</td>
-  </tr>
-  <tr>
-    <td>18th</td>
-    <td>6</td>
-    <td>5</td>
-    <td>5</td>
-    <td>5</td>
-    <td>4</td>
-    <td>4</td>
-    <td>3</td>
-  </tr>
-  <tr>
-    <td>19th</td>
-    <td>6</td>
-    <td>5</td>
-    <td>5</td>
-    <td>5</td>
-    <td>5</td>
-    <td>4</td>
-    <td>4</td>
-  </tr>
-  <tr>
-    <td>20th</td>
-    <td>6</td>
-    <td>5</td>
-    <td>5</td>
-    <td>5</td>
-    <td>5</td>
-    <td>5</td>
-    <td>4</td>
-  </tr>
-  <tr>
-    <td colspan=8>1 Provided the bard has a high enough Charisma score to have a bonus spell of this level.</td>
-  </tr>
+  <caption id="table-bard-spells-known">Table: Bard Spells Known</caption>
+  <thead>
+    <tr>
+      <th rowspan=2>Level</th>
+      <th colspan=7>Spells Known</th>
+    </tr>
+    <tr>
+      <th>0</th>
+      <th>1st</th>
+      <th>2nd</th>
+      <th>3rd</th>
+      <th>4th</th>
+      <th>5th</th>
+      <th>6th</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>4</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>5</td>
+      <td>2<sup>1</sup></td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>6</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>6</td>
+      <td>3</td>
+      <td>2<sup>1</sup></td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>6</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>6</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>6</td>
+      <td>4</td>
+      <td>4</td>
+      <td>2<sup>1</sup></td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>6</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>6</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>6</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>2<sup>1</sup></td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>11th</td>
+      <td>6</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>12th</td>
+      <td>6</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>13th</td>
+      <td>6</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>2<sup>1</sup></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>14th</td>
+      <td>6</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>15th</td>
+      <td>6</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>16th</td>
+      <td>6</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>2<sup>1</sup></td>
+    </tr>
+    <tr>
+      <td>17th</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>18th</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>19th</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>20th</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=8>1 Provided the bard has a high enough Charisma score to have a bonus spell of this level.</td>
+    </tr>
+  </tfoot>
 </table>
 
 ### Class Features
@@ -876,10 +878,8 @@ The cleric's class skills (and the key ability for each skill) are Concentration
 **Skill Points at Each Additional Level:** 2 + Int modifier.
 
 <table>
+  <caption id="table-the-cleric">Table: The Cleric</caption>
   <thead>
-    <tr>
-      <th colspan=16>Table: The Cleric</th>
-    </tr>
     <tr>
       <th rowspan=2>Level</th>
       <th rowspan=2>Base Attack Bonus</th>
@@ -1332,390 +1332,392 @@ The druid's class skills (and the key ability for each skill) are Concentration 
 **Skill Points at Each Additional Level:** 4 + Int modifier.
 
 <table>
-<tr>
-  <th colspan=16>Table: The Druid</th>
-</tr>
-<tr>
-  <th rowspan=2>Level</th>
-  <th rowspan=2>Base Attack Bonus</th>
-  <th rowspan=2>Fort Save</th>
-  <th rowspan=2>Ref Save</th>
-  <th rowspan=2>Will Save</th>
-  <th rowspan=2>Special</th>
-  <th colspan=10>Spells per Day</th>
-</tr>
-<tr>
-  <th>0</th>
-  <th>1st</th>
-  <th>2nd</th>
-  <th>3rd</th>
-  <th>4th</th>
-  <th>5th</th>
-  <th>6th</th>
-  <th>7th</th>
-  <th>8th</th>
-  <th>9th</th>
-</tr>
-<tr>
-  <td>1st</td>
-  <td>+0</td>
-  <td>+2</td>
-  <td>+0</td>
-  <td>+2</td>
-  <td>Animal companion, nature sense, wild empathy</td>
-  <td>3</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>2nd</td>
-  <td>+1</td>
-  <td>+3</td>
-  <td>+0</td>
-  <td>+3</td>
-  <td>Woodland stride</td>
-  <td>4</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>3rd</td>
-  <td>+2</td>
-  <td>+3</td>
-  <td>+1</td>
-  <td>+3</td>
-  <td>Trackless step</td>
-  <td>4</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>4th</td>
-  <td>+3</td>
-  <td>+4</td>
-  <td>+1</td>
-  <td>+4</td>
-  <td>Resist natures lure</td>
-  <td>5</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>5th</td>
-  <td>+3</td>
-  <td>+4</td>
-  <td>+1</td>
-  <td>+4</td>
-  <td>Wild shape (1/day)</td>
-  <td>5</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>6th</td>
-  <td>+4</td>
-  <td>+5</td>
-  <td>+2</td>
-  <td>+5</td>
-  <td>Wild shape (2/day)</td>
-  <td>5</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>7th</td>
-  <td>+5</td>
-  <td>+5</td>
-  <td>+2</td>
-  <td>+5</td>
-  <td>Wild shape (3/day)</td>
-  <td>6</td>
-  <td>4</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>8th</td>
-  <td>+6/+1</td>
-  <td>+6</td>
-  <td>+2</td>
-  <td>+6</td>
-  <td>Wild shape (Large)</td>
-  <td>6</td>
-  <td>4</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>9th</td>
-  <td>+6/+1</td>
-  <td>+6</td>
-  <td>+3</td>
-  <td>+6</td>
-  <td>Venom immunity</td>
-  <td>6</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>10th</td>
-  <td>+7/+2</td>
-  <td>+7</td>
-  <td>+3</td>
-  <td>+7</td>
-  <td>Wild shape (4/day)</td>
-  <td>6</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>11th</td>
-  <td>+8/+3</td>
-  <td>+7</td>
-  <td>+3</td>
-  <td>+7</td>
-  <td>Wild shape (Tiny)</td>
-  <td>6</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>12th</td>
-  <td>+9/+4</td>
-  <td>+8</td>
-  <td>+4</td>
-  <td>+8</td>
-  <td>Wild shape (plant)</td>
-  <td>6</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>13th</td>
-  <td>+9/+4</td>
-  <td>+8</td>
-  <td>+4</td>
-  <td>+8</td>
-  <td>A thousand faces</td>
-  <td>6</td>
-  <td>5</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>14th</td>
-  <td>+10/+5</td>
-  <td>+9</td>
-  <td>+4</td>
-  <td>+9</td>
-  <td>Wild shape (5/day)</td>
-  <td>6</td>
-  <td>5</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>15th</td>
-  <td>+11/+6/+1</td>
-  <td>+9</td>
-  <td>+5</td>
-  <td>+9</td>
-  <td>Timeless body, wild shape (Huge)</td>
-  <td>6</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>16th</td>
-  <td>+12/+7/+2</td>
-  <td>+10</td>
-  <td>+5</td>
-  <td>+10</td>
-  <td>Wild shape (elemental 1/day)</td>
-  <td>6</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-  <td>—</td>
-</tr>
-<tr>
-  <td>17th</td>
-  <td>+12/+7/+2</td>
-  <td>+10</td>
-  <td>+5</td>
-  <td>+10</td>
-  <td></td>
-  <td>6</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>2</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>18th</td>
-  <td>+13/+8/+3</td>
-  <td>+11</td>
-  <td>+6</td>
-  <td>+11</td>
-  <td>Wild shape (6/day, elemental 2/day)</td>
-  <td>6</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>3</td>
-  <td>2</td>
-</tr>
-<tr>
-  <td>19th</td>
-  <td>+14/+9/+4</td>
-  <td>+11</td>
-  <td>+6</td>
-  <td>+11</td>
-  <td></td>
-  <td>6</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>3</td>
-  <td>3</td>
-</tr>
-<tr>
-  <td>20th</td>
-  <td>+15/+10/+5</td>
-  <td>+12</td>
-  <td>+6</td>
-  <td>+12</td>
-  <td>Wild shape (elemental 3/day, Huge elemental)</td>
-  <td>6</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>5</td>
-  <td>4</td>
-  <td>4</td>
-  <td>4</td>
-  <td>4</td>
-</tr>
+  <caption id="table-the-druid">Table: The Druid</caption>
+  <thead>
+    <tr>
+      <th rowspan=2>Level</th>
+      <th rowspan=2>Base Attack Bonus</th>
+      <th rowspan=2>Fort Save</th>
+      <th rowspan=2>Ref Save</th>
+      <th rowspan=2>Will Save</th>
+      <th rowspan=2>Special</th>
+      <th colspan=10>Spells per Day</th>
+    </tr>
+    <tr>
+      <th>0</th>
+      <th>1st</th>
+      <th>2nd</th>
+      <th>3rd</th>
+      <th>4th</th>
+      <th>5th</th>
+      <th>6th</th>
+      <th>7th</th>
+      <th>8th</th>
+      <th>9th</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>Animal companion, nature sense, wild empathy</td>
+      <td>3</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+0</td>
+      <td>+3</td>
+      <td>Woodland stride</td>
+      <td>4</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>Trackless step</td>
+      <td>4</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Resist natures lure</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+1</td>
+      <td>+4</td>
+      <td>Wild shape (1/day)</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Wild shape (2/day)</td>
+      <td>5</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+2</td>
+      <td>+5</td>
+      <td>Wild shape (3/day)</td>
+      <td>6</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6/+1</td>
+      <td>+6</td>
+      <td>+2</td>
+      <td>+6</td>
+      <td>Wild shape (Large)</td>
+      <td>6</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6/+1</td>
+      <td>+6</td>
+      <td>+3</td>
+      <td>+6</td>
+      <td>Venom immunity</td>
+      <td>6</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7/+2</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Wild shape (4/day)</td>
+      <td>6</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>11th</td>
+      <td>+8/+3</td>
+      <td>+7</td>
+      <td>+3</td>
+      <td>+7</td>
+      <td>Wild shape (Tiny)</td>
+      <td>6</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>12th</td>
+      <td>+9/+4</td>
+      <td>+8</td>
+      <td>+4</td>
+      <td>+8</td>
+      <td>Wild shape (plant)</td>
+      <td>6</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>13th</td>
+      <td>+9/+4</td>
+      <td>+8</td>
+      <td>+4</td>
+      <td>+8</td>
+      <td>A thousand faces</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>14th</td>
+      <td>+10/+5</td>
+      <td>+9</td>
+      <td>+4</td>
+      <td>+9</td>
+      <td>Wild shape (5/day)</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>15th</td>
+      <td>+11/+6/+1</td>
+      <td>+9</td>
+      <td>+5</td>
+      <td>+9</td>
+      <td>Timeless body, wild shape (Huge)</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>16th</td>
+      <td>+12/+7/+2</td>
+      <td>+10</td>
+      <td>+5</td>
+      <td>+10</td>
+      <td>Wild shape (elemental 1/day)</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>17th</td>
+      <td>+12/+7/+2</td>
+      <td>+10</td>
+      <td>+5</td>
+      <td>+10</td>
+      <td></td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>18th</td>
+      <td>+13/+8/+3</td>
+      <td>+11</td>
+      <td>+6</td>
+      <td>+11</td>
+      <td>Wild shape (6/day, elemental 2/day)</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>19th</td>
+      <td>+14/+9/+4</td>
+      <td>+11</td>
+      <td>+6</td>
+      <td>+11</td>
+      <td></td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>3</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>20th</td>
+      <td>+15/+10/+5</td>
+      <td>+12</td>
+      <td>+6</td>
+      <td>+12</td>
+      <td>Wild shape (elemental 3/day, Huge elemental)</td>
+      <td>6</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+      <td>4</td>
+    </tr>
+  </tbody>
 </table>
 
 #### Class Features
@@ -2203,264 +2205,268 @@ The monk's class skills (and the key ability for each skill) are Balance (Dex), 
 **Skill Points at Each Additional Level:** 4 + Int modifier.
 
 <table>
-  <tr>
-    <th colspan=10>Table: The Monk</th>
-  </tr>
-  <tr>
-    <th>Level</th>
-    <th>Base Attack Bonus</th>
-    <th>Fort Save</th>
-    <th>Ref Save</th>
-    <th>Will Save</th>
-    <th>Special</th>
-    <th>Flurry of Blows Attack Bonus</th>
-    <th>Unarmed Damage<sup>1</sup></th>
-    <th>AC Bonus</th>
-    <th>Unarmored  Speed Bonus</th>
-  </tr>
-  <tr>
-    <td>1st</td>
-    <td>+0</td>
-    <td>+2</td>
-    <td>+2</td>
-    <td>+2</td>
-    <td>Bonus feat, flurry of blows, unarmed strike</td>
-    <td>–2/–2</td>
-    <td>1d6</td>
-    <td>+0</td>
-    <td>+0 ft.</td>
-  </tr>
-  <tr>
-    <td>2nd</td>
-    <td>+1</td>
-    <td>+3</td>
-    <td>+3</td>
-    <td>+3</td>
-    <td>Bonus feat, evasion</td>
-    <td>–1/–1</td>
-    <td>1d6</td>
-    <td>+0</td>
-    <td>+0 ft.</td>
-  </tr>
-  <tr>
-    <td>3rd</td>
-    <td>+2</td>
-    <td>+3</td>
-    <td>+3</td>
-    <td>+3</td>
-    <td>Still mind</td>
-    <td>+0/+0</td>
-    <td>1d6</td>
-    <td>+0</td>
-    <td>+10 ft.</td>
-  </tr>
-  <tr>
-    <td>4th</td>
-    <td>+3</td>
-    <td>+4</td>
-    <td>+4</td>
-    <td>+4</td>
-    <td><em>Ki</em> strike (magic), slow fall 20 ft.</td>
-    <td>+1/+1</td>
-    <td>1d8</td>
-    <td>+0</td>
-    <td>+10 ft.</td>
-  </tr>
-  <tr>
-    <td>5th</td>
-    <td>+3</td>
-    <td>+4</td>
-    <td>+4</td>
-    <td>+4</td>
-    <td>Purity of body</td>
-    <td>+2/+2</td>
-    <td>1d8</td>
-    <td>+1</td>
-    <td>+10 ft.</td>
-  </tr>
-  <tr>
-    <td>6th</td>
-    <td>+4</td>
-    <td>+5</td>
-    <td>+5</td>
-    <td>+5</td>
-    <td>Bonus feat, slow fall 30 ft.</td>
-    <td>+3/+3</td>
-    <td>1d8</td>
-    <td>+1</td>
-    <td>+20 ft.</td>
-  </tr>
-  <tr>
-    <td>7th</td>
-    <td>+5</td>
-    <td>+5</td>
-    <td>+5</td>
-    <td>+5</td>
-    <td>Wholeness of body</td>
-    <td>+4/+4</td>
-    <td>1d8</td>
-    <td>+1</td>
-    <td>+20 ft.</td>
-  </tr>
-  <tr>
-    <td>8th</td>
-    <td>+6/+1</td>
-    <td>+6</td>
-    <td>+6</td>
-    <td>+6</td>
-    <td>Slow fall 40 ft.</td>
-    <td>+5/+5/+0</td>
-    <td>1d10</td>
-    <td>+1</td>
-    <td>+20 ft.</td>
-  </tr>
-  <tr>
-    <td>9th</td>
-    <td>+6/+1</td>
-    <td>+6</td>
-    <td>+6</td>
-    <td>+6</td>
-    <td>Improved evasion</td>
-    <td>+6/+6/+1</td>
-    <td>1d10</td>
-    <td>+1</td>
-    <td>+30 ft.</td>
-  </tr>
-  <tr>
-    <td>10th</td>
-    <td>+7/+2</td>
-    <td>+7</td>
-    <td>+7</td>
-    <td>+7</td>
-    <td><em>Ki</em> strike (lawful), slow fall 50 ft.</td>
-    <td>+7/+7/+2</td>
-    <td>1d10</td>
-    <td>+2</td>
-    <td>+30 ft.</td>
-  </tr>
-  <tr>
-    <td>11th</td>
-    <td>+8/+3</td>
-    <td>+7</td>
-    <td>+7</td>
-    <td>+7</td>
-    <td>Diamond body, greater flurry</td>
-    <td>+8/+8/+8/+3</td>
-    <td>1d10</td>
-    <td>+2</td>
-    <td>+30 ft.</td>
-  </tr>
-  <tr>
-    <td>12th</td>
-    <td>+9/+4</td>
-    <td>+8</td>
-    <td>+8</td>
-    <td>+8</td>
-    <td>Abundant step, slow fall 60 ft.</td>
-    <td>+9/+9/+9/+4</td>
-    <td>2d6</td>
-    <td>+2</td>
-    <td>+40 ft.</td>
-  </tr>
-  <tr>
-    <td>13th</td>
-    <td>+9/+4</td>
-    <td>+8</td>
-    <td>+8</td>
-    <td>+8</td>
-    <td>Diamond soul</td>
-    <td>+9/+9/+9/+4</td>
-    <td>2d6</td>
-    <td>+2</td>
-    <td>+40 ft.</td>
-  </tr>
-  <tr>
-    <td>14th</td>
-    <td>+10/+5</td>
-    <td>+9</td>
-    <td>+9</td>
-    <td>+9</td>
-    <td>Slow fall 70 ft.</td>
-    <td>+10/+10/+10/+5</td>
-    <td>2d6</td>
-    <td>+2</td>
-    <td>+40 ft.</td>
-  </tr>
-  <tr>
-    <td>15th</td>
-    <td>+11/+6/+1</td>
-    <td>+9</td>
-    <td>+9</td>
-    <td>+9</td>
-    <td>Quivering palm</td>
-    <td>+11/+11/+11/+6/+1</td>
-    <td>2d6</td>
-    <td>+3</td>
-    <td>+50 ft.</td>
-  </tr>
-  <tr>
-    <td>16th</td>
-    <td>+12/+7/+2</td>
-    <td>+10</td>
-    <td>+10</td>
-    <td>+10</td>
-    <td><em>Ki</em> strike (adamantine), slow fall 80 ft.</td>
-    <td>+12/+12/+12/+7/+2</td>
-    <td>2d8</td>
-    <td>+3</td>
-    <td>+50 ft.</td>
-  </tr>
-  <tr>
-    <td>17th</td>
-    <td>+12/+7/+2</td>
-    <td>+10</td>
-    <td>+10</td>
-    <td>+10</td>
-    <td>Timeless body, tongue of the sun and moon</td>
-    <td>+12/+12/+12/+7/+2</td>
-    <td>2d8</td>
-    <td>+3</td>
-    <td>+50 ft.</td>
-  </tr>
-  <tr>
-    <td>18th</td>
-    <td>+13/+8/+3</td>
-    <td>+11</td>
-    <td>+11</td>
-    <td>+11</td>
-    <td>Slow fall 90 ft.</td>
-    <td>+13/+13/+13/+8/+3</td>
-    <td>2d8</td>
-    <td>+3</td>
-    <td>+60 ft.</td>
-  </tr>
-  <tr>
-    <td>19th</td>
-    <td>+14/+9/+4</td>
-    <td>+11</td>
-    <td>+11</td>
-    <td>+11</td>
-    <td>Empty body</td>
-    <td>+14/+14/+14/+9/+4</td>
-    <td>2d8</td>
-    <td>+3</td>
-    <td>+60 ft.</td>
-  </tr>
-  <tr>
-    <td>20th</td>
-    <td>+15/+10/+5</td>
-    <td>+12</td>
-    <td>+12</td>
-    <td>+12</td>
-    <td>Perfect self, slow fall any distance</td>
-    <td>+15/+15/+15/+10/+5</td>
-    <td>2d10</td>
-    <td>+4</td>
-    <td>+60 ft.</td>
-  </tr>
-  <tr>
-    <td colspan=10>1 The value shown is for Medium monks. See Table: Small or Large Monk Unarmed Damage for Small or Large monks.</td>
-  </tr>
+  <caption id="table-the-monk">Table: The Monk</caption>
+  <thead>
+    <tr>
+      <th>Level</th>
+      <th>Base Attack Bonus</th>
+      <th>Fort Save</th>
+      <th>Ref Save</th>
+      <th>Will Save</th>
+      <th>Special</th>
+      <th>Flurry of Blows Attack Bonus</th>
+      <th>Unarmed Damage<sup>1</sup></th>
+      <th>AC Bonus</th>
+      <th>Unarmored  Speed Bonus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1st</td>
+      <td>+0</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>+2</td>
+      <td>Bonus feat, flurry of blows, unarmed strike</td>
+      <td>–2/–2</td>
+      <td>1d6</td>
+      <td>+0</td>
+      <td>+0 ft.</td>
+    </tr>
+    <tr>
+      <td>2nd</td>
+      <td>+1</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Bonus feat, evasion</td>
+      <td>–1/–1</td>
+      <td>1d6</td>
+      <td>+0</td>
+      <td>+0 ft.</td>
+    </tr>
+    <tr>
+      <td>3rd</td>
+      <td>+2</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>+3</td>
+      <td>Still mind</td>
+      <td>+0/+0</td>
+      <td>1d6</td>
+      <td>+0</td>
+      <td>+10 ft.</td>
+    </tr>
+    <tr>
+      <td>4th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td><em>Ki</em> strike (magic), slow fall 20 ft.</td>
+      <td>+1/+1</td>
+      <td>1d8</td>
+      <td>+0</td>
+      <td>+10 ft.</td>
+    </tr>
+    <tr>
+      <td>5th</td>
+      <td>+3</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>+4</td>
+      <td>Purity of body</td>
+      <td>+2/+2</td>
+      <td>1d8</td>
+      <td>+1</td>
+      <td>+10 ft.</td>
+    </tr>
+    <tr>
+      <td>6th</td>
+      <td>+4</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>Bonus feat, slow fall 30 ft.</td>
+      <td>+3/+3</td>
+      <td>1d8</td>
+      <td>+1</td>
+      <td>+20 ft.</td>
+    </tr>
+    <tr>
+      <td>7th</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>+5</td>
+      <td>Wholeness of body</td>
+      <td>+4/+4</td>
+      <td>1d8</td>
+      <td>+1</td>
+      <td>+20 ft.</td>
+    </tr>
+    <tr>
+      <td>8th</td>
+      <td>+6/+1</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>Slow fall 40 ft.</td>
+      <td>+5/+5/+0</td>
+      <td>1d10</td>
+      <td>+1</td>
+      <td>+20 ft.</td>
+    </tr>
+    <tr>
+      <td>9th</td>
+      <td>+6/+1</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>+6</td>
+      <td>Improved evasion</td>
+      <td>+6/+6/+1</td>
+      <td>1d10</td>
+      <td>+1</td>
+      <td>+30 ft.</td>
+    </tr>
+    <tr>
+      <td>10th</td>
+      <td>+7/+2</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td><em>Ki</em> strike (lawful), slow fall 50 ft.</td>
+      <td>+7/+7/+2</td>
+      <td>1d10</td>
+      <td>+2</td>
+      <td>+30 ft.</td>
+    </tr>
+    <tr>
+      <td>11th</td>
+      <td>+8/+3</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>+7</td>
+      <td>Diamond body, greater flurry</td>
+      <td>+8/+8/+8/+3</td>
+      <td>1d10</td>
+      <td>+2</td>
+      <td>+30 ft.</td>
+    </tr>
+    <tr>
+      <td>12th</td>
+      <td>+9/+4</td>
+      <td>+8</td>
+      <td>+8</td>
+      <td>+8</td>
+      <td>Abundant step, slow fall 60 ft.</td>
+      <td>+9/+9/+9/+4</td>
+      <td>2d6</td>
+      <td>+2</td>
+      <td>+40 ft.</td>
+    </tr>
+    <tr>
+      <td>13th</td>
+      <td>+9/+4</td>
+      <td>+8</td>
+      <td>+8</td>
+      <td>+8</td>
+      <td>Diamond soul</td>
+      <td>+9/+9/+9/+4</td>
+      <td>2d6</td>
+      <td>+2</td>
+      <td>+40 ft.</td>
+    </tr>
+    <tr>
+      <td>14th</td>
+      <td>+10/+5</td>
+      <td>+9</td>
+      <td>+9</td>
+      <td>+9</td>
+      <td>Slow fall 70 ft.</td>
+      <td>+10/+10/+10/+5</td>
+      <td>2d6</td>
+      <td>+2</td>
+      <td>+40 ft.</td>
+    </tr>
+    <tr>
+      <td>15th</td>
+      <td>+11/+6/+1</td>
+      <td>+9</td>
+      <td>+9</td>
+      <td>+9</td>
+      <td>Quivering palm</td>
+      <td>+11/+11/+11/+6/+1</td>
+      <td>2d6</td>
+      <td>+3</td>
+      <td>+50 ft.</td>
+    </tr>
+    <tr>
+      <td>16th</td>
+      <td>+12/+7/+2</td>
+      <td>+10</td>
+      <td>+10</td>
+      <td>+10</td>
+      <td><em>Ki</em> strike (adamantine), slow fall 80 ft.</td>
+      <td>+12/+12/+12/+7/+2</td>
+      <td>2d8</td>
+      <td>+3</td>
+      <td>+50 ft.</td>
+    </tr>
+    <tr>
+      <td>17th</td>
+      <td>+12/+7/+2</td>
+      <td>+10</td>
+      <td>+10</td>
+      <td>+10</td>
+      <td>Timeless body, tongue of the sun and moon</td>
+      <td>+12/+12/+12/+7/+2</td>
+      <td>2d8</td>
+      <td>+3</td>
+      <td>+50 ft.</td>
+    </tr>
+    <tr>
+      <td>18th</td>
+      <td>+13/+8/+3</td>
+      <td>+11</td>
+      <td>+11</td>
+      <td>+11</td>
+      <td>Slow fall 90 ft.</td>
+      <td>+13/+13/+13/+8/+3</td>
+      <td>2d8</td>
+      <td>+3</td>
+      <td>+60 ft.</td>
+    </tr>
+    <tr>
+      <td>19th</td>
+      <td>+14/+9/+4</td>
+      <td>+11</td>
+      <td>+11</td>
+      <td>+11</td>
+      <td>Empty body</td>
+      <td>+14/+14/+14/+9/+4</td>
+      <td>2d8</td>
+      <td>+3</td>
+      <td>+60 ft.</td>
+    </tr>
+    <tr>
+      <td>20th</td>
+      <td>+15/+10/+5</td>
+      <td>+12</td>
+      <td>+12</td>
+      <td>+12</td>
+      <td>Perfect self, slow fall any distance</td>
+      <td>+15/+15/+15/+10/+5</td>
+      <td>2d10</td>
+      <td>+4</td>
+      <td>+60 ft.</td>
+    </tr>
+  </tbody>
+  <thead>
+    <tr>
+      <td colspan=10>1 The value shown is for Medium monks. See Table: Small or Large Monk Unarmed Damage for Small or Large monks.</td>
+    </tr>
+  </thead>
 </table>
 
 ### Class Features
@@ -2494,9 +2500,7 @@ A monk's unarmed strike is treated both as a manufactured weapon and a natural w
 A monk also deals more damage with her unarmed strikes than a normal person would, as shown on Table: The Monk. The unarmed damage on Table: The Monk is for Medium monks. A Small monk deals less damage than the amount given there with her unarmed attacks, while a Large monk deals more damage; see Table: Small or Large Monk Unarmed Damage.
 
 <table>
-  <tr>
-    <th colspan=3>Table: Small or Large Monk Unarmed Damage</th>
-  </tr>
+  <caption id="table-small-or-large-monk-unarmed-damage">Table: Small or Large Monk Unarmed Damage</caption>
   <tr>
     <th>Level</th>
     <th>Damage (Small Monk)</th>

@@ -8,9 +8,9 @@ title: Spells (C)
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-## SPELLS (C)
+# SPELLS (C)
 
-### Call Lightning
+## Call Lightning
 
 Evocation \[Electricity\]
 
@@ -38,7 +38,7 @@ If you are outdoors and in a stormy area—a rain shower, clouds and wind, hot a
 
 This spell functions indoors or underground but not underwater.
 
-### Call Lightning Storm
+## Call Lightning Storm
 
 Evocation \[Electricity\]
 
@@ -48,7 +48,7 @@ Evocation \[Electricity\]
 
 This spell functions like *call lightning*, except that each bolt deals 5d6 points of electricity damage (or 5d10 if created outdoors in a stormy area), and you may call a maximum of 15 bolts.
 
-### Calm Animals
+## Calm Animals
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -72,7 +72,7 @@ This spell soothes and quiets animals, rendering them docile and harmless. Only 
 
 The affected creatures remain where they are and do not attack or flee. They are not helpless and defend themselves normally if attacked. Any threat breaks the spell on the threatened creatures.
 
-### Calm Emotions
+## Calm Emotions
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -96,7 +96,7 @@ This spell calms agitated creatures. You have no control over the affected creat
 
 This spell automatically suppresses (but does not dispel) any morale bonuses granted by spells such as *bless, good hope,* and *rage,* as well as negating a bard’s ability to inspire courage or a barbarian’s rage ability. It also suppresses any fear effects and removes the *confused* condition from all targets*.* While the spell lasts, a suppressed spell or effect has no effect. When the *calm emotions* spell ends, the original spell or effect takes hold of the creature again, provided that its duration has not expired in the meantime.
 
-### Cat’s Grace
+## Cat’s Grace
 
 Transmutation
 
@@ -120,7 +120,7 @@ The transmuted creature becomes more graceful, agile, and coordinated. The spell
 
 *Material Component:*  A pinch of cat fur.
 
-### Cat’s Grace, Mass
+## Cat’s Grace, Mass
 
 Transmutation
 
@@ -132,7 +132,7 @@ Transmutation
 
 This spell functions like *cat’s grace*, except that it affects multiple creatures.
 
-### Cause Fear
+## Cause Fear
 
 Necromancy \[Fear, Mind-Affecting\]
 
@@ -156,7 +156,7 @@ The affected creature becomes frightened. If the subject succeeds on a Will save
 
 *Cause fear* counters and dispels *remove fear*.
 
-### Chain Lightning
+## Chain Lightning
 
 Evocation \[Electricity\]
 
@@ -184,7 +184,7 @@ Each target can attempt a Reflex saving throw for half damage. You choose second
 
 *Focus:*  A bit of fur; a piece of amber, glass, or a crystal rod; plus one silver pin for each of your caster levels.
 
-### Changestaff
+## Changestaff
 
 Transmutation
 
@@ -210,7 +210,7 @@ You change a specially prepared quarterstaff into a Huge treantlike creature, ab
 
 You cannot adventure or engage in other strenuous activity during the shaping and carving of the staff.
 
-### Chaos Hammer
+## Chaos Hammer
 
 Evocation \[Chaotic\]
 
@@ -236,7 +236,7 @@ The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to lawf
 
 The spell deals only half damage against creatures who are neither lawful nor chaotic, and they are not slowed. Such a creature can reduce the damage by half again (down to one-quarter) with a successful Will save.
 
-### Charm Animal
+## Charm Animal
 
 Enchantment (Charm) \[Mind-Affecting\]
 
@@ -246,7 +246,7 @@ Enchantment (Charm) \[Mind-Affecting\]
 
 This spell functions like *charm person*, except that it affects a creature of the animal type.
  
-### Charm Monster
+## Charm Monster
 
 Enchantment (Charm) \[Mind-Affecting\]
 
@@ -258,7 +258,7 @@ Enchantment (Charm) \[Mind-Affecting\]
 
 This spell functions like *charm person*, except that the effect is not restricted by creature type or size.
  
-### Charm Monster, Mass
+## Charm Monster, Mass
 
 Enchantment (Charm) \[Mind-Affecting\]
 
@@ -272,7 +272,7 @@ Enchantment (Charm) \[Mind-Affecting\]
 
 This spell functions like *charm monster,* except that *mass charm monster* affects a number of creatures whose combined HD do not exceed twice your level, or at least one creature regardless of HD. If there are more potential targets than you can affect, you choose them one at a time until you choose a creature with too many HD.
  
-### Charm Person
+## Charm Person
 
 Enchantment (Charm) \[Mind-Affecting\]
 
@@ -296,7 +296,7 @@ This charm makes a humanoid creature regard you as its trusted friend and ally (
 
 The spell does not enable you to control the *charmed* person as if it were an automaton, but it perceives your words and actions in the most favorable way. You can try to give the subject orders, but you must win an opposed Charisma check to convince it to do anything it wouldn’t ordinarily do. (Retries are not allowed.) An affected creature never obeys suicidal or obviously harmful orders, but it might be convinced that something very dangerous is worth doing. Any act by you or your apparent allies that threatens the *charmed* person breaks the spell. You must speak the person’s language to communicate your commands, or else be good at pantomiming.
  
-### Chill Metal
+## Chill Metal
 
 Transmutation \[Cold\]
 
@@ -334,7 +334,7 @@ Any heat intense enough to damage the creature negates cold damage from the spel
 
 *Chill metal* counters and dispels *heat metal*.
  
-### Chill Touch
+## Chill Touch
 
 Necromancy
 
@@ -358,7 +358,7 @@ A touch from your hand, which glows with blue energy, disrupts the life force of
 
 An undead creature you touch takes no damage of either sort, but it must make a successful Will saving throw or flee as if panicked for 1d4 rounds +1 round per caster level.
  
-### Circle of Death
+## Circle of Death
 
 Necromancy \[Death\]
 
@@ -384,7 +384,7 @@ The spell slays 1d4 HD worth of living creatures per caster level (maximum 20d4)
 
 *Material Component:*  The powder of a crushed black pearl with a minimum value of 500 gp.
  
-### Clairaudience/Clairvoyance
+## Clairaudience/Clairvoyance
 
 Divination (Scrying)
 
@@ -408,7 +408,7 @@ Divination (Scrying)
 
 *Arcane Focus:*  A small horn (for hearing) or a glass eye (for seeing).
  
-### Clenched Fist
+## Clenched Fist
 
 Evocation \[Force\]
 
@@ -426,7 +426,7 @@ Clerics who cast this spell name it for their deities.
 
 *Arcane Focus:*  A leather glove.
  
-### Cloak of Chaos
+## Cloak of Chaos
 
 Abjuration \[Chaotic\]
 
@@ -458,7 +458,7 @@ Finally, if a lawful creature succeeds on a melee attack against a warded creatu
 
 *Focus:*  A tiny reliquary containing some sacred relic, such as a scrap of parchment from a chaotic text. The reliquary costs at least 500 gp.
  
-### Clone
+## Clone
 
 Necromancy
 
@@ -492,7 +492,7 @@ A duplicate can be grown while the original still lives, or when the original so
 
 *Focus:*  Special laboratory equipment (cost 500 gp).
  
-### Cloudkill
+## Cloudkill
 
 Conjuration (Creation)
 
@@ -522,7 +522,7 @@ Figure out the cloud’s new spread each round based on its new point of origin,
 
 Because the vapors are heavier than air, they sink to the lowest level of the land, even pouring down den or sinkhole openings. It cannot penetrate liquids, nor can it be cast underwater.
  
-### Color Spray
+## Color Spray
 
 Illusion (Pattern) \[Mind-Affecting\]
 
@@ -556,7 +556,7 @@ Sightless creatures are not affected by *color spray*.
 
 *Material Component:*  A pinch each of powder or sand that is colored red, yellow, and blue.
  
-### Command
+## Command
 
 Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]
 
@@ -590,7 +590,7 @@ You give the subject a single command, which it obeys to the best of its ability
 
 If the subject can’t carry out your command on its next turn, the spell automatically fails.
  
-### Command, Greater
+## Command, Greater
 
 Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]
 
@@ -602,7 +602,7 @@ Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]
 
 This spell functions like *command,* except that up to one creature per level may be affected, and the activities continue beyond 1 round. At the start of each commanded creature’s action after the first, it gets another Will save to attempt to break free from the spell. Each creature must receive the same command.
  
-### Command Plants
+## Command Plants
 
 Transmutation
 
@@ -626,7 +626,7 @@ This spell allows you some degree of control over one or more plant creatures. A
 
 You can affect a number of plant creatures whose combined level or HD do not exceed twice your level.
  
-### Command Undead
+## Command Undead
 
 Necromancy
 
@@ -656,7 +656,7 @@ Your commands are not telepathic. The undead creature must be able to hear you.
 
 *Material Component:*  A shred of raw meat and a splinter of bone.
  
-### Commune
+## Commune
 
 Divination
 
@@ -672,7 +672,7 @@ Divination
 
 **Duration:** 1 round/level
 
-You contact your deity—or agents thereof —and ask questions that can be answered by a simple yes or no. (A cleric of no particular deity contacts a philosophically allied deity.) You are allowed one such question per caster level. The answers given are correct within the limits of the entity’s knowledge. “Unclear” is a legitimate answer, because powerful beings of the Outer Planes are not necessarily omniscient. In cases where a one-word answer would be misleading or contrary to the deity’s interests, a short phrase (five words or less) may be given as an answer instead.
+You contact your deity---or agents thereof---and ask questions that can be answered by a simple yes or no. (A cleric of no particular deity contacts a philosophically allied deity.) You are allowed one such question per caster level. The answers given are correct within the limits of the entity’s knowledge. “Unclear” is a legitimate answer, because powerful beings of the Outer Planes are not necessarily omniscient. In cases where a one-word answer would be misleading or contrary to the deity’s interests, a short phrase (five words or less) may be given as an answer instead.
 
 The spell, at best, provides information to aid character decisions. The entities contacted structure their answers to further their own purposes. If you lag, discuss the answers, or go off to do anything else, the spell ends.
 
@@ -680,7 +680,7 @@ The spell, at best, provides information to aid character decisions. The entitie
 
 *XP Cost:*  100 XP.
  
-### Commune with Nature
+## Commune with Nature
 
 Divination
 
@@ -698,9 +698,9 @@ Divination
 
 You become one with nature, attaining knowledge of the surrounding territory. You instantly gain knowledge of as many as three facts from among the following subjects: the ground or terrain, plants, minerals, bodies of water, people, general animal population, presence of woodland creatures, presence of powerful unnatural creatures, or even the general state of the natural setting.
 
-In outdoor settings, the spell operates in a radius of 1 mile per caster level. In natural underground settings—caves, caverns, and the like—the radius is limited to 100 feet per caster level. The spell does not function where nature has been replaced by construction or settlement, such as in dungeons and towns.
+In outdoor settings, the spell operates in a radius of 1 mile per caster level. In natural underground settings---caves, caverns, and the like---the radius is limited to 100 feet per caster level. The spell does not function where nature has been replaced by construction or settlement, such as in dungeons and towns.
  
-### Comprehend Languages
+## Comprehend Languages
 
 Divination
 
@@ -724,7 +724,7 @@ Written material can be read at the rate of one page (250 words) per minute. Mag
 
 *Arcane Material Component:*  A pinch of soot and a few grains of salt.
  
-### Cone of Cold
+## Cone of Cold
 
 Evocation \[Cold\]
 
@@ -748,7 +748,7 @@ Evocation \[Cold\]
 
 *Arcane Material Component:*  A very small crystal or glass cone.
  
-### Confusion
+## Confusion
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -784,7 +784,7 @@ A *confused* character who can’t carry out the indicated action does nothing b
 
 *Arcane Material Component:*  A set of three nut shells.
  
-### Confusion, Lesser
+## Confusion, Lesser
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -800,7 +800,7 @@ Enchantment (Compulsion) \[Mind-Affecting\]
 
 This spell causes a single creature to become *confused* for 1 round. See the *confusion* spell, above, to determine the exact effect on the subject.
  
-### Consecrate
+## Consecrate
 
 Evocation \[Good\]
 
@@ -830,7 +830,7 @@ If the area does contain an altar, shrine, or other permanent fixture of a deity
 
 *Material Component:*  A vial of holy water and 25 gp worth (5 pounds) of silver dust, all of which must be sprinkled around the area.
  
-### Contact Other Plane
+## Contact Other Plane
 
 Divination
 
@@ -857,78 +857,82 @@ Once the Outer Planes are reached, the power of the deity contacted determines t
 On rare occasions, this divination may be blocked by an act of certain deities or forces.
 
 <table>
-<tr>
-  <th>Plane Contacted</th>
-  <th>Avoid Int/Cha Decrease</th>
-  <th>True Answer</th>
-  <th>Don't Know</th>
-  <th>Lie</th>
-  <th>Random Answer</th>
-</tr>
-<tr>
-  <td>Elemental Plane</td>
-  <td>DC 7/1 week</td>
-  <td>01–34</td>
-  <td>35–62</td>
-  <td>63–83</td>
-  <td>84–100</td>
-</tr>
-<tr>
-  <td>(appropriate)</td>
-  <td>(DC 7/1 week)</td>
-  <td>(01–68)</td>
-  <td>(69–75)</td>
-  <td>(76–98)</td>
-  <td>(99–100)</td>
-</tr>
-<tr>
-  <td>Positive/Negative Energy Plane</td>
-  <td>DC 8/1 week</td>
-  <td>01–39</td>
-  <td>40–65</td>
-  <td>66–86</td>
-  <td>87–100</td>
-</tr>
-<tr>
-  <td>Astral Plane</td>
-  <td>DC 9/1 week</td>
-  <td>01–44</td>
-  <td>45–67</td>
-  <td>68–88</td>
-  <td>89–100</td>
-</tr>
-<tr>
-  <td>Outer Plane, demideity</td>
-  <td>DC 10/2 weeks</td>
-  <td>01–49</td>
-  <td>50–70</td>
-  <td>71–91</td>
-  <td>92–100</td>
-</tr>
-<tr>
-  <td>Outer Plane, lesser deity</td>
-  <td>DC 12/3 weeks</td>
-  <td>01–60</td>
-  <td>61–75</td>
-  <td>76–95</td>
-  <td>96–100</td>
-</tr>
-<tr>
-  <td>Outer Plane, intermediate deity</td>
-  <td>DC 14/4 weeks</td>
-  <td>01–73</td>
-  <td>74–81</td>
-  <td>82–98</td>
-  <td>99–100</td>
-</tr>
-<tr>
-  <td>Outer Plane, greater deity</td>
-  <td>DC 16/5 weeks</td>
-  <td>01–88</td>
-  <td>89–90</td>
-  <td>91–99</td>
-  <td>100</td>
-</tr>
+  <thead>
+    <tr>
+      <th>Plane Contacted</th>
+      <th>Avoid Int/Cha Decrease</th>
+      <th>True Answer</th>
+      <th>Don't Know</th>
+      <th>Lie</th>
+      <th>Random Answer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Elemental Plane</td>
+      <td>DC 7/1 week</td>
+      <td>01–34</td>
+      <td>35–62</td>
+      <td>63–83</td>
+      <td>84–100</td>
+    </tr>
+    <tr>
+      <td>(appropriate)</td>
+      <td>(DC 7/1 week)</td>
+      <td>(01–68)</td>
+      <td>(69–75)</td>
+      <td>(76–98)</td>
+      <td>(99–100)</td>
+    </tr>
+    <tr>
+      <td>Positive/Negative Energy Plane</td>
+      <td>DC 8/1 week</td>
+      <td>01–39</td>
+      <td>40–65</td>
+      <td>66–86</td>
+      <td>87–100</td>
+    </tr>
+    <tr>
+      <td>Astral Plane</td>
+      <td>DC 9/1 week</td>
+      <td>01–44</td>
+      <td>45–67</td>
+      <td>68–88</td>
+      <td>89–100</td>
+    </tr>
+    <tr>
+      <td>Outer Plane, demideity</td>
+      <td>DC 10/2 weeks</td>
+      <td>01–49</td>
+      <td>50–70</td>
+      <td>71–91</td>
+      <td>92–100</td>
+    </tr>
+    <tr>
+      <td>Outer Plane, lesser deity</td>
+      <td>DC 12/3 weeks</td>
+      <td>01–60</td>
+      <td>61–75</td>
+      <td>76–95</td>
+      <td>96–100</td>
+    </tr>
+    <tr>
+      <td>Outer Plane, intermediate deity</td>
+      <td>DC 14/4 weeks</td>
+      <td>01–73</td>
+      <td>74–81</td>
+      <td>82–98</td>
+      <td>99–100</td>
+    </tr>
+    <tr>
+      <td>Outer Plane, greater deity</td>
+      <td>DC 16/5 weeks</td>
+      <td>01–88</td>
+      <td>89–90</td>
+      <td>91–99</td>
+      <td>100</td>
+    </tr>
+  </tbody>
 </table>
 
 *Avoid Int/Cha Decrease:*  You must succeed on an Intelligence check against this DC to avoid a decrease in Intelligence and Charisma. If the check fails, your Intelligence and Charisma scores each fall to 8 for the stated duration, and you become unable to cast arcane spells. If you lose Intelligence and Charisma, the effect strikes as soon as the first question is asked, and no answer is received. (The entries in parentheses are for questions that pertain to the appropriate Elemental Plane.)
@@ -943,7 +947,7 @@ On rare occasions, this divination may be blocked by an act of certain deities o
 
 *Random Answer:*  The entity tries to lie but doesn’t know the answer, so it makes one up.
  
-### Contagion
+## Contagion
 
 Necromancy \[Evil\]
 
@@ -966,52 +970,58 @@ Necromancy \[Evil\]
 The subject contracts a disease selected from the table below, which strikes immediately (no incubation period). The DC noted is for the subsequent saves (use *contagion*’s normal save DC for the initial saving throw).
 
 <table>
-<tr>
-  <th>Disease</th>
-  <th>DC</th>
-  <th>Damage</th>
-</tr>
-<tr>
-  <td>Blinding sickness</td>
-  <td>16</td>
-  <td>1d4 Str<sup>1</sup></td>
-</tr>
-<tr>
-  <td>Cackle fever</td>
-  <td>16</td>
-  <td>1d6 Wis</td>
-</tr>
-<tr>
-  <td>Filth fever</td>
-  <td>12</td>
-  <td>1d3 Dex and 1d3 Con</td>
-</tr>
-<tr>
-  <td>Mindfire</td>
-  <td>12</td>
-  <td>1d4 Int</td>
-</tr>
-<tr>
-  <td>Red ache</td>
-  <td>15</td>
-  <td>1d6 Str</td>
-</tr>
-<tr>
-  <td>Shakes</td>
-  <td>13</td>
-  <td>1d8 Dex</td>
-</tr>
-<tr>
-  <td>Slimy doom</td>
-  <td>14</td>
-  <td>1d4 Con</td>
-</tr>
-<tr>
-  <td colspan=3>1 Each time a victim takes 2 or more points of Strength damage from blinding sickness, he or she must make another Fortitude save (using the diseases save DC) or be permanently blinded.</td>
-</tr>
+  <thead>
+    <tr>
+      <th>Disease</th>
+      <th>DC</th>
+      <th>Damage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Blinding sickness</td>
+      <td>16</td>
+      <td>1d4 Str<sup>1</sup></td>
+    </tr>
+    <tr>
+      <td>Cackle fever</td>
+      <td>16</td>
+      <td>1d6 Wis</td>
+    </tr>
+    <tr>
+      <td>Filth fever</td>
+      <td>12</td>
+      <td>1d3 Dex and 1d3 Con</td>
+    </tr>
+    <tr>
+      <td>Mindfire</td>
+      <td>12</td>
+      <td>1d4 Int</td>
+    </tr>
+    <tr>
+      <td>Red ache</td>
+      <td>15</td>
+      <td>1d6 Str</td>
+    </tr>
+    <tr>
+      <td>Shakes</td>
+      <td>13</td>
+      <td>1d8 Dex</td>
+    </tr>
+    <tr>
+      <td>Slimy doom</td>
+      <td>14</td>
+      <td>1d4 Con</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan=3>1 Each time a victim takes 2 or more points of Strength damage from blinding sickness, he or she must make another Fortitude save (using the diseases save DC) or be permanently blinded.</td>
+    </tr>
+  </tfoot>
 </table>
 
-### Contingency
+## Contingency
 
 Evocation
 
@@ -1039,7 +1049,7 @@ You can use only one *contingency* spell at a time; if a second is cast, the fir
 
 *Focus:*  A statuette of you carved from elephant ivory and decorated with gems (worth at least 1,500 gp). You must carry the focus for the *contingency* to work.
  
-### Continual Flame
+## Continual Flame
 
 Evocation \[Light\]
 
@@ -1067,7 +1077,7 @@ Light spells counter and dispel darkness spells of an equal or lower level.
 
 *Material Component:*  You sprinkle ruby dust (worth 50 gp) on the item that is to carry the flame.
  
-### Control Plants
+## Control Plants
 
 Transmutation
 
@@ -1091,7 +1101,7 @@ This spell enables you to control the actions of one or more plant creatures for
 
 Suicidal or self-destructive commands are simply ignored.
  
-### Control Undead
+## Control Undead
 
 Necromancy
 
@@ -1117,7 +1127,7 @@ Intelligent undead creatures remember that you controlled them.
 
 *Material Component:*  A small piece of bone and a small piece of raw meat.
  
-### Control Water
+## Control Water
 
 Transmutation \[Water\]
 
@@ -1147,7 +1157,7 @@ With either version, you may reduce one horizontal dimension by half and double 
 
 *Arcane Material Component:* A drop of water (for *raise water*) or a pinch of dust (for *lower water*).
  
-### Control Weather
+## Control Weather
 
 Transmutation
 
@@ -1183,7 +1193,7 @@ You control the general tendencies of the weather, such as the direction and int
 
 A druid casting this spell doubles the duration and affects a circle with a 3-mile radius.
  
-### Control Winds
+## Control Winds
 
 Transmutation \[Air\]
 
@@ -1227,7 +1237,7 @@ Hurricane force winds (75+ mph) destroy wooden buildings, sometimes uproot even 
 
 A tornado (175+ mph) destroys all nonfortified buildings and often uproots large trees.
  
-### Create Food and Water
+## Create Food and Water
 
 Conjuration (Creation)
 
@@ -1249,7 +1259,7 @@ Conjuration (Creation)
 
 The food that this spell creates is simple fare of your choice—highly nourishing, if rather bland. Food so created decays and becomes inedible within 24 hours, although it can be kept fresh for another 24 hours by casting a *purify food and water* spell on it. The water created by this spell is just like clean rain water, and it doesn’t go bad as the food does.
  
-### Create Greater Undead
+## Create Greater Undead
 
 Necromancy \[Evil\]
 
@@ -1257,14 +1267,14 @@ Necromancy \[Evil\]
 
 This spell functions like create undead, except that you can create more powerful and intelligent sorts of undead: shadows, wraiths, spectres, and devourers. The type or types of undead you can create is based on your caster level, as shown on the table below.
 
-|   Caster Level   |   Undead Created   |
-|------------------|--------------------|
-| 15th or lower    | Shadow             |
-| 16th–17th        | Wraith             |
-| 18th–19th        | Spectre            |
-| 20th or higher   | Devourer           |
+| Caster Level   | Undead Created |
+| -------------- | -------------- |
+| 15th or lower  | Shadow         |
+| 16th–17th      | Wraith         |
+| 18th–19th      | Spectre        |
+| 20th or higher | Devourer       |
  
-### Create Undead
+## Create Undead
 
 Necromancy \[Evil\]
 
@@ -1299,7 +1309,7 @@ This spell must be cast at night.
 
 *Material Component:*  A clay pot filled with grave dirt and another filled with brackish water. The spell must be cast on a dead body. You must place a black onyx gem worth at least 50 gp per HD of the undead to be created into the mouth or eye socket of each corpse. The magic of the spell turns these gems into worthless shells.
  
-### Create Water
+## Create Water
 
 Conjuration (Creation) \[Water\]
 
@@ -1323,7 +1333,7 @@ This spell generates wholesome, drinkable water, just like clean rain water. Wat
 
 *Note:*  Conjuration spells can’t create substances or objects within a creature. Water weighs about 8 pounds per gallon. One cubic foot of water contains roughly 8 gallons and weighs about 60 pounds.
  
-### Creeping Doom
+## Creeping Doom
 
 Conjuration (Summoning)
 
@@ -1347,7 +1357,7 @@ When you utter the spell of *creeping doom,* you call forth a mass of centipede 
 
 You may summon the centipede swarms so that they share the area of other creatures. The swarms remain stationary, attacking any creatures in their area, unless you command the creeping doom to move (a standard action). As a standard action, you can command any number of the swarms to move toward any prey within 100 feet of you. You cannot command any swarm to move more than 100 feet away from you, and if you move more than 100 feet from any swarm, that swarm remains stationary, attacking any creatures in its area (but it can be commanded again if you move within 100 feet).
  
-### Crushing Despair
+## Crushing Despair
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -1367,13 +1377,13 @@ Enchantment (Compulsion) \[Mind-Affecting\]
 
 **Spell Resistance:** Yes
 
-An invisible cone of despair causes great sadness in the subjects. Each affected creature takes a –2 penalty on attack rolls, saving throws, ability checks, skill checks, and weapon damage rolls.
+An invisible cone of despair causes great sadness in the subjects. Each affected creature takes a --2 penalty on attack rolls, saving throws, ability checks, skill checks, and weapon damage rolls.
 
 *Crushing despair* counters and dispels *good hope*.
 
 *Material Component:*  A vial of tears.
  
-### Crushing Hand
+## Crushing Hand
 
 Evocation \[Force\]
 
@@ -1395,7 +1405,7 @@ Clerics who cast this spell name it for their deities.
 
 *Arcane Focus:*  A glove of snakeskin.
  
-### Cure Critical Wounds
+## Cure Critical Wounds
 
 Conjuration (Healing)
 
@@ -1403,7 +1413,7 @@ Conjuration (Healing)
 
 This spell functions like *cure light wounds*, except that it cures 4d8 points of damage +1 point per caster level (maximum +20).
  
-### Cure Critical Wounds, Mass
+## Cure Critical Wounds, Mass
 
 Conjuration (Healing)
 
@@ -1411,7 +1421,7 @@ Conjuration (Healing)
 
 This spell functions like *mass cure light wounds*, except that it cures 4d8 points of damage +1 point per caster level (maximum +40).
  
-### Cure Light Wounds
+## Cure Light Wounds
 
 Conjuration (Healing)
 
@@ -1435,7 +1445,7 @@ When laying your hand upon a living creature, you channel positive energy that c
 
 Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can apply spell resistance, and can attempt a Will save to take half damage.
  
-### Cure Light Wounds, Mass
+## Cure Light Wounds, Mass
 
 Conjuration (Healing)
 
@@ -1459,7 +1469,7 @@ You channel positive energy to cure 1d8 points of damage +1 point per caster lev
 
 Like other *cure* spells, *mass cure light wounds* deals damage to undead in its area rather than curing them. Each affected undead may attempt a Will save for half damage.
  
-### Cure Minor Wounds
+## Cure Minor Wounds
 
 Conjuration (Healing)
 
@@ -1467,7 +1477,7 @@ Conjuration (Healing)
 
 This spell functions like *cure light wounds*, except that it cures only 1 point of damage.
  
-### Cure Moderate Wounds
+## Cure Moderate Wounds
 
 Conjuration (Healing)
 
@@ -1475,7 +1485,7 @@ Conjuration (Healing)
 
 This spell functions like *cure light wounds*, except that it cures 2d8 points of damage +1 point per caster level (maximum +10).
  
-### Cure Moderate Wounds, Mass
+## Cure Moderate Wounds, Mass
 
 Conjuration (Healing)
 
@@ -1483,7 +1493,7 @@ Conjuration (Healing)
 
 This spell functions like *mass cure light wounds*, except that it cures 2d8 points of damage +1 point per caster level (maximum +30).
  
-### Cure Serious Wounds
+## Cure Serious Wounds
 
 Conjuration (Healing)
 
@@ -1491,7 +1501,7 @@ Conjuration (Healing)
 
 This spell functions like *cure light wounds*, except that it cures 3d8 points of damage +1 point per caster level (maximum +15).
  
-### Cure Serious Wounds, Mass
+## Cure Serious Wounds, Mass
 
 Conjuration (Healing)
 
@@ -1499,7 +1509,7 @@ Conjuration (Healing)
 
 This spell functions like *mass cure light wounds*, except that it cures 3d8 points of damage +1 point per caster level (maximum +35).
  
-### Curse Water
+## Curse Water
 
 Necromancy \[Evil\]
 

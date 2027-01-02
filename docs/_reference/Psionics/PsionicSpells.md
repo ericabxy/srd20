@@ -35,7 +35,7 @@ Listed below are arcane and divine spells that interact with psionics as well as
 
 7th-Level Cleric Spell
 
-**Psychic Turmoil, Greater:** As *psychic turmoil, *but you gain power points as temporary hp.
+**Psychic Turmoil, Greater:** As *psychic turmoil,* but you gain power points as temporary hp.
 
 8th-Level Cleric Spell
 

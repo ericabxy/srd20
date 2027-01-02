@@ -8,9 +8,9 @@ title: Spells (H-L)
 
 This material is Open Game Content, and is licensed for public use under the terms of the Open Game License v1.0a.
 
-## SPELLS (H-L)
+# SPELLS (H-L)
 
-### Hallow
+## Hallow
 
 Evocation \[Good\]
 
@@ -38,7 +38,7 @@ Second, all Charisma checks made to turn undead gain a +4 sacred bonus, and Char
 
 Third, any dead body interred in a *hallowed* site cannot be turned into an undead creature.
 
-Finally, you may choose to fix a single spell effect to the *hallowed* site. The spell effect lasts for one year and functions throughout the entire site, regardless of the normal duration and area or effect. You may designate whether the effect applies to all creatures, creatures who share your faith or alignment, or creatures who adhere to another faith or alignment. At the end of the year, the chosen effect lapses, but it can be renewed or replaced simply by casting *hallow *again.
+Finally, you may choose to fix a single spell effect to the *hallowed* site. The spell effect lasts for one year and functions throughout the entire site, regardless of the normal duration and area or effect. You may designate whether the effect applies to all creatures, creatures who share your faith or alignment, or creatures who adhere to another faith or alignment. At the end of the year, the chosen effect lapses, but it can be renewed or replaced simply by casting *hallow* again.
 
 Spell effects that may be tied to a *hallowed* site include *aid, bane, bless, cause fear, darkness, daylight, death ward, deeper darkness, detect evil, detect magic, dimensional anchor, discern lies, dispel magic, endure elements, freedom of movement, invisibility purge, protection from energy, remove fear, resist energy, silence, tongues,* and *zone of truth*. Saving throws and spell resistance might apply to these spells’ effects. (See the individual spell descriptions for details.)
 
@@ -46,7 +46,7 @@ An area can receive only one *hallow* spell (and its associated spell effect) at
 
 *Material Component:* Herbs, oils, and incense worth at least 1,000 gp, plus 1,000 gp per level of the spell to be included in the *hallowed* area.
 
-### Hallucinatory Terrain
+## Hallucinatory Terrain
 
 Illusion (Glamer)
 
@@ -70,7 +70,7 @@ You make natural terrain look, sound, and smell like some other sort of natural 
 
 *Material Component:* A stone, a twig, and a bit of green plant.
 
-### Halt Undead
+## Halt Undead
 
 Necromancy
 
@@ -94,7 +94,7 @@ This spell renders as many as three undead creatures immobile. A nonintelligent 
 
 *Material Component:* A pinch of sulfur and powdered garlic.
 
-### Harm
+## Harm
 
 Necromancy
 
@@ -118,7 +118,7 @@ Necromancy
 
 If used on an undead creature, *harm* acts like *heal*.
 
-### Haste
+## Haste
 
 Transmutation
 
@@ -150,7 +150,7 @@ Multiple *haste* effects don’t stack. *Haste* dispels and counters *slow.*
 
 *Material Component:* A shaving of licorice root.
 
-### Heal
+## Heal
 
 Conjuration (Healing)
 
@@ -176,7 +176,7 @@ Conjuration (Healing)
 
 If used against an undead creature, *heal* instead acts like *harm*.
 
-### Heal, Mass
+## Heal, Mass
 
 Conjuration (Healing)
 
@@ -188,7 +188,7 @@ Conjuration (Healing)
 
 This spell functions like *heal,* except as noted above. The maximum number of hit points restored to each creature is 250.
 
-### Heal Mount
+## Heal Mount
 
 Conjuration (Healing)
 
@@ -210,7 +210,7 @@ Conjuration (Healing)
 
 This spell functions like *heal,* but it affects only the paladin’s special mount (typically a warhorse).
 
-### Heat Metal
+## Heat Metal
 
 Transmutation \[Fire\]
 
@@ -242,15 +242,13 @@ On the first round of the spell, the metal becomes warm and uncomfortable to tou
 | 2     | Hot               | 1d4 points |
 | 3–5   | Searing           | 2d4 points |
 | 6     | Hot               | 1d4 points |
-|       |                   |            |
 | 7     | Warm              | None       |
-|       |                   |            |
 
 Any cold intense enough to damage the creature negates fire damage from the spell (and vice versa) on a point-for-point basis. If cast underwater, *heat metal* deals half damage and boils the surrounding water.
 
 *Heat metal* counters and dispels *chill metal*.
 
-### Helping Hand
+## Helping Hand
 
 Evocation
 
@@ -294,7 +292,7 @@ If, at the end of 4 hours of searching, the hand has found no subject that match
 
 The ghostly hand has no physical form. It is invisible to anyone except you and a potential subject. It cannot engage in combat or execute any other task aside from locating a subject and leading it back to you. The hand can’t pass through solid objects but can ooze through small cracks and slits. The hand cannot travel more than 5 miles from the spot it appeared when you cast the spell.
 
-### Heroes’ Feast
+## Heroes’ Feast
 
 Conjuration \[Creation\]
 
@@ -318,7 +316,7 @@ You bring forth a great feast, including a magnificent table, chairs, service, a
 
 If the feast is interrupted for any reason, the spell is ruined and all effects of the spell are negated.
 
-### Heroism
+## Heroism
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -340,7 +338,7 @@ Enchantment (Compulsion) \[Mind-Affecting\]
 
 This spell imbues a single creature with great bravery and morale in battle. The target gains a +2 morale bonus on attack rolls, saves, and skill checks.
 
-### Heroism, Greater
+## Heroism, Greater
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -350,7 +348,7 @@ Enchantment (Compulsion) \[Mind-Affecting\]
 
 This spell functions like *heroism,* except the creature gains a +4 morale bonus on attack rolls, saves, and skill checks, immunity to fear effects, and temporary hit points equal to your caster level (maximum 20).
 
-### Hide from Animals
+## Hide from Animals
 
 Abjuration
 
@@ -372,7 +370,7 @@ Abjuration
 
 Animals cannot see, hear, or smell the warded creatures. Even extraordinary or supernatural sensory capabilities, such as blindsense, blindsight, scent, and tremorsense, cannot detect or locate warded creatures. Animals simply act as though the warded creatures are not there. If a warded character touches an animal or attacks any creature, even with a spell, the spell ends for all recipients.
 
-### Hide from Undead
+## Hide from Undead
 
 Abjuration
 
@@ -394,7 +392,7 @@ Abjuration
 
 Undead cannot see, hear, or smell the warded creatures. Even extraordinary or supernatural sensory capabilities, such as blindsense, blindsight, scent, and tremorsense, cannot detect or locate warded creatures. Nonintelligent undead creatures are automatically affected and act as though the warded creatures are not there. An intelligent undead creature gets a single Will saving throw. If it fails, the subject can’t see any of the warded creatures. However, if it has reason to believe unseen opponents are present, it can attempt to find or strike them. If a warded creature attempts to turn or command undead, touches an undead creature, or attacks any creature (even with a spell), the spell ends for all recipients.
 
-### Hideous Laughter
+## Hideous Laughter
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -420,7 +418,7 @@ A creature with an Intelligence score of 2 or lower is not affected. A creature 
 
 *Material Component:* Tiny tarts that are thrown at the target and a feather that is waved in the air.
 
-### Hold Animal
+## Hold Animal
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -432,7 +430,7 @@ Enchantment (Compulsion) \[Mind-Affecting\]
 
 This spell functions like *hold person,* except that it affects an animal instead of a humanoid.
 
-### Hold Monster
+## Hold Monster
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -446,7 +444,7 @@ This spell functions like *hold person,* except that it affects any living creat
 
 *Arcane Material Component:* One hard metal bar or rod, which can be as small as a three-penny nail.
 
-### Hold Monster, Mass
+## Hold Monster, Mass
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -456,7 +454,7 @@ Enchantment (Compulsion) \[Mind-Affecting\]
 
 This spell functions like *hold person,* except that it affects multiple creatures and holds any living creature that fails its Will save.
 
-### Hold Person
+## Hold Person
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -482,7 +480,7 @@ A winged creature who is paralyzed cannot flap its wings and falls. A swimmer ca
 
 *Arcane Focus:* A small, straight piece of iron.
 
-### Hold Person, Mass
+## Hold Person, Mass
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -492,7 +490,7 @@ Enchantment (Compulsion) \[Mind-Affecting\]
 
 This spell functions like *hold person,* except as noted above.
 
-### Hold Portal
+## Hold Portal
 
 Abjuration
 
@@ -516,7 +514,7 @@ This spell magically holds shut a door, gate, window, or shutter of wood, metal,
 
 For a portal affected by this spell, add 5 to the normal DC for forcing open the portal.
 
-### Holy Aura
+## Holy Aura
 
 Abjuration \[Good\]
 
@@ -548,7 +546,7 @@ Finally, if an evil creature succeeds on a melee attack against a warded creatur
 
 *Focus:* A tiny reliquary containing some sacred relic. The reliquary costs at least 500 gp.
 
-### Holy Smite
+## Holy Smite
 
 Evocation \[Good\]
 
@@ -574,7 +572,7 @@ The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to each
 
 The spell deals only half damage to creatures who are neither good nor evil, and they are not blinded. Such a creature can reduce that damage by half (down to one-quarter of the roll) with a successful Will save.
 
-### Holy Sword
+## Holy Sword
 
 Evocation \[Good\]
 
@@ -602,7 +600,7 @@ This spell does not work on artifacts.
 
 *Note:* A masterwork weapon’s bonus to attack does not stack with an enhancement bonus to attack.
 
-### Holy Word
+## Holy Word
 
 Evocation \[Good, Sonic\]
 
@@ -645,7 +643,7 @@ Furthermore, if you are on your home plane when you cast this spell, nongood ext
 
 Creatures whose HD exceed your caster level are unaffected by *holy word.*
 
-### Horrid Wilting
+## Horrid Wilting
 
 Necromancy
 
@@ -669,7 +667,7 @@ This spell evaporates moisture from the body of each subject living creature, de
 
 *Arcane Material Component:* A bit of sponge.
 
-### Hypnotic Pattern
+## Hypnotic Pattern
 
 Illusion (Pattern) \[Mind-Affecting\]
 
@@ -695,7 +693,7 @@ A wizard or sorcerer need not utter a sound to cast this spell, but a bard must 
 
 *Material Component:* A glowing stick of incense or a crystal rod filled with phosphorescent material.
 
-### Hypnotism
+## Hypnotism
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -723,7 +721,7 @@ While the subject is fascinated by this spell, it reacts as though it were two s
 
 A creature that fails its saving throw does not remember that you enspelled it.
 
-### Ice Storm
+## Ice Storm
 
 Evocation \[Cold\]
 
@@ -747,7 +745,7 @@ Great magical hailstones pound down for 1 full round, dealing 3d6 points of blud
 
 *Arcane Material Component:* A pinch of dust and a few drops of water.
 
-### Identify
+## Identify
 
 Divination
 
@@ -773,7 +771,7 @@ The spell determines all magic properties of a single magic item, including how 
 
 *Arcane Material Component:* A pearl of at least 100 gp value, crushed and stirred into wine with an owl feather; the infusion must be drunk prior to spellcasting.
 
-### Illusory Script
+## Illusory Script
 
 Illusion (Phantasm) \[Mind-Affecting\]
 
@@ -801,7 +799,7 @@ The casting time depends on how long a message you wish to write, but it is alwa
 
 *Material Component:* A lead-based ink (cost of not less than 50 gp).
 
-### Illusory Wall
+## Illusory Wall
 
 Illusion (Figment)
 
@@ -823,7 +821,7 @@ Illusion (Figment)
 
 This spell creates the illusion of a wall, floor, ceiling, or similar surface. It appears absolutely real when viewed, but physical objects can pass through it without difficulty. When the spell is used to hide pits, traps, or normal doors, any detection abilities that do not require sight work normally. Touch or a probing search reveals the true nature of the surface, though such measures do not cause the illusion to disappear.
 
-### Imbue with Spell Ability
+## Imbue with Spell Ability
 
 Evocation
 
@@ -857,7 +855,7 @@ Once you cast *imbue with spell ability,* you cannot prepare a new 4th-level spe
 
 To cast a spell with a verbal component, the subject must be able to speak. To cast a spell with a somatic component, it must have humanlike hands. To cast a spell with a material component or focus, it must have the materials or focus.
 
-### Implosion
+## Implosion
 
 Evocation
 
@@ -883,7 +881,7 @@ You can target a particular creature only once with each casting of the spell.
 
 *Implosion* has no effect on creatures in gaseous form or on incorporeal creatures.
 
-### Imprisonment
+## Imprisonment
 
 Abjuration
 
@@ -905,7 +903,7 @@ Abjuration
 
 When you cast *imprisonment* and touch a creature, it is entombed in a state of suspended animation (see the *temporal stasis* spell) in a small sphere far beneath the surface of the earth. The subject remains there unless a *freedom* spell is cast at the locale where the imprisonment took place. Magical search by a *crystal ball,* a *locate object* spell, or some other similar divination does not reveal the fact that a creature is imprisoned, but *discern location* does. A *wish* or *miracle* spell will not free the recipient, but will reveal where it is entombed. If you know the target’s name and some facts about its life, the target takes a –4 penalty on its save.
 
-### Incendiary Cloud
+## Incendiary Cloud
 
 Conjuration (Creation) \[Fire\]
 
@@ -931,16 +929,15 @@ As with a *cloudkill* spell, the smoke moves away from you at 10 feet per round.
 
 As with *fog cloud*, wind disperses the smoke, and the spell can’t be cast underwater.
 
-### Inflict Critical Wounds
+## Inflict Critical Wounds
 
 Necromancy
 
 **Level:** Clr 4, Destruction 4
 
-This spell functions like *inflict light wounds*, except that you deal
-4d8 points of damage +1 point per caster level (maximum +20).
+This spell functions like *inflict light wounds*, except that you deal 4d8 points of damage +1 point per caster level (maximum +20).
 
-###vInflict Critical Wounds, Mass
+##vInflict Critical Wounds, Mass
 
 Necromancy
 
@@ -948,7 +945,7 @@ Necromancy
 
 This spell functions like *mass inflict light wounds*, except that it deals 4d8 points of damage +1 point per caster level (maximum +40).
 
-### Inflict Light Wounds
+## Inflict Light Wounds
 
 Necromancy
 
@@ -972,7 +969,7 @@ When laying your hand upon a creature, you channel negative energy that deals 1d
 
 Since undead are powered by negative energy, this spell cures such a creature of a like amount of damage, rather than harming it.
 
-### Inflict Light Wounds, Mass
+## Inflict Light Wounds, Mass
 
 Necromancy
 
@@ -996,7 +993,7 @@ Negative energy spreads out in all directions from the point of origin, dealing 
 
 Like other *inflict* spells, *mass inflict light wounds* cures undead in its area rather than damaging them. A cleric capable of spontaneously casting *inflict* spells can also spontaneously cast *mass inflict* spells.
 
-### Inflict Minor Wounds
+## Inflict Minor Wounds
 
 Necromancy
 
@@ -1006,7 +1003,7 @@ Necromancy
 
 This spell functions like *inflict light wounds,* except that you deal 1 point of damage and a Will save negates the damage instead of halving it.
 
-### Inflict Moderate Wounds
+## Inflict Moderate Wounds
 
 Necromancy
 
@@ -1014,7 +1011,7 @@ Necromancy
 
 This spell functions like *inflict light wounds*, except that you deal 2d8 points of damage +1 point per caster level (maximum +10).
 
-### Inflict Moderate Wounds, Mass
+## Inflict Moderate Wounds, Mass
 
 Necromancy
 
@@ -1022,7 +1019,7 @@ Necromancy
 
 This spell functions like *mass inflict light wounds*, except that it deals 2d8 points of damage +1 point per caster level (maximum +30).
 
-### Inflict Serious Wounds
+## Inflict Serious Wounds
 
 Necromancy
 
@@ -1030,7 +1027,7 @@ Necromancy
 
 This spell functions like *inflict light wounds*, except that you deal 3d8 points of damage +1 point per caster level (maximum +15).
 
-### Inflict Serious Wounds, Mass
+## Inflict Serious Wounds, Mass
 
 Necromancy
 
@@ -1038,7 +1035,7 @@ Necromancy
 
 This spell functions like *mass inflict light wounds*, except that it deals 3d8 points of damage +1 point per caster level (maximum +35).
 
-### Insanity
+## Insanity
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -1062,7 +1059,7 @@ The affected creature suffers from a continuous *confusion* effect, as the spell
 
 *Remove curse* does not remove *insanity*. *Greater restoration*, *heal*, *limited wish*, *miracle*, or *wish* can restore the creature.
 
-### Insect Plague
+## Insect Plague
 
 Conjuration (Summoning)
 
@@ -1084,7 +1081,7 @@ Conjuration (Summoning)
 
 You summon a number of swarms of locusts (one per three levels, to a maximum of six swarms at 18th level). The swarms must be summoned so that each one is adjacent to at least one other swarm (that is, the swarms must fill one contiguous area). You may summon the locust swarms so that they share the area of other creatures. Each swarm attacks any creatures occupying its area. The swarms are stationary after being summoned, and won’t pursue creatures that flee.
 
-### Instant Summons
+## Instant Summons
 
 Conjuration (Summoning)
 
@@ -1116,7 +1113,7 @@ The item can be summoned from another plane, but only if no other creature has c
 
 *Material Component:* A sapphire worth at least 1,000 gp.
 
-### Interposing Hand
+## Interposing Hand
 
 Evocation \[Force\]
 
@@ -1150,7 +1147,7 @@ Directing the spell to a new target is a move action.
 
 *Focus:* A soft glove.
 
-### Invisibility
+## Invisibility
 
 Illusion (Glamer)
 
@@ -1180,7 +1177,7 @@ Of course, the subject is not magically *silenced,* and certain other conditions
 
 *Arcane Material Component:* An eyelash encased in a bit of gum arabic.
 
-### Invisibility, Greater
+## Invisibility, Greater
 
 Illusion (Glamer)
 
@@ -1196,7 +1193,7 @@ Illusion (Glamer)
 
 This spell functions like *invisibility*, except that it doesn’t end if the subject attacks.
 
-### Invisibility, Mass
+## Invisibility, Mass
 
 Illusion (Glamer)
 
@@ -1213,7 +1210,7 @@ This spell functions like *invisibility,* except that the effect is mobile with 
 
 *Material Component:* An eyelash encased in a bit of gum arabic.
 
-### Invisibility Purge
+## Invisibility Purge
 
 Evocation
 
@@ -1233,7 +1230,7 @@ You surround yourself with a sphere of power with a radius of 5 feet per caster 
 
 Anything invisible becomes visible while in the area.
 
-### Invisibility Sphere
+## Invisibility Sphere
 
 Illusion (Glamer)
 
@@ -1248,7 +1245,7 @@ This spell functions like *invisibility,* except that this spell confers invisib
 Those affected by this spell can see each other and themselves as if unaffected by the spell. Any affected creature moving out of the area becomes visible, but creatures moving into the area after the spell is cast do not become invisible. Affected creatures (other than the recipient) who attack negate the invisibility only for themselves. If
 the spell recipient attacks, the *invisibility sphere* ends.
 
-### Iron Body
+## Iron Body
 
 Transmutation
 
@@ -1276,7 +1273,7 @@ Your weight increases by a factor of ten, causing you to sink in water like a st
 
 *Arcane Material Component:* A small piece of iron that was once part of either an iron golem, a hero’s armor, or a war machine.
 
-### Ironwood
+## Ironwood
 
 Transmutation
 
@@ -1302,7 +1299,7 @@ Further, if you make only half as much *ironwood* as the spell would normally al
 
 *Material Component:* Wood shaped into the form of the intended *ironwood* object.
 
-### Irresistible Dance
+## Irresistible Dance
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
@@ -1324,7 +1321,7 @@ Enchantment (Compulsion) \[Mind-Affecting\]
 
 The subject feels an undeniable urge to dance and begins doing so, complete with foot shuffling and tapping. The spell effect makes it impossible for the subject to do anything other than caper and prance in place. The effect imposes a –4 penalty to Armor Class and a –10 penalty on Reflex saves, and it negates any AC bonus granted by a shield the target holds. The dancing subject provokes attacks of opportunity each round on its turn.
 
-### Jump
+## Jump
 
 Transmutation
 
@@ -1348,7 +1345,7 @@ The subject gets a +10 enhancement bonus on Jump checks. The enhancement bonus i
 
 *Material Component:* A grasshopper’s hind leg, which you break when the spell is cast.
 
-### Keen Edge
+## Keen Edge
 
 Transmutation
 
@@ -1372,7 +1369,7 @@ This spell makes a weapon magically keen, improving its ability to deal telling 
 
 Multiple effects that increase a weapon’s threat range (such as the *keen edge* spell and the Improved Critical feat) don’t stack. You can’t cast this spell on a natural weapon, such as a claw.
 
-### Knock
+## Knock
 
 Transmutation
 
@@ -1394,7 +1391,7 @@ Transmutation
 
 The *knock* spell opens stuck, barred, locked, *held,* or *arcane locked* doors. It opens secret doors, as well as locked or trick-opening boxes or chests. It also loosens welds, shackles, or chains (provided they serve to hold closures shut). If used to open a *arcane locked* door, the spell does not remove the *arcane lock* but simply suspends its functioning for 10 minutes. In all other cases, the door does not relock itself or become stuck again on its own. *Knock* does not raise barred gates or similar impediments (such as a portcullis), nor does it affect ropes, vines, and the like. The effect is limited by the area. Each spell can undo as many as two means of preventing egress.
 
-### Know Direction
+## Know Direction
 
 Divination
 
@@ -1412,7 +1409,7 @@ Divination
 
 You instantly know the direction of north from your current position. The spell is effective in any environment in which “north” exists, but it may not work in extraplanar settings. Your knowledge of north is correct at the moment of casting, but you can get lost again within moments if you don’t find some external reference point to help you keep track of direction.
 
-### Legend Lore
+## Legend Lore
 
 Divination
 
@@ -1436,11 +1433,11 @@ During the casting, you cannot engage in other than routine activities: eating, 
 
 *Focus:* Four strips of ivory (worth 50 gp each) formed into a rectangle.
 
-### Lesser (Spell Name)
+## Lesser (Spell Name)
 
 Any spell whose name begins with *lesser* is alphabetized in this chapter according to the second word of the spell name. Thus, the description of a *lesser* spell appears near the description of the spell on which it is based. Spell chains that have *lesser* spells in them include those based on the spells *confusion, geas, globe of invulnerability, planar ally, planar binding,* and *restoration.*
 
-### Levitate
+## Levitate
 
 Transmutation
 
@@ -1466,7 +1463,7 @@ A *levitating* creature that attacks with a melee or ranged weapon finds itself 
 
 *Focus:* Either a small leather loop or a piece of golden wire bent into a cup shape with a long shank on one end.
 
-### Light
+## Light
 
 Evocation \[Light\]
 
@@ -1492,7 +1489,7 @@ A light spell (one with the light descriptor) counters and dispels a darkness sp
 
 *Arcane Material Component:* A firefly or a piece of phosphorescent moss.
 
-### Lightning Bolt
+## Lightning Bolt
 
 Evocation \[Electricity\]
 
@@ -1518,7 +1515,7 @@ The *lightning bolt* sets fire to combustibles and damages objects in its path. 
 
 *Material Component:* A bit of fur and an amber, crystal, or glass rod.
 
-### Limited Wish
+## Limited Wish
 
 Universal
 
@@ -1556,7 +1553,7 @@ A duplicated spell allows saving throws and spell resistance as normal (but the 
 
 *XP Cost:* 300 XP or more (see above).
 
-###Liveoak
+##Liveoak
 
 Transmutation
 
@@ -1582,7 +1579,7 @@ This spell turns an oak tree into a protector or guardian. The spell can be cast
 
 If *liveoak* is dispelled, the tree takes root immediately, wherever it happens to be. If released by you, the tree tries to return to its original location before taking root.
 
-### Locate Creature
+## Locate Creature
 
 Divination
 
@@ -1603,7 +1600,7 @@ fooled by *mislead*, *nondetection*, and *polymorph* spells.
 
 *Material Component:* A bit of fur from a bloodhound.
 
-### Locate Object
+## Locate Object
 
 Divination
 
@@ -1629,7 +1626,7 @@ The spell is blocked by even a thin sheet of lead. Creatures cannot be found by 
 
 *Arcane Focus:* A forked twig.
 
-### Longstrider
+## Longstrider
 
 Transmutation
 
@@ -1649,7 +1646,7 @@ This spell increases your base land speed by 10 feet. (This adjustment counts as
 
 *Material Component:* A pinch of dirt.
 
-### Lullaby
+## Lullaby
 
 Enchantment (Compulsion) \[Mind-Affecting\]
 
