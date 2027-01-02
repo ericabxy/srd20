@@ -13,16 +13,13 @@ header_pages:
 # Collections
 collections_dir: docs
 collections:
-  backgrounds:
+  arcanaunearthed:
     output: true
     permalink: /:title
   characters:
     output: true
     permalink: /:title
   creatures:
-    output: true
-    permalink: /:title
-  equipment:
     output: true
     permalink: /:title
   features:
@@ -39,7 +36,7 @@ collections:
     permalink: /:title
   spells:
     output: true
-    permalink: /:title
+    permalink: /spells/:name
   reference:
     output: true
     permalink: /:title
@@ -51,7 +48,7 @@ collections:
     permalink: /:title
   solarsystem:
     output: true
-    permalink: /:title
+    permalink: /Solar System/:title
   unearthedarcana:
     output: true
     permalink: /:title

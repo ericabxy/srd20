@@ -1,12 +1,12 @@
 ---
-title:            Detect Magic
-School:           Universal
-Level:            [simple 0]
-Casting Time:     Standard action
-Range:            60 feet
-Area:             Quarter circle emanating from you to the extreme of the range
-Duration:         Concentration, up to one minute/level (D)
-Saving Throw:     None
+title: Detect Magic
+School: Universal
+Level: 0 (Simple)
+Casting Time: Standard action
+Range: 60 feet
+Area: Quarter circle emanating from you to the extreme of the range
+Duration: Concentration, up to one minute/level (D)
+Saving Throw: None
 Spell Resistance: No
 ---
 
@@ -22,7 +22,7 @@ _1st Round:_ Presence or absence of magical auras.
 
 _2nd Round:_ Number of different magical auras and the strength of the strongest one.
 
-_3rd Round:_ The strength and location of each aura. If the items or creatures bearing the auras are in line of sight, you can make [Spellcraft](/Spellcraft) skill checks to determine the school of magic involved in each. (Make one check per aura, DC 15 + spell level, or 15 + half caster level for a nonspell effect.)
+_3rd Round:_ The strength and location of each aura. If the items or creatures bearing the auras are in line of sight, you can make Spellcraft skill checks to determine the school of magic involved in each. (Make one check per aura, DC 15 + spell level, or 15 + half caster level for a nonspell effect.)
 
 Magical areas, multiple types of magic, or strong local magical emanations may confuse or conceal weaker auras.
 
@@ -53,7 +53,10 @@ __Heightened Effects:__ All information comes in the first round.
 
 __Magic Item Creation Modifier:__ Constant ×2, single-use ×2
 
-Copyright Notice
-----------------
+## Copyright Notice
 
-_Monte Cook’s Arcana Unearthed_ &copy;2003 Monte J. Cook.
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, Rich Baker, Andy Collins, David Noonan, Rich Redman, Bruce R. Cordell, John D. Rateliff, Thomas Reid, James Wyatt, based on original material by E. Gary Gygax and Dave Arneson.
+
+_Monte Cook’s Arcana Unearthed_ Copyright 2003 Monte J. Cook. All rights reserved.
