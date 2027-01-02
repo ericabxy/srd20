@@ -1,0 +1,6 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.nth | default: "2nd" %}
+
+<p><strong>Eschew Food (Ex):</strong> At {{ nth }} level and higher, a {{ name }} no longer needs to eat to survive. {{ she | capitalize }} simply refuses to let {{ her }} body be bound to such requirements. To survive {{ she }} needs only water (and air to breathe, of course).</p>

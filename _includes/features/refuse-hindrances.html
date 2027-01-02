@@ -1,0 +1,5 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign nth = include.nth | default: "14th" %}
+
+<p><strong>Refuse Hindrances (Su):</strong> At {{ nth }} level and higher, a {{ name }}
+is immune to blinding attacks, deafening attacks, paralysis, stunning, nausea, and daze effects.</p>

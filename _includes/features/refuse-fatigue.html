@@ -1,0 +1,6 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.nth | default: "5th" %}
+
+<p><strong>Refuse Fatigue (Ex):</strong> At {{ nth }} level and beyond, the {{ name }} does not tire. As long as {{ she }} gets a good night’s rest (eight hours), {{ she }} never feels the effects of fatigue. {{ she | capitalize }} could run at {{ her }} top speed all day and not tire.</p>

@@ -1,0 +1,6 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.nth | default: "2nd" %}
+
+<p><strong>Shattering Blow (Su):</strong> At {{ nth }} level and higher, the {{ name }} can take a full-round action to make a single powerful strike with the full force of {{ her }} oath behind it. The unarmed strike ignores 1 point of a creature’s damage reduction for each {{ name }} class level. So a 3rd-level {{ name }} ignores 3 points of damage reduction. This ability also applies to object hardness and extends to makeshift weapons that the {{ name }} forms from handy objects.</p>

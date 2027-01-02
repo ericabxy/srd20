@@ -1,0 +1,9 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign herself = page.pronouns[2] | default: "herself" %}
+{% assign hers = page.pronouns[3] | default: "hers" %}
+{% assign her = page.pronouns[4] | default: "her" %}
+{% assign nth = include.nth | default: "6th" %}
+
+<p><strong>Objects as Weapons (Ex):</strong> Rarely, a {{ name }} faces a foe {{ her }} fists cannot overcome or one that is foolish to touch (a caustic ooze, or a fire elemental). In such cases, a {{ nth }}-level and higher {{ name }} can use any object {{ she }} can lift over {{ her }} head as a weapon {{ she }} is proficient with. The object must weigh at least 1 lb. to use it as a weapon. {{ she | capitalize }} uses {{ her }} normal attack bonus and unarmed damage. The DM should pay close attention to the sturdiness of the object. Although the {{ name }} can inflict surprising damage with harmless-looking objects, this ability does not grant the object any special strength. Many objects will break when used as weapons. Some objects, at the DM’s discretion, might grant special abilities. For example, a character might wield a rope as a whip, and use it to make trip attacks.</p>

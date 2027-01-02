@@ -1,0 +1,6 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.nth | default: "16th" %}
+
+<p><strong>Greater Shattering Strike (Su):</strong> At {{ nth }} level and beyond, an {{ name }}’s ability to empower {{ her }} unarmed attacks increases. Each unarmed strike {{ she }} makes ignores 1 point of a creature’s damage reduction for every {{ name }} class level. So a 16-level {{ name }} ignores 16 points of damage reduction. This ability also applies to object hardness and extends to makeshift weapons that the {{ name }} forms from handy objects.</p>

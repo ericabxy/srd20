@@ -1,0 +1,5 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+
+<p><strong>Flurry of Blows:</strong> The {{ name }} may make one extra attack in a round at {{ her }} highest base attack, but this attack and each other attack made that round suffer a &mdash;2 penalty apiece. This penalty applies for 1 round, so it affects attacks of opportunity the character might make before {{ her }} next action. The {{ name }} must use the full-attack action to strike with a flurry of blows. Do not reduce {{ her }} damage bonus on the additional attack.</p>

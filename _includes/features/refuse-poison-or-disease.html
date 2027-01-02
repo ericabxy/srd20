@@ -1,0 +1,5 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign nth = include.nth | default: "11th" %}
+
+<p><strong>Refuse Poison or Disease (Su):</strong> Beginning at {{ nth }} level, a
+{{ name }} gains immunity to poison and diseases of all kinds.</p>

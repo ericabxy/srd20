@@ -1,0 +1,8 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.nth | default: "13th" %}
+
+<p><strong>Greater Adaptation (Ex):</strong> At {{ nth }} level and beyond, after studying a given situation, environment, or area for 1 round, the {{ name }} can ignore any circumstance penalties placed on attack and damage rolls, checks, and saves due to the conditions of that area for the next 10 rounds. For example, after contemplating for a round, a {{ name }} can make attacks underwater at no penalty. {{ she | capitalize }} can walk across a slick, slippery ledge with no circumstance penalties placed upon {{ her }} Balance checks.</p>
+
+<p>Further, for that time, the {{ name }} can ignore ongoing damaging effects of up to 10 points of damage per round. This includes damage from running through a burning building, but not damage from directed attacks, like a dragon’s breath weapon.</p>

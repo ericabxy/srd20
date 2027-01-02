@@ -1,0 +1,6 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign nth = include.nth | default: "19th" %}
+
+<p><strong>True Adaptation (Ex):</strong> A {{ nth }}-level or higher {{ name }} reduces all circumstance penalties to attack and damage rolls, checks, and saves by 4.</p>
+
+<p>Further, the {{ name }} can ignore ongoing damaging effects of up to 10 points of damage per round. This includes damage from crossing a frozen tundra without winter gear, but not damage from directed attacks, like a dragon’s breath weapon.</p>

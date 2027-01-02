@@ -1,0 +1,4 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign nth = include.nth | default: "8th" %}
+
+<p><strong>Eschew Water (Ex):</strong> At {{ nth }} level and beyond, an {{ name }} no longer needs even water to survive. Other than air to breathe, the {{ name }} requires nothing&mdash;such things only distract from the oath.</p>

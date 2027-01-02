@@ -1,0 +1,6 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.nth | default: "17th" %}
+
+<p><strong>Eschew Aging (Ex):</strong> After achieving {{ nth }} level, a {{ name }} no longer suffers ability penalties for aging and cannot be magically aged. (Any penalties {{ she }} may have already suffered remain in place.) Bonuses for aging still accrue.</p>

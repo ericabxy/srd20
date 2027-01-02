@@ -1,0 +1,5 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign nth = include.nth | default: "12th" %}
+
+<p><strong>Eschew Air (Ex):</strong> At {{ nth }}-level or higher {{ name }} no longer
+even needs to breathe.</p>

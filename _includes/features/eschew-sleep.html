@@ -1,0 +1,6 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.nth | default: "14th" %}
+
+<p><strong>Eschew Sleep (Ex):</strong> At {{ nth }} level and higher, a {{ name }} does not need sleep. {{ she | capitalize }} can stay awake at all times and suffers no fatigue from doing so.</p>

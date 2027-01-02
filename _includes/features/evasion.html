@@ -1,4 +1,5 @@
-{% assign classname = page.classname | default: page.title | downcase %}
-{% assign first = include.first | default: "9th" %}
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign nth = include.nth | default: "3rd" %}
 
-<p><strong>Evasion (Ex):</strong> At {{ first }} level the {{ classname }} gains evasion. If exposed to any effect that normally allows a character to attempt a Reflex saving throw for half damage, the {{ classname }} takes no damage following a successful saving throw. The character can use evasion only if he is wearing Light armor or no armor.</p>
+<p><strong>Evasion (Ex):</strong> At {{ nth }} level or higher if a {{ name }} makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, {{ she }} instead takes no damage. Evasion can be used only if a {{ name }} is wearing light armor or no armor. A helpless monk does not gain the benefit of evasion.</p>

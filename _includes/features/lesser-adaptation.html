@@ -1,0 +1,4 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign nth = include.nth | default: "4th" %}
+
+<p><strong>Lesser Adaptation (Ex):</strong> At {{ nth }} level and above, the {{ name }} can ignore ongoing damaging environmental effects of up to 1 point of damage per round. This includes damage from exposure in the hot desert, but not damage from directed attacks, like a <a href="/spells/fireburst"><em>fireburst</em></a> spell.</p>

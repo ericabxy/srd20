@@ -1,0 +1,4 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign nth = include.nth | default: "5th" %}
+
+<p><strong>Refuse Fear (Ex):</strong> Starting at {{ nth }} level, the {{ name }} is immune to fear and fear effects.</p>

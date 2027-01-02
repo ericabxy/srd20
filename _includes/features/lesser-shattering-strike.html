@@ -1,0 +1,6 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.nth | default: "7th" %}
+
+<p><strong>Lesser Shattering Strike (Su):</strong> Beginning at {{ nth }} level, an {{ name }} empowers every unarmed attack {{ she }} makes with the full strength of {{ her }} oath. The unarmed strike ignores 1 point of a creature’s damage reduction for every two {{ name }} class levels. So a {{ nth }}-level {{ name }} ignores 3 points of damage reduction. This ability also applies to object hardness and extends to makeshift weapons that the {{ name }} forms from handy objects.</p>

@@ -1,0 +1,6 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.nth | default: "10th" %}
+
+<p><strong>Oathpower (Su):</strong> Starting at {{ nth }} level, the {{ name }} gains further ability to fulfill {{ her }} oath through {{ her }} own incredible dedication. {{ she | capitalize }} gains a +2 competency bonus on all Balance, Climb, Concentration, Escape Artist, Jump, Move Silently, Swim, and Tumble checks.</p>

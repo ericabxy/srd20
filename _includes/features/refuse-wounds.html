@@ -1,0 +1,6 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.nth | default: "9th" %}
+
+<p><strong>Refuse Wounds (Su):</strong> Starting at {{ nth }} level, a {{ name }} can cure {{ her }} own wounds. {{ she | capitalize }} can cure up to twice {{ her }} current level in hit points each day, and {{ she }} can spread this healing out among several uses.</p>

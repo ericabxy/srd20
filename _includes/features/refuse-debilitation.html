@@ -1,0 +1,4 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign nth = include.nth | default: "17th" %}
+
+<p><strong>Refuse Debilitation (Ex):</strong> At {{ nth }} level and beyond, the {{ name }} is not subject to ability score damage or energy drain.</p>

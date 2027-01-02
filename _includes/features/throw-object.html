@@ -1,0 +1,9 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign herself = page.pronouns[2] | default: "herself" %}
+{% assign hers = page.pronouns[3] | default: "hers" %}
+{% assign her = page.pronouns[4] | default: "her" %}
+{% assign nth = include.nth | default: "4th" %}
+
+<p><strong>Throw Object (Ex):</strong> Starting at {{ nth }} level, a {{ name }} can use any object {{ she }} can lift above {{ her }} head as a ranged (thrown) weapon {{ she }} is proficient with. The object must weigh at least 1 lb. to use it as a ranged weapon. {{ she | capitalize }} uses {{ her }} normal attack bonus and unarmed damage, and the weapon has a range increment of 10 feet. {{ she | capitalize }} uses this only against foes {{ she }} cannot reach or otherwise harm with {{ her }} unarmed strikes. Assume that, unless the object is particularly sturdy, it breaks when thrown.</p>

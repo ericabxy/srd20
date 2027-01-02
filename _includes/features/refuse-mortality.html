@@ -1,0 +1,4 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign nth = include.nth | default: "20th" %}
+
+<p><strong>Refuse Mortality (Su):</strong> From {{ nth }} level on, a {{ name }} is forevermore treated as an outsider rather than as a humanoid. Additionally, the {{ name }} gains damage reduction 20/+1.</p>

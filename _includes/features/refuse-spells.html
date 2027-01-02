@@ -1,0 +1,7 @@
+{% assign name = page.classname | default: page.title | downcase %}
+{% assign she = page.pronouns[0] | default: "she" %}
+{% assign her = page.pronouns[1] | default: "her" %}
+{% assign nth = include.nth | default: "15th" %}
+
+<p><strong>Refuse Spells (Su):</strong> At {{ nth }} level and higher, a {{ name }} gains
+spell resistance equal to {{ her }} level + 10.</p>
